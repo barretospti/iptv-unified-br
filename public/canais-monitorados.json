@@ -20,8 +20,14 @@
   {
     "categoria": "Futebol",
     "canal": "SportyNet",
-    "encontrados": 0,
-    "resultados": []
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "SportyNet",
+        "fonte": "pluto-br",
+        "checagem": "manifesto_hls"
+      }
+    ]
   },
   {
     "categoria": "Futebol",
@@ -32,8 +38,14 @@
   {
     "categoria": "Futebol",
     "canal": "FIFA+",
-    "encontrados": 0,
-    "resultados": []
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "FIFA+",
+        "fonte": "pluto-br",
+        "checagem": "manifesto_hls"
+      }
+    ]
   },
   {
     "categoria": "Futebol",
@@ -68,8 +80,13 @@
   {
     "categoria": "Futebol",
     "canal": "Red Bull TV",
-    "encontrados": 1,
+    "encontrados": 2,
     "resultados": [
+      {
+        "titulo": "Red Bull TV",
+        "fonte": "pluto-br",
+        "checagem": "manifesto_hls"
+      },
       {
         "titulo": "Red Bull TV (BR)",
         "fonte": "nexonic-por",
@@ -92,20 +109,38 @@
   {
     "categoria": "Lutas",
     "canal": "SFT Combat",
-    "encontrados": 0,
-    "resultados": []
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "SFT Combat",
+        "fonte": "pluto-br",
+        "checagem": "manifesto_hls"
+      }
+    ]
   },
   {
     "categoria": "Lutas",
     "canal": "UFC (gratuito)",
-    "encontrados": 0,
-    "resultados": []
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "UFC",
+        "fonte": "pluto-br",
+        "checagem": "manifesto_hls"
+      }
+    ]
   },
   {
     "categoria": "Lutas",
     "canal": "PFL MMA",
-    "encontrados": 0,
-    "resultados": []
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "PFL MMA",
+        "fonte": "pluto-br",
+        "checagem": "manifesto_hls"
+      }
+    ]
   },
   {
     "categoria": "Lutas",
@@ -176,8 +211,14 @@
   {
     "categoria": "Cinema",
     "canal": "Filmelier TV",
-    "encontrados": 0,
-    "resultados": []
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "Filmelier TV",
+        "fonte": "pluto-br",
+        "checagem": "manifesto_hls"
+      }
+    ]
   },
   {
     "categoria": "Cinema",
@@ -188,8 +229,14 @@
   {
     "categoria": "Cinema",
     "canal": "NetMovies",
-    "encontrados": 0,
-    "resultados": []
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "Pluto TV Netmovies",
+        "fonte": "pluto-br",
+        "checagem": "manifesto_hls"
+      }
+    ]
   },
   {
     "categoria": "Cinema",
@@ -212,8 +259,14 @@
   {
     "categoria": "Cinema",
     "canal": "MovieSphere",
-    "encontrados": 0,
-    "resultados": []
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "MovieSphere by Lionsgate",
+        "fonte": "pluto-br",
+        "checagem": "manifesto_hls"
+      }
+    ]
   },
   {
     "categoria": "Cinema",
@@ -230,8 +283,14 @@
   {
     "categoria": "Cinema",
     "canal": "Sato Company",
-    "encontrados": 0,
-    "resultados": []
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "Tokusato",
+        "fonte": "pluto-br",
+        "checagem": "manifesto_hls"
+      }
+    ]
   },
   {
     "categoria": "Cinema",

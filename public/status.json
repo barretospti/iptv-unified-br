@@ -1,28 +1,37 @@
 {
-  "updated_utc": "2026-12-13T13:01:24.311472+00:00",
+  "updated_utc": "2026-12-13T13:03:34.143592+00:00",
   "counts": {
-    "playlist": 251,
-    "brasil": 243,
-    "portugues": 251,
-    "esportes": 5,
-    "lutas": 0,
-    "futebol": 3,
-    "cinema": 6,
-    "monitorados-respondendo": 4,
-    "verificados": 157,
-    "brasil-verificados": 149,
+    "playlist": 433,
+    "brasil": 425,
+    "portugues": 433,
+    "esportes": 16,
+    "lutas": 3,
+    "futebol": 6,
+    "cinema": 31,
+    "monitorados-respondendo": 14,
+    "verificados": 337,
+    "brasil-verificados": 329,
     "filmes-pt": 7,
     "series-pt": 0,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 7,
-    "series": 0,
-    "infantil": 5,
+    "filmes": 38,
+    "filmes-vod": 7,
+    "series": 61,
+    "series-vod": 0,
+    "infantil": 35,
     "internacional": 0,
     "radios": 0,
-    "grupos_principais": 4
+    "grupos_principais": 5,
+    "pluto_br": 182,
+    "kenan_kel": 1
   },
   "sources": [
+    {
+      "source": "pluto-br",
+      "state": "fresh",
+      "entries": 187
+    },
     {
       "source": "m3upt",
       "state": "fresh",
@@ -180,15 +189,15 @@
     }
   ],
   "dedup": {
-    "importadas": 32420,
+    "importadas": 32607,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 19341,
-    "excluidas_por_escopo_idioma": 12828
+    "duplicadas_removidas": 19344,
+    "excluidas_por_escopo_idioma": 12830
   },
   "quality_audit": {
-    "testados_nesta_execucao": 129,
-    "testados_cache": 369,
-    "responderam": 230,
+    "testados_nesta_execucao": 240,
+    "testados_cache": 609,
+    "responderam": 433,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
