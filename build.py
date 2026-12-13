@@ -11,7 +11,7 @@ import re
 import unicodedata
 import urllib.request
 from pathlib import Path
-from urllib.parse import urlsplit, urljoin, quote
+from urllib.parse import urlsplit, urljoin, quote, unquote, urlencode
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "public"
@@ -440,7 +440,9 @@ def write_list(path, rows):
         head+=' group-title="'+group(r).replace('"',"'")+'"'
         if r["kind"] in ("movie","series") and not r["attrs"].get("tvg-type"):
             head+=' tvg-type="'+r["kind"]+'"'
-        lines.append(head+","+r["title"])
+        title=r["title"]
+        if r.get("external_subtitle") and not r["pt"]: title+=" [Legenda externa PT-BR]" if r["external_subtitle"]["language"]=="pt-br" else " [Legenda externa PT]"
+        lines.append(head+","+title)
         lines.extend(r["extra"])
         lines.append(r["url"])
     temp=path.with_suffix(".tmp")
@@ -532,16 +534,118 @@ def response_score(r):
     return (0 if r.get("responded") else 2 if r.get("checked_response") else 1,
             r["rank"],not r["checked"],-r["quality"])
 
+
+# Exact media edition paired with its public Commons TimedText track.
+# Preserve attribution via source and subtitle pages; do not republish subtitles.
+SUBTITLED_COMMONS = [
+ ("Tears of Steel (2012)", "Tears of Steel in 4k - Official Blender Foundation release.webm", "pt-br", "https://creativecommons.org/licenses/by/3.0/"),
+ ("Sintel (2010)", "Sintel movie - Blender Fondation.ogv", "pt", "https://creativecommons.org/licenses/by/3.0/"),
+ ("Elephants Dream (2006)", "Elephants Dream 1024.avi.to63.5w720vbr1760soft-targetabr112.ogv", "pt", "https://creativecommons.org/licenses/by/2.5/"),
+]
+
+def timedtext_url(file,lang):
+    return "https://commons.wikimedia.org/w/api.php?"+urlencode({"action":"timedtext","title":"File:"+file,"lang":lang,"trackformat":"srt"})
+
+def subtitle_format_ok(text):
+    # Accept only timed subtitle data, not a successful HTML/JSON error page.
+    return bool(re.search(r"(?m)^\s*\d{1,2}:\d{2}:\d{2}[,.]\d{3}\s+-->\s+\d{1,2}:\d{2}:\d{2}[,.]\d{3}",text.lstrip("\ufeff")))
+
+def international_commons_rows():
+    out=[]
+    for title,file,lang,lic in SUBTITLED_COMMONS:
+        page="https://commons.wikimedia.org/wiki/File:"+quote(file.replace(" ","_"),safe="")
+        url="https://commons.wikimedia.org/wiki/Special:FilePath/"+quote(file.replace(" ","_"),safe="")
+        sub=timedtext_url(file,lang)
+        attribution="https://commons.wikimedia.org/wiki/TimedText:"+quote(file.replace(" ","_")+"."+lang+".srt",safe="")
+        src=("commons-international",page,"world","movie",False,page)
+        body='#EXTM3U\n#EXTINF:-1 author="Blender Foundation" license="'+lic+'" source-url="'+page+'",'+title+'\n'+url+'\n'
+        for r in parse(body,src):
+            r["subtitle_candidate"]={"url":sub,"language":lang,"source":attribution}
+            out.append(r)
+    return out
+
+def archive_subtitle_candidates(media, metadata):
+    # Match the exact filename stem, including episode number and edition.
+    # Never use a subtitle just because its title resembles the film.
+    p=urlsplit(media)
+    if p.hostname!="archive.org" or not p.path.startswith("/download/"): return []
+    bits=unquote(p.path).split("/",3)
+    if len(bits)!=4: return []
+    item, filename=bits[2],bits[3]
+    stem=filename.rsplit(".",1)[0]
+    matches=[]
+    for f in metadata.get("files",[]):
+        if not isinstance(f,dict): continue
+        name=f.get("name","")
+        if not isinstance(name,str): continue
+        match=re.fullmatch(re.escape(stem)+r"[._ -](pt[-_]?br|pt[-_]?pt|por[-_]?br|por|pt|portuguese|portugues)\.(srt|vtt)",name,re.I)
+        if not match: continue
+        lang=match.group(1).lower().replace("_","-")
+        lang="pt-br" if lang in ("ptbr","pt-br","por-br","porbr") else "pt"
+        matches.append({"url":"https://archive.org/download/"+quote(item,safe="")+"/"+quote(name,safe="/"),"language":lang,"source":"https://archive.org/details/"+quote(item,safe="")})
+    return sorted(matches,key=lambda x:x["language"]!="pt-br")
+
+def subtitle_audit(rows):
+    CACHE.mkdir(exist_ok=True)
+    path=CACHE/"subtitle-links-v1.json"
+    try: cache=json.loads(path.read_text(encoding="utf8"))
+    except Exception: cache={}
+    now=dt.datetime.now(dt.timezone.utc).timestamp()
+    def key(r): return hashlib.sha256(r["url"].encode()).hexdigest()
+    def due(r):
+        return now-cache.get(key(r),{}).get("time",0)>7*86400
+    # Only explicitly licensed VOD and curated Commons works.
+    pool={r["url"]:r for r in rows if r["kind"] in ("movie","series") and (r.get("subtitle_candidate") or (r["source"]=="nexus-licensed-vod" and archive_media(r["url"])))}
+    candidates=sorted((r for r in pool.values() if due(r)),key=lambda r:(not bool(r.get("subtitle_candidate")),bool(r["pt"] or r["sub"]),cache.get(key(r),{}).get("time",0)))[:80]
+    def inspect(r):
+        found=[]
+        try:
+            if r.get("subtitle_candidate"): found=[r["subtitle_candidate"]]
+            else:
+                item=unquote(urlsplit(r["url"]).path).split("/",3)[2]
+                data=json.loads(fetch("https://archive.org/metadata/"+quote(item,safe=""),limit=4*1024*1024))
+                found=archive_subtitle_candidates(r["url"],data)
+            for sub in found[:2]:
+                raw=fetch(sub["url"],limit=1024*1024)
+                if subtitle_format_ok(raw):
+                    return key(r),{"time":now,"track":sub}
+        except Exception: pass
+        return key(r),{"time":now}
+    with cf.ThreadPoolExecutor(max_workers=5) as executor:
+        cache.update(executor.map(inspect,candidates))
+    cache={k:v for k,v in cache.items() if k in {key(r) for r in pool.values()}}
+    path.write_text(json.dumps(cache,ensure_ascii=False),encoding="utf8")
+    for r in rows:
+        track=cache.get(key(r),{}).get("track")
+        if track:
+            r["external_subtitle"]=track
+            r["sub"]=True
+            if not r["pt"]: r["rank"]=2
+            r["extra"]=[x for x in r["extra"] if not x.lower().startswith("#extvlcopt:sub-file=")]
+            r["extra"].append("#EXTVLCOPT:sub-file="+track["url"])
+    return {"consultados_nesta_execucao":len(candidates),"links_confirmados":sum(bool(v.get("track")) for v in cache.values()),"itens_consultados":len(cache)}
+
+def publish_subtitle_index(rows):
+    records=[]
+    for r in rows:
+        t=r.get("external_subtitle")
+        if t: records.append({"titulo":r["title"],"tipo":r["kind"],"video":r["url"],"legenda":t["url"],"idioma":t["language"],"fonte_legenda":t["source"],"licenca_video":r["attrs"].get("license",""),"fonte_video":r["attrs"].get("source-url","")})
+    (OUT/"legendas.json").write_text(json.dumps(records,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
+    return records
+
 def main():
     with cf.ThreadPoolExecutor(max_workers=8) as pool:
         loaded=list(pool.map(load,SOURCES))
     extra=commons_rows()
     loaded.append((extra,{"source":"commons-br","state":"curated","entries":len(extra)}))
     loaded.append(discover_vod())
+    international=international_commons_rows()
+    loaded.append((international,{"source":"commons-international","state":"curated","entries":len(international)}))
     imported=[r for batch,_ in loaded for r in batch]
     allowed=[r for r in imported if eligible(r)]
     candidates=[r for r in allowed if r["kind"] in ("movie","series") or brazilian_live(r)]
     audit=quality_audit(candidates)
+    subtitles=subtitle_audit(candidates)
     rows=merge([r for r in candidates if not r.get("persistent_failure")])
     dedup={"importadas":len(imported),"excluidas_por_filtro":len(imported)-len(allowed),"duplicadas_removidas":len([r for r in candidates if not r.get("persistent_failure")])-len(rows),"fora_escopo_previo":len(allowed)-len(candidates),"falhas_persistentes":sum(bool(r.get("persistent_failure")) for r in candidates)}
     if not any(r["br"] and r["kind"]=="live" for r in rows):
@@ -551,6 +655,7 @@ def main():
     all_rows=rows
     rows=[r for r in all_rows if selected_for_brazil(r)]
     dedup["excluidas_por_escopo_idioma"]=len(all_rows)-len(rows)
+    subtitle_records=publish_subtitle_index(rows)
     targets,checks=target_report(rows)
     (OUT/"canais-monitorados.json").write_text(json.dumps(targets,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     filters={
@@ -570,6 +675,7 @@ def main():
       "vod-idioma-desconhecido":lambda r:False,
       "filmes":lambda r:simple_group(r)=="Filmes",
       "filmes-vod":lambda r:r["kind"]=="movie",
+      "vod-legendado-externo":lambda r:bool(r.get("external_subtitle")),
       "series":lambda r:simple_group(r)=="Séries",
       "series-vod":lambda r:r["kind"]=="series",
       "infantil":lambda r:simple_group(r)=="Infantil",
@@ -581,6 +687,7 @@ def main():
         selected=[r for r in rows if test(r)]
         write_list(OUT/(name+".m3u"),selected)
         counts[name]=len(selected)
+    counts["legendas_externas"]=len(subtitle_records)
     counts["grupos_principais"]=len(set(simple_group(r) for r in rows))
     counts["grupos"]={g:sum(simple_group(r)==g for r in rows) for g in ("TV ao vivo","Esportes","Filmes","Séries","Infantil")}
     counts["resposta_confirmada_playlist"]=sum(bool(r["responded"]) for r in rows)
@@ -588,7 +695,7 @@ def main():
     counts["runtime_br"]=sum(r["source"]=="runtime-br" for r in rows)
     counts["kenan_kel"]=sum(bool(re.search(r"kenan\s*(?:&|e|and)\s*kel",r["title"],re.I)) for r in rows)
     report={"updated_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
-      "counts":counts,"sources":[status for _,status in loaded],"dedup":dedup,"quality_audit":audit,
+      "counts":counts,"sources":[status for _,status in loaded],"dedup":dedup,"quality_audit":audit,"subtitle_audit":subtitles,
       "upstream_checked_entries":sum(r["checked"] for r in rows),
       "note":"Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
       "epg":EPG,"epg_brasil_alternativo":EPG_BR}
