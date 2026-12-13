@@ -30,6 +30,10 @@ Referências para os canais prioritários:
 
 O catálogo Samsung confirma opções gratuitas, mas não é uma URL M3U independente. Não usamos extração de vídeos protegidos, credenciais ou contorno de restrições. Eventos gratuitos disponíveis apenas em YouTube ou apps próprios não são automaticamente convertidos em streams M3U.
 
+## Streaming oficial
+
+[Netflix, Disney+, HBO Max, Prime Video e Paramount+ — conteúdos oficiais gratuitos](streaming-oficial.md). Os links que exigem o player oficial são separados do M3U.
+
 ## Execução local
 ```sh
 python -m unittest discover
