@@ -2,11 +2,17 @@
 
 Leia primeiro [o progresso automático](public/PROGRESSO.md). Cada publicação do GitHub Actions atualiza esse arquivo e o histórico em [meta-diaria.json](public/meta-diaria.json). O Git preserva as rodadas anteriores.
 
+## Prioridade atual
+
+A cada três horas, dedicar 80% da curadoria a filmes e 20% a séries. Para filmes, priorizar suspense, ação, crime, ficção científica e clássicos com nota IMDb acima de 7,0. Registrar fonte e data da nota quando disponível. A preferência orienta a curadoria, sem excluir automaticamente títulos com nota inferior ou desconhecida.
+
+Na busca de legendas, cada lote de 80 consultas comporta 64 filmes e 16 episódios quando há candidatos suficientes. Se uma fila acabar, usar as vagas restantes na outra. Manter a busca em lote das 50 séries e a meta diária de 50 filmes.
+
 ## 13/12/2026
 
-**Busca em lote concluída.** Foram consultadas as 12 referências e mais 38 séries em [SERIES.md](SERIES.md). A seleção tem 47 títulos com assinatura, incluindo um com piloto gratuito, e três sem oferta localizada. Nenhuma temporada gratuita com fonte compatível foi identificada nos 36 arquivos. A busca diária passa a verificar o lote inteiro. Próxima etapa: renovar as fontes, executar `python buscar_series.py`, investigar novas ofertas e ampliar a seleção. Não contar o piloto de Bosch, o canal alemão Animal Kingdom nem links de assinatura como séries incorporadas.
+**Busca em lote concluída.** Foram consultadas as 12 referências e mais 38 séries em [SERIES.md](SERIES.md). A seleção tem 47 títulos com assinatura, incluindo um com piloto gratuito, e três sem oferta localizada. Nenhuma temporada gratuita com fonte compatível foi identificada nos 36 arquivos. A revisão a cada três horas verifica o lote inteiro. Próxima etapa: renovar as fontes, executar `python buscar_series.py`, investigar novas ofertas e ampliar a seleção. Não contar o piloto de Bosch, o canal alemão Animal Kingdom nem links de assinatura como séries incorporadas.
 
-**Prioridade atual do usuário** — [séries americanas de crime, suspense e drama](SERIES.md), com Breaking Bad como referência. Começar por essa curadoria e pela busca de temporadas completas. Não preencher a seleção com aulas, documentários ou clipes. Registrar separadamente os títulos que correspondem ao gosto do usuário.
+**Perfil das séries** — [séries americanas de crime, suspense e drama](SERIES.md), com Breaking Bad como referência. Priorizar temporadas completas. Não preencher a seleção com aulas, documentários ou clipes. Registrar separadamente os títulos que correspondem ao gosto do usuário.
 
 Na [terceira rodada](https://github.com/barretospti/iptv-unified-br/actions/runs/49119521624), a lista chegou a 508 itens e 357 respostas positivas. A meta geral registrou dois filmes e duas séries, mas nenhuma dessas séries corresponde ao perfil novo. Os itens educacionais dessa rodada foram selecionados antes da mudança de preferência. A lista de crime e drama usa cinco canais dedicados e dois temáticos. A pesquisa em 15 fontes não trouxe alternativas para os 20 canais com HTTP 404. Os acessos das três emissoras priorizadas estão em [streaming-oficial.md](streaming-oficial.md).
 
@@ -16,7 +22,7 @@ Na [segunda rodada](https://github.com/barretospti/iptv-unified-br/actions/runs/
 
 Dos 98 links retestados localmente, responderam Blitstv, TV Brasil Oeste, O Quilombo é o Meu Lugar e Os Bandeirantes. Houve 20 respostas HTTP 404. Conferir primeiro as páginas oficiais da TV UFG, TV Viçosa e TV Paraense. Não remover canais por falha temporária.
 
-Próxima prioridade: testar a playlist no Nova IPTV e procurar novas séries com fontes autorizadas. Conferir o relatório automático para distinguir as adições com resposta de mídia dos arquivos ainda aguardando teste.
+Pendências adicionais incluem testar a playlist no Nova IPTV e procurar novas séries em fontes autorizadas. Conferir o relatório automático para distinguir as adições com resposta de mídia dos arquivos ainda aguardando teste.
 
 1. Download de teste do OpenSubtitles validado no [Actions](https://github.com/barretospti/iptv-unified-br/actions/runs/49116230282). Corrigida a leitura de SRT no Windows.
 2. O aparelho com Nova IPTV não apareceu via USB. Retomar pelo teste de Tears of Steel e depois da playlist pessoal. Verificar começo, meio e fim, acentos e troca de faixa. O servidor pessoal só aceita conexões locais. A chave do GitHub não é uma credencial disponível no aparelho.
@@ -26,6 +32,6 @@ Próxima prioridade: testar a playlist no Nova IPTV e procurar novas séries com
 
 ## Operação
 
-O fluxo roda a cada seis horas. A meta de cada dia em Brasília é de 50 filmes e 50 séries distintas com mídia acessível e evidência de legenda PT-BR. Os números podem ficar abaixo da meta.
+O GitHub Actions atualiza as playlists a cada seis horas. A revisão de curadoria no Codex ocorre a cada três horas. A meta de cada dia em Brasília é de 50 filmes e 50 séries distintas com mídia acessível e evidência de legenda PT-BR. Os números podem ficar abaixo da meta.
 
 Execute `python legendas_servidor.py` com sua chave pessoal fornecida no prompt oculto. No player do navegador, abra **Seleção prioritária M3U**. As legendas são obtidas no dispositivo sob demanda, sujeitas à cota. A seleção é renovada a cada geração. Não publicar credenciais, endereços privados ou legendas pessoais.

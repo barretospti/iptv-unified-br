@@ -874,8 +874,7 @@ def vod_title_key(r):
     return "movie:"+name if name else None
 
 def balanced_queue(items, limit=80):
-    # Items are (cache key, query); give each category half the search budget,
-    # and give distinct shows a turn before additional episodes of those shows.
+    # Give distinct shows a turn before additional episodes of those shows.
     films=[x for x in items if x[1]["type"]=="movie"]
     episodes=[x for x in items if x[1]["type"]=="episode"]
     distinct=[]; rest=[]; seen=set()
@@ -883,14 +882,16 @@ def balanced_queue(items, limit=80):
         name=os_title_key(x[1].get("_parent_title",x[1]["query"]))
         (rest if name in seen else distinct).append(x)
         seen.add(name)
-    episodes=distinct+rest
-    n=limit//2
-    selected=films[:n]+episodes[:n]
-    selected+=(films[n:]+episodes[n:])[:max(0,limit-len(selected))]
-    # Interleave categories so an API limit does not starve either one.
-    a=[x for x in selected if x[1]["type"]=="movie"]
-    b=[x for x in selected if x[1]["type"]=="episode"]
-    return [x for i in range(max(len(a),len(b))) for x in (a[i:i+1]+b[i:i+1])]
+    # Four films per episode, with fallback when a category runs out.
+    movies=iter(films)
+    shows=iter(distinct+rest)
+    selected=[]
+    for i in range(limit):
+        primary,backup=(shows,movies) if i%5==4 else (movies,shows)
+        item=next(primary,None) or next(backup,None)
+        if item is None: break
+        selected.append(item)
+    return selected
 
 def daily_growth(rows):
     # Durable ledger lives with public outputs, not in the evictable Actions cache.

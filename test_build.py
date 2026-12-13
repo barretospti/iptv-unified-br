@@ -156,8 +156,12 @@ https://example.org/en.m3u8
         episodes=[("e"+str(i),{"type":"episode","query":"Show "+str(i//3)}) for i in range(90)]
         selected=build.balanced_queue(movies+episodes,20)
         self.assertEqual(len(selected),20)
-        self.assertEqual(sum(q["type"]=="movie" for _,q in selected),10)
-        self.assertEqual(len({q["query"] for _,q in selected if q["type"]=="episode"}),10)
+        self.assertEqual(sum(q["type"]=="movie" for _,q in selected),16)
+        self.assertEqual(len({q["query"] for _,q in selected if q["type"]=="episode"}),4)
+        self.assertEqual(selected[:5],movies[:4]+episodes[:1])
+        self.assertEqual(build.balanced_queue(movies,80),movies[:80])
+        self.assertEqual(len(build.balanced_queue(movies[:2]+episodes,80)),80)
+        self.assertEqual(len(build.balanced_queue(movies[:2]+episodes[:1])),3)
     def test_daily_title_identity(self):
         a={"kind":"series","title":"Example Show - S01E01 First"}
         b={"kind":"series","title":"Example Show - S02E03 Other"}
