@@ -32,6 +32,29 @@ jobs:
           key: iptv-sources-${{ github.run_id }}
           restore-keys: iptv-sources-
       - run: python -m py_compile build.py && python -m unittest discover
+      - name: Validar acesso OpenSubtitles PT-BR
+        env:
+          OPENSUBTITLES_API_KEY: ${{ secrets.OPENSUBTITLES_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os, json, urllib.request, urllib.error
+          key = os.environ.get("OPENSUBTITLES_API_KEY", "").strip()
+          if not key:
+              print("OpenSubtitles: aguardando secret")
+          else:
+              req = urllib.request.Request(
+                  "https://api.opensubtitles.com/api/v1/subtitles?query=Sintel&year=2010&languages=pt-br",
+                  headers={"Api-Key":key,"User-Agent":"IPTVUnifiedBR v1.0","Accept":"application/json"})
+              try:
+                  with urllib.request.urlopen(req, timeout=10) as res:
+                      data=json.load(res)
+                      matches=sum(x.get("attributes",{}).get("language","").lower()=="pt-br" for x in data.get("data",[]))
+                      print("OpenSubtitles: HTTP", res.status, "| resultados PT-BR:", matches)
+              except urllib.error.HTTPError as e:
+                  print("OpenSubtitles: HTTP", e.code)
+              except Exception:
+                  print("OpenSubtitles: falha de conexao")
+          PY
       - run: python build.py
         env:
           OPENSUBTITLES_API_KEY: ${{ secrets.OPENSUBTITLES_API_KEY }}
