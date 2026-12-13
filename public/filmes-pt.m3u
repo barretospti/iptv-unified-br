@@ -1,22 +1,22 @@
 #EXTM3U x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz"
-#EXTINF:-1 tvg-id="1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-name="Cinejornal: Getúlio Vargas em Rio Grande (1953)" tvg-logo="https://archive.org/services/img/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",Cinejornal: Getúlio Vargas em Rio Grande (1953)
+#EXTINF:-1 tvg-id="1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-name="Cinejornal: Getúlio Vargas em Rio Grande (1953)" tvg-logo="https://archive.org/services/img/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-language="pt" group-title="Filmes" tvg-type="movie",Cinejornal: Getúlio Vargas em Rio Grande (1953)
 #EXTGRP:Filmes | Arquivos Históricos & Cinejornais
 https://archive.org/download/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs/Movie3_512kb.mp4
-#EXTINF:-1 tvg-id="1956-PosseDeJuscelinoKubitschek" tvg-name="Cinejornal: Posse de Juscelino Kubitschek (1956)" tvg-logo="https://archive.org/services/img/1956-PosseDeJuscelinoKubitschek" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",Cinejornal: Posse de Juscelino Kubitschek (1956)
+#EXTINF:-1 tvg-id="1956-PosseDeJuscelinoKubitschek" tvg-name="Cinejornal: Posse de Juscelino Kubitschek (1956)" tvg-logo="https://archive.org/services/img/1956-PosseDeJuscelinoKubitschek" tvg-language="pt" group-title="Filmes" tvg-type="movie",Cinejornal: Posse de Juscelino Kubitschek (1956)
 #EXTGRP:Filmes | Arquivos Históricos & Cinejornais
 https://archive.org/download/1956-PosseDeJuscelinoKubitschek/movie_512kb.mp4
-#EXTINF:-1 tvg-id="reportagens-bi-62" tvg-name="Final da Copa de 1962 (Chile): Pós-Jogo Histórico (1962)" tvg-logo="https://archive.org/services/img/reportagens-bi-62" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",Final da Copa de 1962 (Chile): Pós-Jogo Histórico (1962)
+#EXTINF:-1 tvg-id="reportagens-bi-62" tvg-name="Final da Copa de 1962 (Chile): Pós-Jogo Histórico (1962)" tvg-logo="https://archive.org/services/img/reportagens-bi-62" tvg-language="pt" group-title="Filmes" tvg-type="movie",Final da Copa de 1962 (Chile): Pós-Jogo Histórico (1962)
 #EXTGRP:Filmes | Arquivos Históricos & Cinejornais
 https://archive.org/download/reportagens-bi-62/reportagens%20bi%2062.mp4
-#EXTINF:-1 tvg-id="BrasilianasHumbertoMauro19451964" tvg-name="Brasilianas (1945)" tvg-logo="https://archive.org/services/img/BrasilianasHumbertoMauro19451964" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",Brasilianas (1945)
+#EXTINF:-1 tvg-id="BrasilianasHumbertoMauro19451964" tvg-name="Brasilianas (1945)" tvg-logo="https://archive.org/services/img/BrasilianasHumbertoMauro19451964" tvg-language="pt" group-title="Filmes" tvg-type="movie",Brasilianas (1945)
 #EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
 https://archive.org/download/BrasilianasHumbertoMauro19451964/Brasilianas%20%28Humberto%20Mauro%2C%201945-1964%29.mp4
-#EXTINF:-1 tvg-id="GangaBrutaHumbertoMauro1933Drama" tvg-name="Ganga Bruta (1933)" tvg-logo="https://archive.org/services/img/GangaBrutaHumbertoMauro1933Drama" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",Ganga Bruta (1933)
+#EXTINF:-1 tvg-id="GangaBrutaHumbertoMauro1933Drama" tvg-name="Ganga Bruta (1933)" tvg-logo="https://archive.org/services/img/GangaBrutaHumbertoMauro1933Drama" tvg-language="pt" group-title="Filmes" tvg-type="movie",Ganga Bruta (1933)
 #EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
 https://archive.org/download/GangaBrutaHumbertoMauro1933Drama/Ganga%20Bruta%20%28Humberto%20Mauro%2C%201933%2C%20Drama%29.mp4
-#EXTINF:-1 tvg-id="LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-name="Limite (1931)" tvg-logo="https://archive.org/services/img/LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-language="pt/silent" group-title="Filmes | Português" tvg-type="movie",Limite (1931)
+#EXTINF:-1 tvg-id="LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-name="Limite (1931)" tvg-logo="https://archive.org/services/img/LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-language="pt/silent" group-title="Filmes" tvg-type="movie",Limite (1931)
 #EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
 https://archive.org/download/LimiteMrioPeixoto1931RioDeJaneiroDrama/Limite%20%28M%C3%A1rio%20Peixoto%2C%201931%2C%20Rio%20de%20Janeiro%2C%20Drama%29.mp4
-#EXTINF:-1 tvg-id="ODescobrimentoDoBrasilHumbertoMauro1937" tvg-name="O Descobrimento do Brasil (1937)" tvg-logo="https://archive.org/services/img/ODescobrimentoDoBrasilHumbertoMauro1937" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",O Descobrimento do Brasil (1937)
+#EXTINF:-1 tvg-id="ODescobrimentoDoBrasilHumbertoMauro1937" tvg-name="O Descobrimento do Brasil (1937)" tvg-logo="https://archive.org/services/img/ODescobrimentoDoBrasilHumbertoMauro1937" tvg-language="pt" group-title="Filmes" tvg-type="movie",O Descobrimento do Brasil (1937)
 #EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
 https://archive.org/download/ODescobrimentoDoBrasilHumbertoMauro1937/O%20Descobrimento%20do%20Brasil%20%28Humberto%20Mauro%2C%201937%29.mp4

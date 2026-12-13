@@ -26,73 +26,30 @@
   {
     "categoria": "Futebol",
     "canal": "XSports",
-    "encontrados": 4,
-    "resultados": [
-      {
-        "titulo": "Fox Sports News",
-        "fonte": "nexonic-world",
-        "checagem": "manifesto_hls"
-      },
-      {
-        "titulo": "Fox Sports (1080p)",
-        "fonte": "iptv-org-world",
-        "checagem": "indisponivel_no_servidor: <urlopen error timed out>"
-      },
-      {
-        "titulo": "Fox Sports 1 (1080p)",
-        "fonte": "nexus-online",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Futebol",
     "canal": "FIFA+",
-    "encontrados": 10,
-    "resultados": [
-      {
-        "titulo": "FIFA+ Portuguese (720p)",
-        "fonte": "iptv-org-br",
-        "checagem": "manifesto_hls"
-      },
-      {
-        "titulo": "FIFA+ (1080p)",
-        "fonte": "doubo-world",
-        "checagem": "manifesto_hls"
-      },
-      {
-        "titulo": "FIFA+ French (720p)",
-        "fonte": "doubo-world",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Futebol",
     "canal": "CBS Sports Golazo",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "CBS Sports Golazo Network (1080p)",
-        "fonte": "nexus-online",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Futebol",
     "canal": "Canal do Inter",
-    "encontrados": 2,
+    "encontrados": 1,
     "resultados": [
       {
         "titulo": "Canal do Inter (720p)",
         "fonte": "nexus-br",
         "checagem": "indisponivel_no_servidor: <urlopen error [Errno -2] Name or service not known>"
-      },
-      {
-        "titulo": "Inter TV (1080p)",
-        "fonte": "doubo-world",
-        "checagem": "manifesto_hls"
       }
     ]
   },
@@ -111,21 +68,11 @@
   {
     "categoria": "Futebol",
     "canal": "Red Bull TV",
-    "encontrados": 8,
+    "encontrados": 1,
     "resultados": [
       {
         "titulo": "Red Bull TV (BR)",
         "fonte": "nexonic-por",
-        "checagem": "manifesto_hls"
-      },
-      {
-        "titulo": "Red Bull TV (AU)",
-        "fonte": "nexonic-world",
-        "checagem": "manifesto_hls"
-      },
-      {
-        "titulo": "Red Bull TV (ES)",
-        "fonte": "nexonic-world",
         "checagem": "manifesto_hls"
       }
     ]
@@ -151,26 +98,14 @@
   {
     "categoria": "Lutas",
     "canal": "UFC (gratuito)",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "UFC",
-        "fonte": "doubo-world",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Lutas",
     "canal": "PFL MMA",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "PFL MMA (720p)",
-        "fonte": "doubo-world",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Lutas",
@@ -181,67 +116,32 @@
   {
     "categoria": "Lutas",
     "canal": "Combate Global",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "Combate Global MMA",
-        "fonte": "doubo-world",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Lutas",
     "canal": "Fight Network",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "Fight Network (720p)",
-        "fonte": "nexus-online",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Lutas",
     "canal": "FightBox",
-    "encontrados": 2,
-    "resultados": [
-      {
-        "titulo": "FightBox (576i)",
-        "fonte": "nexus-online",
-        "checagem": "manifesto_hls"
-      },
-      {
-        "titulo": "FightBox Rossiya",
-        "fonte": "iptv-org-world",
-        "checagem": "resposta_midia"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Lutas",
     "canal": "FITE 24/7",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "FITE 24/7 (1080p)",
-        "fonte": "doubo-world",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Lutas",
     "canal": "GLORY Kickboxing",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "GLORY Kickboxing (720p)",
-        "fonte": "doubo-world",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Lutas",
@@ -252,26 +152,14 @@
   {
     "categoria": "Lutas",
     "canal": "Swerve Combat",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "Swerve Combat (1080p)",
-        "fonte": "doubo-world",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Lutas",
     "canal": "TNA Wrestling",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "TNA Wrestling Channel (720p)",
-        "fonte": "doubo-world",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Lutas",
@@ -300,14 +188,8 @@
   {
     "categoria": "Cinema",
     "canal": "NetMovies",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "Asianet Movies",
-        "fonte": "nexonic-world",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Cinema",
@@ -330,43 +212,17 @@
   {
     "categoria": "Cinema",
     "canal": "MovieSphere",
-    "encontrados": 4,
-    "resultados": [
-      {
-        "titulo": "MovieSphere (1080p)",
-        "fonte": "nexus-online",
-        "checagem": "manifesto_hls"
-      },
-      {
-        "titulo": "MovieSphere AU (1080p)",
-        "fonte": "doubo-world",
-        "checagem": "manifesto_hls"
-      },
-      {
-        "titulo": "MovieSphere",
-        "fonte": "nexonic-world",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Cinema",
     "canal": "MyTime Movie Network",
-    "encontrados": 5,
+    "encontrados": 1,
     "resultados": [
       {
         "titulo": "MyTime Movie Network",
         "fonte": "cattv-br",
-        "checagem": "manifesto_hls"
-      },
-      {
-        "titulo": "MyTime Movie Network",
-        "fonte": "nexonic-world",
-        "checagem": "manifesto_hls"
-      },
-      {
-        "titulo": "MyTime Movie Network (1080p)",
-        "fonte": "doubo-world",
         "checagem": "manifesto_hls"
       }
     ]

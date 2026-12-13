@@ -1,25 +1,26 @@
 {
-  "updated_utc": "2026-12-13T13:00:44.807078+00:00",
+  "updated_utc": "2026-12-13T13:01:24.311472+00:00",
   "counts": {
-    "playlist": 13079,
-    "brasil": 251,
-    "portugues": 1301,
-    "esportes": 401,
-    "lutas": 10,
-    "futebol": 26,
-    "cinema": 374,
-    "monitorados-respondendo": 29,
-    "verificados": 158,
-    "brasil-verificados": 111,
+    "playlist": 251,
+    "brasil": 243,
+    "portugues": 251,
+    "esportes": 5,
+    "lutas": 0,
+    "futebol": 3,
+    "cinema": 6,
+    "monitorados-respondendo": 4,
+    "verificados": 157,
+    "brasil-verificados": 149,
     "filmes-pt": 7,
     "series-pt": 0,
     "vod-pt-confirmado": 0,
-    "vod-idioma-desconhecido": 1041,
-    "filmes": 1021,
-    "series": 27,
-    "infantil": 298,
-    "internacional": 11777,
-    "radios": 916
+    "vod-idioma-desconhecido": 0,
+    "filmes": 7,
+    "series": 0,
+    "infantil": 5,
+    "internacional": 0,
+    "radios": 0,
+    "grupos_principais": 4
   },
   "sources": [
     {
@@ -181,16 +182,17 @@
   "dedup": {
     "importadas": 32420,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 19341
+    "duplicadas_removidas": 19341,
+    "excluidas_por_escopo_idioma": 12828
   },
   "quality_audit": {
-    "testados_nesta_execucao": 240,
-    "testados_cache": 240,
-    "responderam": 132,
+    "testados_nesta_execucao": 129,
+    "testados_cache": 369,
+    "responderam": 230,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
-  "upstream_checked_entries": 8205,
+  "upstream_checked_entries": 169,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
   "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz"
 }
