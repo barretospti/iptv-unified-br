@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T14:10:42.198199+00:00",
+  "updated_utc": "2026-12-13T14:25:23.480289+00:00",
   "counts": {
     "playlist": 508,
     "brasil": 435,
@@ -9,7 +9,7 @@
     "futebol": 6,
     "cinema": 33,
     "monitorados-respondendo": 17,
-    "verificados": 357,
+    "verificados": 358,
     "brasil-verificados": 341,
     "filmes-pt": 40,
     "series-pt": 32,
@@ -19,7 +19,7 @@
     "canais-filmes": 38,
     "filmes-vod": 40,
     "vod-legendado-externo": 58,
-    "vod-ptbr-verificados": 4,
+    "vod-ptbr-verificados": 5,
     "series": 32,
     "canais-series": 63,
     "series-vod": 32,
@@ -39,7 +39,7 @@
       "Filmes": 40,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 357,
+    "resposta_confirmada_playlist": 358,
     "pluto_br": 181,
     "runtime_br": 11,
     "kenan_kel": 1
@@ -241,16 +241,16 @@
     "excluidas_por_escopo_idioma": 6602
   },
   "quality_audit": {
-    "testados_nesta_execucao": 48,
-    "testados_cache": 2517,
-    "responderam": 2260,
+    "testados_nesta_execucao": 49,
+    "testados_cache": 2566,
+    "responderam": 2304,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
     "links_confirmados": 58,
-    "itens_consultados": 1120
+    "itens_consultados": 1200
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -281,11 +281,11 @@
     },
     "estado": "ok",
     "consultas_nesta_execucao": 80,
-    "requisicoes_http": 133,
+    "requisicoes_http": 109,
     "titulos_elegiveis": 2152,
-    "titulos_com_candidatas": 179,
+    "titulos_com_candidatas": 221,
     "candidatos_distintos_por_tipo": {
-      "movie": 127,
+      "movie": 168,
       "series": 3
     },
     "downloads": 0
@@ -298,15 +298,15 @@
     },
     "novos_confirmados": {
       "movie": 2,
-      "series": 2
+      "series": 3
     },
     "faltam": {
       "movie": 48,
-      "series": 48
+      "series": 47
     },
     "total_disponivel_com_legenda_ptbr": {
       "movie": 2,
-      "series": 2
+      "series": 3
     },
     "novos_titulos": [
       {
@@ -326,6 +326,11 @@
       },
       {
         "titulo": "CUTE DUDES - 1 - Valentine's Day",
+        "tipo": "series",
+        "primeira_data": "2026-12-13"
+      },
+      {
+        "titulo": "ESOcast 199 Light- Astronomers Capture First Image of a Black Hole",
         "tipo": "series",
         "primeira_data": "2026-12-13"
       }

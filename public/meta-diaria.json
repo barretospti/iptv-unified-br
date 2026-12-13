@@ -6,15 +6,15 @@
   },
   "novos_confirmados": {
     "movie": 2,
-    "series": 2
+    "series": 3
   },
   "faltam": {
     "movie": 48,
-    "series": 48
+    "series": 47
   },
   "total_disponivel_com_legenda_ptbr": {
     "movie": 2,
-    "series": 2
+    "series": 3
   },
   "novos_titulos": [
     {
@@ -34,6 +34,11 @@
     },
     {
       "titulo": "CUTE DUDES - 1 - Valentine's Day",
+      "tipo": "series",
+      "primeira_data": "2026-12-13"
+    },
+    {
+      "titulo": "ESOcast 199 Light- Astronomers Capture First Image of a Black Hole",
       "tipo": "series",
       "primeira_data": "2026-12-13"
     }
@@ -56,6 +61,11 @@
     },
     "series:cute dudes": {
       "titulo": "CUTE DUDES - 1 - Valentine's Day",
+      "tipo": "series",
+      "primeira_data": "2026-12-13"
+    },
+    "series:esocast": {
+      "titulo": "ESOcast 199 Light- Astronomers Capture First Image of a Black Hole",
       "tipo": "series",
       "primeira_data": "2026-12-13"
     }

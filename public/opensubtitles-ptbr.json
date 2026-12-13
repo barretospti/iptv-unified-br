@@ -1943,6 +1943,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "The Invisible Man (1933) (1933)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-invisible.-man.-1933/The%20Invisible%20Man%20(1933)/The.Invisible.Man.1933.mp4",
+    "candidatas": [
+      {
+        "file_id": 576159,
+        "idioma": "pt-br",
+        "arquivo": "The Invisible Man",
+        "release": "The Invisible Man 1933 1080p BDRip H264 AAC - KiNGDOM",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5828168-the-invisible-man-1933-1080p-bdrip-h264-aac-kingdom",
+        "downloads": 4803,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 576138,
+        "idioma": "pt-br",
+        "arquivo": "The.Invisible.Man.1933.720p.HDTV.x264-GABE.br",
+        "release": "The.Invisible.Man.1933.720p.HDTV.x264-GABE.mkv",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-invisible-man-1933-720p-hdtv-x264-gabe-mkv",
+        "downloads": 1367,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 6681348,
+        "idioma": "pt-br",
+        "arquivo": "El Hombre Invisible (The Invisible Man) (1933) Dvdrip Divx5.02 Dual English Spanish By Cibertrasgu",
+        "release": "El Hombre Invisible (The Invisible Man) (1933) Dvdrip Divx5.02 Dual English Spanish.avi",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/el-hombre-invisible-the-invisible-man-1933-dvdrip-divx5-02-dual-english-spanish-avi",
+        "downloads": 444,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Cosmos: A Personal Voyage [1980] - Episódio 2 - S01E02 - One Voice in the Cosmic Fugue",
     "tipo": "series",
     "video": "https://archive.org/download/cosmos_202209/S01E02%20-%20One%20Voice%20in%20the%20Cosmic%20Fugue.mp4",
@@ -2061,6 +2102,47 @@
         "hash_match": false,
         "temporada": 1,
         "episodio": 3
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Cosmos: A Personal Voyage [1980] - Episódio 4 - S01E04 - Heaven and Hell",
+    "tipo": "series",
+    "video": "https://archive.org/download/cosmos_202209/S01E04%20-%20Heaven%20and%20Hell.mp4",
+    "candidatas": [
+      {
+        "file_id": 2081686,
+        "idioma": "pt-br",
+        "arquivo": "Carl Sagans Cosmos 1x04 - Heaven and Hell",
+        "release": "Carl Sagan's Cosmos 1x04 - Heaven and Hell",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/carl-sagan-s-cosmos-1x04-heaven-and-hell",
+        "downloads": 4126,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 4
+      },
+      {
+        "file_id": 2081558,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos - 1x04",
+        "release": "Cosmos - 1x04",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1x04",
+        "downloads": 1145,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 4
+      },
+      {
+        "file_id": 7699149,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos (1980) - S01E04 - Heaven and Hell (1080p x265 Silence)",
+        "release": "Cosmos (1980) - S01E04 - Heaven and Hell (1080p x265 Silence)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1980-s01e04-heaven-and-hell-1080p-x265-silence",
+        "downloads": 455,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 4
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
@@ -2306,6 +2388,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Kwaidan (1964) (1964)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/kwaidan-1964_202510/Kwaidan%201964.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 642218,
+        "idioma": "pt-br",
+        "arquivo": "Kwaidan.[DivX5.DVDRip.VBR-MP3].CD1",
+        "release": "Kwaidan.[DivX5.DVDRip.VBR-MP3].2CDs",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/kwaidan-divx5-dvdrip-vbr-mp3-2cds",
+        "downloads": 3105,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 644092,
+        "idioma": "pt-br",
+        "arquivo": "Kwaidan.1964.720p.WEB-DL.AAC2.0.H.264-GABE",
+        "release": "Kwaidan.1964.720p.WEB-DL.AAC2.0.H.264-GABE",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/kwaidan-1964-720p-web-dl-aac2-0-h-264-gabe",
+        "downloads": 2672,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 642382,
+        "idioma": "pt-br",
+        "arquivo": "Kwaidan.[DivX5.DVDRip.VBR-MP3].CD1 POR",
+        "release": "Kwaidan.[DivX5.DVDRip.VBR-MP3]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3256946-kwaidan-divx5-dvdrip-vbr-mp3",
+        "downloads": 2145,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Rockstar ( 2011) (2011)",
     "tipo": "movie",
     "video": "https://archive.org/download/rockstar-2011/Rockstar%20(2011).mp4",
@@ -2317,6 +2440,129 @@
         "release": "Rockstar - DVDRip - XviD - 1CDRip - [DDR]",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/rockstar-dvdrip-xvid-1cdrip-ddr",
         "downloads": 3090,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Invasion of the Body Snatchers (1956) (1956)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/invasion-of-the-body-snatchers-1956_202511/Invasion%20of%20The%20Body%20Snatchers%20(1956)/mp4/Invasion%20of%20The%20Body%20Snatchers%20(1956).ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 608344,
+        "idioma": "pt-br",
+        "arquivo": "Invasion.Of.the.Body.Snatchers.1956.DVDRip.DivX-MDX",
+        "release": "Invasion.Of.the.Body.Snatchers.1956.DVDRip.DivX-MDX.avi",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/invasion-of-the-body-snatchers-1956-dvdrip-divx-mdx-avi",
+        "downloads": 3066,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 609779,
+        "idioma": "pt-br",
+        "arquivo": "Invasion.of.the.Body.Snatchers.1956.720p.BluRay.X264-AMIABLE",
+        "release": "Invasion.of.the.Body.Snatchers.1956.720p.BluRay.X264-AMIABLE",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6265174-invasion-of-the-body-snatchers-1956-720p-bluray-x264-amiable",
+        "downloads": 1690,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 609544,
+        "idioma": "pt-br",
+        "arquivo": "Invasion.of.the.Body.Snatchers.1956.1080p.BluRay.x264.anoXmous_",
+        "release": "Invasion.of.the.Body.Snatchers.1956.1080p.BluRay.x264.anoXmous_",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/invasion-of-the-body-snatchers-1956-1080p-bluray-x264-anoxmous_",
+        "downloads": 1075,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Onibaba (1964) (1964)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/onibaba.-1964_202511/Onibaba%20(1964)/mp4/Onibaba.1964.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 4458274,
+        "idioma": "pt-br",
+        "arquivo": "Onibaba 1964",
+        "release": "Onibaba.1964.PROPER.DVDRip.XviD-SAPHiRE.avi",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/onibaba-1964-proper-dvdrip-xvid-saphire-avi",
+        "downloads": 2773,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4459171,
+        "idioma": "pt-br",
+        "arquivo": "Onibaba 1964 1080p BluRay FLAC x264-EA",
+        "release": "Onibaba 1964 1080p BluRay FLAC x264-EA",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/onibaba-1964-1080p-bluray-flac-x264-ea",
+        "downloads": 2197,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4459151,
+        "idioma": "pt-br",
+        "arquivo": "Onibaba.1964.720p.BluRay.x264-PHOBOS",
+        "release": "Onibaba.1964.720p.BluRay.x264-PHOBOS",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5920153-onibaba-1964-720p-bluray-x264-phobos",
+        "downloads": 1474,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Thinner (1996) (1996)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/thinner-1996_202511/Thinner%20(1996)/Thinner(1996).ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 708131,
+        "idioma": "pt-br",
+        "arquivo": "thinner_br_23976_.1996",
+        "release": "thinner_br_23976_.1996",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/thinner_br_23976_-1996",
+        "downloads": 2620,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 709781,
+        "idioma": "pt-br",
+        "arquivo": "moovee-sk.thinner-720",
+        "release": "moovee-sk.thinner-720",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5444764-moovee-sk-thinner-720",
+        "downloads": 1881,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 708251,
+        "idioma": "pt-br",
+        "arquivo": "Thinner.DVDRip.Xvid.1996-tots",
+        "release": "Thinner.DVDRip.Xvid.1996",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/thinner-dvdrip-xvid-1996",
+        "downloads": 1795,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -2358,6 +2604,88 @@
         "release": "The Grapes of Wrath 1940 John Ford DVDRip XviD AC3-iRMã0S.MEURSAuLT",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-grapes-of-wrath-1940-john-ford-dvdrip-xvid-ac3-irma0s-meursault",
         "downloads": 1370,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Black Sabbath (1963) (1963)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/black.-sabbath.-1963/Black%20Sabbath%20(1963)/Black.Sabbath.1963.mp4",
+    "candidatas": [
+      {
+        "file_id": 667826,
+        "idioma": "pt-br",
+        "arquivo": "bs720-rovers",
+        "release": "Black.Sabbath.1963.720p.BluRay.x264-ROVERS [PublicHD]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/black-sabbath-1963-720p-bluray-x264-rovers-publichd",
+        "downloads": 2435,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 667571,
+        "idioma": "pt-br",
+        "arquivo": "black_sabbath",
+        "release": "Black Sabbath",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3257121-black-sabbath",
+        "downloads": 1691,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 5141016,
+        "idioma": "pt-br",
+        "arquivo": "Black Sabbath 1963 576p BDRip x264-HANDJOB",
+        "release": "Black Sabbath 1963 576p BDRip x264-HANDJOB",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/black-sabbath-1963-576p-bdrip-x264-handjob-pt-br",
+        "downloads": 1361,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Last Man on Earth (1964) (1964)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the-last-man-on-earth-1964_20251031/The%20Last%20Man%20on%20Earth%20-%201964/The%20Last%20Man%20on%20Earth%20-%201964.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 688046,
+        "idioma": "pt-br",
+        "arquivo": "The.Last.Man.on.Earth.1964.1080p.BluRay.x264.YIFY",
+        "release": "The.Last.Man.on.Earth.1964.1080p.BluRay.x264.YIFY",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-last-man-on-earth-1964-1080p-bluray-x264-yify",
+        "downloads": 2296,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 687188,
+        "idioma": "pt-br",
+        "arquivo": "Vincent Price - The Last Man On Earth (1964) DVDRip (SiRiUs sHaRe)",
+        "release": "Vincent Price - The Last Man On Earth (1964) DVDRip (SiRiUs sHaRe)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3315531-vincent-price-the-last-man-on-earth-1964-dvdrip-sirius-share",
+        "downloads": 1414,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 687082,
+        "idioma": "pt-br",
+        "arquivo": "Mortos Que Matam (The Last Man on Earth)",
+        "release": "Mortos Que Matam (The Last Man on Earth)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/mortos-que-matam-the-last-man-on-earth",
+        "downloads": 1233,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -2448,6 +2776,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "The Bird with the Crystal Plumage (1970) (1970)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-bird.-with.-the.-crystal.-plumage.-1970/The%20Bird%20With%20The%20Crystal%20Plumage%20(1970)/The.Bird.With.The.Crystal.Plumage.1970.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 688920,
+        "idioma": "pt-br",
+        "arquivo": "The.Bird.With.The.Crystal.Plumage.1970.720p.BluRay.x264-CiNEFiLE",
+        "release": "The.Bird.With.The.Crystal.Plumage.1970.720p.BluRay.x264-CiNEFiLE",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-bird-with-the-crystal-plumage-1970-720p-bluray-x264-cinefile",
+        "downloads": 2155,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 688706,
+        "idioma": "pt-br",
+        "arquivo": "The Bird With The Crystal Plumage (Dario Argento-1970) PtBR",
+        "release": "The Bird With The Crystal Plumage (Dario Argento-1970)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-bird-with-the-crystal-plumage-dario-argento-1970",
+        "downloads": 1679,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 688529,
+        "idioma": "pt-br",
+        "arquivo": "The.bird.with.the.crystal.plumage.1970.DvDivX-BLooDWeiSeR.BR",
+        "release": "The.bird.with.the.crystal.plumage.1970.DvDivX-BLooDWeiSeR.avi",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-bird-with-the-crystal-plumage-1970-dvdivx-bloodweiser-avi",
+        "downloads": 1591,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "The Howling (1981) (1981)",
     "tipo": "movie",
     "video": "https://archive.org/download/the-howling-1981_202512/The%20Howling%20(1981)/mp4/The%20Howling%20-%201981.ia.mp4",
@@ -2481,6 +2850,36 @@
         "release": "The.Howling.1981.DVDRip.XviD-ThEdEaDLiVe",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/104584-howling-the-1981",
         "downloads": 1578,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Oblong Box (1969) (1969)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the-oblong-box-1969/The%20Oblong%20Box%20-%201969/The%20Oblong%20Box%20-%201969.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 3242101,
+        "idioma": "pt-br",
+        "arquivo": "The oblong box (1969)",
+        "release": "The Oblong Box",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-oblong-box",
+        "downloads": 1965,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3242204,
+        "idioma": "pt-br",
+        "arquivo": "The.Oblong.Box.1969.1080p.BluRay.H264.AAC-RARBG",
+        "release": "The.Oblong.Box.1969.1080p.BluRay.H264.AAC-RARBG",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-oblong-box-1969-1080p-bluray-h264-aac-rarbg",
+        "downloads": 329,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -2735,6 +3134,88 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Witchfinder General (1968) (1968)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/witchfinder-general-1968/Witchfinder%20General%20-%201968/Witchfinder%20General%20-%201968.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 3381793,
+        "idioma": "pt-br",
+        "arquivo": "Witchfinder General - 1968 - Historical Horror Movie",
+        "release": "Witchfinder General - 1968 - Historical Horror Movie",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/o-cacador-de-bruxas",
+        "downloads": 1824,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3382233,
+        "idioma": "pt-br",
+        "arquivo": "Witchfinder.General.1968.1080p.BluRay.DTS-HD.x264-BARC0DE",
+        "release": "Witchfinder.General.1968.1080p.BluRay.DTS-HD.x264-BARC0DE",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/witchfinder-general-1968-1080p-bluray-dts-hd-x264-barc0de",
+        "downloads": 1241,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 6687631,
+        "idioma": "pt-br",
+        "arquivo": "Witchfinder.General.1968.720p.BluRay.x264.AAC-[YTS.MX]",
+        "release": "Witchfinder.General.1968.720p.BluRay.x264.AAC-[YTS.MX]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/witchfinder-general-1968-720p-bluray-x264-aac-yts-mx",
+        "downloads": 600,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Uninvited (1944) (1944)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-uninvited.-1944_202512/The%20Uninvited%20(1944)/mp4/The.Uninvited.1944.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 716441,
+        "idioma": "pt-br",
+        "arquivo": "The.Uninvited.1944.1080p.BluRay.x264.YIFY",
+        "release": "The.Uninvited.1944.1080p.BluRay.x264.YIFY",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-uninvited-1944-1080p-bluray-x264-yify",
+        "downloads": 1754,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 716479,
+        "idioma": "pt-br",
+        "arquivo": "The.Uninvited.1944.CRITERION.1080P.BluRay.x264-PublicHD - Copia",
+        "release": "The.Uninvited.1944.CRITERION.1080P.BluRay.x264-PublicHD",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-uninvited-1944-criterion-1080p-bluray-x264-publichd",
+        "downloads": 815,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 716221,
+        "idioma": "pt-br",
+        "arquivo": "The.Uninvited.1944.DVDRip.x264.AC3.ptbr",
+        "release": "The.Uninvited.1944.DVDRip.XviD-RedBlade[rarbg]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-uninvited-1944-dvdrip-xvid-redblade-rarbg",
+        "downloads": 726,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "The Woman in the Window (1944) (1944)",
     "tipo": "movie",
     "video": "https://archive.org/download/the-woman-in-the-window-1944_202511/The%20Woman%20In%20The%20Window/mp4/The%20Woman%20In%20The%20Window%20-%201944.mp4",
@@ -2817,6 +3298,88 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "The Masque of the Red Death (1964) (1964)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-masque.of.the.-red.-death.-1964/The%20Masque%20Of%20The%20Red%20Death%20(1964)/The.Masque.of.the.Red.Death.1964.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 2656299,
+        "idioma": "pt-br",
+        "arquivo": "The.Masque.of.the.Red.Death.1964.DVDRip.XviD-RETRO",
+        "release": "The.Masque.of.the.Red.Death.1964.DVDRip.XviD-RETRO",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-masque-of-the-red-death-1964-dvdrip-xvid-retro",
+        "downloads": 1618,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 2657072,
+        "idioma": "pt-br",
+        "arquivo": "The.Masque.of.the.Red.Death.1964.720p.BluRay.X264-AMIABLE",
+        "release": "The.Masque.of.the.Red.Death.1964.720p.BluRay.X264-AMIABLE",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6191786-the-masque-of-the-red-death-1964-720p-bluray-x264-amiable",
+        "downloads": 1118,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 2656898,
+        "idioma": "pt-br",
+        "arquivo": "The.Masque.of.the.Red.Death.1964.1080p.BluRay.DTS-HD.x264-BARC0DE",
+        "release": "The.Masque.of.the.Red.Death.1964.1080p.BluRay.DTS-HD.x264-BARC0DE",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-masque-of-the-red-death-1964-1080p-bluray-dts-hd-x264-barc0de",
+        "downloads": 642,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Wolf Man (1941) (1941)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-wolf.-man.-1941/The%20Wolf%20Man%20(1941)/The.Wolf.Man.1941.mp4",
+    "candidatas": [
+      {
+        "file_id": 420455,
+        "idioma": "pt-br",
+        "arquivo": "O Lobisomem (The Wolf Man (1941)",
+        "release": "THE WOLF MAN - Classic Horror Series [1941-Eng-DVDrip]-haSak",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3653229-the-wolf-man-classic-horror-series-1941-eng-dvdrip-hasak",
+        "downloads": 1602,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 420480,
+        "idioma": "pt-br",
+        "arquivo": "Lon Chaney Jr_ Bela Lugosi - The Wolf Man (1941) DVDRip (SiRiUs sHaRe)",
+        "release": "The Wolf Man (1941) DVDRip (SiRiUs sHaRe)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-wolf-man-1941-dvdrip-sirius-share",
+        "downloads": 1186,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 421174,
+        "idioma": "pt-br",
+        "arquivo": "The Wolf Man (1941)[DVDRip][big_dad_e]",
+        "release": "The Wolf Man (1941)[DVDRip][big_dad_e]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-wolf-man-1941-dvdrip-big_dad_e",
+        "downloads": 984,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "The Blob (1958) (1958)",
     "tipo": "movie",
     "video": "https://archive.org/download/the.-blob.-1958/The%20Blob%20(1958)/mp4/The.Blob.1958.ia.mp4",
@@ -2850,6 +3413,36 @@
         "release": "the.blob.1958.720p.bluray.x264-hd4u",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5525011-the-blob-1958-720p-bluray-x264-hd4u",
         "downloads": 822,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Kuroneko (1968) (1968)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/kuroneko-1968_202510/Kuroneko%201968.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 740622,
+        "idioma": "pt-br",
+        "arquivo": "kuroneko.1968.720p.bluray.criterion.x264-publichd-por",
+        "release": "kuroneko.1968.720p.bluray.criterion.x264-publichd",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/kuroneko-1968-720p-bluray-criterion-x264-publichd",
+        "downloads": 1530,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 740009,
+        "idioma": "pt-br",
+        "arquivo": "Kuroneko [Black Cat from the Grove]",
+        "release": "Yabu no naka no kuroneko",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3504986-yabu-no-naka-no-kuroneko",
+        "downloads": 1439,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -2937,6 +3530,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "The Black Cat (1934) (1934)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-black.-cat.-1934/The%20Black%20Cat%20(1934)/The.Black.Cat.1934.mp4",
+    "candidatas": [
+      {
+        "file_id": 4533442,
+        "idioma": "pt-br",
+        "arquivo": "Boris Karloff_ Bella Lugosi - The Black Cat (1934) DVDRip (SiRiUs sHaRe)",
+        "release": "The Black Gat",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-black-gat",
+        "downloads": 1422,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4533895,
+        "idioma": "pt-br",
+        "arquivo": "The.Black.Cat.(Satanás).1934.HQTV.720p.x264.AC3",
+        "release": "The.Black.Cat.(Satanás).1934.HQTV.720p.x264.AC3.[FrOnkY]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-black-cat-satanas-1934-hqtv-720p-x264-ac3-fronky",
+        "downloads": 977,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4534098,
+        "idioma": "pt-br",
+        "arquivo": "The.Black.Cat.1934.HDTV.720p.x264.AC3-FrOnkY",
+        "release": "The.Black.Cat.1934.HDTV.720p.x264.AC3-FrOnkY",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/7217885-the-black-cat-1934-hdtv-720p-x264-ac3-fronky",
+        "downloads": 804,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Killer's Kiss (1955) (1955)",
     "tipo": "movie",
     "video": "https://archive.org/download/killerskiss1955_201908/Killer's%20Kiss%20(1955).mp4",
@@ -2990,6 +3624,47 @@
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/sherlock-holmes-dressed-to-kill-bluray",
         "downloads": 1337,
         "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Dead Of Night (1945) (1945)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/dead.-of.-night.-1945/Dead%20Of%20Night%20(1945)/Dead.Of.Night.1945.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 3204346,
+        "idioma": "pt-br",
+        "arquivo": "Dead-Of-Night_1945_A-Cavalcanti",
+        "release": "Dead-Of-Night_1945_A-Cavalcanti",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/dead-of-night_1945_a-cavalcanti",
+        "downloads": 1304,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3204802,
+        "idioma": "pt-br",
+        "arquivo": "Dead.of.Night.1945.480p.BluRay.x264-mSD",
+        "release": "Dead.of.Night.1945.720p.BluRay.X264-AMIABLE",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5877213-dead-of-night-1945-720p-bluray-x264-amiable",
+        "downloads": 954,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3204822,
+        "idioma": "pt-br",
+        "arquivo": "Dead.of.Night.1945.720p.BluRay.X264-AMIABLE",
+        "release": "Dead.of.Night.1945.720p.BluRay.X264-AMIABLE",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6198724-dead-of-night-1945-720p-bluray-x264-amiable",
+        "downloads": 787,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
@@ -3358,6 +4033,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "The Raven (1935) (1935)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-raven.-1935/The%20Raven%20(1935)/The.Raven.1935.mp4",
+    "candidatas": [
+      {
+        "file_id": 4369058,
+        "idioma": "pt-br",
+        "arquivo": "The Raven-Boris.Karloff-Bela.Lugosi[1935]DvDrip[Eng]",
+        "release": "The Raven-Boris.Karloff-Bela.Lugosi[1935]DvDrip[Eng]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-raven-boris-karloff-bela-lugosi-1935-dvdrip-eng",
+        "downloads": 834,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 7748949,
+        "idioma": "pt-br",
+        "arquivo": "The Raven",
+        "release": "The.Raven.1935.1080p.BluRay.H264.AAC-RARBG",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-raven-1935-1080p-bluray-h264-aac-rarbg",
+        "downloads": 467,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4369240,
+        "idioma": "pt-br",
+        "arquivo": "The Raven-Boris.Karloff-Bela.Lugosi[1935]DvDrip[Eng]",
+        "release": "The.Raven-Boris.Karloff-Bela.Lugosi[1935]DvDrip[Eng]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5726524-the-raven-boris-karloff-bela-lugosi-1935-dvdrip-eng",
+        "downloads": 352,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "The Woman In Green (1945)",
     "tipo": "movie",
     "video": "https://archive.org/download/TheWomanInGreen1945/TheWomanInGreen.mp4",
@@ -3425,6 +4141,88 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "The Tomb of Ligeia (1964) (1964)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-tomb.of.-ligeia-1964/The%20Tomb%20of%20Ligeia%20(1964)/The.Tomb.of.Ligeia(1964).ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 706578,
+        "idioma": "pt-br",
+        "arquivo": "The Tomb of Ligeia",
+        "release": "The Tomb of Ligeia",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-tomb-of-ligeia",
+        "downloads": 804,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 706867,
+        "idioma": "pt-br",
+        "arquivo": "The.Tomb.of.Ligeia.1964.720p.BluRay.x264.YIFY",
+        "release": "The.Tomb.of.Ligeia.1964.720p.BluRay.x264.YIFY",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-tomb-of-ligeia-1964-720p-bluray-x264-yify",
+        "downloads": 576,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 707049,
+        "idioma": "pt-br",
+        "arquivo": "the.tomb.of.ligeia.1964.720p.bluray.x264-psychd",
+        "release": "the.tomb.of.ligeia.1964.720p.bluray.x264-psychd",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6191787-the-tomb-of-ligeia-1964-720p-bluray-x264-psychd",
+        "downloads": 424,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Gorgon (1964) (1964)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-gorgon.-1964/The%20Gorgon%20(1964)/mp4/The.Gorgon.1964.mp4",
+    "candidatas": [
+      {
+        "file_id": 3674122,
+        "idioma": "pt-br",
+        "arquivo": "The Gorgon (1964)",
+        "release": "The Gorgon (1964) DVD-Rip",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/a-gorgona",
+        "downloads": 732,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3674575,
+        "idioma": "pt-br",
+        "arquivo": "The.Gorgon.1964.1080p.HDTV.x264-REGRET.rarbg",
+        "release": "The.Gorgon.1964.1080p.HDTV.x264-REGRET[rarbg]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-gorgon-1964-1080p-hdtv-x264-regret-rarbg",
+        "downloads": 682,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3674088,
+        "idioma": "pt-br",
+        "arquivo": "The Gorgon 1964 TVRip DivX [Hammer Horror] PTBR",
+        "release": "The Gorgon 1964 TVRip DivX [Hammer Horror]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-gorgon",
+        "downloads": 612,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Let's Scare Jessica to Death (1971)",
     "tipo": "movie",
     "video": "https://archive.org/download/LetsScareJessicaToDeath1971/LetsScareJessicaToDeath1971.mp4",
@@ -3458,6 +4256,47 @@
         "release": "Lets.Scare.Jessica.To.Death.1971.Bdrip.1080p.x264",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/lets-scare-jessica-to-death-1971-bdrip-1080p-x264",
         "downloads": 203,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Girl Who Knew Too Much (1963) (1963)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-girl.-who.-knew.-too.-much.-1963/The%20Girl%20That%20Knew%20Too%20Much%20(1963)/The.Girl.Who.Knew.Too.Much.1963.mp4",
+    "candidatas": [
+      {
+        "file_id": 721852,
+        "idioma": "pt-br",
+        "arquivo": "La Ragazza Che Sapeva Troppo - 23fps",
+        "release": "Legenda Revisada",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3345028-legenda-revisada",
+        "downloads": 698,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 6987163,
+        "idioma": "pt-br",
+        "arquivo": "The.Girl.Who.Knew.Too.Much.1963.1080p.BluRay.H264.AC3-ITA",
+        "release": "The.Girl.Who.Knew.Too.Much.1963.1080p.BluRay.H264.AC3-ITA",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-girl-who-knew-too-much-1963-1080p-bluray-h264-ac3-ita",
+        "downloads": 491,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 722039,
+        "idioma": "pt-br",
+        "arquivo": "La.ragazza.che.sapeva.troppo.1963.720p.BluRay.AAC2.0.x264-DON.pt",
+        "release": "La.ragazza.che.sapeva.troppo.1963.720p.BluRay.AAC2.0.x264-DON",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/la-ragazza-che-sapeva-troppo-1963-720p-bluray-aac2-0-x264-don",
+        "downloads": 482,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -3518,6 +4357,36 @@
         "release": "The.Wasp.Woman.1959.THEATRICAL.CUT.720p.BluRay.H264.AAC-RARBG",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-wasp-woman-1959-theatrical-cut-720p-bluray-h264-aac-rarbg",
         "downloads": 666,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Tingler (1959) (1959)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the-tingler-1959_202510/The%20Tingler%20(1959)/The%20Tingler%20-%201959.mp4",
+    "candidatas": [
+      {
+        "file_id": 752230,
+        "idioma": "pt-br",
+        "arquivo": "The Tingler (Horror 1959) Vincent Price_ Judith Evelyn & Darryl Hickman",
+        "release": "The.Tingler.(Horror.1959).Vincent.Price.720p",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-tingler-horror-1959-vincent-price-720p",
+        "downloads": 664,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 12001451,
+        "idioma": "pt-br",
+        "arquivo": "The.Tingler.1959.1080p.BluRay.x264.AAC-[YTS.MX]",
+        "release": "The.Tingler.1959.1080p.BluRay.x264.AAC-[YTS.MX]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/13321462-the-tingler-1959-1080p-bluray-x264-aac-yts-mx",
+        "downloads": 64,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -3650,6 +4519,77 @@
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-young-land-1959-dvdrip",
         "downloads": 602,
         "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Pearl of Death (1944) (1944)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-pearl.-of.-death.-1944/The%20Pearl%20Of%20Death%20(1944)/mp4/The.Pearl.Of.Death.1944.mp4",
+    "candidatas": [
+      {
+        "file_id": 4577674,
+        "idioma": "pt-br",
+        "arquivo": "Pearl Of Death - Bluray",
+        "release": "Pearl Of Death - Bluray",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/pearl-of-death-bluray",
+        "downloads": 597,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 7072659,
+        "idioma": "pt-br",
+        "arquivo": "The_Pearl_of_Death_(1944)_mp4_1h08m41s",
+        "release": "The_Pearl_of_Death_(1944)_mp4_1h08m41s",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the_pearl_of_death_-1944-_mp4_1h08m41s",
+        "downloads": 129,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Morgiana (1972) (1972)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/morgiana.-1972/Morgiana%20(1972)/Morgiana.1972.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 4369170,
+        "idioma": "pt-br",
+        "arquivo": "Morgiana(1972)Juraj Herz.DVD-Rip.by. RickMKO pt-br",
+        "release": "Morgiana(1972)Juraj Herz.DVD-Rip.by. RickMKO",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/morgiana-1972-juraj-herz-dvd-rip-by-rickmko",
+        "downloads": 590,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 7002361,
+        "idioma": "pt-br",
+        "arquivo": "morgiana.1972.720p.bluray.x264-bipolar",
+        "release": "morgiana.1972.720p.bluray.x264-bipolar",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/morgiana-1972-720p-bluray-x264-bipolar",
+        "downloads": 411,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4369266,
+        "idioma": "pt-br",
+        "arquivo": "Morgiana.1972.DVDRip.x264.ptbr",
+        "release": "Morgiana.1972.DVDRip.x264",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/morgiana-1972-dvdrip-x264",
+        "downloads": 380,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
@@ -3876,6 +4816,66 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "The Strange Door (1951) (1951)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-strange.-door.-1951/The%20Strange%20Door%20(1951)/mp4/The.Strange.Door.1951.mp4",
+    "candidatas": [
+      {
+        "file_id": 4190271,
+        "idioma": "pt-br",
+        "arquivo": "o tirano",
+        "release": "the strange door",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-strange-door",
+        "downloads": 507,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 7771901,
+        "idioma": "pt-br",
+        "arquivo": "The Strange Door (Joseph Pevney_ 1951)",
+        "release": "The Strange Door (Joseph Pevney, 1951)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-strange-door-joseph-pevney-1951",
+        "downloads": 73,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Curse of the Mummy's Tomb (1964) (1964)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-curse.-of.-the.-mummys.-tomb.-1964/The%20Curse%20Of%20The%20Mummy's%20Tomb%20(1964/mp4/The.Curse.Of.The.Mummy's.Tomb.1964.mp4",
+    "candidatas": [
+      {
+        "file_id": 494100,
+        "idioma": "pt-br",
+        "arquivo": "The.Curse.of.The.Mummys.Tomb.1964.DVDRip.xvid.CG",
+        "release": "The.Curse.of.The.Mummy's.Tomb.1964.DVDRip.xvid.CG",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-curse-of-the-mummy-s-tomb-1964-dvdrip-xvid-cg",
+        "downloads": 500,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 7044808,
+        "idioma": "pt-br",
+        "arquivo": "The.curse.of.the.mummys.tomb.720p.1964.Bluray",
+        "release": "The.curse.of.the.mummy's.tomb.720p.1964.Bluray",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-curse-of-the-mummy-s-tomb-720p-1964-bluray",
+        "downloads": 463,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Big House, U. S. A. ( 1955) (1955)",
     "tipo": "movie",
     "video": "https://archive.org/download/bighouseu.s.a.1955_201909/Big%20House%2C%20U.S.A.%20(1955).mp4",
@@ -3887,6 +4887,47 @@
         "release": "Big.House.U.S.A..1955.1080p.Bluray.DTS.x264-GCJM",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/big-house-u-s-a-1955-1080p-bluray-dts-x264-gcjm",
         "downloads": 489,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Mummy's Hand (1940) (1940)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-mummys.-hand.-1940/The%20Mummy's%20Hand%20(1940)/The.Mummy's.Hand.1940.mp4",
+    "candidatas": [
+      {
+        "file_id": 688503,
+        "idioma": "pt-br",
+        "arquivo": "The Mummys Hand",
+        "release": "The Mummy's Hand",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-mummy-s-hand",
+        "downloads": 486,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 688585,
+        "idioma": "pt-br",
+        "arquivo": "The Mummys hand (1940) [DVDRip] By [KooKoo] [h33t]",
+        "release": "The Mummy's hand (1940) [DVDRip] By [KooKoo] [h33t]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-mummy-s-hand-1940-dvdrip-by-kookoo-h33t",
+        "downloads": 478,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 688485,
+        "idioma": "pt-br",
+        "arquivo": "the mummys hand (1940)",
+        "release": "the mummys hand (1940)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-mummys-hand-1940",
+        "downloads": 437,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -3960,6 +5001,66 @@
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-brain-that-wouldn-t-die-1962-1080p-bluray-x264-yts-ag",
         "downloads": 320,
         "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Mad Magician (1954) (1954)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the-mad-magician-1954/The%20Mad%20Magician%20-%201954/The%20Mad%20Magician%20-%201954.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 1057945,
+        "idioma": "pt-br",
+        "arquivo": "The.Mad.Magician.1954.1080p.BluRay.x264-SADPANDA",
+        "release": "The.Mad.Magician.1954.1080p.BluRay.x264-SADPANDA",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-mad-magician-1954-1080p-bluray-x264-sadpanda",
+        "downloads": 473,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Abominable Snowman (1957) (1957)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-abominable.-snowman.-1957/The%20Abominable%20Snowman%20(1957)/mp4/The.Abominable.Snowman.1957.mp4",
+    "candidatas": [
+      {
+        "file_id": 708549,
+        "idioma": "pt-br",
+        "arquivo": "(1957_ Val Guest) The abominable snowman",
+        "release": "(1957, Val Guest) The abominable snowman",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/1957-val-guest-the-abominable-snowman",
+        "downloads": 465,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 708789,
+        "idioma": "pt-br",
+        "arquivo": "The.Abominable.Snowman.1957.BRRip.XviD.MP3-RARBG",
+        "release": "The.Abominable.Snowman.1957.BRRip.XviD.MP3-RARBG",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-abominable-snowman-1957-brrip-xvid-mp3-rarbg",
+        "downloads": 453,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 708711,
+        "idioma": "pt-br",
+        "arquivo": "The.Abominable.Snowman.1957.DVDRiP.XviD-PureEvil.[Movie-Torrentz]",
+        "release": "The Abominable Snowman",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/4178647-the-abominable-snowman",
+        "downloads": 353,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
@@ -4163,6 +5264,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Mad Love (1935) (1935)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/mad.-love.-1935/Mad%20Love%20(1935)/mp4/Mad.Love.1935.mp4",
+    "candidatas": [
+      {
+        "file_id": 3976665,
+        "idioma": "pt-br",
+        "arquivo": "Mad Love (1935) DVDRip (SiRiUs sHaRe)",
+        "release": "Mad Love (1935) DVDRip (SiRiUs sHaRe)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/mad-love-1935-dvdrip-sirius-share",
+        "downloads": 401,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3976952,
+        "idioma": "pt-br",
+        "arquivo": "Mad Love (1935) DVDRip (SiRiUs sHaRe)",
+        "release": "Mad Love (1935) DVDRip (SiRiUs sHaRe)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/7036578-mad-love-1935-dvdrip-sirius-share",
+        "downloads": 332,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3976742,
+        "idioma": "pt-br",
+        "arquivo": "Mad Love (Karl Freund_ 1935) - Peter Lorre_PTBR",
+        "release": "Mad Love (Karl Freund, 1935) - Peter Lorre",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/mad-love-karl-freund-1935-peter-lorre",
+        "downloads": 327,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "The Four Horsemen of the Apocalypse (1921)",
     "tipo": "movie",
     "video": "https://archive.org/download/FourHorsemenOfTheApocalypse/FourHorsemenOfTheApocalypse.mp4",
@@ -4334,6 +5476,96 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Dr. Cyclops (1940) (1940)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/dr..-cyclops.-1940/Dr.%20Cyclops%20(1940)/mp4/Dr..Cyclops.1940.mp4",
+    "candidatas": [
+      {
+        "file_id": 4237674,
+        "idioma": "pt-br",
+        "arquivo": "Dr. Cyclops (Ernest B. Schoedsack_ 1940) [RePoPo]",
+        "release": "Dr. Cyclops (Ernest B. Schoedsack, 1940) [RePoPo].mkv",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/dr-cyclops-ernest-b-schoedsack-1940-repopo-mkv",
+        "downloads": 344,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4237798,
+        "idioma": "pt-br",
+        "arquivo": "Dr.Cyclops.1940.HQTV.720p.x264.AC3",
+        "release": "Dr.Cyclops.1940.HQTV.720p.x264.AC3.[FrOnkY]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5925641-dr-cyclops-1940-hqtv-720p-x264-ac3-fronky",
+        "downloads": 230,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 6923410,
+        "idioma": "pt-br",
+        "arquivo": "Dr.Cyclops.1940.1080p.BluRay.x264",
+        "release": "Dr.Cyclops.1940.1080p.BluRay.x264.DTS-FGT",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/dr-cyclops-1940-1080p-bluray-x264-dts-fgt",
+        "downloads": 228,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Black Castle (1952) (1952)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-black.-castle.-1952/The%20Black%20Castle%20(1952)/mp4/The.Black.Castle.1952.mp4",
+    "candidatas": [
+      {
+        "file_id": 4092799,
+        "idioma": "pt-br",
+        "arquivo": "Black.Castle.1952.DVDRip.XviD-BLooDWeiSeR",
+        "release": "Black.Castle.1952.DVDRip.XviD-BLooDWeiSeR",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/black-castle-1952-dvdrip-xvid-bloodweiser",
+        "downloads": 341,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 7662752,
+        "idioma": "pt-br",
+        "arquivo": "The.Black.Castle.1952.1080p.BluRay.H264.AAC-RARBG",
+        "release": "The.Black.Castle.1952.1080p.BluRay.H264.AAC-RARBG",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/9153888-the-black-castle-1952-1080p-bluray-h264-aac-rarbg",
+        "downloads": 115,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Devil Bat (1940)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/thedevilbat/videoplayback.mp4",
+    "candidatas": [
+      {
+        "file_id": 79075,
+        "idioma": "pt-br",
+        "arquivo": "The Devil Bat (1940) 68 min.Bela Lugosi Colorized_Jonzee",
+        "release": "The Devil Bat (1940) 68 min.Bela Lugosi Colorized_Jonzee",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-devil-bat-1940-68-min-bela-lugosi-colorized_jonzee",
+        "downloads": 340,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Louisiana Story (1948)",
     "tipo": "movie",
     "video": "https://archive.org/download/LouisianaStory/LouisianaStory.mp4",
@@ -4378,6 +5610,47 @@
         "hash_match": false,
         "temporada": 1,
         "episodio": 3
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Bloody Pit of Horror (1965) (1965)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/bloody.-pit.-of.-horror.-1965/Bloody%20Pit%20Of%20Horror%20(1965)/mp4/Bloody.Pit.Of.Horror.1965.mp4",
+    "candidatas": [
+      {
+        "file_id": 120295,
+        "idioma": "pt-br",
+        "arquivo": "BloodyPitofHorror",
+        "release": "Bloody Pit of Horror (1965)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bloodypitofhorror",
+        "downloads": 323,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4911010,
+        "idioma": "pt-br",
+        "arquivo": "Vierges.Pour.Le.Bourreau.1965.DVDRiP.x264.AC3.FR.ITA.DUAL.HS.FS-SHAG",
+        "release": "Vierges.Pour.Le.Bourreau.1965.DVDRiP.x264.AC3.FR.ITA.DUAL.HS.FS-SHAG",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/vierges-pour-le-bourreau-1965-dvdrip-x264-ac3-fr-ita-dual-hs-fs-shag",
+        "downloads": 190,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 8010282,
+        "idioma": "pt-br",
+        "arquivo": "Bloody.Pit.Of.Horror.1965.1080p.BluRay.x264.AAC-[YTS.MX]",
+        "release": "Bloody.Pit.Of.Horror.1965.1080p.BluRay.x264.AAC-[YTS.MX]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bloody-pit-of-horror-1965-1080p-bluray-x264-aac-yts-mx",
+        "downloads": 95,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
@@ -4503,6 +5776,25 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "The Snow Woman (1968) (1968)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-snow.-woman.-1968/The%20Snow%20Woman%20(1968)/mp4/The.Snow.Woman.1968.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 7266646,
+        "idioma": "pt-br",
+        "arquivo": "Kaidan.Yuki.Jorou.(1968).JGBC.PT",
+        "release": "Kaidan yukijorô",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/kaidan-yukijoro",
+        "downloads": 275,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Behind Green Lights (1946)",
     "tipo": "movie",
     "video": "https://archive.org/download/BehindGreenLights_high_Q_mp4/Behind_Green_Lights.mp4",
@@ -4619,6 +5911,25 @@
         "release": "The_Sin_of_Nora_Moran_(1933)_mp4_1h04m49s",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the_sin_of_nora_moran_-1933-_mp4_1h04m49s",
         "downloads": 192,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Monster of Piedras Blancas (1959) (1959)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.monster.of.piedras.blancas.1959/The%20Monster%20of%20Piedras%20Blancas%20(1959)/mp4/the.monster.of.piedras.blancas.1959.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 7273939,
+        "idioma": "pt-br",
+        "arquivo": "The.Monster.of.Piedras.Blancas.1959.720p.BluRay.H264.AAC-RARBG.pt",
+        "release": "The.Monster.of.Piedras.Blancas.1959.720p.BluRay.H264.AAC-RARBG",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6935372-the-monster-of-piedras-blancas-1959-720p-bluray-h264-aac-rarbg",
+        "downloads": 191,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -4815,6 +6126,36 @@
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/tarzan-the-fearless-1933-dvdrip-oldies",
         "downloads": 130,
         "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Night Monster (1942) (1942)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/night.-monster.-1942/Night%20Monster%20(1942)/mp4/Night.Monster.1942.mp4",
+    "candidatas": [
+      {
+        "file_id": 5369318,
+        "idioma": "pt-br",
+        "arquivo": "Night Monster 1942 720p BR",
+        "release": "Night Monster 1942 720p BRRip H264 AAC-RARBG",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/night-monster-1942-720p-brrip-h264-aac-rarbg",
+        "downloads": 128,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 7057840,
+        "idioma": "pt-br",
+        "arquivo": "Night Monster",
+        "release": "Night Monster 1942 [Ulozto]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/night-monster-1942-ulozto",
+        "downloads": 78,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
@@ -5025,6 +6366,25 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Phantom from Space (1953) (1953)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/phantom.-from.-space.-1953/Phantom%20From%20Space%20(1953)/mp4/Phantom.From.Space.1953.mp4",
+    "candidatas": [
+      {
+        "file_id": 7611924,
+        "idioma": "pt-br",
+        "arquivo": "Phantom.from.Space.DVDRip.x264.SpaceMonster",
+        "release": "Phantom.from.Space.DVDRip.x264.SpaceMonster",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/phantom-from-space-dvdrip-x264-spacemonster",
+        "downloads": 90,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Oh, Mr. Porter! (1937)",
     "tipo": "movie",
     "video": "https://archive.org/download/Oh_Mr.Porter_1937/Oh_Mr.Porter_1937.mp4",
@@ -5094,6 +6454,25 @@
         "release": "Manslaughter (Cecil B. DeMille, 1922).pt.br",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/manslaughter-cecil-b-demille-1922-pt-br",
         "downloads": 69,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Atom Age Vampire (1960) (1960)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/atom.-age.-vampire.-1960/Atom%20Age%20Vampire%20(1960)/mp4/Atom.Age.Vampire.1960.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 8560065,
+        "idioma": "pt-br",
+        "arquivo": "Atom.Age.Vampire.1960.DVDRip.x264-HANDJOB",
+        "release": "Atom.Age.Vampire.1960.DVDRip.x264-HANDJOB",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/atom-age-vampire-1960-dvdrip-x264-handjob-pt-br",
+        "downloads": 68,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -5333,6 +6712,25 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Captive Wild Woman (1943) (1943)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/captive-wild-woman-1943_202602/Captive%20Wild%20Woman%201943%20-%20Public%20Domain%20Movie%20(1).mp4",
+    "candidatas": [
+      {
+        "file_id": 11761261,
+        "idioma": "pt-br",
+        "arquivo": "Captive.Wild.Woman.1943.1080p.BluRay.x264.AAC-[YTS",
+        "release": "Captive.Wild.Woman.1943.1080p.BluRay.x264.AAC-[YTS.MX]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/captive-wild-woman-1943-1080p-bluray-x264-aac-yts-mx",
+        "downloads": 22,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "The Black Raven (1943)",
     "tipo": "movie",
     "video": "https://archive.org/download/Black_Raven_movie/Black_Raven.mp4",
@@ -5350,6 +6748,25 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "The Crime of Doctor Crespi (1935) (1935)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.crime.of.doctor.crespi.1935/The%20Crime%20Of%20Doctor%20Crespi%20(1935)edit/mp4/the.crime.of.doctor.crespi.1935.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 12935621,
+        "idioma": "pt-br",
+        "arquivo": "The_Crime_of_Doctor Crespi_(1935)_mp4_1h02m26s",
+        "release": "The_Crime_of_Doctor Crespi_(1935)_mp4_1h02m26s",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the_crime_of_doctor-crespi_-1935-_mp4_1h02m26s",
+        "downloads": 8,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Street Scene (1931)",
     "tipo": "movie",
     "video": "https://archive.org/download/StreetScene1931/StreetScene1931VidorDvdgrand-rip.mp4",
@@ -5362,6 +6779,25 @@
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/street-scene-1931-1080p-bluray-flac-2-0-x264-uld",
         "downloads": 7,
         "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Lake of the Dead (1958) (1958)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/lake.-of.-the.-dead.-1958/Lake%20Of%20The%20Dead%20(1958)/mp4/Lake.Of.The.Dead.1958.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 13053939,
+        "idioma": "pt-br",
+        "arquivo": "Lake.Of.The.Dead.1958.1080p.BluRay.x264.AAC-[YTS.MX]",
+        "release": "Lake Of The Dead (1958) [1080p] [BluRay] [YTS.MX]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/14195635-lake-of-the-dead-1958-1080p-bluray-yts-mx",
+        "downloads": 6,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"

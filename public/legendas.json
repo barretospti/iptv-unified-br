@@ -40,6 +40,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:CUTE_DUDES_-_1_-_Valentine%27s_Day.webm"
   },
   {
+    "titulo": "ESOcast 199 Light- Astronomers Capture First Image of a Black Hole",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/0/08/ESOcast_199_Light-_Astronomers_Capture_First_Image_of_a_Black_Hole.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AESOcast+199+Light-+Astronomers+Capture+First+Image+of+a+Black+Hole.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:ESOcast_199_Light-_Astronomers_Capture_First_Image_of_a_Black_Hole.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/4.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:ESOcast_199_Light-_Astronomers_Capture_First_Image_of_a_Black_Hole.webm"
+  },
+  {
     "titulo": "096 - SCP Short Film",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/2/2f/096_-_SCP_Short_Film.webm",
@@ -168,16 +178,6 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Elephants_Dream_%282006%29.webm.pt-br.srt",
     "licenca_video": "https://creativecommons.org/licenses/by/2.5",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Elephants_Dream_%282006%29.webm"
-  },
-  {
-    "titulo": "ESOcast 199 Light- Astronomers Capture First Image of a Black Hole",
-    "tipo": "series",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/0/08/ESOcast_199_Light-_Astronomers_Capture_First_Image_of_a_Black_Hole.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AESOcast+199+Light-+Astronomers+Capture+First+Image+of+a+Black+Hole.webm&lang=pt-br&trackformat=srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:ESOcast_199_Light-_Astronomers_Capture_First_Image_of_a_Black_Hole.webm.pt-br.srt",
-    "licenca_video": "https://creativecommons.org/licenses/by/4.0",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:ESOcast_199_Light-_Astronomers_Capture_First_Image_of_a_Black_Hole.webm"
   },
   {
     "titulo": "Estado da Arte - Lange de Morretes- artista e malacólogo",
