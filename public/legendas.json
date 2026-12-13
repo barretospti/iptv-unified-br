@@ -70,6 +70,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:096_-_SCP_Short_Film.webm"
   },
   {
+    "titulo": "Aurora (1927)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/1/11/Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASunrise+-+A+Song+of+Two+Humans+%281927%29.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm.pt-br.srt",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm"
+  },
+  {
     "titulo": "Bike trip from Italy to Slovenia - Episode 11, Maribor and Ptuj",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/4/45/Bike_trip_from_Italy_to_Slovenia_-_Episode_11%2C_Maribor_and_Ptuj.webm",

@@ -10,6 +10,9 @@ https://upload.wikimedia.org/wikipedia/commons/2/24/Night_of_the_Living_Dead_%28
 #EXTINF:-1 author="MrKlay" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:096_-_SCP_Short_Film.webm" group-title="Filmes" tvg-type="movie",096 - SCP Short Film [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3A096+-+SCP+Short+Film.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/2/2f/096_-_SCP_Short_Film.webm
+#EXTINF:-1 author="F. W. Murnau / Carl Mayer" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm" group-title="Filmes" tvg-type="movie",Aurora (1927) [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASunrise+-+A+Song+of+Two+Humans+%281927%29.webm&lang=pt-br&trackformat=srt
+https://upload.wikimedia.org/wikipedia/commons/1/11/Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm
 #EXTINF:-1 author="Stanley Donen" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Charade_%281963%29.webm" group-title="Filmes" tvg-type="movie",Charada (1963) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACharade+%281963%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/d/dc/Charade_%281963%29.webm

@@ -1963,6 +1963,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Cosmos: A Personal Voyage [1980] - Episódio 7 - S01E07 - The Backbone of Night",
+    "tipo": "series",
+    "video": "https://archive.org/download/cosmos_202209/S01E07%20-%20The%20Backbone%20of%20Night.mp4",
+    "candidatas": [
+      {
+        "file_id": 2086512,
+        "idioma": "pt-br",
+        "arquivo": "Carl Sagans Cosmos 1x07 - The Backbone of Night",
+        "release": "Carl Sagan's Cosmos 1x07 - The Backbone of Night",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/carl-sagan-s-cosmos-1x07-the-backbone-of-night",
+        "downloads": 3954,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 7
+      },
+      {
+        "file_id": 2086256,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos - 1x07",
+        "release": "Cosmos - 1x07",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1x07",
+        "downloads": 989,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 7
+      },
+      {
+        "file_id": 7699193,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos (1980) - S01E07 - The Backbone of Night (1080p x265 Silence)",
+        "release": "Cosmos (1980) - S01E07 - The Backbone of Night (1080p x265 Silence)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1980-s01e07-the-backbone-of-night-1080p-x265-silence",
+        "downloads": 356,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 7
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Cosmos: A Personal Voyage [1980] - Episódio 5 - S01E05 - Blues for a Red Planet",
     "tipo": "series",
     "video": "https://archive.org/download/cosmos_202209/S01E05%20-%20Blues%20for%20a%20Red%20Planet.mp4",
@@ -3676,6 +3717,25 @@
         "hash_match": false,
         "temporada": 1,
         "episodio": 5
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Tower Prep - Complete Series - Episódio 7 - Part 7",
+    "tipo": "series",
+    "video": "https://archive.org/download/tower-prep-complete/Tower_Prep_S01E07_Election.mp4",
+    "candidatas": [
+      {
+        "file_id": 3391430,
+        "idioma": "pt-br",
+        "arquivo": "Tower.Prep.S01E07.HDTV.XviD-2HD",
+        "release": "Tower.Prep.S01E07.HDTV.XviD-2HD",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/tower-prep-s01e07-hdtv-xvid-2hd",
+        "downloads": 260,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 7
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
