@@ -1,0 +1,453 @@
+[
+  {
+    "categoria": "Futebol",
+    "canal": "CazéTV",
+    "encontrados": 0,
+    "resultados": []
+  },
+  {
+    "categoria": "Futebol",
+    "canal": "GE TV",
+    "encontrados": 0,
+    "resultados": []
+  },
+  {
+    "categoria": "Futebol",
+    "canal": "Canal GOAT",
+    "encontrados": 0,
+    "resultados": []
+  },
+  {
+    "categoria": "Futebol",
+    "canal": "SportyNet",
+    "encontrados": 0,
+    "resultados": []
+  },
+  {
+    "categoria": "Futebol",
+    "canal": "XSports",
+    "encontrados": 5,
+    "resultados": [
+      {
+        "titulo": "Fox Sports News",
+        "fonte": "nexonic-world",
+        "checagem": "manifesto_hls"
+      },
+      {
+        "titulo": "Fox Sports (1080p)",
+        "fonte": "iptv-org-world",
+        "checagem": "indisponivel_no_servidor: <urlopen error [Errno 113] No route to host>"
+      },
+      {
+        "titulo": "Fox Sports 1 (1080p)",
+        "fonte": "nexus-online",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Futebol",
+    "canal": "FIFA+",
+    "encontrados": 10,
+    "resultados": [
+      {
+        "titulo": "FIFA+ Portuguese (720p)",
+        "fonte": "iptv-org-br",
+        "checagem": "manifesto_hls"
+      },
+      {
+        "titulo": "FIFA+ (720p)",
+        "fonte": "nexus-online",
+        "checagem": "manifesto_hls"
+      },
+      {
+        "titulo": "FIFA+ (1080p)",
+        "fonte": "doubo-world",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Futebol",
+    "canal": "CBS Sports Golazo",
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "CBS Sports Golazo Network (1080p)",
+        "fonte": "nexus-online",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Futebol",
+    "canal": "Canal do Inter",
+    "encontrados": 2,
+    "resultados": [
+      {
+        "titulo": "Canal do Inter (720p)",
+        "fonte": "nexus-br",
+        "checagem": "indisponivel_no_servidor: <urlopen error [Errno -2] Name or service not known>"
+      },
+      {
+        "titulo": "Inter TV (1080p)",
+        "fonte": "doubo-world",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Futebol",
+    "canal": "N Sports",
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "N Sports (1080p)",
+        "fonte": "nexus-br",
+        "checagem": "indisponivel_no_servidor: <urlopen error [Errno -2] Name or service not known>"
+      }
+    ]
+  },
+  {
+    "categoria": "Futebol",
+    "canal": "Red Bull TV",
+    "encontrados": 8,
+    "resultados": [
+      {
+        "titulo": "Red Bull TV (BR)",
+        "fonte": "nexonic-por",
+        "checagem": "manifesto_hls"
+      },
+      {
+        "titulo": "Red Bull TV (AU)",
+        "fonte": "nexonic-world",
+        "checagem": "manifesto_hls"
+      },
+      {
+        "titulo": "Red Bull TV (ES)",
+        "fonte": "nexonic-world",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Futebol",
+    "canal": "TNT Sports (eventos)",
+    "encontrados": 0,
+    "resultados": []
+  },
+  {
+    "categoria": "Futebol",
+    "canal": "ESPN (eventos)",
+    "encontrados": 0,
+    "resultados": []
+  },
+  {
+    "categoria": "Lutas",
+    "canal": "SFT Combat",
+    "encontrados": 0,
+    "resultados": []
+  },
+  {
+    "categoria": "Lutas",
+    "canal": "UFC (gratuito)",
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "UFC",
+        "fonte": "doubo-world",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Lutas",
+    "canal": "PFL MMA",
+    "encontrados": 2,
+    "resultados": [
+      {
+        "titulo": "PFL MMA (720p)",
+        "fonte": "doubo-world",
+        "checagem": "manifesto_hls"
+      },
+      {
+        "titulo": "PFL MMA (720p)",
+        "fonte": "nexus-online",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Lutas",
+    "canal": "Bellator MMA",
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "Bellator MMA",
+        "fonte": "nexus-online",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Lutas",
+    "canal": "Combate Global",
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "Combate Global MMA",
+        "fonte": "doubo-world",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Lutas",
+    "canal": "Fight Network",
+    "encontrados": 2,
+    "resultados": [
+      {
+        "titulo": "Fight Network (1080p)",
+        "fonte": "iptv-org-world",
+        "checagem": "indisponivel_no_servidor: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+      },
+      {
+        "titulo": "Fight Network (720p)",
+        "fonte": "nexus-online",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Lutas",
+    "canal": "FightBox",
+    "encontrados": 4,
+    "resultados": [
+      {
+        "titulo": "FightBox (576i)",
+        "fonte": "nexus-online",
+        "checagem": "manifesto_hls"
+      },
+      {
+        "titulo": "FightBox (720p)",
+        "fonte": "iptv-org-world",
+        "checagem": "indisponivel_no_servidor: HTTP Error 403: Forbidden"
+      },
+      {
+        "titulo": "FightBox HD",
+        "fonte": "iptv-org-world",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Lutas",
+    "canal": "FITE 24/7",
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "FITE 24/7 (1080p)",
+        "fonte": "doubo-world",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Lutas",
+    "canal": "GLORY Kickboxing",
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "GLORY Kickboxing (720p)",
+        "fonte": "doubo-world",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Lutas",
+    "canal": "DAZN Combat",
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "DAZN Combat (684p)",
+        "fonte": "nexus-online",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Lutas",
+    "canal": "Swerve Combat",
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "Swerve Combat (1080p)",
+        "fonte": "doubo-world",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Lutas",
+    "canal": "TNA Wrestling",
+    "encontrados": 2,
+    "resultados": [
+      {
+        "titulo": "TNA Wrestling Channel (720p)",
+        "fonte": "doubo-world",
+        "checagem": "manifesto_hls"
+      },
+      {
+        "titulo": "TNA Wrestling Channel (720p)",
+        "fonte": "nexus-online",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Lutas",
+    "canal": "Combate (eventos)",
+    "encontrados": 0,
+    "resultados": []
+  },
+  {
+    "categoria": "Cinema",
+    "canal": "Adrenalina Freezone",
+    "encontrados": 0,
+    "resultados": []
+  },
+  {
+    "categoria": "Cinema",
+    "canal": "Filmelier TV",
+    "encontrados": 0,
+    "resultados": []
+  },
+  {
+    "categoria": "Cinema",
+    "canal": "Sony One Cinema",
+    "encontrados": 0,
+    "resultados": []
+  },
+  {
+    "categoria": "Cinema",
+    "canal": "NetMovies",
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "Asianet Movies",
+        "fonte": "nexonic-world",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Cinema",
+    "canal": "Runtime Ação",
+    "encontrados": 0,
+    "resultados": []
+  },
+  {
+    "categoria": "Cinema",
+    "canal": "Runtime Comédia",
+    "encontrados": 0,
+    "resultados": []
+  },
+  {
+    "categoria": "Cinema",
+    "canal": "Cine Pipoca",
+    "encontrados": 0,
+    "resultados": []
+  },
+  {
+    "categoria": "Cinema",
+    "canal": "MovieSphere",
+    "encontrados": 5,
+    "resultados": [
+      {
+        "titulo": "MovieSphere (1080p)",
+        "fonte": "nexus-online",
+        "checagem": "manifesto_hls"
+      },
+      {
+        "titulo": "MovieSphere AU (1080p)",
+        "fonte": "doubo-world",
+        "checagem": "manifesto_hls"
+      },
+      {
+        "titulo": "MovieSphere CA",
+        "fonte": "iptv-org-world",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Cinema",
+    "canal": "MyTime Movie Network",
+    "encontrados": 6,
+    "resultados": [
+      {
+        "titulo": "MyTime Movie Network",
+        "fonte": "cattv-br",
+        "checagem": "manifesto_hls"
+      },
+      {
+        "titulo": "MyTime Movie Network",
+        "fonte": "nexonic-world",
+        "checagem": "manifesto_hls"
+      },
+      {
+        "titulo": "MyTime Movie Network (1080p)",
+        "fonte": "doubo-world",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Cinema",
+    "canal": "Sato Company",
+    "encontrados": 2,
+    "resultados": [
+      {
+        "titulo": "Tokusato",
+        "fonte": "iptv-org-br",
+        "checagem": "manifesto_hls"
+      },
+      {
+        "titulo": "Tokusato",
+        "fonte": "nexus-online",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Cinema",
+    "canal": "Cine Brasil TV",
+    "encontrados": 0,
+    "resultados": []
+  },
+  {
+    "categoria": "Cinema",
+    "canal": "Classique TV",
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "Classique TV",
+        "fonte": "cattv-br",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  },
+  {
+    "categoria": "Cinema",
+    "canal": "CINDIE TV",
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "CINDIE TV",
+        "fonte": "cattv-br",
+        "checagem": "manifesto_hls"
+      }
+    ]
+  }
+]

@@ -1,0 +1,183 @@
+{
+  "updated_utc": "2026-12-13T12:53:44.193009+00:00",
+  "counts": {
+    "playlist": 27463,
+    "brasil": 313,
+    "portugues": 1413,
+    "esportes": 462,
+    "lutas": 17,
+    "futebol": 27,
+    "cinema": 453,
+    "monitorados-respondendo": 35,
+    "filmes": 9010,
+    "series": 5067,
+    "infantil": 406,
+    "internacional": 26050,
+    "radios": 930
+  },
+  "sources": [
+    {
+      "source": "doubo-lutas",
+      "state": "fresh",
+      "entries": 10
+    },
+    {
+      "source": "doubo-futebol",
+      "state": "fresh",
+      "entries": 23
+    },
+    {
+      "source": "doubo-cinema",
+      "state": "fresh",
+      "entries": 134
+    },
+    {
+      "source": "doubo-esportes",
+      "state": "fresh",
+      "entries": 191
+    },
+    {
+      "source": "doubo-motor",
+      "state": "fresh",
+      "entries": 14
+    },
+    {
+      "source": "doubo-documentarios",
+      "state": "fresh",
+      "entries": 102
+    },
+    {
+      "source": "legal-free-live",
+      "state": "fresh",
+      "entries": 2
+    },
+    {
+      "source": "coldopen",
+      "state": "fresh",
+      "entries": 98
+    },
+    {
+      "source": "cattv-br",
+      "state": "fresh",
+      "entries": 160
+    },
+    {
+      "source": "nexonic-br",
+      "state": "fresh",
+      "entries": 88
+    },
+    {
+      "source": "doubo-br",
+      "state": "fresh",
+      "entries": 26
+    },
+    {
+      "source": "nexus-br",
+      "state": "fresh",
+      "entries": 250
+    },
+    {
+      "source": "iptv-org-br",
+      "state": "fresh",
+      "entries": 278
+    },
+    {
+      "source": "iptv-com-br",
+      "state": "fresh",
+      "entries": 20
+    },
+    {
+      "source": "iptv-org-por",
+      "state": "fresh",
+      "entries": 364
+    },
+    {
+      "source": "nexonic-por",
+      "state": "fresh",
+      "entries": 130
+    },
+    {
+      "source": "iptv-org-pt",
+      "state": "fresh",
+      "entries": 70
+    },
+    {
+      "source": "public-br",
+      "state": "fresh",
+      "entries": 10
+    },
+    {
+      "source": "public-pt-catalog",
+      "state": "fresh",
+      "entries": 154
+    },
+    {
+      "source": "nexonic-world",
+      "state": "fresh",
+      "entries": 4362
+    },
+    {
+      "source": "doubo-world",
+      "state": "fresh",
+      "entries": 4007
+    },
+    {
+      "source": "nexus-online",
+      "state": "fresh",
+      "entries": 7857
+    },
+    {
+      "source": "free-tv",
+      "state": "fresh",
+      "entries": 2037
+    },
+    {
+      "source": "iptv-org-world",
+      "state": "fresh",
+      "entries": 10385
+    },
+    {
+      "source": "legal-free-movies",
+      "state": "fresh",
+      "entries": 912
+    },
+    {
+      "source": "publicdomain-movies",
+      "state": "fresh",
+      "entries": 29
+    },
+    {
+      "source": "publicdomain-series",
+      "state": "fresh",
+      "entries": 1
+    },
+    {
+      "source": "nexonic-movies",
+      "state": "fresh",
+      "entries": 6175
+    },
+    {
+      "source": "nexonic-series",
+      "state": "fresh",
+      "entries": 1063
+    },
+    {
+      "source": "nexus-movies",
+      "state": "fresh",
+      "entries": 2667
+    },
+    {
+      "source": "nexus-series",
+      "state": "fresh",
+      "entries": 4002
+    },
+    {
+      "source": "nexonic-radio-br",
+      "state": "fresh",
+      "entries": 932
+    }
+  ],
+  "upstream_checked_entries": 9126,
+  "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
+  "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz"
+}
