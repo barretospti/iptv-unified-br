@@ -19,6 +19,7 @@ CACHE = ROOT / ".source-cache"
 EPG = "https://dearbulut.github.io/iptv/epg/guide.xml.gz"
 # name, URL, scope, type, upstream checks, project
 SOURCES = [
+ ("pluto-br","https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_br.m3u","br","live",False,"https://github.com/BuddyChewChew/app-m3u-generator"),
  ("m3upt","https://m3upt.com/iptv","world","live",False,"https://github.com/LITUATUI/M3UPT"),
  ("freecasthub","https://raw.githubusercontent.com/freecasthub/public-iptv/main/playlist.m3u","world","live",False,"https://github.com/freecasthub/public-iptv"),
  ("public-classic-series","https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/main/catalog/pt/series_classicas_de_tv_dominio_publico.m3u8","world","series",False,"https://github.com/bitinfinitus/public-domain-catalog"),
@@ -171,10 +172,10 @@ def parse(body, source):
             parts=urlsplit(url)
             if parts.scheme not in ("http","https") or not parts.hostname or parts.username or parts.password: continue
             if re.search(r'(?i)(?:[?&](?:username|password|token|auth|key|signature|sig|access_token)=|/(?:live|movie|series)/[^/]+/[^/]+/\d+)',url): continue
-            if PLUTO.search(" ".join([url,head,title]+extra)): continue
+            if PLUTO.search(" ".join([url,head,title]+extra)) and name!="pluto-br": continue
             if any(re.search(r'(?i)(?:license_key|license_type|drm|authorization|cookie)',x) for x in extra): continue
             if not title or PAID.fullmatch(clean_title(title)): continue
-            if paid_live_name(title, a.get("tvg-id","")): continue
+            if paid_live_name(title, a.get("tvg-id","")) and name!="pluto-br": continue
             if parts.hostname in ("cdn-1.netplaygo.com.br","170.83.16.50","bob.x1co.com.br","bob.x1colegal.com","x1colegal.com","stream.ichibantv.com"): continue
             group=a.get("group-title","TV geral")
             t=a.get("tvg-type","").lower()
@@ -223,8 +224,8 @@ def paid_live_name(title, tvgid):
 
 def eligible(r):
     # Also reapply new policy to cached entries produced by older versions.
-    if PLUTO.search(" ".join([r["url"],r["head"],r["title"]]+r["extra"])): return False
-    if PAID.fullmatch(clean_title(r["title"])) or paid_live_name(r["title"],r["attrs"].get("tvg-id","")): return False
+    if PLUTO.search(" ".join([r["url"],r["head"],r["title"]]+r["extra"])) and r["source"]!="pluto-br": return False
+    if PAID.fullmatch(clean_title(r["title"])) or (r["source"]!="pluto-br" and paid_live_name(r["title"],r["attrs"].get("tvg-id",""))): return False
     if urlsplit(r["url"]).hostname in ("cdn-1.netplaygo.com.br","170.83.16.50","bob.x1co.com.br","bob.x1colegal.com","x1colegal.com","stream.ichibantv.com"): return False
     return True
 
@@ -254,7 +255,8 @@ def media_evidence(r):
     subs=" ".join(a.get(k,"") for k in ("subtitle-language","subtitle-lang","subtitles"))
     dub=bool(re.search(r"\bdublad[oa]s?\b|\bdublagem\b",norm(r["title"])))
     sub=bool(PT.search(subs)) or r["sub"]
-    return bool(PT.search(audio)) or dub, sub
+    native_brazilian = r["source"]=="public-pt-catalog" and "patrimonio do cinema brasileiro" in norm(r["group"])
+    return bool(PT.search(audio)) or dub or native_brazilian, sub
 
 def language_probe(r):
     # Bounded metadata inspection, only for curated VOD sources.
@@ -357,6 +359,10 @@ def category(r):
 
 def brazilian_live(r):
     if r["kind"] not in ("live","radio"): return False
+    if r["source"]=="pluto-br":
+        # Region-specific FAST catalog; exclude explicitly foreign-language feeds.
+        text=norm(r["title"]+" "+r["group"]+" "+r["attrs"].get("tvg-language",""))
+        return not bool(re.search(r"\b(?:cbs news|bbc news|euronews|english|ingles|espanol|espanhol|portugal|francais|deutsch|radio|tiktok radio)\b",text))
     a=r["attrs"]
     country=a.get("tvg-country","").strip().lower()
     i=a.get("tvg-id","").lower()
@@ -379,6 +385,14 @@ def simple_group(r):
     if r["kind"]=="series": return "Séries"
     if r["kind"]=="radio": return "Rádios"
     c=norm(category(r))
+    if r["source"]=="pluto-br":
+        g=norm(r["group"])
+        t=norm(r["title"])
+        if g in ("esportes","sports") or c.startswith("esportes"): return "Esportes"
+        if g in ("filmes","movies") or c in ("cinema ao vivo","filmes"): return "Filmes"
+        if g in ("infantil","kids","anime","anime & geek","animacao") or re.search(r"\b(?:bob esponja|patrulha canina|nick jr|baby shark|dora|smurfs|padrinhos magicos|nickelodeon toons)\b",t): return "Infantil"
+        if g in ("series","nickelodeon","retro","comedia","novelas","jornada nas estrelas","star trek","investigacao","misterios e sobrenatural"): return "Séries"
+    if c=="series": return "Séries"
     if c.startswith("esportes"): return "Esportes"
     if c in ("infantil","animacao","kids","children"): return "Infantil"
     if c in ("cinema ao vivo","filmes"): return "Filmes"
@@ -422,7 +436,7 @@ def main():
       "playlist":lambda r:True,
       "brasil":lambda r:r["br"] and r["kind"]=="live",
       "portugues":lambda r:(r["br"] and r["kind"] in ("live","radio")) or r["pt"] or r["sub"],
-      "esportes":lambda r:r["kind"]=="live" and norm(category(r)).startswith("esportes"),
+      "esportes":lambda r:simple_group(r)=="Esportes",
       "lutas":lambda r:r["kind"]=="live" and category(r)=="Esportes - Lutas",
       "futebol":lambda r:r["kind"]=="live" and category(r)=="Esportes - Futebol",
       "cinema":lambda r:r["kind"]=="live" and category(r) in ("Cinema ao vivo","Filmes"),
@@ -433,9 +447,11 @@ def main():
       "series-pt":lambda r:r["kind"]=="series" and (r["pt"] or r["sub"]),
       "vod-pt-confirmado":lambda r:r["kind"] in ("movie","series") and (r["audio_pt_confirmado"] or r["legenda_pt_confirmada"]),
       "vod-idioma-desconhecido":lambda r:False,
-      "filmes":lambda r:r["kind"]=="movie",
-      "series":lambda r:r["kind"]=="series",
-      "infantil":lambda r:r["kind"]=="live" and norm(category(r)) in ("infantil","animacao"),
+      "filmes":lambda r:simple_group(r)=="Filmes",
+      "filmes-vod":lambda r:r["kind"]=="movie",
+      "series":lambda r:simple_group(r)=="Séries",
+      "series-vod":lambda r:r["kind"]=="series",
+      "infantil":lambda r:simple_group(r)=="Infantil",
       "internacional":lambda r:False,
       "radios":lambda r:False,
     }
@@ -445,6 +461,8 @@ def main():
         write_list(OUT/(name+".m3u"),selected)
         counts[name]=len(selected)
     counts["grupos_principais"]=len(set(simple_group(r) for r in rows))
+    counts["pluto_br"]=sum(r["source"]=="pluto-br" for r in rows)
+    counts["kenan_kel"]=sum(bool(re.search(r"kenan\s*(?:&|e|and)\s*kel",r["title"],re.I)) for r in rows)
     report={"updated_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
       "counts":counts,"sources":[status for _,status in loaded],"dedup":dedup,"quality_audit":audit,
       "upstream_checked_entries":sum(r["checked"] for r in rows),
