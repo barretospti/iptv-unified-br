@@ -75,7 +75,7 @@ https://example.org/news.m3u8
 '''
         rows=list(build.parse(data,src))
         selected=[r for r in rows if build.eligible(r) and build.selected_for_brazil(r)]
-        self.assertEqual([build.group(r) for r in selected],["Séries","Filmes"])
+        self.assertEqual([build.group(r) for r in selected],["Canais de séries","Canais de filmes"])
         self.assertTrue(all(r["kind"]=="live" for r in selected))
 
     def test_prefers_responding_alternative(self):
@@ -113,7 +113,7 @@ https://example.org/es.m3u8
 https://example.org/en.m3u8
 '''
         rows=[r for r in build.parse(data,src) if build.selected_for_brazil(r)]
-        self.assertEqual([build.group(r) for r in rows],["Filmes","Séries"])
+        self.assertEqual([build.group(r) for r in rows],["Canais de filmes","Canais de séries"])
         self.assertEqual(build.label_key(rows[0]),"runtime acao")
 
     def test_external_subtitle_match(self):
@@ -196,6 +196,13 @@ https://example.org/en.m3u8
         self.assertEqual(q["_parent_title"],"Example Show")
         self.assertNotIn("season_number",q)
         self.assertEqual(len(list(build.os_search_variants(q))),2)
+
+    def test_linear_and_vod_groups_are_separate(self):
+        for kind,expected in (("movie","Filmes"),("series","Séries")):
+            src=("fixture","https://example.org/list.m3u","world",kind,False,"https://example.org/")
+            rows=list(build.parse('#EXTM3U\n#EXTINF:-1 audio-language="pt-BR",Example Title\nhttps://example.org/video.mp4\n',src))
+            self.assertEqual(build.group(rows[0]),expected)
+        self.assertEqual(len(build.MAIN_GROUPS),7)
 
 if __name__=="__main__":
     unittest.main()
