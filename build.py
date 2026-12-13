@@ -3,6 +3,10 @@
 import concurrent.futures as cf
 import datetime as dt
 import json
+import hashlib
+import subprocess
+import shutil
+import os
 import re
 import unicodedata
 import urllib.request
@@ -15,6 +19,9 @@ CACHE = ROOT / ".source-cache"
 EPG = "https://dearbulut.github.io/iptv/epg/guide.xml.gz"
 # name, URL, scope, type, upstream checks, project
 SOURCES = [
+ ("m3upt","https://m3upt.com/iptv","world","live",False,"https://github.com/LITUATUI/M3UPT"),
+ ("freecasthub","https://raw.githubusercontent.com/freecasthub/public-iptv/main/playlist.m3u","world","live",False,"https://github.com/freecasthub/public-iptv"),
+ ("public-classic-series","https://raw.githubusercontent.com/bitinfinitus/public-domain-catalog/main/catalog/pt/series_classicas_de_tv_dominio_publico.m3u8","world","series",False,"https://github.com/bitinfinitus/public-domain-catalog"),
  ("doubo-lutas","https://doubo.tv/m3u/topics/combat-sports.m3u","world","live",False,"https://doubo.tv/en/combat-sports/"),
  ("doubo-futebol","https://doubo.tv/m3u/topics/football.m3u","world","live",False,"https://doubo.tv/en/football/"),
  ("doubo-cinema","https://doubo.tv/m3u/topics/movies.m3u","world","live",False,"https://doubo.tv/en/movies/"),
@@ -42,14 +49,10 @@ SOURCES = [
  ("legal-free-movies","https://biskyt.github.io/legalFreeIPTVplaylist/movies.m3u","world","movie",False,"https://github.com/biskyt/legalFreeIPTVplaylist"),
  ("publicdomain-movies","https://raw.githubusercontent.com/onlinem3u/publicdomainm3u/main/movies.m3u","world","movie",False,"https://github.com/OnlineM3U/publicdomainm3u"),
  ("publicdomain-series","https://raw.githubusercontent.com/onlinem3u/publicdomainm3u/main/series.m3u","world","series",False,"https://github.com/OnlineM3U/publicdomainm3u"),
- ("nexonic-movies","https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/movies.m3u","world","movie",False,"https://github.com/nexonic-technologies/nexonic-iptv"),
- ("nexonic-series","https://nexonic-technologies.github.io/nexonic-iptv/playlists/vod/series.m3u","world","series",False,"https://github.com/nexonic-technologies/nexonic-iptv"),
- ("nexus-movies","https://dearbulut.github.io/iptv/playlists/vod/movies.m3u","world","movie",False,"https://github.com/dearbulut/iptv"),
- ("nexus-series","https://dearbulut.github.io/iptv/playlists/vod/series.m3u","world","series",False,"https://github.com/dearbulut/iptv"),
  ("nexonic-radio-br","https://nexonic-technologies.github.io/nexonic-iptv/playlists/radio/countries/br.m3u","br","radio",False,"https://github.com/nexonic-technologies/nexonic-iptv"),
 ]
 ATTR = re.compile(r'([\w-]+)="([^"]*)"')
-PLUTO = re.compile(r'pluto[\s._-]*tv|pluto\.tv|plutotv|pluto\.','i' if False else re.I)
+PLUTO = re.compile(r'pluto[\s._-]*tv|pluto\.tv|plutotv|pluto\.|(?:jmp2\.uk|i\.mjh\.nz)/plu[-/]|(?:^|[/.])plu-[a-z0-9]+',re.I)
 PT = re.compile(r'\b(?:por|pt(?:[-_]br|[-_]pt)?|portugu[eê]s|portuguese|brazilian portuguese)\b',re.I)
 PTBR = re.compile(r'\b(?:pt[-_]br|por[-_]br|portugu[eê]s brasileiro|brazilian portuguese)\b',re.I)
 CATEGORIES = {
@@ -171,6 +174,8 @@ def parse(body, source):
             if PLUTO.search(" ".join([url,head,title]+extra)): continue
             if any(re.search(r'(?i)(?:license_key|license_type|drm|authorization|cookie)',x) for x in extra): continue
             if not title or PAID.fullmatch(clean_title(title)): continue
+            if paid_live_name(title, a.get("tvg-id","")): continue
+            if parts.hostname in ("cdn-1.netplaygo.com.br","170.83.16.50","bob.x1co.com.br","bob.x1colegal.com","x1colegal.com","stream.ichibantv.com"): continue
             group=a.get("group-title","TV geral")
             t=a.get("tvg-type","").lower()
             k=kind
@@ -209,14 +214,113 @@ def load(source):
             return rows,{"source":name,"state":"cached","entries":len(rows),"error":str(err)[:200]}
         return [],{"source":name,"state":"failed","entries":0,"error":str(err)[:200]}
 
+
+# Explicitly block common subscription-only linear brands; free branded editions
+# need review instead of being inferred from a working URL.
+def paid_live_name(title, tvgid):
+    t=norm(title+" "+tvgid)
+    return bool(re.search(r"\b(?:cartoon\s*network|tooncast|nickonline|nickelodeon|discovery\s*(?:channel|kids|turbo|science|theater|world)|national\s*geographic|history\s*(?:channel|2)?|animal\s*planet|spor\s*tv|premiere|telecine|megapix|hbo|espn|warner\s*channel|universal\s*tv)\b",t,re.I)) and not bool(re.search(r"\b(?:fast|free|eventos|youtube)\b",t,re.I))
+
+def eligible(r):
+    # Also reapply new policy to cached entries produced by older versions.
+    if PLUTO.search(" ".join([r["url"],r["head"],r["title"]]+r["extra"])): return False
+    if PAID.fullmatch(clean_title(r["title"])) or paid_live_name(r["title"],r["attrs"].get("tvg-id","")): return False
+    if urlsplit(r["url"]).hostname in ("cdn-1.netplaygo.com.br","170.83.16.50","bob.x1co.com.br","bob.x1colegal.com","x1colegal.com","stream.ichibantv.com"): return False
+    return True
+
+def label_key(r):
+    t=norm(r["attrs"].get("tvg-name") or r["title"])
+    t=re.sub(r"\b(?:2160p|1080p|720p|576p|480p|4k|uhd|fhd|hd|sd)\b"," ",t)
+    t=re.sub(r"\[(?:not 24/7|geo-blocked)\]"," ",t)
+    t=re.sub(r"[^a-z0-9]+"," ",t).strip()
+    return t
+
+def live_identity(r):
+    i=r["attrs"].get("tvg-id","").strip().lower()
+    # Strip technical quality variants, not regional feeds.
+    i=re.sub(r"@(?:hd|sd|fhd|uhd|4k|1080p|720p|480p)$","",i)
+    country=r["attrs"].get("tvg-country","").lower()
+    if not country:
+        match=re.search(r"\.([a-z]{2})(?:@|$)",i)
+        country=match.group(1) if match else ("br" if r["br"] else "")
+    edition=i.split("@",1)[1] if "@" in i else ""
+    # Names with distinct region editions remain distinct.
+    return (r["kind"],label_key(r),country,edition)
+
+def media_evidence(r):
+    # A Portuguese catalog title alone does not identify its audio.
+    a=r["attrs"]
+    audio=" ".join(a.get(k,"") for k in ("audio-language","audio-lang","tvg-language","language"))
+    subs=" ".join(a.get(k,"") for k in ("subtitle-language","subtitle-lang","subtitles"))
+    dub=bool(re.search(r"\bdublad[oa]s?\b|\bdublagem\b",norm(r["title"])))
+    sub=bool(PT.search(subs)) or r["sub"]
+    return bool(PT.search(audio)) or dub, sub
+
+def language_probe(r):
+    # Bounded metadata inspection, only for curated VOD sources.
+    if not shutil.which("ffprobe"): return {"state":"ffprobe_ausente"}
+    try:
+        cmd=["ffprobe","-v","error","-rw_timeout","5000000","-probesize","1500000","-analyzeduration","3000000","-protocol_whitelist","http,https,tcp,tls,crypto","-show_entries","stream=codec_type:stream_tags=language","-of","json",r["url"]]
+        p=subprocess.run(cmd,capture_output=True,text=True,timeout=12)
+        if p.returncode: return {"state":"nao_confirmado"}
+        streams=json.loads(p.stdout).get("streams",[])
+        audio=[x.get("tags",{}).get("language","") for x in streams if x.get("codec_type")=="audio"]
+        subs=[x.get("tags",{}).get("language","") for x in streams if x.get("codec_type")=="subtitle"]
+        return {"state":"faixas_lidas" if streams else "nao_confirmado","audio":audio,"legendas":subs}
+    except Exception: return {"state":"nao_confirmado"}
+
+def quality_audit(rows):
+    CACHE.mkdir(exist_ok=True)
+    path=CACHE/"quality-v2.json"
+    try: cache=json.loads(path.read_text(encoding="utf8"))
+    except Exception: cache={}
+    now=dt.datetime.now(dt.timezone.utc).timestamp()
+    def key(r): return hashlib.sha256(r["url"].encode()).hexdigest()
+    def fresh(r): return now-cache.get(key(r),{}).get("time",0)<7*86400
+    live=[r for r in rows if r["kind"] in ("live","radio") and (r["br"] or r["pt"] or target_matches(r))]
+    vod=[r for r in rows if r["kind"] in ("movie","series")]
+    candidates=[r for r in live if not fresh(r)][:180]
+    candidates += [r for r in vod if not fresh(r)][:60]
+    def inspect(r):
+        status=probe(r)
+        data={"time":now,"response":status}
+        if r["kind"] in ("movie","series"):
+            data.update(language_probe(r))
+        return key(r),data
+    with cf.ThreadPoolExecutor(max_workers=16) as pool:
+        cache.update(pool.map(inspect,candidates))
+    active={key(r) for r in rows}
+    cache={k:v for k,v in cache.items() if k in active}
+    path.write_text(json.dumps(cache,ensure_ascii=False),encoding="utf8")
+    report={"testados_nesta_execucao":len(candidates),"testados_cache":len(cache),
+            "responderam":0,"vod_audio_pt_confirmado":0,"vod_legenda_pt_confirmada":0}
+    for r in rows:
+        d=cache.get(key(r),{})
+        r["responded"]=d.get("response") in ("manifesto_hls","resposta_midia")
+        r["audio_pt_confirmado"]=any(PT.fullmatch(x or "") for x in d.get("audio",[]))
+        r["legenda_pt_confirmada"]=any(PT.fullmatch(x or "") for x in d.get("legendas",[]))
+        a,b=media_evidence(r)
+        if r["kind"] in ("movie","series"):
+            r["pt"]=a or r["audio_pt_confirmado"]
+            r["sub"]=b or r["legenda_pt_confirmada"]
+            r["rank"]=1 if r["pt"] else 2 if r["sub"] else 4
+        report["responderam"]+=int(r["responded"])
+        report["vod_audio_pt_confirmado"]+=int(r["kind"] in ("movie","series") and r["audio_pt_confirmado"])
+        report["vod_legenda_pt_confirmada"]+=int(r["kind"] in ("movie","series") and r["legenda_pt_confirmada"])
+    return report
+
 def identity(row):
     i=row["attrs"].get("tvg-id","").strip().lower()
-    # Don't collapse episodes or different channel editions by name.
-    if i and i not in ("null","none","-"): return (row["kind"],i)
+    if row["kind"] in ("live","radio") and i and i not in ("null","none","-"):
+        return (row["kind"],re.sub(r"@(?:hd|sd|fhd|uhd|4k|1080p|720p|480p)$","",i))
+    if row["kind"] in ("movie","series"):
+        # Do not collapse a whole series by a shared show identifier.
+        if i and i not in ("null","none","-"): return (row["kind"],i,norm(row["title"]))
     return (row["kind"],row["url"])
 
 def merge(rows):
     by_url={}
+    score=lambda a:(a["rank"],not a["checked"],-a["quality"])
     for r in rows:
         key=(r["kind"],r["url"])
         score=lambda a:(a["rank"],not a["checked"],-a["quality"])
@@ -233,7 +337,11 @@ def merge(rows):
         key=identity(r)
         if key not in result or (r["rank"],not r["checked"],-r["quality"]) < (result[key]["rank"],not result[key]["checked"],-result[key]["quality"]):
             result[key]=r
-    return sorted(result.values(),key=lambda r:(r["rank"],r["kind"]!="live",norm(r["group"]),norm(r["title"])))
+    final={}
+    for r in result.values():
+        k=live_identity(r) if r["kind"] in ("live","radio") else identity(r)
+        if k not in final or score(r)<score(final[k]): final[k]=r
+    return sorted(final.values(),key=lambda r:(r["rank"],r["kind"]!="live",norm(r["group"]),norm(r["title"])))
 
 def category(r):
     tags=target_matches(r)
@@ -247,7 +355,7 @@ def category(r):
     g=r["group"].split(";")[0].strip()
     return CATEGORIES.get(norm(g),g or "TV geral")
 def group(r):
-    prefix="Brasil" if r["br"] else "Português" if r["pt"] or r["dub"] else "Legendado PT" if r["sub"] else "Internacional"
+    prefix="Brasil" if r["br"] and r["kind"] in ("live","radio") else "Português" if r["pt"] else "Legendado PT" if r["sub"] else "Idioma não confirmado" if r["kind"] in ("movie","series") else "Internacional"
     if r["kind"]=="movie": return "Filmes | "+prefix
     if r["kind"]=="series": return "Séries | "+prefix
     if r["kind"]=="radio": return "Rádios | "+prefix
@@ -270,21 +378,32 @@ def write_list(path, rows):
 def main():
     with cf.ThreadPoolExecutor(max_workers=8) as pool:
         loaded=list(pool.map(load,SOURCES))
-    rows=merge([r for batch,_ in loaded for r in batch])
+    imported=[r for batch,_ in loaded for r in batch]
+    allowed=[r for r in imported if eligible(r)]
+    rows=merge(allowed)
+    dedup={"importadas":len(imported),"excluidas_por_filtro":len(imported)-len(allowed),"duplicadas_removidas":len(allowed)-len(rows)}
     if not any(r["br"] and r["kind"]=="live" for r in rows):
         raise SystemExit("No Brazilian live channels: preserving previous published playlists")
     OUT.mkdir(exist_ok=True)
+    audit=quality_audit(rows)
+    rows.sort(key=lambda r:(r["rank"],not r["responded"],r["kind"]!="live",norm(r["group"]),norm(r["title"])))
     targets,checks=target_report(rows)
     (OUT/"canais-monitorados.json").write_text(json.dumps(targets,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     filters={
       "playlist":lambda r:True,
       "brasil":lambda r:r["br"] and r["kind"]=="live",
-      "portugues":lambda r:r["br"] or r["pt"] or r["dub"] or r["sub"],
+      "portugues":lambda r:(r["br"] and r["kind"] in ("live","radio")) or r["pt"] or r["sub"],
       "esportes":lambda r:r["kind"]=="live" and norm(category(r)).startswith("esportes"),
       "lutas":lambda r:r["kind"]=="live" and category(r)=="Esportes - Lutas",
       "futebol":lambda r:r["kind"]=="live" and category(r)=="Esportes - Futebol",
       "cinema":lambda r:r["kind"]=="live" and category(r) in ("Cinema ao vivo","Filmes"),
       "monitorados-respondendo":lambda r:checks.get(r["url"]) in ("manifesto_hls","resposta_midia"),
+      "verificados":lambda r:r["responded"] or checks.get(r["url"]) in ("manifesto_hls","resposta_midia"),
+      "brasil-verificados":lambda r:r["br"] and r["kind"]=="live" and (r["responded"] or checks.get(r["url"]) in ("manifesto_hls","resposta_midia")),
+      "filmes-pt":lambda r:r["kind"]=="movie" and (r["pt"] or r["sub"]),
+      "series-pt":lambda r:r["kind"]=="series" and (r["pt"] or r["sub"]),
+      "vod-pt-confirmado":lambda r:r["kind"] in ("movie","series") and (r["audio_pt_confirmado"] or r["legenda_pt_confirmada"]),
+      "vod-idioma-desconhecido":lambda r:r["kind"] in ("movie","series") and not (r["pt"] or r["sub"]),
       "filmes":lambda r:r["kind"]=="movie",
       "series":lambda r:r["kind"]=="series",
       "infantil":lambda r:r["kind"]=="live" and norm(category(r)) in ("infantil","animacao"),
@@ -297,7 +416,7 @@ def main():
         write_list(OUT/(name+".m3u"),selected)
         counts[name]=len(selected)
     report={"updated_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
-      "counts":counts,"sources":[status for _,status in loaded],
+      "counts":counts,"sources":[status for _,status in loaded],"dedup":dedup,"quality_audit":audit,
       "upstream_checked_entries":sum(r["checked"] for r in rows),
       "note":"Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
       "epg":EPG}
