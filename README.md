@@ -36,6 +36,16 @@ O catálogo Samsung confirma opções gratuitas, mas não é uma URL M3U indepen
 
 [Netflix, Disney+, HBO Max, Prime Video e Paramount+ — conteúdos oficiais gratuitos](streaming-oficial.md). Os links que exigem o player oficial são separados do M3U.
 
+## Otimização e fontes adicionais (13/12/2026)
+
+- A seleção de canais agora ocorre depois dos testes de resposta: versões que responderam têm preferência sobre URLs alternativas indisponíveis. A verificação de TV brasileira usa lotes de até 420 URLs por execução, com cache de 24 horas; VOD, até 100 por execução, com cache de 14 dias.
+- Links com pelo menos três falhas ao longo de dois dias são temporariamente omitidos e continuam elegíveis para novos testes. Erros indicativos de restrições geográficas não provocam essa exclusão.
+- A API VOD do IPTV Nexus é consultada diariamente, limitada a arquivos diretos do Internet Archive com licença Creative Commons ou indicação de domínio público e com filtro de português antes da publicação. A disponibilidade da API depende da fonte.
+- Quatro obras brasileiras foram cadastradas com atribuição e referência de licença no Wikimedia Commons. Os créditos são preservados nas entradas M3U.
+- EPG alternativo brasileiro: https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml (a correspondência depende dos IDs dos canais).
+- Libreflix, Tela Brasil, Spcine Play, Mercado Play, Samsung TV Plus, Runtime, NetMovies e Plex são fontes potenciais de conteúdo gratuito, mas a existência de um catálogo gratuito não equivale à existência de uma playlist M3U compatível. Não são importados catálogos protegidos nem páginas HTML como se fossem mídia direta.
+- O arquivo status.json informa os resultados por categoria e o número de entradas efetivamente testadas. Testes HTTP e FFprobe não garantem reprodução integral nem disponibilidade regional.
+
 ## Execução local
 ```sh
 python -m unittest discover
