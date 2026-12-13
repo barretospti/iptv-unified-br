@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T13:06:41.004694+00:00",
+  "updated_utc": "2026-12-13T13:07:05.246466+00:00",
   "counts": {
     "playlist": 437,
     "brasil": 425,
@@ -202,7 +202,7 @@
     },
     {
       "source": "nexus-licensed-vod",
-      "state": "fresh",
+      "state": "cached_daily",
       "entries": 4689
     }
   ],
@@ -215,9 +215,9 @@
     "excluidas_por_escopo_idioma": 6596
   },
   "quality_audit": {
-    "testados_nesta_execucao": 135,
-    "testados_cache": 801,
-    "responderam": 1541,
+    "testados_nesta_execucao": 100,
+    "testados_cache": 901,
+    "responderam": 1641,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
