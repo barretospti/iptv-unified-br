@@ -4,9 +4,9 @@
 
 ## Listas
 
-A playlist principal usa cinco grupos: TV ao vivo, Esportes, Filmes, Séries e Infantil. Os grupos Filmes e Séries podem conter canais lineares (inclusive Kenan & Kel na Pluto TV Brasil) e VOD; canais lineares não permitem escolher episódios. As listas filmes-vod.m3u e series-vod.m3u contêm somente itens sob demanda. A edição brasileira do catálogo FAST não comprova individualmente a faixa de áudio. 
+A [playlist principal](https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/playlist.m3u) separa sete grupos. TV ao vivo, Esportes, Canais de filmes, Canais de séries e Infantil têm programação linear. Filmes e Séries permitem escolher o vídeo. A edição brasileira do catálogo FAST não comprova individualmente a faixa de áudio.
 
-Após a primeira execução bem-sucedida do workflow, os arquivos ficam em `public/` na branch main. Use a URL raw de `public/playlist.m3u` no OpenIPTV.
+Veja o [progresso da última rodada](public/PROGRESSO.md) e o [plano de retomada](RETOMADA.md). A fila pessoal prioriza até 50 filmes e 50 séries distintas. Para abri-la, use o link **Seleção prioritária M3U** no player do servidor pessoal. Ela pode incluir títulos ainda sem sincronia conferida.
 
 - playlist.m3u: catálogo unificado
 - brasil.m3u / portugues.m3u: conteúdo prioritário
@@ -60,13 +60,13 @@ python build.py
 
 ## Filmes internacionais e legendas externas
 
-O catálogo aceita obras internacionais com áudio em português ou legenda em português, sem incluir canais internacionais. A busca automática verifica até 80 vídeos licenciados por execução, com cache de sete dias. Nas obras do Internet Archive, a legenda precisa corresponder ao nome completo do arquivo de vídeo, incluindo episódio e edição. Em obras selecionadas do Wikimedia Commons, o TimedText é associado ao arquivo específico. São priorizadas legendas PT-BR, seguidas por PT; o arquivo SRT/VTT precisa conter marcações de tempo válidas. O sistema não garante sincronização perfeita e não republica arquivos de legenda.
+O catálogo aceita obras internacionais com áudio em português ou legenda em português, sem incluir canais internacionais. A busca automática verifica até 80 vídeos licenciados por execução, com cache de sete dias. Nas obras do Internet Archive, a legenda precisa corresponder ao nome completo do arquivo de vídeo, incluindo episódio e edição. Em obras selecionadas do Wikimedia Commons, o TimedText é associado ao arquivo específico. As legendas externas precisam ter identificação PT-BR e marcações de tempo válidas. Nas edições de `commons-ptbr.json`, o filtro verifica a quantidade de marcações e se a última alcança pelo menos 65% da duração sem ultrapassar o vídeo em mais de dez segundos. Uma faixa incompleta pode passar no filtro. O sistema não garante sincronização perfeita e não republica arquivos de legenda.
 
 - [Playlist principal](https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/playlist.m3u)
 - [VOD com legenda externa](https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/vod-legendado-externo.m3u)
 - [Índice JSON de legendas e créditos](https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas.json)
 
-O vínculo usa `#EXTVLCOPT:sub-file=` e um aviso no título. Alguns players ignoram a diretiva, inclusive versões de aplicativos chamadas OpenIPTV; nesse caso, utilize o arquivo original de legenda (URL no índice) em um player que aceite legendas externas. A busca integrada ao OpenSubtitles depende de API própria, credenciais e limites de uso; não está ativada. Nenhuma senha ou chave deve ser publicada neste repositório.
+O vínculo usa `#EXTVLCOPT:sub-file=` e um aviso no título. Alguns players ignoram a diretiva, inclusive versões de aplicativos chamadas OpenIPTV; nesse caso, utilize o arquivo original de legenda (URL no índice) em um player que aceite legendas externas. A busca integrada ao OpenSubtitles roda no GitHub Actions quando a chave da API está configurada. Nenhuma senha ou chave deve ser publicada neste repositório.
 
 
 ## OpenSubtitles — somente PT-BR

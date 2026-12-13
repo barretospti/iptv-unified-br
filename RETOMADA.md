@@ -4,7 +4,9 @@ Leia primeiro [o progresso automático](public/PROGRESSO.md). Cada publicação 
 
 ## 13/12/2026
 
-Último ponto de trabalho: [primeira rodada](https://github.com/barretospti/iptv-unified-br/actions/runs/49118401191) com 50 filmes na fila pessoal. Foram retestados localmente 98 links anteriormente sem confirmação, dos quais quatro responderam. A revisão de 51 edições do Wikimedia Commons encontrou 47 faixas que passaram no filtro local de duração. As demais ficam fora enquanto a legenda estiver incompleta. A mídia é verificada em rodadas, com pausa em caso de limite HTTP 429.
+Último ponto de trabalho na [segunda rodada](https://github.com/barretospti/iptv-unified-br/actions/runs/49118866780), às 11h04 de Brasília. A playlist passou de 451 para 498 itens. Das 51 edições avaliadas, 47 passaram na triagem das faixas PT-BR, com 23 filmes e 24 episódios de oito séries. Apenas dois filmes atingiram também o critério de resposta de mídia. Faltavam 48 filmes e 50 séries na meta. A verificação de mídia continua em rodadas, com pausa no limite HTTP 429. Os 34 testes passaram. A fila pessoal chegou a 50 filmes e três séries. A [primeira rodada](https://github.com/barretospti/iptv-unified-br/actions/runs/49118401191) já tinha 50 filmes.
+
+Dos 98 links retestados localmente, responderam Blitstv, TV Brasil Oeste, O Quilombo é o Meu Lugar e Os Bandeirantes. Houve 20 respostas HTTP 404. Conferir primeiro as páginas oficiais da TV UFG, TV Viçosa e TV Paraense. Não remover canais por falha temporária.
 
 Próxima prioridade: testar a playlist no Nova IPTV e procurar novas séries com fontes autorizadas. Conferir o relatório automático para distinguir as adições com resposta de mídia dos arquivos ainda aguardando teste.
 
