@@ -12,6 +12,14 @@ Na busca de legendas, cada lote de 80 consultas comporta 64 filmes e 16 episódi
 
 ## 13/12/2026
 
+### Revisão de 17h38 de Brasília
+
+A [publicação](https://github.com/barretospti/iptv-unified-br/actions/runs/49160425755) acrescentou A Princesa das Ostras (1919, IMDb 7,2), de Ernst Lubitsch. A playlist foi de 518 para 519 itens e de 50 para 51 filmes. As séries ficaram em 32 episódios, sem nova série. Conferidos os dois links públicos, a lista de séries e as 37 traduções locais. A edição é muda, sem áudio, com 185 letreiros automáticos PT-BR traduzidos do espanhol. Foram revisados trechos da tradução e testados os dois segundos iniciais localmente. Falta verificar a sessão completa e a exibição no Nova IPTV. O título ainda não consta em verificados.m3u. Contador diário remoto de sete filmes e zero séries.
+
+[29 identificações da fila](REVISAO-IMDB-2026-12-13.md) conferidas com os metadados das edições e as bases IMDb de 13/12. Dessas, 22 ficaram abaixo de 7,0. Na seção de candidatos restaram 140 reprovações por nota e nenhuma pendência de identificação. Os 51 filmes públicos e as duas filas de legendas respeitam o corte. Dracula (1931) apareceu na fila pessoal, sem confirmação de legenda sincronizada. Faust é outra edição do título já publicado. Os 40 testes passaram.
+
+Após atualizar as fontes, a pesquisa passou de 52 a 54 séries, incluindo Sneaky Pete e Black Bird. A única coincidência nos 36 arquivos continua sendo o canal homônimo de Animal Kingdom. Conferir [as ofertas](SERIES.md) separadamente. A busca complementar em arquivos de legendas sem ano não revelou outra edição adequada. Na retomada, procurar faixas abertas para Dracula e The Unholy Three, conferir a revisão original e não publicar as candidatas pessoais. Revisar separadamente as pendências do campo catalogo, sem incluir documentários na meta.
+
 ### Busca em outros idiomas a partir das 17h05
 
 Às 17h29 a [segunda publicação](https://github.com/barretospti/iptv-unified-br/actions/runs/49159529445) foi conferida nas URLs públicas. Entraram Detour (1945, com áudio), Male and Female (1919) e Way Down East (1920), os dois últimos sem áudio. Corrigidas duas marcações em Way Down East e revisados 65 trechos do lote, além dos letreiros de A General. Todos os 40 testes passaram.
