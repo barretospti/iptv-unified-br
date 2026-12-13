@@ -33,6 +33,9 @@ jobs:
           restore-keys: iptv-sources-
       - run: python -m py_compile build.py && python -m unittest discover
       - run: python build.py
+        env:
+          OPENSUBTITLES_API_KEY: ${{ secrets.OPENSUBTITLES_API_KEY }}
+          OPENSUBTITLES_USER_AGENT: IPTVUnifiedBR v1.0
       - name: Publicar listas
         run: |
           git config user.name "github-actions[bot]"
