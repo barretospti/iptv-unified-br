@@ -1,0 +1,8 @@
+__pycache__/
+.source-cache/
+.env
+.iptv-br-pessoal/
+*.srt
+*.vtt
+estado.json
+playlist-pessoal.m3u

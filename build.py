@@ -285,19 +285,24 @@ def quality_audit(rows):
     def key(r): return hashlib.sha256(r["url"].encode()).hexdigest()
     def fresh(r):
         d=cache.get(key(r),{})
-        return now-d.get("time",0)<86400*(1 if r["kind"]=="live" else 14)
+        valid=d.get("response") in ("manifesto_hls","resposta_midia")
+        days=1 if r["kind"]=="live" else 14
+        return now-d.get("time",0)<(days*86400 if valid else 5*3600)
     live=[r for r in rows if r["kind"]=="live" and brazilian_live(r)]
     vod=sorted((r for r in rows if r["kind"] in ("movie","series")),key=lambda r:(not any(media_evidence(r)),r["rank"],norm(r["title"])))
     live=list({r["url"]:r for r in live}.values())
     vod=list({r["url"]:r for r in vod}.values())
     candidates=sorted((r for r in live if not fresh(r)),key=lambda r:cache.get(key(r),{}).get("time",0))[:420]
-    candidates += sorted((r for r in vod if not fresh(r)),key=lambda r:(not any(media_evidence(r)),r["kind"]!="series",cache.get(key(r),{}).get("time",0)))[:100]
+    def priority(r):
+        return (not (r.get("subtitle_candidate") or any(media_evidence(r))),
+                cache.get(key(r),{}).get("time",0), editorial_rank(os_query(r)))
+    candidates += sorted((r for r in vod if not fresh(r)),key=priority)[:100]
     def inspect(r):
         status=probe(r)
         old=cache.get(key(r),{})
         ok=status in ("manifesto_hls","resposta_midia")
         data={"time":now,"response":status,"failures":0 if ok else old.get("failures",0)+1,"first_failure":0 if ok else old.get("first_failure") or now}
-        if r["kind"] in ("movie","series"):
+        if ok and r["kind"] in ("movie","series"):
             data.update(language_probe(r))
         return key(r),data
     with cf.ThreadPoolExecutor(max_workers=16) as pool:
@@ -670,16 +675,42 @@ def episode_code(text):
         return (int(m[1]),int(m[2]),m.start())
     return None
 
+# Curadoria editorial inicial. Não representa notas de usuários ou de crítica.
+HIGHLIGHTS = (
+    "Night of the Living Dead", "His Girl Friday", "Detour", "Safety Last",
+    "Vampyr", "The Big Combo", "Carnival of Souls", "The Stranger",
+    "The Fall of the House of Usher", "The Little Shop of Horrors",
+    "House on Haunted Hill", "Sita Sings the Blues", "He Walked by Night",
+    "The Private Life of Henry VIII", "Penny Serenade", "Terror by Night",
+    "Bonanza", "The Lone Ranger", "The Adventures of Sherlock Holmes",
+    "Four Star Playhouse", "Man with a Camera", "Tate",
+)
+EDITORIAL={os_key:i for i,os_key in enumerate(norm(t) for t in HIGHLIGHTS)}
+
+def editorial_rank(q):
+    if not q: return len(EDITORIAL)+1
+    name=q.get("_parent_title",q["query"])
+    return EDITORIAL.get(norm(name.replace("_"," ")),len(EDITORIAL))
+
+def series_name(name):
+    name=re.sub(r"\s+(?:public domain episodes|TV Show|\d+ episodes|Season \d+(?: \(\d{4}\))?|(?:- )?(?:the )?complete series|\(complete series\))$","",name,flags=re.I)
+    return re.sub(r"\s+(?:\((?:TV Series )?\d{4}(?:[-–]\d{4})?(?: TV series)?\)|\[\d{4}\])$","",name,flags=re.I).strip()
+
 def os_query(r):
     title=r["title"].strip()
     if r["kind"]=="movie":
-        m=re.fullmatch(r"(.+?)\s*\((18\d{2}|19\d{2}|20\d{2})\)\s*",title)
+        title=re.sub(r"\s+-\s+restored$","",title,flags=re.I)
+        m=re.fullmatch(r"(.+?)(?:\s*\(\s*|\s+-\s+)(18\d{2}|19\d{2}|20\d{2})\)?",title)
         if not m: return None
-        return {"query":m[1],"year":int(m[2]),"type":"movie","languages":"pt-br"}
+        name=re.sub(r"\(\s*"+m[2]+r"\)(?:\s*(?:\[HD\]|English FULL HD))?$","",m[1],flags=re.I)
+        name=re.sub(r"\s*\((?:720p HD|"+m[2]+r" Silent, B/W, Short, Comedy)\)$","",name,flags=re.I)
+        name=name.replace("_"," ").strip()
+        if not name: return None
+        return {"query":name,"year":int(m[2]),"type":"movie","languages":"pt-br"}
     if r["kind"]!="series": return None
     a=r.get("attrs",{})
     filename=unquote(urlsplit(r.get("url","")).path.rsplit("/",1)[-1])
-    show=a.get("series-title","").strip()
+    show=series_name(a.get("series-title","").strip())
     episode=a.get("episode-title","").strip()
     season=a.get("season-number","")
     number=a.get("episode-number","")
@@ -687,11 +718,11 @@ def os_query(r):
         return {"query":show,"season_number":int(season),"episode_number":int(number),"type":"episode","languages":"pt-br"}
     m=re.fullmatch(r"(.+?)\s+-\s+Episódio\s+(\d+)\s+-\s+(.+)",title,re.I)
     if m:
-        show=show or m[1]
+        show=show or series_name(m[1])
         episode=episode or m[3].strip()
     code=episode_code(title)
     if code:
-        show=show or title[:code[2]].strip(" ._-–")
+        show=show or series_name(title[:code[2]].strip(" ._-–"))
     else:
         code=episode_code(filename)
     if code and show:
@@ -807,6 +838,46 @@ def daily_growth(rows):
     path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     return {k:v for k,v in report.items() if k!="titulos_registrados"}
 
+def shortlist(records, by_url, verified):
+    def rank(row):
+        r=by_url[row["video"]]
+        hit=row["candidatas"][0]
+        return (editorial_rank(os_query(r)),not hit.get("hash_match"),
+                -int(hit.get("downloads") or 0),-r.get("quality",0),row["titulo"])
+    records.sort(key=rank)
+    selected=[]
+    seen=set()
+    counts=dict.fromkeys(DAILY_TARGET,0)
+    for row in records:
+        kind=row["tipo"]
+        key=vod_title_key(by_url[row["video"]])
+        if not key or key in seen or counts[kind]>=DAILY_TARGET[kind] or row["video"] not in verified:
+            continue
+        counts[kind]+=1
+        seen.add(key)
+        selected.append(row)
+    return selected,counts
+
+def verified_candidates(records):
+    import legendas_pessoais as lp
+    path=CACHE/"midias-pessoais-v1.json"
+    try: cache=json.loads(path.read_text(encoding="utf8"))
+    except (OSError,ValueError): cache={}
+    now=time.time()
+    urls=list(dict.fromkeys(r["video"] for r in records if lp.candidate(r)))
+    due=[u for u in urls if now-cache.get(u,{}).get("time",0)>=86400]
+    def check(url):
+        try:
+            ok=lp.licensed_media(url,{}) and probe({"url":url})=="resposta_midia"
+        except (ValueError,OSError,KeyError,TypeError):
+            ok=False
+        return url,{"time":now,"ok":ok}
+    with cf.ThreadPoolExecutor(max_workers=5) as executor:
+        cache.update(executor.map(check,sorted(due,key=lambda u:cache.get(u,{}).get("time",0))[:100]))
+    cache={u:cache[u] for u in urls if u in cache}
+    path.write_text(json.dumps(cache),encoding="utf8")
+    return {u for u,d in cache.items() if d["ok"] and now-d["time"]<86400}
+
 def opensubtitles_audit(rows):
     key=os.environ.get("OPENSUBTITLES_API_KEY","").strip()
     ua=os.environ.get("OPENSUBTITLES_USER_AGENT","IPTVUnifiedBR v1.0").strip()
@@ -832,7 +903,8 @@ def opensubtitles_audit(rows):
     requests=0
     state="aguardando_api_key" if not key else "ok"
     if key:
-        for k,params in balanced_queue(list(queue.items()),80):
+        ordered=sorted(queue.items(),key=lambda pair:(editorial_rank(pair[1]),"_episode_title" in pair[1],pair[1].get("season_number",0),pair[1].get("episode_number",0)))
+        for k,params in balanced_queue(ordered,80):
             try:
                 hits=[]
                 for variant in os_search_variants(params):
@@ -860,6 +932,8 @@ def opensubtitles_audit(rows):
         hits=cache.get(cachekey(params),{}).get("matches",[])
         if hits:
             records.append({"titulo":r["title"],"tipo":r["kind"],"video":r["url"],"candidatas":hits,"estado":"sincronizacao_e_download_pendentes"})
+    selected,counts=shortlist(records,{u:r for u,(r,_) in pool.items()},verified_candidates(records))
+    (OUT/"prioridades-ptbr.json").write_text(json.dumps(selected,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     (OUT/"opensubtitles-ptbr.json").write_text(json.dumps(records,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     distinct={"movie":set(),"series":set()}
     for r,params in pool.values():
@@ -869,7 +943,27 @@ def opensubtitles_audit(rows):
     series_input=[r for r in rows if r["kind"]=="series" and r["source"]=="nexus-licensed-vod"]
     series_report={"episodios_na_fonte":len({r["url"] for r in series_input}),"episodios_identificaveis":len({r["url"] for r in series_input if os_query(r)}),"exemplos_sem_identificacao":[r["title"] for r in series_input if not os_query(r)][:12]}
     eligible_counts={kind:len({vod_title_key(r) for r,_ in pool.values() if r["kind"]==kind and vod_title_key(r)}) for kind in DAILY_TARGET}
-    return {"diagnostico_series":series_report,"elegiveis_distintos_por_tipo":eligible_counts,"estado":state,"consultas_nesta_execucao":done,"requisicoes_http":requests,"titulos_elegiveis":len(pool),"titulos_com_candidatas":len(records),"candidatos_distintos_por_tipo":{k:len(v) for k,v in distinct.items()},"downloads":0}
+    return {"prioridades_pessoais":counts,"diagnostico_series":series_report,"elegiveis_distintos_por_tipo":eligible_counts,"estado":state,"consultas_nesta_execucao":done,"requisicoes_http":requests,"titulos_elegiveis":len(pool),"titulos_com_candidatas":len(records),"candidatos_distintos_por_tipo":{k:len(v) for k,v in distinct.items()},"downloads":0}
+
+def checkpoint(report):
+    g=report["meta_diaria"]
+    os_info=report["opensubtitles"]
+    lines=["# Progresso do IPTV BR","",f"Última geração em {report['updated_utc']} (UTC). Metas de {g['data_brasilia']} em Brasília.","",
+           "| Categoria | Meta | Novos confirmados | Faltam | Fila pessoal |",
+           "|---|---:|---:|---:|---:|"]
+    for k,label in (("movie","Filmes"),("series","Séries distintas")):
+        lines.append(f"| {label} | {g['meta'][k]} | {g['novos_confirmados'][k]} | {g['faltam'][k]} | {os_info['prioridades_pessoais'][k]} |")
+    c=report["counts"]
+    lines.extend(["",f"Mídia ou manifesto com resposta em {c['verificados']} de {c['playlist']} itens.",
+        f"Busca no OpenSubtitles em estado `{os_info['estado']}` com {os_info['consultas_nesta_execucao']} consultas nesta rodada.",
+        "A fila pessoal contém candidatos com licença indicada e resposta de mídia. A sincronia ainda precisa ser conferida.",
+        "", "## Retomada", "",
+        "1. Consultar [o plano](../RETOMADA.md) e os [resultados da rodada](status.json).",
+        "2. Revisar [a fila pessoal](prioridades-ptbr.json) e testar a legenda no aparelho.",
+        "3. Ampliar fontes com permissão e legenda PT-BR, começando pela categoria com maior déficit.",
+        "4. Revisar as falhas de mídia e conferir [os títulos novos](meta-diaria.json) após publicar.",
+        "", "A próxima execução continua pelas consultas pendentes do cache e pelo histórico de títulos já registrados."])
+    (OUT/"PROGRESSO.md").write_text("\n".join(lines)+"\n",encoding="utf8")
 
 def main():
     with cf.ThreadPoolExecutor(max_workers=8) as pool:
@@ -944,6 +1038,7 @@ def main():
       "note":"Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
       "epg":EPG,"epg_brasil_alternativo":EPG_BR}
     (OUT/"status.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
+    checkpoint(report)
     print(json.dumps(report,ensure_ascii=False,indent=2))
 
 if __name__=="__main__":

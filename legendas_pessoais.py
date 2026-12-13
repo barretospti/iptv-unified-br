@@ -76,7 +76,7 @@ def safe_subtitle(raw):
         start,end=seconds(m.groups()[:4]),seconds(m.groups()[4:])
         if end<=start: raise ValueError("Timestamp invertido")
         ends.append(end)
-    return text,max(ends)
+    return text.replace("\r\n","\n").replace("\r","\n"),max(ends)
 
 def os_download(file_id,key,token=""):
     if not isinstance(file_id,int) or file_id<=0: raise ValueError("ID invalido")
@@ -107,7 +107,7 @@ def candidate(r):
 
 def atom(path,data):
     tmp=path.with_suffix(path.suffix+".tmp")
-    tmp.write_text(data,encoding="utf-8")
+    tmp.write_text(data,encoding="utf-8",newline="\n")
     tmp.replace(path)
 
 def clean_title(t):

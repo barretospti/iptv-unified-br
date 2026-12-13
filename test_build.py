@@ -165,6 +165,25 @@ https://example.org/en.m3u8
         self.assertIsNone(build.vod_title_key({"kind":"live","title":"Example Show"}))
         self.assertNotEqual(build.vod_title_key({"kind":"movie","title":"Example Film (1930)"}),build.vod_title_key({"kind":"movie","title":"Example Film (1940)"}))
 
+    def test_curated_queries(self):
+        for title in ("Detour (1945) [HD] (1945)","Detour - 1945","Detour (1945) - restored"):
+            self.assertEqual(build.os_query(dict(title=title,kind="movie"))["query"],"Detour")
+        self.assertEqual(build.series_name("Bonanza public domain episodes"),"Bonanza")
+        self.assertEqual(build.series_name("Taxi Season 1"),"Taxi")
+        self.assertEqual(build.series_name("The Lone Ranger TV Show"),"The Lone Ranger")
+
+    def test_shortlist(self):
+        rows=[]
+        sources={}
+        for i,t in enumerate(["Example (1930)","Detour (1945)","Detour (1945)","Vampyr (1932)","Taxi Season 1 S01E01","Taxi Season 2 S02E01"]):
+            kind="series" if i>=4 else "movie"
+            sources[i]=dict(title=t,kind=kind)
+            rows.append(dict(video=i,titulo=t,tipo=kind,candidatas=[dict(downloads=i)]))
+        chosen,counts=build.shortlist(rows,sources,{0,1,2,4,5})
+        self.assertEqual(counts,dict(movie=2,series=1))
+        self.assertEqual(chosen[0]["video"],2)
+        self.assertNotIn(3,[x["video"] for x in chosen])
+
     def test_episode_missing_season(self):
         q=build.os_query({"title":"Example Show - Episódio 7 - The Long Road","kind":"series","url":"https://archive.org/download/show/road.mp4"})
         self.assertEqual(q["_parent_title"],"Example Show")

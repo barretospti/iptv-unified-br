@@ -63,11 +63,15 @@ class Library:
                 self.refreshed=time.monotonic()
             except (OSError,ValueError,KeyError):
                 if not self.refreshed: raise
-    def playlist(self, origin):
+    def playlist(self, origin, priorities=False):
         self.refresh()
-        lines=self.base.rstrip().splitlines()
+        lines=["#EXTM3U"] if priorities else self.base.rstrip().splitlines()
         urls={line.strip() for line in lines if line.startswith(("http://","https://"))}
-        for ident,r in self.items.items():
+        items=self.items
+        if priorities:
+            queue=lp.json_get(lp.RAW+"prioridades-ptbr.json")
+            items={item_id(r):self.items[item_id(r)] for r in queue if item_id(r) in self.items}
+        for ident,r in items.items():
             if r["video"] in urls: continue
             group="Filmes" if r["tipo"]=="movie" else "Séries"
             title=lp.clean_title(r["titulo"])
@@ -140,8 +144,8 @@ def handler(lib, port):
                 self.send(404,"Nao encontrado");return
             route=path[len(prefix):]
             try:
-                if route=="/playlist.m3u":
-                    self.send(200,lib.playlist(origin),"application/vnd.apple.mpegurl; charset=utf-8");return
+                if route in ("/playlist.m3u","/prioridades.m3u"):
+                    self.send(200,lib.playlist(origin,route=="/prioridades.m3u"),"application/vnd.apple.mpegurl; charset=utf-8");return
                 m=re.fullmatch(r"/sub/([0-9a-f]{64})\.(srt|vtt)",route)
                 if m:
                     text=lib.subtitle(m[1])
@@ -156,6 +160,7 @@ def handler(lib, port):
                     self.send(200,page(body),"text/html; charset=utf-8");return
                 if route in ("","/"):
                     body='<h1>Filmes e séries pessoais</h1><p><a href="'+prefix+'/playlist.m3u">Playlist M3U completa</a></p><p>Escolha um título para carregar a legenda automaticamente. São candidatos; a mídia e a legenda são verificadas durante o acesso.</p>'
+                    body+='<p><a href="'+prefix+'/prioridades.m3u">Seleção prioritária M3U</a></p>'
                     for kind,label in (("movie","Filmes"),("series","Séries")):
                         body+="<h2>"+label+"</h2><ul>"
                         body+="".join('<li><a href="'+prefix+'/watch/'+ident+'">'+html.escape(r["titulo"])+'</a></li>' for ident,r in lib.items.items() if r["tipo"]==kind)
