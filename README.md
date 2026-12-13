@@ -82,3 +82,7 @@ A pesquisa automática usa a API REST oficial /subtitles, idioma pt-br, até 80 
 - A pesquisa distribui até 80 consultas por execução entre filmes e séries, priorizando séries distintas. A automação roda quatro vezes ao dia.
 - O relatório `public/meta-diaria.json` separa inclusões efetivas das sugestões da API e não conta canais lineares, duplicatas ou episódios adicionais da mesma série. O primeiro relatório estabelece a base histórica.
 - `public/opensubtitles-ptbr.json` lista candidatos para validação e download pessoal, sem republicação de legendas protegidas ou de URLs temporárias.
+
+## Separação entre canais e catálogo sob demanda
+
+A playlist principal mantém o endereço original e passa a utilizar sete grupos: TV ao vivo, Esportes, Canais de filmes, Canais de séries, Infantil, Filmes e Séries. Os dois últimos são exclusivamente VOD. As listas `public/filmes.m3u` e `public/series.m3u` contêm apenas títulos sob demanda; as listas `public/canais-filmes.m3u` e `public/canais-series.m3u` contêm apenas canais lineares. Os aliases `filmes-vod.m3u` e `series-vod.m3u` continuam disponíveis. Candidatos do OpenSubtitles não são tratados como títulos disponíveis antes da validação.
