@@ -11,12 +11,13 @@ import re
 import unicodedata
 import urllib.request
 from pathlib import Path
-from urllib.parse import urlsplit, urljoin
+from urllib.parse import urlsplit, urljoin, quote
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "public"
 CACHE = ROOT / ".source-cache"
 EPG = "https://dearbulut.github.io/iptv/epg/guide.xml.gz"
+EPG_BR = "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"
 # name, URL, scope, type, upstream checks, project
 SOURCES = [
  ("pluto-br","https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_br.m3u","br","live",False,"https://github.com/BuddyChewChew/app-m3u-generator"),
@@ -278,14 +279,20 @@ def quality_audit(rows):
     except Exception: cache={}
     now=dt.datetime.now(dt.timezone.utc).timestamp()
     def key(r): return hashlib.sha256(r["url"].encode()).hexdigest()
-    def fresh(r): return now-cache.get(key(r),{}).get("time",0)<7*86400
+    def fresh(r):
+        d=cache.get(key(r),{})
+        return now-d.get("time",0)<86400*(1 if r["kind"]=="live" else 14)
     live=[r for r in rows if r["kind"]=="live" and brazilian_live(r)]
     vod=sorted((r for r in rows if r["kind"] in ("movie","series")),key=lambda r:(not any(media_evidence(r)),r["rank"],norm(r["title"])))
-    candidates=[r for r in live if not fresh(r)][:180]
-    candidates += [r for r in vod if not fresh(r)][:60]
+    live=list({r["url"]:r for r in live}.values())
+    vod=list({r["url"]:r for r in vod}.values())
+    candidates=sorted((r for r in live if not fresh(r)),key=lambda r:cache.get(key(r),{}).get("time",0))[:420]
+    candidates += sorted((r for r in vod if not fresh(r)),key=lambda r:(not any(media_evidence(r)),cache.get(key(r),{}).get("time",0)))[:100]
     def inspect(r):
         status=probe(r)
-        data={"time":now,"response":status}
+        old=cache.get(key(r),{})
+        ok=status in ("manifesto_hls","resposta_midia")
+        data={"time":now,"response":status,"failures":0 if ok else old.get("failures",0)+1,"first_failure":0 if ok else old.get("first_failure") or now}
         if r["kind"] in ("movie","series"):
             data.update(language_probe(r))
         return key(r),data
@@ -299,6 +306,8 @@ def quality_audit(rows):
     for r in rows:
         d=cache.get(key(r),{})
         r["responded"]=d.get("response") in ("manifesto_hls","resposta_midia")
+        r["checked_response"]=bool(d)
+        r["persistent_failure"]=d.get("failures",0)>=3 and now-d.get("first_failure",now)>=2*86400 and not re.search(r"403|451|geo|restricted",d.get("response",""),re.I)
         r["audio_pt_confirmado"]=any(PT.fullmatch(x or "") for x in d.get("audio",[]))
         r["legenda_pt_confirmada"]=any(PT.fullmatch(x or "") for x in d.get("legendas",[]))
         a,b=media_evidence(r)
@@ -322,10 +331,10 @@ def identity(row):
 
 def merge(rows):
     by_url={}
-    score=lambda a:(a["rank"],not a["checked"],-a["quality"])
+    score=response_score
     for r in rows:
         key=(r["kind"],r["url"])
-        score=lambda a:(a["rank"],not a["checked"],-a["quality"])
+        score=response_score
         if key not in by_url: by_url[key]=r
         else:
             old=by_url[key]
@@ -333,11 +342,16 @@ def merge(rows):
             for attr in ("br","pt","sub","dub","checked"): best[attr]=old[attr] or r[attr]
             best["rank"]=min(old["rank"],r["rank"])
             best["quality"]=max(old["quality"],r["quality"])
+            if not best["attrs"].get("tvg-logo"):
+                logo=old["attrs"].get("tvg-logo") or r["attrs"].get("tvg-logo")
+                if logo:
+                    best["attrs"]=dict(best["attrs"],**{"tvg-logo":logo})
+                    best["head"]=re.sub(r'\s+tvg-logo="[^"]*"','',best["head"])+' tvg-logo="'+safe_attr(logo)+'"'
             by_url[key]=best
     result={}
     for r in by_url.values():
         key=identity(r)
-        if key not in result or (r["rank"],not r["checked"],-r["quality"]) < (result[key]["rank"],not result[key]["checked"],-result[key]["quality"]):
+        if key not in result or response_score(r) < response_score(result[key]):
             result[key]=r
     final={}
     for r in result.values():
@@ -415,17 +429,103 @@ def write_list(path, rows):
     temp.write_text("\n".join(lines)+"\n",encoding="utf8")
     temp.replace(path)
 
+
+# Individually reviewed Brazilian works; attribution and licence retained.
+COMMONS_WORKS = [
+ ("Lisetta", "Lisetta_(Luiz_Paulino_dos_Santos,_Alcântara_Machado).webm", "movie", "Luiz Paulino dos Santos / Cinemateca Brasileira", "Public domain (Brazil)"),
+ ("Quilombo Gurupá na sombra do arrozal (2020)", "Quilombo_Gurupá_na_sombra_do_arrozal.webm", "movie", "Amazônia Real", "https://creativecommons.org/licenses/by/3.0/"),
+ ("O Quilombo é o Meu Lugar (2018)", "O_Quilombo_é_o_Meu_Lugar_-_os_impactos_da_mineração_em_Oriximiná.webm", "movie", "Amazônia Real", "https://creativecommons.org/licenses/by/3.0/"),
+ ("Brasilianas: O Pinhal", "O_Pinhal.webm", "series", "Humberto Mauro / INCE", "Public domain (Brazil)"),
+]
+def safe_attr(v):
+    return str(v or "").replace('"',"'").replace("\n"," ").replace("\r"," ")
+def commons_rows():
+    rows=[]
+    for title,file,kind,author,lic in COMMONS_WORKS:
+        page="https://commons.wikimedia.org/wiki/File:"+quote(file,safe="")
+        url="https://commons.wikimedia.org/wiki/Special:FilePath/"+quote(file,safe="")
+        src=("commons-br",page,"br",kind,False,page)
+        body='#EXTM3U\n#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" group-title="Filmes" source-url="'+safe_attr(page)+'" author="'+safe_attr(author)+'" license="'+safe_attr(lic)+'",'+title+'\n'+url+'\n'
+        rows.extend(parse(body,src))
+    return rows
+
+def license_ok(v):
+    if not isinstance(v,dict): return False
+    u=urlsplit(v.get("url",""))
+    return u.scheme=="https" and u.hostname=="creativecommons.org" and bool(re.match(r"^/(?:publicdomain/(?:mark|zero)/|licenses/(?:by|by-sa|by-nc|by-nc-sa|by-nd|by-nc-nd)/)",u.path))
+def archive_media(u):
+    p=urlsplit(u or "")
+    return p.scheme=="https" and p.hostname=="archive.org" and p.path.startswith("/download/") and bool(re.search(r"\.(?:mp4|webm|m4v|ogv)$",p.path,re.I)) and not p.query
+def nexus_vod_rows(data):
+    rows=[]
+    def append(item,kind,parent=None):
+        parent=parent or {}
+        lic=item.get("license") or parent.get("license")
+        url=item.get("url","")
+        if not license_ok(lic) or not archive_media(url): return
+        title=safe_attr(item.get("title"))
+        if not title: return
+        if kind=="series":
+            title=safe_attr(parent.get("title"))+" - "+(f"S{item['season']:02d}E{item['episode']:02d} " if isinstance(item.get("season"),int) and isinstance(item.get("episode"),int) else f"Episódio {item['episode']} - " if isinstance(item.get("episode"),int) else "")+title
+        else:
+            if isinstance(item.get("year"),int): title+=f" ({item['year']})"
+        langs=item.get("languages",item.get("language",""))
+        if isinstance(langs,list): langs=" ".join(x for x in langs if isinstance(x,str))
+        subs=item.get("subtitle_languages","")
+        if isinstance(subs,list): subs=" ".join(x for x in subs if isinstance(x,str))
+        poster=item.get("poster") or parent.get("poster") or ""
+        if not isinstance(poster,str) or urlsplit(poster).hostname!="archive.org": poster=""
+        source=item.get("source_url") or parent.get("source_url") or ""
+        src=("nexus-licensed-vod","https://dearbulut.github.io/iptv/api/v1/vod.json","world",kind,False,"https://github.com/dearbulut/iptv")
+        head='#EXTINF:-1 tvg-id="'+safe_attr(item.get("id"))+'" tvg-logo="'+safe_attr(poster)+'" audio-language="'+safe_attr(langs)+'" subtitle-language="'+safe_attr(subs)+'" license="'+safe_attr(lic["url"])+'" source-url="'+safe_attr(source)+'",'+title
+        rows.extend(parse("#EXTM3U\n"+head+"\n"+url+"\n",src))
+    if not isinstance(data,dict): raise ValueError("unexpected VOD catalog format")
+    for m in data.get("movies",[]):
+        if isinstance(m,dict): append(m,"movie")
+    for show in data.get("series",[]):
+        if not isinstance(show,dict): continue
+        for ep in show.get("episodes",[]):
+            if isinstance(ep,dict): append(ep,"series",show)
+    return rows
+def discover_vod():
+    # Refresh only a reviewed public catalogue daily; never import arbitrary search results.
+    CACHE.mkdir(exist_ok=True)
+    cache=CACHE/"nexus-vod-discovery-v1.json"
+    now=dt.datetime.now(dt.timezone.utc).timestamp()
+    try: old=json.loads(cache.read_text(encoding="utf8"))
+    except Exception: old={}
+    if old and now-old.get("time",0)<86400:
+        rows=old.get("rows",[])
+        return rows,{"source":"nexus-licensed-vod","state":"cached_daily","entries":len(rows)}
+    try:
+        rows=nexus_vod_rows(json.loads(fetch("https://dearbulut.github.io/iptv/api/v1/vod.json")))
+        if not rows: raise ValueError("no licensed direct media entries")
+        cache.write_text(json.dumps({"time":now,"rows":rows},ensure_ascii=False),encoding="utf8")
+        return rows,{"source":"nexus-licensed-vod","state":"fresh","entries":len(rows)}
+    except Exception as e:
+        rows=old.get("rows",[])
+        return rows,{"source":"nexus-licensed-vod","state":"cached" if rows else "failed","entries":len(rows),"error":str(e)[:160]}
+
+def response_score(r):
+    # Prefer confirmed current media over an untested HD label or failed URL.
+    return (0 if r.get("responded") else 2 if r.get("checked_response") else 1,
+            r["rank"],not r["checked"],-r["quality"])
+
 def main():
     with cf.ThreadPoolExecutor(max_workers=8) as pool:
         loaded=list(pool.map(load,SOURCES))
+    extra=commons_rows()
+    loaded.append((extra,{"source":"commons-br","state":"curated","entries":len(extra)}))
+    loaded.append(discover_vod())
     imported=[r for batch,_ in loaded for r in batch]
     allowed=[r for r in imported if eligible(r)]
-    rows=merge(allowed)
-    dedup={"importadas":len(imported),"excluidas_por_filtro":len(imported)-len(allowed),"duplicadas_removidas":len(allowed)-len(rows)}
+    candidates=[r for r in allowed if r["kind"] in ("movie","series") or brazilian_live(r)]
+    audit=quality_audit(candidates)
+    rows=merge([r for r in candidates if not r.get("persistent_failure")])
+    dedup={"importadas":len(imported),"excluidas_por_filtro":len(imported)-len(allowed),"duplicadas_removidas":len([r for r in candidates if not r.get("persistent_failure")])-len(rows),"fora_escopo_previo":len(allowed)-len(candidates),"falhas_persistentes":sum(bool(r.get("persistent_failure")) for r in candidates)}
     if not any(r["br"] and r["kind"]=="live" for r in rows):
         raise SystemExit("No Brazilian live channels: preserving previous published playlists")
     OUT.mkdir(exist_ok=True)
-    audit=quality_audit(rows)
     rows.sort(key=lambda r:(r["rank"],not r["responded"],r["kind"]!="live",norm(r["group"]),norm(r["title"])))
     all_rows=rows
     rows=[r for r in all_rows if selected_for_brazil(r)]
@@ -461,13 +561,15 @@ def main():
         write_list(OUT/(name+".m3u"),selected)
         counts[name]=len(selected)
     counts["grupos_principais"]=len(set(simple_group(r) for r in rows))
+    counts["grupos"]={g:sum(simple_group(r)==g for r in rows) for g in ("TV ao vivo","Esportes","Filmes","Séries","Infantil")}
+    counts["resposta_confirmada_playlist"]=sum(bool(r["responded"]) for r in rows)
     counts["pluto_br"]=sum(r["source"]=="pluto-br" for r in rows)
     counts["kenan_kel"]=sum(bool(re.search(r"kenan\s*(?:&|e|and)\s*kel",r["title"],re.I)) for r in rows)
     report={"updated_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
       "counts":counts,"sources":[status for _,status in loaded],"dedup":dedup,"quality_audit":audit,
       "upstream_checked_entries":sum(r["checked"] for r in rows),
       "note":"Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
-      "epg":EPG}
+      "epg":EPG,"epg_brasil_alternativo":EPG_BR}
     (OUT/"status.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     print(json.dumps(report,ensure_ascii=False,indent=2))
 
