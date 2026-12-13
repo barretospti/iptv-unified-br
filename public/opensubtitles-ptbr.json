@@ -2086,6 +2086,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Cosmos: A Personal Voyage [1980] - Episódio 8 - S01E08 - Journeys in Space and Time",
+    "tipo": "series",
+    "video": "https://archive.org/download/cosmos_202209/S01E08%20-%20Journeys%20in%20Space%20and%20Time.mp4",
+    "candidatas": [
+      {
+        "file_id": 2087205,
+        "idioma": "pt-br",
+        "arquivo": "Carl Sagans Cosmos 1x08 - Travels in space and time",
+        "release": "Carl Sagan's Cosmos 1x08 - Travels in space and time",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/carl-sagan-s-cosmos-1x08-travels-in-space-and-time",
+        "downloads": 3839,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 8
+      },
+      {
+        "file_id": 2086935,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos - 1x08",
+        "release": "Cosmos - 1x08",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1x08",
+        "downloads": 978,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 8
+      },
+      {
+        "file_id": 7773102,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos (1980) - S01E08 - Journeys in Space and Time (1080p x265 Silence)",
+        "release": "Cosmos (1980) - S01E08 - Journeys in Space and Time (1080p x265 Silence)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/9246199-cosmos-1980-s01e08-journeys-in-space-and-time-1080p-x265-silence",
+        "downloads": 365,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 8
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "The Killing (1956) (1956)",
     "tipo": "movie",
     "video": "https://archive.org/download/thekilling1956/The%20Killing%20(1956).mp4",
@@ -2906,6 +2947,126 @@
         "release": "Scarlet Street 1945 1080p BluRay x264 AAC - Ozlem",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6603128-scarlet-street-1945-1080p-bluray-x264-aac-ozlem",
         "downloads": 961,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Sintel (2010)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/sintel_202207/data/sintel.mp4",
+    "candidatas": [
+      {
+        "file_id": 65420,
+        "idioma": "pt-br",
+        "arquivo": "Sintel.2010.2K.SURROUND.x264-VODO",
+        "release": "Sintel.2010.2K.SURROUND.x264-VODO",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3863187-sintel",
+        "downloads": 1418,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 65971,
+        "idioma": "pt-br",
+        "arquivo": "Sintel.2010.HDRip.XviD.AC3-ViSiON",
+        "release": "Sintel.2010.HDRip.XviD.AC3-ViSiON",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3868310-sintel-2010-hdrip-xvid-ac3-vision",
+        "downloads": 553,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Sintel (2010)",
+    "tipo": "movie",
+    "video": "https://commons.wikimedia.org/wiki/Special:FilePath/Sintel_movie_-_Blender_Fondation.ogv",
+    "candidatas": [
+      {
+        "file_id": 65420,
+        "idioma": "pt-br",
+        "arquivo": "Sintel.2010.2K.SURROUND.x264-VODO",
+        "release": "Sintel.2010.2K.SURROUND.x264-VODO",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3863187-sintel",
+        "downloads": 1418,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 65971,
+        "idioma": "pt-br",
+        "arquivo": "Sintel.2010.HDRip.XviD.AC3-ViSiON",
+        "release": "Sintel.2010.HDRip.XviD.AC3-ViSiON",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3868310-sintel-2010-hdrip-xvid-ac3-vision",
+        "downloads": 553,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Sintel (2010) (2010)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/sintel_cc_by_2010/sintel-2048-stereo.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 65420,
+        "idioma": "pt-br",
+        "arquivo": "Sintel.2010.2K.SURROUND.x264-VODO",
+        "release": "Sintel.2010.2K.SURROUND.x264-VODO",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3863187-sintel",
+        "downloads": 1418,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 65971,
+        "idioma": "pt-br",
+        "arquivo": "Sintel.2010.HDRip.XviD.AC3-ViSiON",
+        "release": "Sintel.2010.HDRip.XviD.AC3-ViSiON",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3868310-sintel-2010-hdrip-xvid-ac3-vision",
+        "downloads": 553,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Sintel (2010) (2010)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/satplus-sintel/Sintel.2010.1080p.mp4",
+    "candidatas": [
+      {
+        "file_id": 65420,
+        "idioma": "pt-br",
+        "arquivo": "Sintel.2010.2K.SURROUND.x264-VODO",
+        "release": "Sintel.2010.2K.SURROUND.x264-VODO",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3863187-sintel",
+        "downloads": 1418,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 65971,
+        "idioma": "pt-br",
+        "arquivo": "Sintel.2010.HDRip.XviD.AC3-ViSiON",
+        "release": "Sintel.2010.HDRip.XviD.AC3-ViSiON",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3868310-sintel-2010-hdrip-xvid-ac3-vision",
+        "downloads": 553,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -3774,6 +3935,25 @@
         "hash_match": false,
         "temporada": null,
         "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Tower Prep - Complete Series - Episódio 8 - Part 8",
+    "tipo": "series",
+    "video": "https://archive.org/download/tower-prep-complete/Tower_Prep_S01E08_Field_Trip.mp4",
+    "candidatas": [
+      {
+        "file_id": 3380558,
+        "idioma": "pt-br",
+        "arquivo": "Tower.Prep.S01E08.Field.Trip.HDTV.XviD.2-HD-por",
+        "release": "Tower.Prep.S01E08.Field.Trip.HDTV.XviD.2-HD",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5771971-tower-prep-s01e08-field-trip-hdtv-xvid-2-hd",
+        "downloads": 107,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 8
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"

@@ -330,6 +330,26 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Nosferatu_%281922%29.webm"
   },
   {
+    "titulo": "O Corcunda de Notre Dame (1923)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/f/f1/The_Hunchback_of_Notre_Dame_%28Wallace_Worsley%2C_1923%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/notre-dame.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Hunchback_of_Notre_Dame_%28Wallace_Worsley%2C_1923%29.webm"
+  },
+  {
+    "titulo": "O Gabinete do Dr. Caligari (1920)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/8/88/The_Cabinet_of_Dr._Caligari_%281920%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/caligari.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_%281920%29.webm"
+  },
+  {
     "titulo": "O Homem que Ri (1928)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Man_Who_Laughs_%281928%29.webm",
@@ -358,6 +378,16 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Oi%2C_Tudo_bem-_EP_02.webm.pt-br.srt",
     "licenca_video": "https://creativecommons.org/licenses/by/3.0",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Oi%2C_Tudo_bem-_EP_02.webm"
+  },
+  {
+    "titulo": "Sintel (2010)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Sintel_movie_4K.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/sintel.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "https://creativecommons.org/licenses/by/3.0/",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Sintel_movie_4K.webm"
   },
   {
     "titulo": "Spooky Month - It's Spooky Month",

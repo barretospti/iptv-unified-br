@@ -34,9 +34,18 @@ https://upload.wikimedia.org/wikipedia/commons/5/55/All_Quiet_on_the_Western_Fro
 #EXTINF:-1 author="F. W. Murnau / Henrik Galeen" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Nosferatu_%281922%29.webm" group-title="Filmes" tvg-type="movie",Nosferatu (1922) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ANosferatu+%281922%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/7/78/Nosferatu_%281922%29.webm
+#EXTINF:-1 author="Wallace Worsley" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Hunchback_of_Notre_Dame_%28Wallace_Worsley%2C_1923%29.webm" group-title="Filmes" tvg-type="movie",O Corcunda de Notre Dame (1923) [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/notre-dame.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/f/f1/The_Hunchback_of_Notre_Dame_%28Wallace_Worsley%2C_1923%29.webm
+#EXTINF:-1 author="Robert Wiene" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_%281920%29.webm" group-title="Filmes" tvg-type="movie",O Gabinete do Dr. Caligari (1920) [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/caligari.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/8/88/The_Cabinet_of_Dr._Caligari_%281920%29.webm
 #EXTINF:-1 author="Paul Leni" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Man_Who_Laughs_%281928%29.webm" group-title="Filmes" tvg-type="movie",O Homem que Ri (1928) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AThe+Man+Who+Laughs+%281928%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Man_Who_Laughs_%281928%29.webm
+#EXTINF:-1 author="Durian Open Movie Team / Blender Foundation" license="https://creativecommons.org/licenses/by/3.0/" source-url="https://commons.wikimedia.org/wiki/File:Sintel_movie_4K.webm" group-title="Filmes" tvg-type="movie",Sintel (2010) [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/sintel.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/f/f1/Sintel_movie_4K.webm
 #EXTINF:-1 author="Andy Goralczyk / Blender Foundation" license="https://creativecommons.org/licenses/by/4.0" source-url="https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm" group-title="Filmes" tvg-type="movie",Spring [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASpring+-+Blender+Open+Movie.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm

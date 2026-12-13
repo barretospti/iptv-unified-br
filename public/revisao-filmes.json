@@ -68,6 +68,10 @@
       "motivo": "abaixo_de_7",
       "titulo": "Children of the Corn (1984) (1984)"
     },
+    "movie:conquest of space:1955": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "CONQUEST OF SPACE (1955)"
+    },
     "movie:creature from the haunted sea:1961": {
       "motivo": "abaixo_de_7",
       "titulo": "Creature From The Haunted Sea (1961)"
@@ -110,7 +114,7 @@
     },
     "movie:elephants dream:2006": {
       "motivo": "abaixo_de_7",
-      "titulo": "elephants dream (2006)"
+      "titulo": "Elephants Dream (2006)"
     },
     "movie:esther and the king:1960": {
       "motivo": "abaixo_de_7",
@@ -119,6 +123,10 @@
     "movie:falling hare:1943": {
       "motivo": "sem_nota_confirmada",
       "titulo": "Falling Hare (1943)"
+    },
+    "movie:faust:1926": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Faust (1926) (1926)"
     },
     "movie:fear and desire:1953": {
       "motivo": "sem_nota_confirmada",
@@ -182,7 +190,7 @@
     },
     "movie:johnny o clock:1947": {
       "motivo": "abaixo_de_7",
-      "titulo": "Johnny O' Clock (1947) (1947)"
+      "titulo": "Johnny O'Clock (1947)"
     },
     "movie:jungle jitters:1938": {
       "motivo": "sem_nota_confirmada",
@@ -272,10 +280,6 @@
       "motivo": "abaixo_de_7",
       "titulo": "Shoot to Kill (1947)"
     },
-    "movie:sintel:2010": {
-      "motivo": "sem_nota_confirmada",
-      "titulo": "Sintel (2010)"
-    },
     "movie:storm in a teacup:1937": {
       "motivo": "abaixo_de_7",
       "titulo": "Storm in a Teacup (1937)"
@@ -291,6 +295,10 @@
     "movie:tarzan the fearless:1933": {
       "motivo": "abaixo_de_7",
       "titulo": "Tarzan the Fearless (1933)"
+    },
+    "movie:tears of steel:2012": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Tears of Steel (2012) (2012)"
     },
     "movie:teenagers from outer space:1959": {
       "motivo": "abaixo_de_7",
@@ -551,6 +559,10 @@
     "movie:twice told tales:1963": {
       "motivo": "abaixo_de_7",
       "titulo": "Twice Told Tales (1963) (1963)"
+    },
+    "movie:we dive at dawn:1943": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "We Dive at Dawn (1943)"
     },
     "movie:white zombie:1932": {
       "motivo": "abaixo_de_7",

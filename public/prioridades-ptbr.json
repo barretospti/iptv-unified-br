@@ -1564,6 +1564,36 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Sintel (2010)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/sintel_202207/data/sintel.mp4",
+    "candidatas": [
+      {
+        "file_id": 65420,
+        "idioma": "pt-br",
+        "arquivo": "Sintel.2010.2K.SURROUND.x264-VODO",
+        "release": "Sintel.2010.2K.SURROUND.x264-VODO",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3863187-sintel",
+        "downloads": 1418,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 65971,
+        "idioma": "pt-br",
+        "arquivo": "Sintel.2010.HDRip.XviD.AC3-ViSiON",
+        "release": "Sintel.2010.HDRip.XviD.AC3-ViSiON",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3868310-sintel-2010-hdrip-xvid-ac3-vision",
+        "downloads": 553,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "The Hourglass Sanatorium (1973) (1973)",
     "tipo": "movie",
     "video": "https://archive.org/download/the.-hourglass.-sanatorium.-1973/The%20Hourglass%20Sanatorium%20(1973)/The.Hourglass.Sanatorium.1973.ia.mp4",
@@ -1944,47 +1974,6 @@
         "release": "The_Pearl_of_Death_(1944)_mp4_1h08m41s",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the_pearl_of_death_-1944-_mp4_1h08m41s",
         "downloads": 129,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "Morgiana (1972) (1972)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/morgiana.-1972/Morgiana%20(1972)/Morgiana.1972.ia.mp4",
-    "candidatas": [
-      {
-        "file_id": 4369170,
-        "idioma": "pt-br",
-        "arquivo": "Morgiana(1972)Juraj Herz.DVD-Rip.by. RickMKO pt-br",
-        "release": "Morgiana(1972)Juraj Herz.DVD-Rip.by. RickMKO",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/morgiana-1972-juraj-herz-dvd-rip-by-rickmko",
-        "downloads": 590,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 7002361,
-        "idioma": "pt-br",
-        "arquivo": "morgiana.1972.720p.bluray.x264-bipolar",
-        "release": "morgiana.1972.720p.bluray.x264-bipolar",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/morgiana-1972-720p-bluray-x264-bipolar",
-        "downloads": 411,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 4369266,
-        "idioma": "pt-br",
-        "arquivo": "Morgiana.1972.DVDRip.x264.ptbr",
-        "release": "Morgiana.1972.DVDRip.x264",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/morgiana-1972-dvdrip-x264",
-        "downloads": 380,
         "hash_match": false,
         "temporada": null,
         "episodio": null
