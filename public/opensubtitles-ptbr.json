@@ -1661,6 +1661,36 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Blonde Ice (1948)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/BlondeIce/BlondeIce.mp4",
+    "candidatas": [
+      {
+        "file_id": 1226156,
+        "idioma": "pt-br",
+        "arquivo": "Blonde Ice_1948",
+        "release": "Blonde Ice.Eng.with.srt.subs_Noir.1948_PARENTE",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/blonde-ice-eng-with-srt-subs_noir-1948_parente",
+        "downloads": 378,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 10193160,
+        "idioma": "pt-br",
+        "arquivo": "Blonde.Ice.1948.1080p.BluRay.REMUX.AVC.FLAC.2.0-EPSiLON",
+        "release": "Blonde.Ice.1948.1080p.BluRay.REMUX.AVC.FLAC.2.0-EPSiLON",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/12768002-blonde-ice-1948-1080p-bluray-remux-avc-flac-2-0-epsilon",
+        "downloads": 55,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Impact (1949)",
     "tipo": "movie",
     "video": "https://archive.org/download/impact_201710/videoplayback.mp4",
@@ -1694,6 +1724,66 @@
         "release": "Impact (1949)",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/13715332-impact-1949",
         "downloads": 15,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Man Who Cheated Himself (1950)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/manwhocheatedhimself/videoplayback.mp4",
+    "candidatas": [
+      {
+        "file_id": 4968024,
+        "idioma": "pt-br",
+        "arquivo": "The.Man.Who.Cheated.Himself.1950.720p.BluRay.x264-.YTS.AM",
+        "release": "The Man Who Cheated Himself (1950) [BluRay] [720p] [YTS.AM]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-man-who-cheated-himself-1950-bluray-720p-yts-am",
+        "downloads": 417,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Shanghai Gesture (1941)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the-shanghai-gesture/The%20Shanghai%20Gesture.mp4",
+    "candidatas": [
+      {
+        "file_id": 4395680,
+        "idioma": "pt-br",
+        "arquivo": "Shanga_Gesture_JB",
+        "release": "The Shanghai Gesture",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/4415167-the-shanghai-gesture",
+        "downloads": 543,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4395746,
+        "idioma": "pt-br",
+        "arquivo": "Josef.von.Sternberg.The.Shanghai.Gesture.[1941]",
+        "release": "Josef.von.Sternberg.The.Shanghai.Gesture.[1941]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/josef-von-sternberg-the-shanghai-gesture-1941",
+        "downloads": 268,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 7385234,
+        "idioma": "pt-br",
+        "arquivo": "The Shanghai Gesture (Josef von Sternberg_ 1941).Pt.BR",
+        "release": "The Shanghai Gesture (Josef von Sternberg, 1941)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-shanghai-gesture-josef-von-sternberg-1941",
+        "downloads": 156,
         "hash_match": false,
         "temporada": null,
         "episodio": null

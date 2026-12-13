@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T13:32:16.173484+00:00",
+  "updated_utc": "2026-12-13T13:34:23.815747+00:00",
   "counts": {
     "playlist": 451,
     "brasil": 435,
@@ -235,15 +235,15 @@
   },
   "quality_audit": {
     "testados_nesta_execucao": 100,
-    "testados_cache": 2013,
-    "responderam": 1767,
+    "testados_cache": 2113,
+    "responderam": 1865,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
     "links_confirmados": 1,
-    "itens_consultados": 640
+    "itens_consultados": 720
   },
   "opensubtitles": {
     "diagnostico_series": {
@@ -270,11 +270,11 @@
     },
     "estado": "ok",
     "consultas_nesta_execucao": 80,
-    "requisicoes_http": 140,
+    "requisicoes_http": 141,
     "titulos_elegiveis": 2145,
-    "titulos_com_candidatas": 68,
+    "titulos_com_candidatas": 71,
     "candidatos_distintos_por_tipo": {
-      "movie": 64,
+      "movie": 66,
       "series": 0
     },
     "downloads": 0
