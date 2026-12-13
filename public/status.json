@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T13:13:05.842785+00:00",
+  "updated_utc": "2026-12-13T13:13:38.230082+00:00",
   "counts": {
     "playlist": 451,
     "brasil": 435,
@@ -229,15 +229,15 @@
   },
   "quality_audit": {
     "testados_nesta_execucao": 100,
-    "testados_cache": 1313,
-    "responderam": 1068,
+    "testados_cache": 1413,
+    "responderam": 1168,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
     "links_confirmados": 1,
-    "itens_consultados": 80
+    "itens_consultados": 160
   },
   "opensubtitles": {
     "estado": "aguardando_api_key",
