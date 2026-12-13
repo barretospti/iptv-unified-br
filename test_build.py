@@ -165,5 +165,20 @@ https://example.org/en.m3u8
         self.assertIsNone(build.vod_title_key({"kind":"live","title":"Example Show"}))
         self.assertNotEqual(build.vod_title_key({"kind":"movie","title":"Example Film (1930)"}),build.vod_title_key({"kind":"movie","title":"Example Film (1940)"}))
 
+    def test_episode_missing_season(self):
+        q=build.os_query({"title":"Example Show - Episódio 7 - The Long Road","kind":"series","url":"https://archive.org/download/show/road.mp4"})
+        self.assertEqual(q["_parent_title"],"Example Show")
+        self.assertNotIn("season_number",q)
+        def entry(show,title):
+            return {"attributes":{"language":"pt-br","feature_details":{"feature_type":"Episode","parent_title":show,"title":title,"season_number":2,"episode_number":3},"files":[{"file_id":1}]}}
+        hits=build.os_matches(q,{"data":[entry("Other Show","The Long Road"),entry("Example Show","Different"),entry("Example Show","The Long Road")]})
+        self.assertEqual(len(hits),1)
+        self.assertEqual(hits[0]["temporada"],2)
+        self.assertEqual(hits[0]["episodio"],3)
+        self.assertIsNone(build.os_query({"kind":"series","title":"Example Show - Episódio 7 - Episode 7"}))
+    def test_episode_explicit_filename(self):
+        q=build.os_query({"title":"Example Show - Episódio 7 - Road","kind":"series","url":"https://archive.org/download/show/Example.Show.S02E03.mp4"})
+        self.assertEqual((q["season_number"],q["episode_number"]),(2,3))
+
 if __name__=="__main__":
     unittest.main()
