@@ -37,6 +37,12 @@ https://upload.wikimedia.org/wikipedia/commons/7/78/Nosferatu_%281922%29.webm
 #EXTINF:-1 author="Wallace Worsley" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Hunchback_of_Notre_Dame_%28Wallace_Worsley%2C_1923%29.webm" group-title="Filmes" tvg-type="movie",O Corcunda de Notre Dame (1923) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/notre-dame.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/f/f1/The_Hunchback_of_Notre_Dame_%28Wallace_Worsley%2C_1923%29.webm
+#EXTINF:-1 author="Serguei Eisenstein" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Battleship_Potemkin_%281925%29.webm" group-title="Filmes" tvg-type="movie",O Encouraçado Potemkin (1925) [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/potemkin.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/2/2d/Battleship_Potemkin_%281925%29.webm
+#EXTINF:-1 author="Rupert Julian" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Phantom_of_the_Opera_%281925%29.webm" group-title="Filmes" tvg-type="movie",O Fantasma da Ópera (1925) [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/fantasma-da-opera.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/c/c4/The_Phantom_of_the_Opera_%281925%29.webm
 #EXTINF:-1 author="Robert Wiene" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_%281920%29.webm" group-title="Filmes" tvg-type="movie",O Gabinete do Dr. Caligari (1920) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/caligari.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/8/88/The_Cabinet_of_Dr._Caligari_%281920%29.webm

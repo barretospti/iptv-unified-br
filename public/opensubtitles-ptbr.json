@@ -2127,6 +2127,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Cosmos: A Personal Voyage [1980] - Episódio 9 - S01E09 - The Lives of the Stars",
+    "tipo": "series",
+    "video": "https://archive.org/download/cosmos_202209/S01E09%20-%20The%20Lives%20of%20the%20Stars.mp4",
+    "candidatas": [
+      {
+        "file_id": 2087840,
+        "idioma": "pt-br",
+        "arquivo": "Carl Sagans Cosmos 1x09 - The Lives of the Stars",
+        "release": "Carl Sagan's Cosmos 1x09 - The Lives of the Stars",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/carl-sagan-s-cosmos-1x09-the-lives-of-the-stars",
+        "downloads": 3777,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 9
+      },
+      {
+        "file_id": 2087600,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos - 1x09",
+        "release": "Cosmos - 1x09",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1x09",
+        "downloads": 948,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 9
+      },
+      {
+        "file_id": 7699195,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos (1980) - S01E09 - The Lives of the Stars (1080p x265 Silence)",
+        "release": "Cosmos (1980) - S01E09 - The Lives of the Stars (1080p x265 Silence)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1980-s01e09-the-lives-of-the-stars-1080p-x265-silence",
+        "downloads": 332,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 9
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "The Killing (1956) (1956)",
     "tipo": "movie",
     "video": "https://archive.org/download/thekilling1956/The%20Killing%20(1956).mp4",
@@ -3954,6 +3995,25 @@
         "hash_match": false,
         "temporada": 1,
         "episodio": 8
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Tower Prep - Complete Series - Episódio 9 - Part 9",
+    "tipo": "series",
+    "video": "https://archive.org/download/tower-prep-complete/Tower_Prep_S01E09_Dreams.mp4",
+    "candidatas": [
+      {
+        "file_id": 3390826,
+        "idioma": "pt-br",
+        "arquivo": "Tower.Prep.S01E09.Dreams.HDTV.XviD-FEVER-por",
+        "release": "Tower.Prep.S01E09.Dreams.HDTV.XviD-FEVER",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5772047-tower-prep-s01e09-dreams-hdtv-xvid-fever",
+        "downloads": 88,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 9
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
