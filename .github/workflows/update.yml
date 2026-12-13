@@ -8,6 +8,7 @@ on:
     paths:
       - build.py
       - commons-ptbr.json
+      - filmes-imdb.json
       - test_build.py
       - legendas_pessoais.py
       - test_legendas_pessoais.py

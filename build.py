@@ -4,6 +4,7 @@ import concurrent.futures as cf
 import datetime as dt
 import json
 import hashlib
+import gzip
 import subprocess
 import shutil
 import os
@@ -964,7 +965,42 @@ def verified_candidates(records):
     path.write_text(json.dumps(cache),encoding="utf8")
     return {u for u,d in cache.items() if d["ok"] and now-d["time"]<86400}
 
-def opensubtitles_audit(rows):
+def movie_ratings():
+    ids=json.loads(Path(__file__).with_name("filmes-imdb.json").read_text(encoding="utf8"))
+    wanted={x.encode() for x in ids.values()}
+    CACHE.mkdir(exist_ok=True)
+    path=CACHE/"imdb-ratings.tsv.gz"
+    def read(path):
+        values={}
+        with gzip.open(path,"rb") as data:
+            if not data.readline().startswith(b"tconst\taverageRating\t"):
+                raise ValueError("Formato IMDb inesperado")
+            for line in data:
+                code,score,_=line.split(b"\t")
+                if code in wanted: values[code.decode()]=float(score)
+        if len(values)<len(wanted)//2: raise ValueError("Dados IMDb incompletos")
+        return {k:values[v] for k,v in ids.items() if v in values}
+    if path.exists() and time.time()-path.stat().st_mtime<86400: return read(path)
+    try:
+        tmp=path.with_suffix(".part")
+        with urllib.request.urlopen("https://datasets.imdbws.com/title.ratings.tsv.gz",timeout=45) as response:
+            tmp.write_bytes(response.read(32*1024*1024))
+        ratings=read(tmp)
+        tmp.replace(path)
+        return ratings
+    except (ValueError,OSError,EOFError):
+        if path.exists(): return read(path)
+        raise
+
+def movie_filter(r,ratings,review):
+    if r["kind"]!="movie": return True
+    key=vod_title_key(r)
+    score=ratings.get(key)
+    if score is not None and score>=7.0: return True
+    review[key]={"titulo":r["title"],"motivo":"sem_nota_confirmada" if score is None else "abaixo_de_7"}
+    return False
+
+def opensubtitles_audit(rows,ratings,review):
     key=os.environ.get("OPENSUBTITLES_API_KEY","").strip()
     ua=os.environ.get("OPENSUBTITLES_USER_AGENT","IPTVUnifiedBR v1.0").strip()
     CACHE.mkdir(exist_ok=True)
@@ -1016,7 +1052,7 @@ def opensubtitles_audit(rows):
     records=[]
     for r,params in pool.values():
         hits=cache.get(cachekey(params),{}).get("matches",[])
-        if hits:
+        if hits and movie_filter(r,ratings,review):
             records.append({"titulo":r["title"],"tipo":r["kind"],"video":r["url"],"candidatas":hits,"estado":"sincronizacao_e_download_pendentes"})
     selected,counts=shortlist(records,{u:r for u,(r,_) in pool.items()},verified_candidates(records))
     (OUT/"prioridades-ptbr.json").write_text(json.dumps(selected,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
@@ -1073,11 +1109,17 @@ def main():
     if not any(r["br"] and r["kind"]=="live" for r in rows):
         raise SystemExit("No Brazilian live channels: preserving previous published playlists")
     OUT.mkdir(exist_ok=True)
-    os_report=opensubtitles_audit(candidates)
+    ratings=movie_ratings()
+    review={}
+    os_report=opensubtitles_audit(candidates,ratings,review)
     rows.sort(key=lambda r:(r["rank"],not r["responded"],r["kind"]!="live",norm(r["group"]),norm(r["title"])))
     all_rows=rows
     rows=[r for r in all_rows if selected_for_brazil(r)]
     dedup["excluidas_por_escopo_idioma"]=len(all_rows)-len(rows)
+    excluded={}
+    rows=[r for r in rows if movie_filter(r,ratings,excluded)]
+    dedup["filmes_fora_do_corte"]=len(excluded)
+    (OUT/"revisao-filmes.json").write_text(json.dumps({"catalogo":excluded,"candidatos":review},indent=2,ensure_ascii=False,sort_keys=True)+"\n",encoding="utf8")
     subtitle_records=publish_subtitle_index(rows)
     growth=daily_growth(rows)
     targets,checks=target_report(rows)

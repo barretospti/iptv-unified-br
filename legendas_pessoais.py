@@ -177,7 +177,8 @@ def run(root,key,budget,probe=False):
         except (ValueError,OSError,KeyError):
             print("Item nao validado")
     if not probe:
-        export_playlist(root,saved,base)
+        active={r["video"] for r in catalog}
+        export_playlist(root,{k:v for k,v in saved.items() if v["tipo"]!="movie" or v["video"] in active},base)
         print("Playlist pessoal:",root/"playlist-pessoal.m3u")
     print("Legendas validadas nesta execucao:",added)
     return added

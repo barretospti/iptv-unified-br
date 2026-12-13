@@ -169,6 +169,17 @@ https://example.org/en.m3u8
         self.assertIsNone(build.vod_title_key({"kind":"live","title":"Example Show"}))
         self.assertNotEqual(build.vod_title_key({"kind":"movie","title":"Example Film (1930)"}),build.vod_title_key({"kind":"movie","title":"Example Film (1940)"}))
 
+    def test_movie_cutoff(self):
+        row=dict(kind="movie",title="Example (1990)")
+        review={}
+        for score in (7.0,7.1,6.9):
+            self.assertEqual(build.movie_filter(row,{"movie:example:1990":score},review),score>=7)
+        self.assertEqual(review["movie:example:1990"]["motivo"],"abaixo_de_7")
+        self.assertFalse(build.movie_filter(row,{},review))
+        self.assertEqual(review["movie:example:1990"]["motivo"],"sem_nota_confirmada")
+        for kind in ("live","series"):
+            self.assertTrue(build.movie_filter(dict(kind=kind),{},review))
+
     def test_curated_queries(self):
         for title in ("Detour (1945) [HD] (1945)","Detour - 1945","Detour (1945) - restored"):
             self.assertEqual(build.os_query(dict(title=title,kind="movie"))["query"],"Detour")
