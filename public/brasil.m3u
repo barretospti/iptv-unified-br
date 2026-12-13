@@ -644,6 +644,10 @@ https://stream.ichibansys.com:3764/hybrid/play.m3u8
 #EXTVLCOPT:http-origin=https://tvbrasilinternacional.ebc.com.br
 #EXTVLCOPT:http-referrer=https://tvbrasilinternacional.ebc.com.br/
 https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 channel-id="698392af0cca0cc3458666ab" tvg-id="698392af0cca0cc3458666ab" tvg-chno="810" tvg-name="AdoroCinema" tvg-logo="https://images.pluto.tv/channels/698392af0cca0cc3458666ab/colorLogoPNG_1772734593144.png" group-title="TV ao vivo",AdoroCinema
+https://jmp2.uk/plu-698392af0cca0cc3458666ab.m3u8
+#EXTINF:-1 channel-id="64b9370b409629000802d32b" tvg-id="64b9370b409629000802d32b" tvg-chno="790" tvg-name="Pluto TV Canal UOL" tvg-logo="https://images.pluto.tv/channels/64b9370b409629000802d32b/colorLogoPNG.png" group-title="TV ao vivo",Pluto TV Canal UOL
+https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8
 #EXTINF:-1 tvg-id="GloboplayNovelas.br" tvg-chno="712" tvg-name="Globoplay Novelas" tvg-logo="https://i.ibb.co/m5TBCDL2/Globoplay-Novelas-1.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="TV ao vivo",Globoplay Novelas (1080p)
 http://79.127.238.228:14455/VIVA.ts
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" group-title="TV ao vivo",Studio Universal Latin America Brazil (720p)
@@ -823,10 +827,6 @@ https://ogc-nsprt-tcl-roku-syndication.otteravision.com/ogc/nsprt/nsprt.m3u8
 http://cdn.tvmatic.net/fight.m3u8
 #EXTINF:-1 tvg-id="TravelBoxBrazil.br" tvg-chno="806" tvg-name="Travel Box Brazil" tvg-logo="https://i.imgur.com/3tBJERH.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="TV ao vivo",Travel Box Brazil (720p)
 http://170.83.49.66:8083/TRAVELBOXHD/index.m3u8
-#EXTINF:-1 channel-id="698392af0cca0cc3458666ab" tvg-id="698392af0cca0cc3458666ab" tvg-chno="810" tvg-name="AdoroCinema" tvg-logo="https://images.pluto.tv/channels/698392af0cca0cc3458666ab/colorLogoPNG_1772734593144.png" group-title="TV ao vivo",AdoroCinema
-https://jmp2.uk/plu-698392af0cca0cc3458666ab.m3u8
-#EXTINF:-1 channel-id="64b9370b409629000802d32b" tvg-id="64b9370b409629000802d32b" tvg-chno="790" tvg-name="Pluto TV Canal UOL" tvg-logo="https://images.pluto.tv/channels/64b9370b409629000802d32b/colorLogoPNG.png" group-title="TV ao vivo",Pluto TV Canal UOL
-https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8
 #EXTINF:-1 tvg-id="RedeRC.br" tvg-chno="769" tvg-name="Rede RC" tvg-logo="https://i.imgur.com/y9dqo3f.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="TV ao vivo",Rede RC (720p)
 http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8
 #EXTINF:-1 tvg-id="SBTRondonopolis.br" tvg-chno="785" tvg-name="SBT Rondonopolis" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/d/d5/Logotipo_do_SBT_Rondon%C3%B3polis.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="TV ao vivo",SBT Rondonopolis (720p)

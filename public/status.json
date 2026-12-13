@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T13:03:34.143592+00:00",
+  "updated_utc": "2026-12-13T13:03:53.436809+00:00",
   "counts": {
     "playlist": 433,
     "brasil": 425,
@@ -9,8 +9,8 @@
     "futebol": 6,
     "cinema": 31,
     "monitorados-respondendo": 14,
-    "verificados": 337,
-    "brasil-verificados": 329,
+    "verificados": 339,
+    "brasil-verificados": 331,
     "filmes-pt": 7,
     "series-pt": 0,
     "vod-pt-confirmado": 0,
@@ -195,9 +195,9 @@
     "excluidas_por_escopo_idioma": 12830
   },
   "quality_audit": {
-    "testados_nesta_execucao": 240,
-    "testados_cache": 609,
-    "responderam": 433,
+    "testados_nesta_execucao": 62,
+    "testados_cache": 671,
+    "responderam": 454,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
