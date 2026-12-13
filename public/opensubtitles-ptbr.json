@@ -1202,6 +1202,142 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Little Annie Rooney (1925)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/LittleAnnieRooney_/LittleAnnieRooney.mp4",
+    "candidatas": [
+      {
+        "file_id": 4991805,
+        "idioma": "pt-br",
+        "arquivo": "Little.Annie.Rooney.1925.720p.BluRay.x264-.YTS.LT",
+        "release": "Little Annie Rooney (1925) [BluRay] [720p] [YTS.LT]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/little-annie-rooney-1925-bluray-720p-yts-lt",
+        "downloads": 200,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3795948,
+        "idioma": "pt-br",
+        "arquivo": "Little Annie Rooney (William Beaudine_ 1925).pt.br",
+        "release": "Little Annie Rooney (William Beaudine, 1925).pt.br",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/little-annie-rooney-william-beaudine-1925-pt-br",
+        "downloads": 90,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Private Life of Henry VIII (1933)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/ThePrivateLifeOfHenryViii1933/ThePrivateLifeOfHenryViii1933.mp4",
+    "candidatas": [
+      {
+        "file_id": 11499342,
+        "idioma": "pt-br",
+        "arquivo": "The.Private.Life.of.Henry.VIII.1933.720p.WEBRip.H264-HRiP",
+        "release": "The.Private.Life.of.Henry.VIII.1933.720p.WEBRip.H264-HRiP",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/13224530-the-private-life-of-henry-viii-1933-720p-webrip-h264-hrip",
+        "downloads": 66,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 11499341,
+        "idioma": "pt-br",
+        "arquivo": "The_Private_Life_of_Henry_VIII_(1933)_mp4_1h34m14s",
+        "release": "The_Private_Life_of_Henry_VIII_(1933)_mp4_1h34m14s",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the_private_life_of_henry_viii_-1933-_mp4_1h34m14s",
+        "downloads": 39,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The County Fair (1920)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/CountyFair_/CountyFair.mp4",
+    "candidatas": [
+      {
+        "file_id": 3867068,
+        "idioma": "pt-br",
+        "arquivo": "Tourneur_ Maurice-1920-The County Fair.pt.br",
+        "release": "Tourneur, Maurice-1920-The County Fair.pt.br",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/tourneur-maurice-1920-the-county-fair-pt-br",
+        "downloads": 45,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Great Flamarion (1945)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/Great_Flamarion_1945/Great_Flamarion.mp4",
+    "candidatas": [
+      {
+        "file_id": 677392,
+        "idioma": "pt-br",
+        "arquivo": "The Great Flamarion_ Anthony Mann_ 1945 - pt.br",
+        "release": "el gran flamarion (the great flamarion) dvdrip dual spanish english",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/el-gran-flamarion-the-great-flamarion-dvdrip-dual-spanish-english",
+        "downloads": 568,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The man who cheated himself (1950)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/TheManWhoCheatedHimself1950/TheManWhoCheatedHimself1950.mp4",
+    "candidatas": [
+      {
+        "file_id": 4968024,
+        "idioma": "pt-br",
+        "arquivo": "The.Man.Who.Cheated.Himself.1950.720p.BluRay.x264-.YTS.AM",
+        "release": "The Man Who Cheated Himself (1950) [BluRay] [720p] [YTS.AM]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-man-who-cheated-himself-1950-bluray-720p-yts-am",
+        "downloads": 417,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Jesse James' Women (1954)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/JesseJamesWoman/JesseJamesWoman.mp4",
+    "candidatas": [
+      {
+        "file_id": 958262,
+        "idioma": "pt-br",
+        "arquivo": "As Mulheres de Jesse James (Jesse James Women) 1954",
+        "release": "Jesse James Women",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/jesse-james-women",
+        "downloads": 543,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "The Little Shop of Horrors (1960)",
     "tipo": "movie",
     "video": "https://archive.org/download/TheLittleShopOfHorrors1960/The-Little-Shop-of-Horrors.mp4",

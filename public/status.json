@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T13:24:53.777719+00:00",
+  "updated_utc": "2026-12-13T13:27:07.714689+00:00",
   "counts": {
     "playlist": 451,
     "brasil": 435,
@@ -229,27 +229,46 @@
   },
   "quality_audit": {
     "testados_nesta_execucao": 100,
-    "testados_cache": 1813,
-    "responderam": 1567,
+    "testados_cache": 1913,
+    "responderam": 1667,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
     "links_confirmados": 1,
-    "itens_consultados": 480
+    "itens_consultados": 560
   },
   "opensubtitles": {
+    "diagnostico_series": {
+      "episodios_na_fonte": 3563,
+      "episodios_identificaveis": 1327,
+      "exemplos_sem_identificacao": [
+        "Sita Sings the Blues - Episódio 1 - Part 1",
+        "Sita Sings the Blues - Episódio 2 - Part 2",
+        "Sita Sings the Blues - Episódio 3 - Part 3",
+        "Sita Sings the Blues - Episódio 4 - Part 4",
+        "Sita Sings the Blues - Episódio 5 - Part 5",
+        "Sita Sings the Blues - Episódio 6 - Part 6",
+        "Sita Sings the Blues - Episódio 7 - Part 7",
+        "Sita Sings the Blues - Episódio 8 - Part 8",
+        "Public Domain Movies - Episódio 1 - Part 1",
+        "Public Domain Movies - Episódio 2 - Part 2",
+        "Public Domain Movies - Episódio 3 - Part 3",
+        "Public Domain Movies - Episódio 4 - Part 4"
+      ]
+    },
     "elegiveis_distintos_por_tipo": {
       "movie": 795,
-      "series": 240
+      "series": 40
     },
     "estado": "ok",
     "consultas_nesta_execucao": 80,
-    "titulos_elegiveis": 2072,
-    "titulos_com_candidatas": 52,
+    "requisicoes_http": 139,
+    "titulos_elegiveis": 2145,
+    "titulos_com_candidatas": 58,
     "candidatos_distintos_por_tipo": {
-      "movie": 48,
+      "movie": 54,
       "series": 0
     },
     "downloads": 0
