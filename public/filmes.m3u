@@ -1,79 +1,27 @@
 #EXTM3U x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz"
-#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:AS_Brasilianas_de_Humberto_Mauro%2C_1945_-1964.webm" author="Humberto Mauro / INCE" license="Public domain (Brazil)" group-title="Filmes" tvg-type="movie",Brasilianas (1945–1964) - coletânea
-https://commons.wikimedia.org/wiki/Special:FilePath/AS_Brasilianas_de_Humberto_Mauro%2C_1945_-1964.webm
 #EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:Fantasma_Por_Acaso_%28Filme_Completo%29.webm" author="Moacyr Fenelon / Observatório da Cultura" license="Public domain (Brazil)" group-title="Filmes" tvg-type="movie",Fantasma por Acaso (1946)
 https://commons.wikimedia.org/wiki/Special:FilePath/Fantasma_Por_Acaso_%28Filme_Completo%29.webm
-#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:Lisetta_%28Luiz_Paulino_dos_Santos%2C_Alc%C3%A2ntara_Machado%29.webm" author="Luiz Paulino dos Santos / Cinemateca Brasileira" license="Public domain (Brazil)" group-title="Filmes" tvg-type="movie",Lisetta
-https://commons.wikimedia.org/wiki/Special:FilePath/Lisetta_%28Luiz_Paulino_dos_Santos%2C_Alc%C3%A2ntara_Machado%29.webm
-#EXTINF:-1 tvg-id="1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-name="Cinejornal: Getúlio Vargas em Rio Grande (1953)" tvg-logo="https://archive.org/services/img/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-language="pt" group-title="Filmes" tvg-type="movie",Cinejornal: Getúlio Vargas em Rio Grande (1953)
-#EXTGRP:Filmes | Arquivos Históricos & Cinejornais
-https://archive.org/download/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs/Movie3_512kb.mp4
-#EXTINF:-1 tvg-id="1956-PosseDeJuscelinoKubitschek" tvg-name="Cinejornal: Posse de Juscelino Kubitschek (1956)" tvg-logo="https://archive.org/services/img/1956-PosseDeJuscelinoKubitschek" tvg-language="pt" group-title="Filmes" tvg-type="movie",Cinejornal: Posse de Juscelino Kubitschek (1956)
-#EXTGRP:Filmes | Arquivos Históricos & Cinejornais
-https://archive.org/download/1956-PosseDeJuscelinoKubitschek/movie_512kb.mp4
-#EXTINF:-1 tvg-id="reportagens-bi-62" tvg-name="Final da Copa de 1962 (Chile): Pós-Jogo Histórico (1962)" tvg-logo="https://archive.org/services/img/reportagens-bi-62" tvg-language="pt" group-title="Filmes" tvg-type="movie",Final da Copa de 1962 (Chile): Pós-Jogo Histórico (1962)
-#EXTGRP:Filmes | Arquivos Históricos & Cinejornais
-https://archive.org/download/reportagens-bi-62/reportagens%20bi%2062.mp4
-#EXTINF:-1 tvg-id="BrasilianasHumbertoMauro19451964" tvg-name="Brasilianas (1945)" tvg-logo="https://archive.org/services/img/BrasilianasHumbertoMauro19451964" tvg-language="pt" group-title="Filmes" tvg-type="movie",Brasilianas (1945)
-#EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
-https://archive.org/download/BrasilianasHumbertoMauro19451964/Brasilianas%20%28Humberto%20Mauro%2C%201945-1964%29.mp4
-#EXTINF:-1 tvg-id="GangaBrutaHumbertoMauro1933Drama" tvg-name="Ganga Bruta (1933)" tvg-logo="https://archive.org/services/img/GangaBrutaHumbertoMauro1933Drama" tvg-language="pt" group-title="Filmes" tvg-type="movie",Ganga Bruta (1933)
-#EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
-https://archive.org/download/GangaBrutaHumbertoMauro1933Drama/Ganga%20Bruta%20%28Humberto%20Mauro%2C%201933%2C%20Drama%29.mp4
 #EXTINF:-1 tvg-id="LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-name="Limite (1931)" tvg-logo="https://archive.org/services/img/LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-language="pt/silent" group-title="Filmes" tvg-type="movie",Limite (1931)
 #EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
 https://archive.org/download/LimiteMrioPeixoto1931RioDeJaneiroDrama/Limite%20%28M%C3%A1rio%20Peixoto%2C%201931%2C%20Rio%20de%20Janeiro%2C%20Drama%29.mp4
-#EXTINF:-1 tvg-id="ODescobrimentoDoBrasilHumbertoMauro1937" tvg-name="O Descobrimento do Brasil (1937)" tvg-logo="https://archive.org/services/img/ODescobrimentoDoBrasilHumbertoMauro1937" tvg-language="pt" group-title="Filmes" tvg-type="movie",O Descobrimento do Brasil (1937)
-#EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
-https://archive.org/download/ODescobrimentoDoBrasilHumbertoMauro1937/O%20Descobrimento%20do%20Brasil%20%28Humberto%20Mauro%2C%201937%29.mp4
-#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:O_Quilombo_%C3%A9_o_Meu_Lugar_-_os_impactos_da_minera%C3%A7%C3%A3o_em_Oriximin%C3%A1.webm" author="Amazônia Real" license="https://creativecommons.org/licenses/by/3.0/" group-title="Filmes" tvg-type="movie",O Quilombo é o Meu Lugar (2018)
-https://commons.wikimedia.org/wiki/Special:FilePath/O_Quilombo_%C3%A9_o_Meu_Lugar_-_os_impactos_da_minera%C3%A7%C3%A3o_em_Oriximin%C3%A1.webm
-#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:Os_Bandeirantes_%281940%29_-_FILME_COMPLETO.webm" author="Humberto Mauro / Historia do Cinema Brasileiro" license="https://creativecommons.org/licenses/by/3.0/" group-title="Filmes" tvg-type="movie",Os Bandeirantes (1940)
-https://commons.wikimedia.org/wiki/Special:FilePath/Os_Bandeirantes_%281940%29_-_FILME_COMPLETO.webm
-#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:Quilombo_Gurup%C3%A1_na_sombra_do_arrozal.webm" author="Amazônia Real" license="https://creativecommons.org/licenses/by/3.0/" group-title="Filmes" tvg-type="movie",Quilombo Gurupá na sombra do arrozal (2020)
-https://commons.wikimedia.org/wiki/Special:FilePath/Quilombo_Gurup%C3%A1_na_sombra_do_arrozal.webm
 #EXTINF:-1 author="George A. Romero" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Night_of_the_Living_Dead_%281968%29.webm" group-title="Filmes" tvg-type="movie",A Noite dos Mortos-Vivos (1968) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ANight+of+the+Living+Dead+%281968%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/2/24/Night_of_the_Living_Dead_%281968%29.webm
-#EXTINF:-1 author="Aline Dykmans" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Aline_Dykmans_-_Sheep_Possible_%282015%29.webm" group-title="Filmes" tvg-type="movie",Aline Dykmans - Sheep Possible (2015) [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AAline+Dykmans+-+Sheep+Possible+%282015%29.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/1/1e/Aline_Dykmans_-_Sheep_Possible_%282015%29.webm
 #EXTINF:-1 author="MrKlay" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:096_-_SCP_Short_Film.webm" group-title="Filmes" tvg-type="movie",096 - SCP Short Film [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3A096+-+SCP+Short+Film.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/2/2f/096_-_SCP_Short_Film.webm
-#EXTINF:-1 author="Amazônia Real" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:BR_319-_Bem-vindo_a_Realidade.webm" group-title="Filmes" tvg-type="movie",BR 319- Bem-vindo a Realidade [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ABR+319-+Bem-vindo+a+Realidade.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/4/4b/BR_319-_Bem-vindo_a_Realidade.webm
-#EXTINF:-1 author="U.S. Government" license="https://web.archive.org/web/20230926203737/https://creativecommons.org/licenses/publicdomain/" source-url="https://commons.wikimedia.org/wiki/File:Brazil_at_War_%281943%29.ogv" group-title="Filmes" tvg-type="movie",Brazil at War (1943) [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ABrazil+at+War+%281943%29.ogv&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/c/c9/Brazil_at_War_%281943%29.ogv
 #EXTINF:-1 author="Stanley Donen" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Charade_%281963%29.webm" group-title="Filmes" tvg-type="movie",Charada (1963) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACharade+%281963%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/d/dc/Charade_%281963%29.webm
-#EXTINF:-1 author="Clement Masson" license="https://creativecommons.org/licenses/by-sa/3.0" source-url="https://commons.wikimedia.org/wiki/File:Clement_Masson_-_Bye_Bye_Birdy_%282017%29.webm" group-title="Filmes" tvg-type="movie",Clement Masson - Bye Bye Birdy (2017) [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AClement+Masson+-+Bye+Bye+Birdy+%282017%29.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/f/fc/Clement_Masson_-_Bye_Bye_Birdy_%282017%29.webm
-#EXTINF:-1 author="Orange Open Movie Team" license="https://creativecommons.org/licenses/by/2.5" source-url="https://commons.wikimedia.org/wiki/File:Elephants_Dream_%282006%29.webm" group-title="Filmes" tvg-type="movie",Elephants Dream (2006) [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AElephants+Dream+%282006%29.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/a/a2/Elephants_Dream_%282006%29.webm
 #EXTINF:-1 author="F. W. Murnau" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Faust_%281926%29.webm" group-title="Filmes" tvg-type="movie",Fausto (1926) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AFaust+%281926%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/3/33/Faust_%281926%29.webm
-#EXTINF:-1 author="Theodore Willard Case" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Gus_Visser_and_His_Singing_Duck.webm" group-title="Filmes" tvg-type="movie",Gus Visser and His Singing Duck [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AGus+Visser+and+His+Singing+Duck.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/0/06/Gus_Visser_and_His_Singing_Duck.webm
-#EXTINF:-1 author="J. Stuart Blackton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Humorous_Phases_of_Funny_Faces.ogv" group-title="Filmes" tvg-type="movie",Humorous Phases of Funny Faces [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AHumorous+Phases+of+Funny+Faces.ogv&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/4/4f/Humorous_Phases_of_Funny_Faces.ogv
 #EXTINF:-1 author="D. W. Griffith" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Intolerance_%281916%29.ogv" group-title="Filmes" tvg-type="movie",Intolerância (1916) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AIntolerance+%281916%29.ogv&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/e/e7/Intolerance_%281916%29.ogv
 #EXTINF:-1 author="Velho Cinema" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:L%C3%A1bios_sem_Beijos_%281930%29_-_Humberto_Mauro_-_Filme_Brasileiro_Completo.webm" group-title="Filmes" tvg-type="movie",Lábios sem Beijos (1930) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AL%C3%A1bios+sem+Beijos+%281930%29+-+Humberto+Mauro+-+Filme+Brasileiro+Completo.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/c/cc/L%C3%A1bios_sem_Beijos_%281930%29_-_Humberto_Mauro_-_Filme_Brasileiro_Completo.webm
-#EXTINF:-1 author="Director Mikhail Romm and film crew" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Lenin_in_October_%28film%29_1937.webm" group-title="Filmes" tvg-type="movie",Lenin em Outubro (1937) [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ALenin+in+October+%28film%29+1937.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/4/45/Lenin_in_October_%28film%29_1937.webm
 #EXTINF:-1 author="Andrew V. McLaglen" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:McLintock%21_%281963_film%29.webm" group-title="Filmes" tvg-type="movie",McLintock! (1963) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AMcLintock%21+%281963+film%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/0/02/McLintock%21_%281963_film%29.webm
@@ -86,30 +34,6 @@ https://upload.wikimedia.org/wikipedia/commons/7/78/Nosferatu_%281922%29.webm
 #EXTINF:-1 author="Paul Leni" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Man_Who_Laughs_%281928%29.webm" group-title="Filmes" tvg-type="movie",O Homem que Ri (1928) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AThe+Man+Who+Laughs+%281928%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Man_Who_Laughs_%281928%29.webm
-#EXTINF:-1 author="olharcontestado" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Olhar_Contestado_-_desvendando_c%C3%B3digos_de_um_conflito.webm" group-title="Filmes" tvg-type="movie",Olhar Contestado - desvendando códigos de um conflito [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AOlhar+Contestado+-+desvendando+c%C3%B3digos+de+um+conflito.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/b/b4/Olhar_Contestado_-_desvendando_c%C3%B3digos_de_um_conflito.webm
-#EXTINF:-1 author="Velho Cinema" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Os_Inconfidentes_%281936%29_-_A_Chegada_dos_Restos_Mortais_dos_M%C3%A1rtires_ao_Rio.webm" group-title="Filmes" tvg-type="movie",Os Inconfidentes (1936) [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AOs+Inconfidentes+%281936%29+-+A+Chegada+dos+Restos+Mortais+dos+M%C3%A1rtires+ao+Rio.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/9/93/Os_Inconfidentes_%281936%29_-_A_Chegada_dos_Restos_Mortais_dos_M%C3%A1rtires_ao_Rio.webm
-#EXTINF:-1 author="Rachel Huang / Kevin MacLeod" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Rachel_Huang_-_Mira%27s_Journal_%282022%29.webm" group-title="Filmes" tvg-type="movie",Rachel Huang - Mira's Journal (2022) [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ARachel+Huang+-+Mira%27s+Journal+%282022%29.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/4/40/Rachel_Huang_-_Mira%27s_Journal_%282022%29.webm
 #EXTINF:-1 author="Andy Goralczyk / Blender Foundation" license="https://creativecommons.org/licenses/by/4.0" source-url="https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm" group-title="Filmes" tvg-type="movie",Spring [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASpring+-+Blender+Open+Movie.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm
-#EXTINF:-1 author="Blender Foundation" license="https://creativecommons.org/licenses/by/3.0/" source-url="https://commons.wikimedia.org/wiki/File:Tears_of_Steel_in_4k_-_Official_Blender_Foundation_release.webm" group-title="Filmes" tvg-type="movie",Tears of Steel (2012) [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ATears+of+Steel+in+4k+-+Official+Blender+Foundation+release.webm&lang=pt-br&trackformat=srt
-https://commons.wikimedia.org/wiki/Special:FilePath/Tears_of_Steel_in_4k_-_Official_Blender_Foundation_release.webm
-#EXTINF:-1 author="Coletivo Catarse" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Teko%C3%A1_Rangaa_-_Desenho_da_Aldeia_%282022%29.webm" group-title="Filmes" tvg-type="movie",Tekoá Rangaa - Desenho da Aldeia (2022) [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ATeko%C3%A1+Rangaa+-+Desenho+da+Aldeia+%282022%29.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/1/11/Teko%C3%A1_Rangaa_-_Desenho_da_Aldeia_%282022%29.webm
-#EXTINF:-1 author="Robert Z. Leonard" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Divorcee_%281930%29.webm" group-title="Filmes" tvg-type="movie",The Divorcee (1930) [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AThe+Divorcee+%281930%29.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/5/55/The_Divorcee_%281930%29.webm
-#EXTINF:-1 author="James Stuart Blackton (1875–1941)" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Enchanted_Drawing.ogv" group-title="Filmes" tvg-type="movie",The Enchanted Drawing [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AThe+Enchanted+Drawing.ogv&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/c/c6/The_Enchanted_Drawing.ogv
-#EXTINF:-1 author="Video Game Story Time / music by Ross Budgen (CC BY 4.0)" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:The_Story_of_Satoshi_Tajiri.webm" group-title="Filmes" tvg-type="movie",The Story of Satoshi Tajiri [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AThe+Story+of+Satoshi+Tajiri.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/2/26/The_Story_of_Satoshi_Tajiri.webm

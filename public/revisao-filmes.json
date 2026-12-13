@@ -1,0 +1,650 @@
+{
+  "candidatos": {
+    "movie:1931 the criminal code:1931": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "( 1931) The Criminal Code (1931)"
+    },
+    "movie:2 or 3 things i know about her:1967": {
+      "motivo": "abaixo_de_7",
+      "titulo": "2 Or 3 Things I Know About Her ( 1967) (1967)"
+    },
+    "movie:a fool there was:1915": {
+      "motivo": "abaixo_de_7",
+      "titulo": "A Fool There Was (1915)"
+    },
+    "movie:a romance of the redwoods:1917": {
+      "motivo": "abaixo_de_7",
+      "titulo": "A Romance of the Redwoods (1917)"
+    },
+    "movie:are crooks dishonest:1918": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Are Crooks Dishonest? (1918)"
+    },
+    "movie:as you like it:1936": {
+      "motivo": "abaixo_de_7",
+      "titulo": "As You Like It (1936)"
+    },
+    "movie:atom age vampire:1960": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Atom Age Vampire (1960) (1960)"
+    },
+    "movie:before i hang:1940": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Before I Hang (1940) (1940)"
+    },
+    "movie:behind green lights:1946": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Behind Green Lights (1946)"
+    },
+    "movie:big house u s a:1955": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Big House, U. S. A. ( 1955) (1955)"
+    },
+    "movie:blonde ice:1948": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Blonde Ice (1948)"
+    },
+    "movie:bloody pit of horror:1965": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Bloody Pit of Horror (1965) (1965)"
+    },
+    "movie:captive wild woman:1943": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Captive Wild Woman (1943) (1943)"
+    },
+    "movie:carmen:1915": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Carmen (1915)"
+    },
+    "movie:children of the corn:1984": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Children of the Corn (1984) (1984)"
+    },
+    "movie:creature from the haunted sea:1961": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Creature From The Haunted Sea (1961)"
+    },
+    "movie:dark journey:1937": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Dark Journey (1937)"
+    },
+    "movie:diary of a madman:1963": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Diary Of A Madman (1963) (1963)"
+    },
+    "movie:don t look in the basement:1973": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Don't Look in the Basement (1973)"
+    },
+    "movie:double door:1934": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Double Door (1934) (1934)"
+    },
+    "movie:dr cyclops:1940": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Dr. Cyclops (1940) (1940)"
+    },
+    "movie:dr jekyll and mr hyde:1913": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Dr Jekyll and Mr Hyde (1913)"
+    },
+    "movie:dracula:1931": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Dracula (1931) (1931)"
+    },
+    "movie:dressed to kill:1946": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Dressed To Kill (1946)"
+    },
+    "movie:eegah:1962": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Eegah (1962)"
+    },
+    "movie:esther and the king:1960": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Esther and the King (1960)"
+    },
+    "movie:fear and desire:1953": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Fear And Desire (1953) (1953)"
+    },
+    "movie:flatliners:1990": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Flatliners (1990) (1990)"
+    },
+    "movie:flowers in the attic:1987": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Flowers In The Attic (1987) (1987)"
+    },
+    "movie:frankenstein:1910": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Frankenstein (1910)"
+    },
+    "movie:granddad:1913": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Granddad (1913)"
+    },
+    "movie:hercules in the haunted world:1961": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Hercules in the Haunted World (1961) (1961)"
+    },
+    "movie:hold back tomorrow:1955": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Hold Back Tomorrow (1955) (1955)"
+    },
+    "movie:horror express:1972": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Horror Express (1972) (1972)"
+    },
+    "movie:house of usher:1960": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "House of Usher (1960) (1960)"
+    },
+    "movie:house on haunted hill:1959": {
+      "motivo": "abaixo_de_7",
+      "titulo": "House on Haunted Hill (1959)"
+    },
+    "movie:indiscreet:1931": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Indiscreet (1931)"
+    },
+    "movie:invisible ghost:1941": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Invisible Ghost (1941)"
+    },
+    "movie:it seemed like a good idea at the time:1975": {
+      "motivo": "abaixo_de_7",
+      "titulo": "It Seemed Like a Good Idea at the Time (1975)"
+    },
+    "movie:jesse james women:1954": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Jesse James' Women (1954)"
+    },
+    "movie:johnny o clock:1947": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Johnny O' Clock (1947) (1947)"
+    },
+    "movie:jungle siren:1942": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Jungle Siren (1942)"
+    },
+    "movie:kansas pacific:1953": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Kansas Pacific (1953)"
+    },
+    "movie:killer s kiss:1955": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Killer's Kiss (1955) (1955)"
+    },
+    "movie:killers from space:1954": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Killers from Space (1954)"
+    },
+    "movie:kuroneko:1968": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Kuroneko (1968) (1968)"
+    },
+    "movie:lake of the dead:1958": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Lake of the Dead (1958) (1958)"
+    },
+    "movie:let s scare jessica to death:1971": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Let's Scare Jessica to Death (1971)"
+    },
+    "movie:little annie rooney:1925": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Little Annie Rooney (1925)"
+    },
+    "movie:louisiana story:1948": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Louisiana Story (1948)"
+    },
+    "movie:manos the hands of fate:1966": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Manos: The Hands of Fate (1966)"
+    },
+    "movie:manslaughter:1922": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Manslaughter (1922)"
+    },
+    "movie:miss lulu bett:1921": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Miss Lulu Bett (1921)"
+    },
+    "movie:moon of the wolf:1972": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Moon of the Wolf (1972)"
+    },
+    "movie:mystery of edwin drood:1935": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Mystery of Edwin Drood (1935) (1935)"
+    },
+    "movie:night monster:1942": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Night Monster (1942) (1942)"
+    },
+    "movie:night of the blood beast:1958": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Night of the Blood Beast (1958)"
+    },
+    "movie:phantom from space:1953": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Phantom from Space (1953) (1953)"
+    },
+    "movie:quicksand:1950": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Quicksand (1950)"
+    },
+    "movie:santa and the three bears:1970": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Santa and the Three Bears (1970)"
+    },
+    "movie:shock:1946": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Shock (1946)"
+    },
+    "movie:shoot to kill:1947": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Shoot to Kill (1947)"
+    },
+    "movie:storm in a teacup:1937": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Storm in a Teacup (1937)"
+    },
+    "movie:suddenly:1954": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Suddenly (1954)"
+    },
+    "movie:tales from the crypt:1972": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Tales from the Crypt (1972) (1972)"
+    },
+    "movie:tarzan the fearless:1933": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Tarzan the Fearless (1933)"
+    },
+    "movie:teenagers from outer space:1959": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Teenagers From Outer Space (1959)"
+    },
+    "movie:terror by night:1946": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Terror By Night (1946)"
+    },
+    "movie:terror island:1920": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Terror Island (1920)"
+    },
+    "movie:the abominable snowman:1957": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Abominable Snowman (1957) (1957)"
+    },
+    "movie:the amazing mr x:1948": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Amazing Mr. X (1948) (1948)"
+    },
+    "movie:the ape:1940": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Ape (1940)"
+    },
+    "movie:the birth of a nation:1915": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "The Birth of a Nation (1915)"
+    },
+    "movie:the black castle:1952": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Black Castle (1952) (1952)"
+    },
+    "movie:the black cat:1934": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Black Cat (1934) (1934)"
+    },
+    "movie:the black raven:1943": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Black Raven (1943)"
+    },
+    "movie:the black room:1935": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "The Black Room (1935) (1935)"
+    },
+    "movie:the blob:1958": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Blob (1958) (1958)"
+    },
+    "movie:the brain that wouldn t die:1962": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Brain That Wouldn't Die (1962) (1962)"
+    },
+    "movie:the collector:1965": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "The Collector (1965) (1965)"
+    },
+    "movie:the county fair:1920": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The County Fair (1920)"
+    },
+    "movie:the crime of doctor crespi:1935": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Crime of Doctor Crespi (1935) (1935)"
+    },
+    "movie:the curse of the mummy s tomb:1964": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Curse of the Mummy's Tomb (1964) (1964)"
+    },
+    "movie:the dark tower:1943": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Dark Tower (1943)"
+    },
+    "movie:the devil bat:1940": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Devil Bat (1940)"
+    },
+    "movie:the fat spy:1966": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Fat Spy (1966)"
+    },
+    "movie:the flapper:1920": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "The Flapper (1920)"
+    },
+    "movie:the frozen ghost:1945": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "The Frozen Ghost (1945) (1945)"
+    },
+    "movie:the ghoul:1933": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "The Ghoul (1933) (1933)"
+    },
+    "movie:the girl who knew too much:1963": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "The Girl Who Knew Too Much (1963) (1963)"
+    },
+    "movie:the gorgon:1964": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Gorgon (1964) (1964)"
+    },
+    "movie:the great flamarion:1945": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Great Flamarion (1945)"
+    },
+    "movie:the haunted house:1921": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "The Haunted House (1921)"
+    },
+    "movie:the haunted palace:1963": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "The Haunted Palace (1963) (1963)"
+    },
+    "movie:the hitch hiker:1953": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Hitch Hiker (1953) (1953)"
+    },
+    "movie:the hole in the wall:1929": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "The Hole In The Wall (1929) (1929)"
+    },
+    "movie:the hourglass sanatorium:1973": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "The Hourglass Sanatorium (1973) (1973)"
+    },
+    "movie:the howling:1981": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Howling (1981) (1981)"
+    },
+    "movie:the last man on earth:1964": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Last Man on Earth (1964) (1964)"
+    },
+    "movie:the little shop of horrors:1960": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Little Shop of Horrors (1960)"
+    },
+    "movie:the mad magician:1954": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Mad Magician (1954) (1954)"
+    },
+    "movie:the man they could not hang:1939": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "The Man They Could Not Hang (1939) (1939)"
+    },
+    "movie:the man who cheated himself:1950": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Man Who Cheated Himself (1950)"
+    },
+    "movie:the masque of the red death:1964": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Masque of the Red Death (1964) (1964)"
+    },
+    "movie:the monster of piedras blancas:1959": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Monster of Piedras Blancas (1959) (1959)"
+    },
+    "movie:the mummy s hand:1940": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Mummy's Hand (1940) (1940)"
+    },
+    "movie:the naked hills:1956": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Naked Hills (1956)"
+    },
+    "movie:the oblong box:1969": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Oblong Box (1969) (1969)"
+    },
+    "movie:the penalty:1920": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "The Penalty (1920)"
+    },
+    "movie:the raven:1935": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Raven (1935) (1935)"
+    },
+    "movie:the red house:1947": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Red House (1947) (1947)"
+    },
+    "movie:the scarlet clue:1945": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Scarlet Clue (1945)"
+    },
+    "movie:the shanghai gesture:1941": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Shanghai Gesture (1941)"
+    },
+    "movie:the sheik:1921": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Sheik (1921)"
+    },
+    "movie:the shock:1923": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "The Shock (1923)"
+    },
+    "movie:the sin of nora moran:1933": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Sin of Nora Moran (1933)"
+    },
+    "movie:the sphinx:1933": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Sphinx - 1933"
+    },
+    "movie:the strange door:1951": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Strange Door (1951) (1951)"
+    },
+    "movie:the thirteenth hour:1947": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Thirteenth Hour (1947) (1947)"
+    },
+    "movie:the tingler:1959": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Tingler (1959) (1959)"
+    },
+    "movie:the tomb of ligeia:1964": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Tomb of Ligeia (1964) (1964)"
+    },
+    "movie:the wasp woman:1959": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Wasp Woman (1959)"
+    },
+    "movie:the witch s mirror:1962": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "The Witch's Mirror (1962) (1962)"
+    },
+    "movie:the woman in green:1945": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Woman In Green (1945)"
+    },
+    "movie:the young land:1959": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Young Land (1959)"
+    },
+    "movie:thinner:1996": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Thinner (1996) (1996)"
+    },
+    "movie:this is the army:1943": {
+      "motivo": "abaixo_de_7",
+      "titulo": "This is the Army (1943)"
+    },
+    "movie:tower of london:1962": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Tower of London (1962) (1962)"
+    },
+    "movie:twice told tales:1963": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Twice Told Tales (1963) (1963)"
+    },
+    "movie:white zombie:1932": {
+      "motivo": "abaixo_de_7",
+      "titulo": "White Zombie (1932) (1932)"
+    },
+    "movie:why change your wife:1920": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Why Change Your Wife? (1920)"
+    },
+    "movie:witchfinder general:1968": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Witchfinder General (1968) (1968)"
+    },
+    "movie:yongary monster from the deep:1967": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Yongary Monster From the Deep (1967)"
+    },
+    "movie:zeitgeist addendum:2008": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Zeitgeist: Addendum (2008)"
+    }
+  },
+  "catalogo": {
+    "movie:aline dykmans sheep possible:2015": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Aline Dykmans - Sheep Possible (2015)"
+    },
+    "movie:br 319 bem vindo a realidade": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "BR 319- Bem-vindo a Realidade"
+    },
+    "movie:brasilianas 1945 1964 coletanea": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Brasilianas (1945–1964) - coletânea"
+    },
+    "movie:brasilianas:1945": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Brasilianas (1945)"
+    },
+    "movie:brazil at war:1943": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Brazil at War (1943)"
+    },
+    "movie:cinejornal getulio vargas em rio grande:1953": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Cinejornal: Getúlio Vargas em Rio Grande (1953)"
+    },
+    "movie:cinejornal posse de juscelino kubitschek:1956": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Cinejornal: Posse de Juscelino Kubitschek (1956)"
+    },
+    "movie:clement masson bye bye birdy:2017": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Clement Masson - Bye Bye Birdy (2017)"
+    },
+    "movie:elephants dream:2006": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Elephants Dream (2006)"
+    },
+    "movie:final da copa de 1962 chile pos jogo historico:1962": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Final da Copa de 1962 (Chile): Pós-Jogo Histórico (1962)"
+    },
+    "movie:ganga bruta:1933": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Ganga Bruta (1933)"
+    },
+    "movie:gus visser and his singing duck": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Gus Visser and His Singing Duck"
+    },
+    "movie:humorous phases of funny faces": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Humorous Phases of Funny Faces"
+    },
+    "movie:lenin em outubro:1937": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Lenin em Outubro (1937)"
+    },
+    "movie:lisetta": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Lisetta"
+    },
+    "movie:o descobrimento do brasil:1937": {
+      "motivo": "abaixo_de_7",
+      "titulo": "O Descobrimento do Brasil (1937)"
+    },
+    "movie:o quilombo e o meu lugar:2018": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "O Quilombo é o Meu Lugar (2018)"
+    },
+    "movie:olhar contestado desvendando codigos de um conflito": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Olhar Contestado - desvendando códigos de um conflito"
+    },
+    "movie:os bandeirantes:1940": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Os Bandeirantes (1940)"
+    },
+    "movie:os inconfidentes:1936": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Os Inconfidentes (1936)"
+    },
+    "movie:quilombo gurupa na sombra do arrozal:2020": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Quilombo Gurupá na sombra do arrozal (2020)"
+    },
+    "movie:rachel huang mira s journal:2022": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Rachel Huang - Mira's Journal (2022)"
+    },
+    "movie:tears of steel:2012": {
+      "motivo": "abaixo_de_7",
+      "titulo": "Tears of Steel (2012)"
+    },
+    "movie:tekoa rangaa desenho da aldeia:2022": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "Tekoá Rangaa - Desenho da Aldeia (2022)"
+    },
+    "movie:the divorcee:1930": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Divorcee (1930)"
+    },
+    "movie:the enchanted drawing": {
+      "motivo": "abaixo_de_7",
+      "titulo": "The Enchanted Drawing"
+    },
+    "movie:the story of satoshi tajiri": {
+      "motivo": "sem_nota_confirmada",
+      "titulo": "The Story of Satoshi Tajiri"
+    }
+  }
+}

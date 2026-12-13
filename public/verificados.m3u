@@ -684,41 +684,16 @@ https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8
 http://79.127.238.228:14173
 #EXTINF:-1 tvg-id="TVParanaTurismo.br" tvg-logo="https://i.imgur.com/I6pKoBd.png" tvg-quality="720p" group-title="TV ao vivo",TV Parana Turismo
 http://200.189.113.201/hls/tve.m3u8
-#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:AS_Brasilianas_de_Humberto_Mauro%2C_1945_-1964.webm" author="Humberto Mauro / INCE" license="Public domain (Brazil)" group-title="Filmes" tvg-type="movie",Brasilianas (1945–1964) - coletânea
-https://commons.wikimedia.org/wiki/Special:FilePath/AS_Brasilianas_de_Humberto_Mauro%2C_1945_-1964.webm
 #EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:O_Pinhal.webm" author="Humberto Mauro / INCE" license="Public domain (Brazil)" group-title="Séries" tvg-type="series",Brasilianas: O Pinhal
 https://commons.wikimedia.org/wiki/Special:FilePath/O_Pinhal.webm
 #EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:Fantasma_Por_Acaso_%28Filme_Completo%29.webm" author="Moacyr Fenelon / Observatório da Cultura" license="Public domain (Brazil)" group-title="Filmes" tvg-type="movie",Fantasma por Acaso (1946)
 https://commons.wikimedia.org/wiki/Special:FilePath/Fantasma_Por_Acaso_%28Filme_Completo%29.webm
-#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:Lisetta_%28Luiz_Paulino_dos_Santos%2C_Alc%C3%A2ntara_Machado%29.webm" author="Luiz Paulino dos Santos / Cinemateca Brasileira" license="Public domain (Brazil)" group-title="Filmes" tvg-type="movie",Lisetta
-https://commons.wikimedia.org/wiki/Special:FilePath/Lisetta_%28Luiz_Paulino_dos_Santos%2C_Alc%C3%A2ntara_Machado%29.webm
-#EXTINF:-1 tvg-id="1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-name="Cinejornal: Getúlio Vargas em Rio Grande (1953)" tvg-logo="https://archive.org/services/img/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-language="pt" group-title="Filmes" tvg-type="movie",Cinejornal: Getúlio Vargas em Rio Grande (1953)
-#EXTGRP:Filmes | Arquivos Históricos & Cinejornais
-https://archive.org/download/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs/Movie3_512kb.mp4
-#EXTINF:-1 tvg-id="1956-PosseDeJuscelinoKubitschek" tvg-name="Cinejornal: Posse de Juscelino Kubitschek (1956)" tvg-logo="https://archive.org/services/img/1956-PosseDeJuscelinoKubitschek" tvg-language="pt" group-title="Filmes" tvg-type="movie",Cinejornal: Posse de Juscelino Kubitschek (1956)
-#EXTGRP:Filmes | Arquivos Históricos & Cinejornais
-https://archive.org/download/1956-PosseDeJuscelinoKubitschek/movie_512kb.mp4
-#EXTINF:-1 tvg-id="reportagens-bi-62" tvg-name="Final da Copa de 1962 (Chile): Pós-Jogo Histórico (1962)" tvg-logo="https://archive.org/services/img/reportagens-bi-62" tvg-language="pt" group-title="Filmes" tvg-type="movie",Final da Copa de 1962 (Chile): Pós-Jogo Histórico (1962)
-#EXTGRP:Filmes | Arquivos Históricos & Cinejornais
-https://archive.org/download/reportagens-bi-62/reportagens%20bi%2062.mp4
-#EXTINF:-1 tvg-id="BrasilianasHumbertoMauro19451964" tvg-name="Brasilianas (1945)" tvg-logo="https://archive.org/services/img/BrasilianasHumbertoMauro19451964" tvg-language="pt" group-title="Filmes" tvg-type="movie",Brasilianas (1945)
-#EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
-https://archive.org/download/BrasilianasHumbertoMauro19451964/Brasilianas%20%28Humberto%20Mauro%2C%201945-1964%29.mp4
-#EXTINF:-1 tvg-id="GangaBrutaHumbertoMauro1933Drama" tvg-name="Ganga Bruta (1933)" tvg-logo="https://archive.org/services/img/GangaBrutaHumbertoMauro1933Drama" tvg-language="pt" group-title="Filmes" tvg-type="movie",Ganga Bruta (1933)
-#EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
-https://archive.org/download/GangaBrutaHumbertoMauro1933Drama/Ganga%20Bruta%20%28Humberto%20Mauro%2C%201933%2C%20Drama%29.mp4
 #EXTINF:-1 tvg-id="LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-name="Limite (1931)" tvg-logo="https://archive.org/services/img/LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-language="pt/silent" group-title="Filmes" tvg-type="movie",Limite (1931)
 #EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
 https://archive.org/download/LimiteMrioPeixoto1931RioDeJaneiroDrama/Limite%20%28M%C3%A1rio%20Peixoto%2C%201931%2C%20Rio%20de%20Janeiro%2C%20Drama%29.mp4
-#EXTINF:-1 tvg-id="ODescobrimentoDoBrasilHumbertoMauro1937" tvg-name="O Descobrimento do Brasil (1937)" tvg-logo="https://archive.org/services/img/ODescobrimentoDoBrasilHumbertoMauro1937" tvg-language="pt" group-title="Filmes" tvg-type="movie",O Descobrimento do Brasil (1937)
-#EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
-https://archive.org/download/ODescobrimentoDoBrasilHumbertoMauro1937/O%20Descobrimento%20do%20Brasil%20%28Humberto%20Mauro%2C%201937%29.mp4
 #EXTINF:-1 author="George A. Romero" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Night_of_the_Living_Dead_%281968%29.webm" group-title="Filmes" tvg-type="movie",A Noite dos Mortos-Vivos (1968) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ANight+of+the+Living+Dead+%281968%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/2/24/Night_of_the_Living_Dead_%281968%29.webm
-#EXTINF:-1 author="Aline Dykmans" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Aline_Dykmans_-_Sheep_Possible_%282015%29.webm" group-title="Filmes" tvg-type="movie",Aline Dykmans - Sheep Possible (2015) [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AAline+Dykmans+-+Sheep+Possible+%282015%29.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/1/1e/Aline_Dykmans_-_Sheep_Possible_%282015%29.webm
 #EXTINF:-1 author="Agência Nacional" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Brasil_Hoje_n._45_%281973%29_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Pirassununga%2C_S%C3%A3o_Paulo.webm" series-title="Brasil Hoje" episode-title="Brasil Hoje - Pirassununga (1973)" group-title="Séries" tvg-type="series",Brasil Hoje - Pirassununga (1973) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ABrasil+Hoje+n.+45+%281973%29+-+Document%C3%A1rio+da+Ag%C3%AAncia+Nacional+sobre+a+cidade+de+Pirassununga%2C+S%C3%A3o+Paulo.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/4/4e/Brasil_Hoje_n._45_%281973%29_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Pirassununga%2C_S%C3%A3o_Paulo.webm

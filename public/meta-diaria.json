@@ -5,25 +5,20 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 2,
+    "movie": 1,
     "series": 3
   },
   "faltam": {
-    "movie": 48,
+    "movie": 49,
     "series": 47
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 2,
+    "movie": 1,
     "series": 3
   },
   "novos_titulos": [
     {
       "titulo": "A Noite dos Mortos-Vivos (1968)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-13"
-    },
-    {
-      "titulo": "Aline Dykmans - Sheep Possible (2015)",
       "tipo": "movie",
       "primeira_data": "2026-12-13"
     },
