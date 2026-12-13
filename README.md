@@ -75,3 +75,10 @@ Crie um consumidor gratuito em https://www.opensubtitles.com/en/consumers com no
 
 A pesquisa automática usa a API REST oficial /subtitles, idioma pt-br, até 80 consultas por execução, com cache de 30 dias. Filmes precisam de título e ano correspondentes; séries precisam de título, temporada e episódio. Não usa traduções automáticas nem resultados marcados como apenas falas estrangeiras. Resultados são publicados em public/opensubtitles-ptbr.json como candidatos, sem chaves nem links temporários de download. A correspondência por título não comprova sincronização. Faça o download pessoal no OpenSubtitles ou no player com sua própria conta e respeite a cota. Não são publicados arquivos de legendas do OpenSubtitles no repositório público. A playlist principal somente inclui VOD com indicação de áudio em português ou legenda explicitamente PT-BR já disponível; encontrar um candidato na API não é suficiente para incluí-lo automaticamente. Legendas genéricas pt/por e PT-PT deixam de ser aceitas como evidência de legenda brasileira.
 
+
+## Meta diária de expansão
+
+- Objetivo: 50 filmes novos e 50 séries distintas novas por dia, com legenda PT-BR e mídia disponível. A meta é aspiracional e depende de títulos licenciados e legendas utilizáveis.
+- A pesquisa distribui até 80 consultas por execução entre filmes e séries, priorizando séries distintas. A automação roda quatro vezes ao dia.
+- O relatório `public/meta-diaria.json` separa inclusões efetivas das sugestões da API e não conta canais lineares, duplicatas ou episódios adicionais da mesma série. O primeiro relatório estabelece a base histórica.
+- `public/opensubtitles-ptbr.json` lista candidatos para validação e download pessoal, sem republicação de legendas protegidas ou de URLs temporárias.
