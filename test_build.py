@@ -180,5 +180,22 @@ https://example.org/en.m3u8
         q=build.os_query({"title":"Example Show - Episódio 7 - Road","kind":"series","url":"https://archive.org/download/show/Example.Show.S02E03.mp4"})
         self.assertEqual((q["season_number"],q["episode_number"]),(2,3))
 
+    def test_episode_naming_variants(self):
+        for name in ("Example Show S01E01","Example Show s1e1","Example Show S01.E01","Example Show 1x01","Example Show T01 EP01","Example Show Season 1 Episode 1"):
+            with self.subTest(name=name):
+                q=build.os_query({"kind":"series","title":name})
+                self.assertEqual((q["query"],q["season_number"],q["episode_number"]),("Example Show",1,1))
+        self.assertIsNone(build.episode_code("Example Show S01E01E02"))
+        self.assertIsNone(build.episode_code("Example Show S01E01-E03"))
+    def test_episode_structured_metadata(self):
+        q=build.os_query({"kind":"series","title":"Episode name","attrs":{"series-title":"Example Show","episode-title":"Episode name","season-number":"2","episode-number":"4"}})
+        self.assertEqual((q["query"],q["season_number"],q["episode_number"]),("Example Show",2,4))
+        self.assertEqual(len(list(build.os_search_variants(q))),3)
+    def test_episode_metadata_without_season(self):
+        q=build.os_query({"kind":"series","title":"Archive title","attrs":{"series-title":"Example Show","episode-title":"Long Road"}})
+        self.assertEqual(q["_parent_title"],"Example Show")
+        self.assertNotIn("season_number",q)
+        self.assertEqual(len(list(build.os_search_variants(q))),2)
+
 if __name__=="__main__":
     unittest.main()
