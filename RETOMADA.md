@@ -12,6 +12,16 @@ Na busca de legendas, cada lote de 80 consultas comporta 56 filmes, 16 episódio
 
 ## 13/12/2026
 
+### Revisão de 20h46 de Brasília
+
+A [publicação](https://github.com/barretospti/iptv-unified-br/actions/runs/49180333533) passou de 520 para 521 itens e de 52 para 53 filmes. Entrou o curta [Steamboat Willie (1928)](https://www.imdb.com/title/tt0019422/), nota 7,4 na base IMDb consultada em 13/12/2026. Testados dois segundos de vídeo e áudio com FFmpeg. A tradução automática PT-BR preserva as 85 marcações espanholas da edição do Commons, inclusive sons e música. Conferidos o histórico da faixa e os créditos. As URLs públicas da lista geral, filmes e séries foram conferidas e as 39 traduções publicadas correspondem aos arquivos locais. O título ainda não consta em verificados.m3u. Contador remoto diário de sete filmes e zero séries. Os 41 testes passaram e os filmes públicos e das filas de legendas atendem ao corte 7,0.
+
+O cruzamento de 36 arquivos após atualizar as fontes não encontrou episódios novos para as 50 séries nem para as 16 mininovelas e minisséries. Há 32 episódios publicados. Animal Kingdom continua sendo um canal homônimo. Acrescentamos à busca Southland, City on a Hill e O Acerto de Contas das Gêmeas Trocadas. As [ofertas](SERIES.md) não fornecem temporadas com reprodução direta autorizada.
+
+Retomar por outras edições de Convict 13 (1920), IMDb 7,1. O vídeo abriu no início, mas o teste do trecho final retornou fim prematuro e os letreiros terminam aos 16min45s de 24min24s. The Great Train Robbery (1903) só tinha uma indicação de filme mudo. The Paleface (1922) ficou abaixo do corte com 6,8. Priorizar longas de suspense e crime, rever a sincronia no aparelho e buscar novas fontes externas com PT-BR.
+
+
+
 ### Curadoria 70/20/10
 
 A revisão automática segue ativa a cada três horas, com 70% do esforço para filmes, 20% para séries e 10% para mininovelas e minisséries. Na fila de 80 buscas de legenda, a divisão passa a 56, 16 e 8 quando as três filas têm material. Sem candidatos em um grupo, as consultas passam aos demais. Os percentuais orientam o trabalho, sem garantia de igual proporção de publicações.
