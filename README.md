@@ -57,3 +57,13 @@ Foram acrescentados Fantasma por Acaso (1946), Os Bandeirantes (1940) e a colet�
 python -m unittest discover
 python build.py
 ```
+
+## Filmes internacionais e legendas externas
+
+O catálogo aceita obras internacionais com áudio em português ou legenda em português, sem incluir canais internacionais. A busca automática verifica até 80 vídeos licenciados por execução, com cache de sete dias. Nas obras do Internet Archive, a legenda precisa corresponder ao nome completo do arquivo de vídeo, incluindo episódio e edição. Em obras selecionadas do Wikimedia Commons, o TimedText é associado ao arquivo específico. São priorizadas legendas PT-BR, seguidas por PT; o arquivo SRT/VTT precisa conter marcações de tempo válidas. O sistema não garante sincronização perfeita e não republica arquivos de legenda.
+
+- [Playlist principal](https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/playlist.m3u)
+- [VOD com legenda externa](https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/vod-legendado-externo.m3u)
+- [Índice JSON de legendas e créditos](https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas.json)
+
+O vínculo usa `#EXTVLCOPT:sub-file=` e um aviso no título. Alguns players ignoram a diretiva, inclusive versões de aplicativos chamadas OpenIPTV; nesse caso, utilize o arquivo original de legenda (URL no índice) em um player que aceite legendas externas. A busca integrada ao OpenSubtitles depende de API própria, credenciais e limites de uso; não está ativada. Nenhuma senha ou chave deve ser publicada neste repositório.
