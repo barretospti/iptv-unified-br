@@ -646,8 +646,21 @@ def os_query(r):
         return {"query":m[1],"year":int(m[2]),"type":"movie","languages":"pt-br"}
     if r["kind"]=="series":
         m=re.search(r"^(.*?)\s*[-–]?\s*S(\d{1,2})E(\d{1,3})\b",title,re.I)
-        if not m or not m[1].strip(" -"): return None
-        return {"query":m[1].strip(" -"),"season_number":int(m[2]),"episode_number":int(m[3]),"type":"episode","languages":"pt-br"}
+        if m and m[1].strip(" -"):
+            return {"query":m[1].strip(" -"),"season_number":int(m[2]),"episode_number":int(m[3]),"type":"episode","languages":"pt-br"}
+        m=re.fullmatch(r"(.+?)\s+-\s+Episódio\s+(\d+)\s+-\s+(.+)",title,re.I)
+        if not m: return None
+        show,number,episode=m[1],int(m[2]),m[3].strip()
+        # Some catalogues omit season but encode it in the original filename.
+        filename=unquote(urlsplit(r.get("url","")).path.rsplit("/",1)[-1])
+        explicit=re.search(r"(?:^|[^a-z0-9])S(\d{1,2})[ ._-]*E(\d{1,3})(?!\d)",filename,re.I)
+        if explicit:
+            return {"query":show,"season_number":int(explicit[1]),"episode_number":int(explicit[2]),"type":"episode","languages":"pt-br"}
+        # Do not assume season 1 or treat archive ordering as broadcast numbering.
+        # Search by exact named episode and require the matching parent show.
+        if len(os_title_key(episode))<5 or re.fullmatch(r"(?:episodio|episode|ep|part|parte)?\s*\d+",norm(episode)): return None
+        if os_title_key(episode)==os_title_key(show): return None
+        return {"query":episode,"_parent_title":show,"_episode_title":episode,"type":"episode","languages":"pt-br"}
     return None
 
 def os_title_key(t):
@@ -666,14 +679,17 @@ def os_matches(params, data):
             if str(f.get("year"))!=str(params["year"]): continue
         else:
             if str(f.get("feature_type","")).lower()!="episode": continue
-            if os_title_key(f.get("parent_title"))!=os_title_key(params["query"]): continue
-            if str(f.get("season_number"))!=str(params["season_number"]) or str(f.get("episode_number"))!=str(params["episode_number"]): continue
+            if os_title_key(f.get("parent_title"))!=os_title_key(params.get("_parent_title",params["query"])): continue
+            if "_episode_title" in params:
+                if os_title_key(f.get("title"))!=os_title_key(params["_episode_title"]): continue
+                if not isinstance(f.get("season_number"),int) or not isinstance(f.get("episode_number"),int): continue
+            elif str(f.get("season_number"))!=str(params["season_number"]) or str(f.get("episode_number"))!=str(params["episode_number"]): continue
         for file in a.get("files",[])[:1]:
             file_id=file.get("file_id")
             if not isinstance(file_id,int) or file_id<=0: continue
             page=a.get("url","")
             if not isinstance(page,str) or urlsplit(page).hostname not in ("www.opensubtitles.com","opensubtitles.com") or urlsplit(page).scheme!="https": page=""
-            results.append({"file_id":file_id,"idioma":"pt-br","arquivo":str(file.get("file_name",""))[:300],"release":str(a.get("release",""))[:300],"pagina":page,"downloads":a.get("download_count",0),"hash_match":bool(a.get("moviehash_match"))})
+            results.append({"file_id":file_id,"idioma":"pt-br","arquivo":str(file.get("file_name",""))[:300],"release":str(a.get("release",""))[:300],"pagina":page,"downloads":a.get("download_count",0),"hash_match":bool(a.get("moviehash_match")),"temporada":f.get("season_number"),"episodio":f.get("episode_number")})
     return sorted(results,key=lambda x:(not x["hash_match"],-int(x["downloads"] or 0)))[:3]
 
 
@@ -684,7 +700,7 @@ def vod_title_key(r):
     q=os_query(r)
     if q:
         if r["kind"]=="movie": return "movie:"+os_title_key(q["query"])+":"+str(q["year"])
-        return "series:"+os_title_key(q["query"])
+        return "series:"+os_title_key(q.get("_parent_title",q["query"]))
     if r["kind"]=="series": return None
     name=os_title_key(r["title"])
     return "movie:"+name if name else None
@@ -696,7 +712,7 @@ def balanced_queue(items, limit=80):
     episodes=[x for x in items if x[1]["type"]=="episode"]
     distinct=[]; rest=[]; seen=set()
     for x in episodes:
-        name=os_title_key(x[1]["query"])
+        name=os_title_key(x[1].get("_parent_title",x[1]["query"]))
         (rest if name in seen else distinct).append(x)
         seen.add(name)
     episodes=distinct+rest
@@ -765,7 +781,7 @@ def opensubtitles_audit(rows):
     if key:
         for k,params in balanced_queue(list(queue.items()),80):
             try:
-                url=OS_BASE+"/subtitles?"+urlencode(sorted(params.items()))
+                url=OS_BASE+"/subtitles?"+urlencode(sorted((k,v) for k,v in params.items() if not k.startswith("_")))
                 req=urllib.request.Request(url,headers={"Api-Key":key,"User-Agent":ua,"Accept":"application/json"})
                 with urllib.request.urlopen(req,timeout=8) as res:
                     data=json.loads(res.read(2*1024*1024))
@@ -790,7 +806,8 @@ def opensubtitles_audit(rows):
         if cache.get(cachekey(params),{}).get("matches"):
             k=vod_title_key(r)
             if k: distinct[r["kind"]].add(k)
-    return {"estado":state,"consultas_nesta_execucao":done,"titulos_elegiveis":len(pool),"titulos_com_candidatas":len(records),"candidatos_distintos_por_tipo":{k:len(v) for k,v in distinct.items()},"downloads":0}
+    eligible_counts={kind:len({vod_title_key(r) for r,_ in pool.values() if r["kind"]==kind and vod_title_key(r)}) for kind in DAILY_TARGET}
+    return {"elegiveis_distintos_por_tipo":eligible_counts,"estado":state,"consultas_nesta_execucao":done,"titulos_elegiveis":len(pool),"titulos_com_candidatas":len(records),"candidatos_distintos_por_tipo":{k:len(v) for k,v in distinct.items()},"downloads":0}
 
 def main():
     with cf.ThreadPoolExecutor(max_workers=8) as pool:
