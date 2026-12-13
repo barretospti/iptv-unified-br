@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "A Grande Jornada (1930)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/0/09/The_Big_Trail_%281930%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0020691.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Big_Trail_%281930%29.webm"
+  },
+  {
     "titulo": "A Noite dos Mortos-Vivos (1968)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/2/24/Night_of_the_Living_Dead_%281968%29.webm",
@@ -8,6 +18,16 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Night_of_the_Living_Dead_%281968%29.webm.pt-br.srt",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Night_of_the_Living_Dead_%281968%29.webm"
+  },
+  {
+    "titulo": "Aurora (1927)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/1/11/Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASunrise+-+A+Song+of+Two+Humans+%281927%29.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm.pt-br.srt",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm"
   },
   {
     "titulo": "Brasil Hoje - Pirassununga (1973)",
@@ -100,14 +120,14 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Strike_%281925%29.webm"
   },
   {
-    "titulo": "Aurora (1927)",
+    "titulo": "Bahen (1941)",
     "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/1/11/Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASunrise+-+A+Song+of+Two+Humans+%281927%29.webm&lang=pt-br&trackformat=srt",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bahen%2C_1941.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0139047.pt-BR.srt",
     "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm.pt-br.srt",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm"
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Bahen%2C_1941.webm"
   },
   {
     "titulo": "Bike trip from Italy to Slovenia - Episode 11, Maribor and Ptuj",
@@ -190,6 +210,26 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm"
   },
   {
+    "titulo": "Cyrano de Bergerac (1950)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Cyrano_de_Bergerac_%281950%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0042367.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Cyrano_de_Bergerac_%281950%29.webm"
+  },
+  {
+    "titulo": "Escravos do Desejo (1934)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/d/df/Of_Human_Bondage_%281934%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0025586.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Of_Human_Bondage_%281934%29.webm"
+  },
+  {
     "titulo": "Estado da Arte - Lange de Morretes- artista e malacólogo",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/5/57/Estado_da_Arte_-_Lange_de_Morretes-_artista_e_malac%C3%B3logo.webm",
@@ -238,6 +278,16 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Hist%C3%B3rias_do_Brasil_-_Santos_Dumont.webm.pt-br.srt",
     "licenca_video": "Attribution",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Hist%C3%B3rias_do_Brasil_-_Santos_Dumont.webm"
+  },
+  {
+    "titulo": "Humanity and Paper Balloons (1937)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Humanity_%26_Paper_Balloons_%281937%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0029314.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Humanity_%26_Paper_Balloons_%281937%29.webm"
   },
   {
     "titulo": "Intolerância (1916)",
@@ -320,6 +370,26 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:L%C3%A1bios_sem_Beijos_%281930%29_-_Humberto_Mauro_-_Filme_Brasileiro_Completo.webm"
   },
   {
+    "titulo": "Life with Father (1947)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Life_with_Father_%281947%29_by_Michael_Curtiz.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0039566.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Life_with_Father_%281947%29_by_Michael_Curtiz.webm"
+  },
+  {
+    "titulo": "Love Affair (1939)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Love_Affair_%281939%29_by_Leo_McCarey.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0031593.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Love_Affair_%281939%29_by_Leo_McCarey.webm"
+  },
+  {
     "titulo": "Marrocos (1930)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/a/af/Morocco_%281930%29.webm",
@@ -378,6 +448,16 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm.pt-br.srt",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm"
+  },
+  {
+    "titulo": "Nasce uma Estrela (1937)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/b/be/A_Star_Is_Born_%281937%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0029606.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:A_Star_Is_Born_%281937%29.webm"
   },
   {
     "titulo": "Nosferatu (1922)",
@@ -470,6 +550,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Oi%2C_Tudo_bem-_EP_02.webm"
   },
   {
+    "titulo": "Prithvi Vallabh (1943)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/2/28/Prithvi_Vallabh_%281943%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0243505.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Prithvi_Vallabh_%281943%29.webm"
+  },
+  {
     "titulo": "Sintel (2010)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Sintel_movie_4K.webm",
@@ -538,6 +628,16 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Spring_-_Blender_Open_Movie.webm.pt-br.srt",
     "licenca_video": "https://creativecommons.org/licenses/by/4.0",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm"
+  },
+  {
+    "titulo": "The Girl with the Hat Box (1927)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/3/32/The_Girl_with_a_Hatbox_%281927%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017809.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Girl_with_a_Hatbox_%281927%29.webm"
   },
   {
     "titulo": "The Little Minister (1921)",

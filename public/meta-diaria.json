@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 2,
+    "movie": 4,
     "series": 0
   },
   "faltam": {
-    "movie": 48,
+    "movie": 46,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 2,
+    "movie": 4,
     "series": 0
   },
   "novos_titulos": [
@@ -24,6 +24,16 @@
     },
     {
       "titulo": "The Big Combo (1955)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-13"
+    },
+    {
+      "titulo": "A Grande Jornada (1930)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-13"
+    },
+    {
+      "titulo": "Aurora (1927)",
       "tipo": "movie",
       "primeira_data": "2026-12-13"
     }
@@ -56,6 +66,16 @@
     },
     "movie:the big combo:1955": {
       "titulo": "The Big Combo (1955)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-13"
+    },
+    "movie:a grande jornada:1930": {
+      "titulo": "A Grande Jornada (1930)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-13"
+    },
+    "movie:aurora:1927": {
+      "titulo": "Aurora (1927)",
       "tipo": "movie",
       "primeira_data": "2026-12-13"
     }

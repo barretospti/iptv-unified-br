@@ -2045,6 +2045,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Cosmos: A Personal Voyage [1980] - Episódio 13 - S01E13 - Who Speaks for Earth",
+    "tipo": "series",
+    "video": "https://archive.org/download/cosmos_202209/S01E13%20-%20Who%20Speaks%20for%20Earth.mp4",
+    "candidatas": [
+      {
+        "file_id": 4707945,
+        "idioma": "pt-br",
+        "arquivo": "Carl Sagans Cosmos 1x13 - Who Speaks For Earth",
+        "release": "Carl Sagan's Cosmos 1x13 - Who Speaks For Earth",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/carl-sagan-s-cosmos-1x13-who-speaks-for-earth",
+        "downloads": 3851,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 13
+      },
+      {
+        "file_id": 4707823,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos - 1x13",
+        "release": "Cosmos - 1x13",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1x13",
+        "downloads": 1008,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 13
+      },
+      {
+        "file_id": 7699426,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos (1980) - S01E13 - Who Speaks for Earth (1080p x265 Silence)",
+        "release": "Cosmos (1980) - S01E13 - Who Speaks for Earth (1080p x265 Silence)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1980-s01e13-who-speaks-for-earth-1080p-x265-silence",
+        "downloads": 305,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 13
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Cosmos: A Personal Voyage [1980] - Episódio 6 - S01E06 - Travellers' Tales",
     "tipo": "series",
     "video": "https://archive.org/download/cosmos_202209/S01E06%20-%20Travellers'%20Tales.mp4",
@@ -2204,6 +2245,88 @@
         "hash_match": false,
         "temporada": 1,
         "episodio": 9
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Cosmos: A Personal Voyage [1980] - Episódio 11 - S01E11 - The Persistence of Memory",
+    "tipo": "series",
+    "video": "https://archive.org/download/cosmos_202209/S01E11%20-%20The%20Persistence%20of%20Memory.mp4",
+    "candidatas": [
+      {
+        "file_id": 2089674,
+        "idioma": "pt-br",
+        "arquivo": "Carl Sagans Cosmos 1x11 - The Persistence of Memory",
+        "release": "Carl Sagan's Cosmos 1x11 - The Persistence of Memory",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/carl-sagan-s-cosmos-1x11-the-persistence-of-memory",
+        "downloads": 3696,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 11
+      },
+      {
+        "file_id": 2089446,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos - 1x11",
+        "release": "Cosmos - 1x11",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1x11",
+        "downloads": 884,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 11
+      },
+      {
+        "file_id": 2089521,
+        "idioma": "pt-br",
+        "arquivo": "Part 11 - The Persistence of Memory",
+        "release": "Part 11 - The Persistence of Memory",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/4094703-part-11-the-persistence-of-memory",
+        "downloads": 746,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 11
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Cosmos: A Personal Voyage [1980] - Episódio 12 - S01E12 - Encyclopaedia Galactica",
+    "tipo": "series",
+    "video": "https://archive.org/download/cosmos_202209/S01E12%20-%20Encyclopaedia%20Galactica.mp4",
+    "candidatas": [
+      {
+        "file_id": 2081252,
+        "idioma": "pt-br",
+        "arquivo": "Carl Sagans Cosmos 1x12 - Encyclopaedia Galactica",
+        "release": "Carl Sagan's Cosmos 1x12 - Encyclopaedia Galactica",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/carl-sagan-s-cosmos-1x12-encyclopaedia-galactica",
+        "downloads": 3654,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 12
+      },
+      {
+        "file_id": 2081060,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos - 1x12",
+        "release": "Cosmos - 1x12",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1x12",
+        "downloads": 1145,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 12
+      },
+      {
+        "file_id": 2081136,
+        "idioma": "pt-br",
+        "arquivo": "Part 12 - Encyclopaedia Galactica",
+        "release": "Part 12 - Encyclopaedia Galactica",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/4094793-part-12-encyclopaedia-galactica",
+        "downloads": 836,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 12
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
@@ -3807,6 +3930,36 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Tower Prep - Complete Series - Episódio 12 - Part 12",
+    "tipo": "series",
+    "video": "https://archive.org/download/tower-prep-complete/Tower_Prep_S01E12_Snitch.mp4",
+    "candidatas": [
+      {
+        "file_id": 3354173,
+        "idioma": "pt-br",
+        "arquivo": "tower.prep.s01e12.hdtv.xvid-2hd",
+        "release": "tower.prep.s01e12.hdtv.xvid-2hd",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/4036036-tower-prep-s01e12-hdtv-xvid-2hd",
+        "downloads": 363,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 12
+      },
+      {
+        "file_id": 3354238,
+        "idioma": "pt-br",
+        "arquivo": "Tower.Prep.S01E12.HDTV.XviD-2HD",
+        "release": "Tower.Prep.S01E12.HDTV.XviD-2HD",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/4048202-tower-prep-s01e12-hdtv-xvid-2hd",
+        "downloads": 167,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 12
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Tower Prep - Complete Series - Episódio 2 - Part 2",
     "tipo": "series",
     "video": "https://archive.org/download/tower-prep-complete/Tower_Prep_S01E02_Monitored.mp4",
@@ -3892,6 +4045,36 @@
         "hash_match": false,
         "temporada": 1,
         "episodio": 3
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Tower Prep - Complete Series - Episódio 11 - Part 11",
+    "tipo": "series",
+    "video": "https://archive.org/download/tower-prep-complete/Tower_Prep_S01E11_Trust.mp4",
+    "candidatas": [
+      {
+        "file_id": 3391575,
+        "idioma": "pt-br",
+        "arquivo": "Tower Prep - 01x11",
+        "release": "Tower Prep - 01x11",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/tower-prep-01x11",
+        "downloads": 293,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 11
+      },
+      {
+        "file_id": 3391543,
+        "idioma": "pt-br",
+        "arquivo": "Tower.Prep.S01E11.HDTV.XviD-2HD",
+        "release": "Tower.Prep.S01E11.HDTV.XviD-2HD",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/4022431-tower-prep-s01e11-hdtv-xvid-2hd",
+        "downloads": 184,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 11
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
@@ -4047,6 +4230,25 @@
         "hash_match": false,
         "temporada": null,
         "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Tower Prep - Complete Series - Episódio 13 - Part 13",
+    "tipo": "series",
+    "video": "https://archive.org/download/tower-prep-complete/Tower_Prep_S01E13_Fathers.mp4",
+    "candidatas": [
+      {
+        "file_id": 3391596,
+        "idioma": "pt-br",
+        "arquivo": "Tower.Prep.S01E13.Fathers.HDTV.XviD-2HD-por",
+        "release": "Tower.Prep.S01E13.Fathers.HDTV.XviD-2HD",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/4890607-tower-prep-s01e13-fathers-hdtv-xvid-2hd",
+        "downloads": 111,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 13
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"

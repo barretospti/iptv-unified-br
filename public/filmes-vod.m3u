@@ -4,9 +4,15 @@ https://commons.wikimedia.org/wiki/Special:FilePath/Fantasma_Por_Acaso_%28Filme_
 #EXTINF:-1 tvg-id="LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-name="Limite (1931)" tvg-logo="https://archive.org/services/img/LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-language="pt/silent" group-title="Filmes" tvg-type="movie",Limite (1931)
 #EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
 https://archive.org/download/LimiteMrioPeixoto1931RioDeJaneiroDrama/Limite%20%28M%C3%A1rio%20Peixoto%2C%201931%2C%20Rio%20de%20Janeiro%2C%20Drama%29.mp4
+#EXTINF:-1 author="Raoul Walsh" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Big_Trail_%281930%29.webm" group-title="Filmes" tvg-type="movie",A Grande Jornada (1930) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0020691.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/0/09/The_Big_Trail_%281930%29.webm
 #EXTINF:-1 author="George A. Romero" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Night_of_the_Living_Dead_%281968%29.webm" group-title="Filmes" tvg-type="movie",A Noite dos Mortos-Vivos (1968) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ANight+of+the+Living+Dead+%281968%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/2/24/Night_of_the_Living_Dead_%281968%29.webm
+#EXTINF:-1 author="F. W. Murnau / Carl Mayer" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm" group-title="Filmes" tvg-type="movie",Aurora (1927) [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASunrise+-+A+Song+of+Two+Humans+%281927%29.webm&lang=pt-br&trackformat=srt
+https://upload.wikimedia.org/wikipedia/commons/1/11/Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm
 #EXTINF:-1 author="Joseph H. Lewis / Philip Yordan" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Big_Combo_1955.webm" group-title="Filmes" tvg-type="movie",The Big Combo (1955) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0047878.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Big_Combo_1955.webm
@@ -16,18 +22,27 @@ https://upload.wikimedia.org/wikipedia/commons/2/2f/096_-_SCP_Short_Film.webm
 #EXTINF:-1 author="Sergei Eisenstein" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Strike_%281925%29.webm" group-title="Filmes" tvg-type="movie",A Greve (1925) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015361.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/c/c9/Strike_%281925%29.webm
-#EXTINF:-1 author="F. W. Murnau / Carl Mayer" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm" group-title="Filmes" tvg-type="movie",Aurora (1927) [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASunrise+-+A+Song+of+Two+Humans+%281927%29.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/1/11/Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm
+#EXTINF:-1 author="Mehboob Khan" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Bahen%2C_1941.webm" group-title="Filmes" tvg-type="movie",Bahen (1941) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0139047.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/1/10/Bahen%2C_1941.webm
 #EXTINF:-1 author="Stanley Donen" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Charade_%281963%29.webm" group-title="Filmes" tvg-type="movie",Charada (1963) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACharade+%281963%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/d/dc/Charade_%281963%29.webm
+#EXTINF:-1 author="Michael Gordon" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Cyrano_de_Bergerac_%281950%29.webm" group-title="Filmes" tvg-type="movie",Cyrano de Bergerac (1950) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0042367.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/a/a1/Cyrano_de_Bergerac_%281950%29.webm
+#EXTINF:-1 author="John Cromwell" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Of_Human_Bondage_%281934%29.webm" group-title="Filmes" tvg-type="movie",Escravos do Desejo (1934) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0025586.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/d/df/Of_Human_Bondage_%281934%29.webm
 #EXTINF:-1 author="F. W. Murnau" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Faust_%281926%29.webm" group-title="Filmes" tvg-type="movie",Fausto (1926) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AFaust+%281926%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/3/33/Faust_%281926%29.webm
 #EXTINF:-1 author="Fridrikh Ermler" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Fragment_of_an_Empire_%281929%29_by_Fridrikh_Ermler.webm" group-title="Filmes" tvg-type="movie",Fragmento de um Império (1929) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0020232.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/1/13/Fragment_of_an_Empire_%281929%29_by_Fridrikh_Ermler.webm
+#EXTINF:-1 author="Sadao Yamanaka" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Humanity_%26_Paper_Balloons_%281937%29.webm" group-title="Filmes" tvg-type="movie",Humanity and Paper Balloons (1937) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0029314.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/e/ea/Humanity_%26_Paper_Balloons_%281937%29.webm
 #EXTINF:-1 author="D. W. Griffith" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Intolerance_%281916%29.ogv" group-title="Filmes" tvg-type="movie",Intolerância (1916) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AIntolerance+%281916%29.ogv&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/e/e7/Intolerance_%281916%29.ogv
@@ -37,6 +52,12 @@ https://upload.wikimedia.org/wikipedia/commons/f/fb/His_Girl_Friday_%281940%29.w
 #EXTINF:-1 author="Velho Cinema" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:L%C3%A1bios_sem_Beijos_%281930%29_-_Humberto_Mauro_-_Filme_Brasileiro_Completo.webm" group-title="Filmes" tvg-type="movie",Lábios sem Beijos (1930) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AL%C3%A1bios+sem+Beijos+%281930%29+-+Humberto+Mauro+-+Filme+Brasileiro+Completo.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/c/cc/L%C3%A1bios_sem_Beijos_%281930%29_-_Humberto_Mauro_-_Filme_Brasileiro_Completo.webm
+#EXTINF:-1 author="Michael Curtiz" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Life_with_Father_%281947%29_by_Michael_Curtiz.webm" group-title="Filmes" tvg-type="movie",Life with Father (1947) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0039566.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/c/c3/Life_with_Father_%281947%29_by_Michael_Curtiz.webm
+#EXTINF:-1 author="Leo McCarey" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Love_Affair_%281939%29_by_Leo_McCarey.webm" group-title="Filmes" tvg-type="movie",Love Affair (1939) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0031593.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/2/2c/Love_Affair_%281939%29_by_Leo_McCarey.webm
 #EXTINF:-1 author="Josef von Sternberg" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Morocco_%281930%29.webm" group-title="Filmes" tvg-type="movie",Marrocos (1930) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0021156.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/a/af/Morocco_%281930%29.webm
@@ -46,6 +67,9 @@ https://upload.wikimedia.org/wikipedia/commons/0/02/McLintock%21_%281963_film%29
 #EXTINF:-1 author="Lewis Milestone" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm" group-title="Filmes" tvg-type="movie",Nada de Novo no Front (1930) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AAll+Quiet+on+the+Western+Front+%281930%2C+sound+version%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/5/55/All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm
+#EXTINF:-1 author="William A. Wellman" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:A_Star_Is_Born_%281937%29.webm" group-title="Filmes" tvg-type="movie",Nasce uma Estrela (1937) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0029606.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/b/be/A_Star_Is_Born_%281937%29.webm
 #EXTINF:-1 author="F. W. Murnau / Henrik Galeen" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Nosferatu_%281922%29.webm" group-title="Filmes" tvg-type="movie",Nosferatu (1922) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ANosferatu+%281922%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/7/78/Nosferatu_%281922%29.webm
@@ -67,12 +91,18 @@ https://upload.wikimedia.org/wikipedia/commons/8/88/The_Cabinet_of_Dr._Caligari_
 #EXTINF:-1 author="Paul Leni" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Man_Who_Laughs_%281928%29.webm" group-title="Filmes" tvg-type="movie",O Homem que Ri (1928) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AThe+Man+Who+Laughs+%281928%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Man_Who_Laughs_%281928%29.webm
+#EXTINF:-1 author="Sohrab Modi" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Prithvi_Vallabh_%281943%29.webm" group-title="Filmes" tvg-type="movie",Prithvi Vallabh (1943) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0243505.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/2/28/Prithvi_Vallabh_%281943%29.webm
 #EXTINF:-1 author="Durian Open Movie Team / Blender Foundation" license="https://creativecommons.org/licenses/by/3.0/" source-url="https://commons.wikimedia.org/wiki/File:Sintel_movie_4K.webm" group-title="Filmes" tvg-type="movie",Sintel (2010) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/sintel.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/f/f1/Sintel_movie_4K.webm
 #EXTINF:-1 author="Andy Goralczyk / Blender Foundation" license="https://creativecommons.org/licenses/by/4.0" source-url="https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm" group-title="Filmes" tvg-type="movie",Spring [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASpring+-+Blender+Open+Movie.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm
+#EXTINF:-1 author="Boris Barnet" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Girl_with_a_Hatbox_%281927%29.webm" group-title="Filmes" tvg-type="movie",The Girl with the Hat Box (1927) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017809.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/3/32/The_Girl_with_a_Hatbox_%281927%29.webm
 #EXTINF:-1 author="Penrhyn Stanlaws, Paramount Pictures" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Little_Minister_%281921%29.webm" group-title="Filmes" tvg-type="movie",The Little Minister (1921) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012398.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/6/69/The_Little_Minister_%281921%29.webm
