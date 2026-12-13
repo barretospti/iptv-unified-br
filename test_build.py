@@ -151,5 +151,19 @@ https://example.org/en.m3u8
         rows=list(build.parse('#EXTM3U\n#EXTINF:-1 subtitle-language="pt",Filme\nhttps://example.org/f.mp4\n#EXTINF:-1 subtitle-language="pt-BR",Filme 2\nhttps://example.org/g.mp4\n',src))
         self.assertEqual([build.selected_for_brazil(r) for r in rows],[False,True])
 
+    def test_balanced_daily_search(self):
+        movies=[("m"+str(i),{"type":"movie","query":"Film "+str(i)}) for i in range(100)]
+        episodes=[("e"+str(i),{"type":"episode","query":"Show "+str(i//3)}) for i in range(90)]
+        selected=build.balanced_queue(movies+episodes,20)
+        self.assertEqual(len(selected),20)
+        self.assertEqual(sum(q["type"]=="movie" for _,q in selected),10)
+        self.assertEqual(len({q["query"] for _,q in selected if q["type"]=="episode"}),10)
+    def test_daily_title_identity(self):
+        a={"kind":"series","title":"Example Show - S01E01 First"}
+        b={"kind":"series","title":"Example Show - S02E03 Other"}
+        self.assertEqual(build.vod_title_key(a),build.vod_title_key(b))
+        self.assertIsNone(build.vod_title_key({"kind":"live","title":"Example Show"}))
+        self.assertNotEqual(build.vod_title_key({"kind":"movie","title":"Example Film (1930)"}),build.vod_title_key({"kind":"movie","title":"Example Film (1940)"}))
+
 if __name__=="__main__":
     unittest.main()
