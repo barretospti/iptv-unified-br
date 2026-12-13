@@ -12,6 +12,15 @@ Na busca de legendas, cada lote de 80 consultas comporta 64 filmes e 16 episódi
 
 ## 13/12/2026
 
+### Busca em lote e conferência da publicação
+
+A [primeira rodada em lote](https://github.com/barretospti/iptv-unified-br/actions/runs/49150268640) levou a playlist de 487 a 495 itens e de 19 a 27 filmes. Entraram The Big Combo, The Most Dangerous Game, Jejum de Amor, Marrocos, A Greve, O Fim de São Petersburgo, Fragmento de um Império e The Little Minister. Os quatro últimos são filmes mudos sem faixa de áudio nesta edição. Os oito passaram no teste local dos dois segundos iniciais. Conferidos nas duas playlists públicas os oito vínculos únicos com as legendas e 5.174 marcações. Um dos oito apareceu em verificados.m3u. O contador diário remoto subiu para dois filmes.
+
+As traduções automáticas do inglês estão identificadas na playlist. [Créditos e revisões](public/legendas-livres/README.md). Conferir a leitura e a sincronização completa no Nova IPTV continua pendente. Não distribuir as faixas de O Estranho, Carnival of Souls, Priest of Darkness e The Million Ryo Pot sem esclarecer os créditos de terceiros. Alexander Nevsky tem diálogos além da duração do vídeo. Ivan, o Terrível tem legendas só até o minuto 25.
+
+A busca de 52 séries em 36 arquivos após a atualização das fontes retornou apenas um canal homônimo de Animal Kingdom. Nenhuma série nova do perfil. Manter 80% do esforço em filmes. A revisão a cada três horas segue ativa para lotes inteiros mesmo após a meta. Após o GitHub Actions e a atualização do checkout, executar `python -X utf8 verificar_publicacao.py` para conferir as duas playlists e as traduções públicas. A conferência de links e legendas é separada da reprodução de vídeo.
+
+
 ### Traduções abertas para a playlist
 
 Às 15h46 de Brasília, a playlist pública passou de 14 para 19 filmes e de 482 para 487 itens. Conferidos os cinco vídeos com seus links de legenda nas URLs públicas de playlist.m3u e filmes-vod.m3u, sem duplicação. Nenhuma série nova. Os cinco filmes ainda não constavam em verificados.m3u. O contador remoto permaneceu em um filme e zero séries, apesar da reprodução local das amostras.

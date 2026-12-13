@@ -8,17 +8,18 @@ Espere um minuto, garoto-copiador!
 
 3
 00:01:09,377 --> 00:01:12,296
-- Faça rápido e volte rápido. -Onde está o
-resto da história?
+- Faça rápido e volte rápido.
+- Onde está o resto dessa história?
 
 4
 00:01:12,380 --> 00:01:14,048
-- Correio da manhã.
+- Correio da Manhã.
+- Correio da Manhã.
 
 5
 00:01:14,132 --> 00:01:16,842
--Escrivaninha da cidade, só um momento, eu
-te ligo.
+- - Só um momento, eu ligo.
+- Só um momento, por favor.
 
 6
 00:01:16,926 --> 00:01:19,511
@@ -26,28 +27,33 @@ Se alguém me perguntar, estou no tribunal.
 
 7
 00:01:19,596 --> 00:01:21,930
-- Correio da manhã. - Elevador! Descendo!
+- Correio da Manhã.
+- Elevador, descendo!
 
 8
 00:01:26,853 --> 00:01:29,688
-- Olá, Hildy. - Oi, Skinny.
+- Olá, Hildy.
+- Oi, Skinny.
 
 9
 00:01:29,773 --> 00:01:32,483
-- Olá, Ruth. Olá, Maisie. -Olá, Hildy!
+- Olá, Ruth.
+- Olá, Hildy!
 
 10
 00:01:32,567 --> 00:01:34,985
 - Diga-me, o senhor do universo está?
+- Sim, ele está dentro.
 
 11
 00:01:35,070 --> 00:01:37,655
-Alguém deve ter roubado as jóias da coroa.
+- De mau humor.
+- Alguém deve ter roubado as jóias da coroa.
 
 12
 00:01:37,739 --> 00:01:40,199
-- Oh, não, não, vou explodir meu próprio
-chifre.
+- Vamos anunciá-lo?
+- Não, não, vou explodir meu próprio chifre.
 
 13
 00:01:40,992 --> 00:01:43,702
@@ -61,14 +67,17 @@ longe de você.
 
 15
 00:01:47,832 --> 00:01:50,125
-- O que você disse?
+- O que disse?
+- Huh?
 
 16
 00:01:50,877 --> 00:01:52,336
-- Bem, vá em frente.
+- Bem.
+- Continue.
 
 17
 00:01:52,420 --> 00:01:55,464
+- Uh (risos)
 - Bem, vá em frente.
 
 18
@@ -93,7 +102,8 @@ vá com você?
 
 22
 00:02:10,230 --> 00:02:12,481
--Se as coisas ficarem difíceis, lembre-se
+- Não, eu posso lidar com isso.
+- Se as coisas ficarem difíceis, lembre-se
 que estou aqui.
 
 23
@@ -102,15 +112,18 @@ Eu vou correr, parceiro.
 
 24
 00:02:15,527 --> 00:02:17,444
-- Olá, Jim. - Olá, Hildy.
+- Olá, Jim.
+- Olá, Hildy.
 
 25
 00:02:17,529 --> 00:02:19,446
+- Como está?
 - Oi, Hildy, bem-vinda de volta!
 
 26
 00:02:19,531 --> 00:02:23,409
 - Olá, Hildy, como você está?
+- Oi, Hildy.
 
 27
 00:02:23,493 --> 00:02:25,994
@@ -119,25 +132,29 @@ Lovingn"?
 
 28
 00:02:26,079 --> 00:02:28,497
-- Bem. Meu gato tinha gatinhos de novo. - É
-sua culpa.
+- Meu gato tinha gatinhos de novo.
+- É sua culpa.
 
 29
 00:02:28,581 --> 00:02:30,666
 - Olá, Hildy, prazer em vê-la de volta.
+- Prazer em vê-lo.
 
 30
 00:02:30,750 --> 00:02:34,461
--Oi, Tim, Mildred, ele ainda está por perto?
+- -Oi, Tim, Mildred, ele ainda está por
+perto?
+- Olá, Hildy.
 
 31
 00:02:34,546 --> 00:02:37,548
+- (bozzing)
 - Um pouco mais ao redor do queixo, chefe.
 
 32
 00:02:38,258 --> 00:02:41,677
-- O que quer? - Sua ex-mulher está aqui.
-Quer vê-la?
+- O que quer?
+- Sua ex-mulher está aqui, quer vê-la?
 
 33
 00:02:42,595 --> 00:02:45,639
@@ -145,7 +162,8 @@ Bem... Olá, Hildy.
 
 34
 00:02:45,724 --> 00:02:48,016
-- Olá, Walter. -Oi, Hildy.
+- Olá, Walter.
+- Oi, Hildy.
 
 35
 00:02:48,101 --> 00:02:50,686
@@ -159,17 +177,18 @@ entende?
 
 37
 00:02:54,232 --> 00:02:56,150
-- Diga, Walter  Olá, Hildy. - Estou ocupado,
-Duffy.
+- Diga, Walter Olá, Hildy.
+- Estou ocupado, Duffy.
 
 38
 00:02:56,234 --> 00:02:58,152
-- Estou ocupado. - Achei que você deveria
-saber.
+- - Estou ocupado.
+- Achei que você deveria saber.
 
 39
 00:02:58,236 --> 00:03:00,154
-- O governador não assinou o adiamento.
+- O governador não assinou aquele adiamento.
+- O que?
 
 40
 00:03:00,238 --> 00:03:03,073
@@ -178,17 +197,19 @@ otário fora de nós.
 
 41
 00:03:04,200 --> 00:03:06,869
-- O que vai fazer? - Ligue para o
-governador.
+- O que vai fazer?
+- Chame o governador.
 
 42
 00:03:06,953 --> 00:03:08,203
 - Não posso.
+- Por que não?
 
 43
 00:03:08,288 --> 00:03:11,373
-- Não consigo localizá-lo. Ele está
-pescando. - Quantos lugares para pescar?
+- Não consigo localizá-lo, ele está
+pescando.
+- Quantos lugares para pescar existem?
 
 44
 00:03:11,458 --> 00:03:13,292
@@ -196,12 +217,13 @@ Pelo menos dois... o Atlântico e o Pacífico.
 
 45
 00:03:13,376 --> 00:03:15,294
-- Tudo bem. Isso simplifica, não é? - Oh,
-sim.
+- Isso simplifica, não é?
+- Oh, sim.
 
 46
 00:03:15,378 --> 00:03:17,379
-- Ligue para ele. - E dizer o quê?
+- Chame-o.
+- E dizer o quê?
 
 47
 00:03:17,464 --> 00:03:19,673
@@ -214,12 +236,14 @@ nós o apoiaremos como senador.
 
 49
 00:03:22,761 --> 00:03:25,345
-- O Morning Post estará atrás dele, gancho,
-linha e afundador.
+- O que?
+- O Correio da Manhã estará atrás dele
+gancho, linha e afundador.
 
 50
 00:03:25,430 --> 00:03:26,722
 - Não pode fazer isso!
+- Por que não?
 
 51
 00:03:26,806 --> 00:03:29,475
@@ -233,7 +257,8 @@ seremos democratas de novo.
 
 53
 00:03:32,604 --> 00:03:34,313
-- Oh, Walter, vá em frente, Duffy!
+- Oh, Walter.
+- Vamos, Duffy!
 
 54
 00:03:34,397 --> 00:03:37,483
@@ -243,10 +268,12 @@ editor da cidade cumpra seu dever.
 55
 00:03:37,567 --> 00:03:39,943
 - Você também, Louie, saia daqui.
+- Certo, chefe.
 
 56
 00:03:41,988 --> 00:03:44,406
-- (Hildy ri) -WALTER:
+- (Hildy ri)
+- Mmm.
 
 57
 00:03:44,491 --> 00:03:46,909
@@ -292,8 +319,8 @@ E um fósforo.
 
 67
 00:04:16,439 --> 00:04:19,983
-- Bem, quanto tempo é? - Quanto tempo é o
-quê?
+- Bem, bem, quanto tempo é?
+- Quanto tempo é o quê?
 
 68
 00:04:20,068 --> 00:04:23,779
@@ -327,11 +354,13 @@ Não, não, mamãe não sonha mais com você.
 75
 00:04:39,546 --> 00:04:41,797
 - Você não conheceria a velha agora.
+- Ah, sim, eu faria.
 
 76
 00:04:41,881 --> 00:04:45,217
 - Eu te conheceria a qualquer hora, em
 qualquer lugar.
+- Em qualquer lugar, em qualquer lugar.
 
 77
 00:04:45,301 --> 00:04:48,846
@@ -340,7 +369,8 @@ que fez na noite que pediu.
 
 78
 00:04:48,930 --> 00:04:51,139
-- Eu notei que você ainda se lembra.
+- Notei que ainda se lembra.
+- Claro que me lembro.
 
 79
 00:04:51,224 --> 00:04:53,141
@@ -349,7 +379,8 @@ você.
 
 80
 00:04:53,226 --> 00:04:55,644
--Queria que não tivesse feito isso, Hildy.
+- Queria que não tivesse feito isso, Hildy.
+- - O quê?
 
 81
 00:04:55,728 --> 00:04:58,814
@@ -391,17 +422,19 @@ Temos algo entre nós que nada pode mudar.
 
 89
 00:05:17,333 --> 00:05:20,961
-- Bem, suponho que esteja certa. - Claro,
-estou certo.
+- Bem, suponho que você esteja certa.
+- Claro, estou certo.
 
 90
 00:05:21,045 --> 00:05:24,047
-- Eu gosto de você, sabe. - Essa-uma-menina.
+- Eu gosto de você, sabe.
+- Essa... uma garota.
 
 91
 00:05:24,132 --> 00:05:26,592
-- Eu sempre desejo que você não seja tão
-fedorento.
+- Eu sempre quis que você não fosse tão
+fedorenta.
+- Eh
 
 92
 00:05:27,927 --> 00:05:30,846
@@ -454,6 +487,7 @@ que não queria ver sua casa quebrada.
 
 102
 00:05:58,291 --> 00:06:00,709
+- Que casa?
 - Não se lembra da casa que prometi?
 
 103
@@ -487,13 +521,14 @@ John Kruptzky.
 
 109
 00:06:19,812 --> 00:06:22,397
-- Não nega isso, não é, Walter? -Negar?
-Estou orgulhoso disso!
+- Não nega isso, não é, Walter?
+- - Estou orgulhoso disso!
 
 110
 00:06:22,482 --> 00:06:24,900
 - Nós vencemos o país inteiro nessa
 história.
+- -E se tivéssemos?
 
 111
 00:06:24,984 --> 00:06:26,902
@@ -518,8 +553,8 @@ Eu escrevo um belo telegrama, não é?
 
 116
 00:06:37,705 --> 00:06:41,249
-- Vai ouvir o que tenho a dizer? - Olha,
-para que serve lutar, Hildy?
+- Vai ouvir o que tenho a dizer?
+- Olha, qual é o uso de lutar, Hildy?
 
 117
 00:06:41,334 --> 00:06:43,627
@@ -532,7 +567,8 @@ uma forma amigável, nos casaremos novamente.
 
 119
 00:06:47,799 --> 00:06:50,592
--Certamente, não tenho sentimentos.
+- O que?
+- Claro, não tenho sentimentos.
 
 120
 00:06:50,677 --> 00:06:53,762
@@ -546,16 +582,19 @@ para eu dizer o que vim dizer.
 
 122
 00:06:56,724 --> 00:06:58,684
+- Vamos almoçar um pouco.
 - Já tenho um almoço.
 
 123
 00:06:58,768 --> 00:07:00,644
-- Bem, parta. - Não posso quebrar.
+- Bem, quebre.
+- Não posso quebrar.
 
 124
 00:07:00,770 --> 00:07:04,189
 - Tire as mãos de mim, o que está jogando,
 osteopata?
+- Tempero, temperamento.
 
 125
 00:07:04,273 --> 00:07:08,735
@@ -564,13 +603,13 @@ mais meu chefe.
 
 126
 00:07:08,820 --> 00:07:11,571
-- E você não será meu chefe. - O que quer
-dizer?
+- E você não vai ser meu chefe.
+- O que isso quer dizer?
 
 127
 00:07:11,656 --> 00:07:14,658
-- Exatamente o que eu digo. - Não vai voltar
-para o jornal?
+- Exatamente o que eu digo.
+- Não vai voltar para o jornal?
 
 128
 00:07:14,742 --> 00:07:16,743
@@ -579,8 +618,8 @@ vez hoje.
 
 129
 00:07:16,828 --> 00:07:20,038
-- Uh-huh. Tem uma oferta melhor, hein? -
-Aposto que tenho uma oferta melhor.
+- Tem uma oferta melhor, hein?
+- Pode apostar que tenho uma oferta melhor.
 
 130
 00:07:20,123 --> 00:07:22,207
@@ -590,6 +629,7 @@ pessoa.
 131
 00:07:22,291 --> 00:07:24,209
 - É a gratidão que recebo!
+- Pare de hamming.
 
 132
 00:07:24,293 --> 00:07:28,714
@@ -609,8 +649,8 @@ estremecer.
 
 135
 00:07:34,053 --> 00:07:36,138
-- Escute, Walter, fiz um ótimo repórter,
-Hildy.
+- Ouça, Walter.
+- Fiz um ótimo repórter de você, Hildy.
 
 136
 00:07:36,222 --> 00:07:38,640
@@ -619,17 +659,19 @@ jornal.
 
 137
 00:07:38,725 --> 00:07:41,143
-Você precisa de mim, eu preciso de você, o
+- (imitando leiloeiro)
+- Você precisa de mim, eu preciso de você, o
 jornal precisa de nós dois!
 
 138
 00:07:41,227 --> 00:07:43,645
--Vendido, americano! - Tudo bem, vá em
-frente.
+- Vendido, americano!
+- Tudo bem, vá em frente.
 
 139
 00:07:43,730 --> 00:07:45,731
 - Ouça, Walter, por favor.
+- Mm-hmm.
 
 140
 00:07:45,815 --> 00:07:49,276
@@ -656,6 +698,7 @@ Eu não era satisfi
 145
 00:07:58,619 --> 00:08:00,996
 - Suponho que eu pedi em casamento?
+- Bem, você praticamente fez.
 
 146
 00:08:01,080 --> 00:08:04,916
@@ -674,7 +717,8 @@ esquecido.
 
 149
 00:08:09,464 --> 00:08:11,173
-- Você está perdendo o olho.
+- Por que, você
+- Está perdendo o olho.
 
 150
 00:08:11,257 --> 00:08:12,758
@@ -718,6 +762,7 @@ Sim, se você precisar, você precisa.
 
 159
 00:08:36,032 --> 00:08:38,575
+- Ele tinha que fazer.
 - Tudo acontece comigo.
 
 160
@@ -726,11 +771,13 @@ Sim, se você precisar, você precisa.
 
 161
 00:08:42,038 --> 00:08:43,538
-- O que houve, Walter? -Sweeney.
+- O que houve, Walter?
+- Sweeney.
 
 162
 00:08:43,623 --> 00:08:45,415
-- Ele pode muito bem estar.
+- Morto?
+- Ele pode muito bem ser.
 
 163
 00:08:45,500 --> 00:08:48,418
@@ -754,6 +801,7 @@ hospital. Não há senso de honra neste país?
 167
 00:08:56,511 --> 00:08:59,012
 - Não tem mais ninguém?
+- Não.
 
 168
 00:08:59,097 --> 00:09:01,348
@@ -770,13 +818,13 @@ A não ser que Hildy.
 
 171
 00:09:05,228 --> 00:09:08,438
-Não, não me incomode, você tem que me ajudar
-só desta vez.
+- Não, não me incomode.
+- Você tem que me ajudar só desta vez.
 
 172
 00:09:08,523 --> 00:09:10,941
-- Saia daqui, Duffy, estou ocupado, agora
-olhe, salve o fôlego.
+- Saia daqui, Duffy, estou ocupado.
+- Poupe a respiração.
 
 173
 00:09:11,025 --> 00:09:13,235
@@ -796,7 +844,8 @@ faça pelo jornal.
 
 176
 00:09:19,033 --> 00:09:22,369
-Se não fizer isso por amor, que tal
+- Desgraça, Svengali.
+- Se não fizer isso por amor, que tal
 dinheiro?
 
 177
@@ -806,18 +855,18 @@ dólares por semana.
 
 178
 00:09:24,539 --> 00:09:27,541
-- Escute-me, seu babuíno de cabeça turva. -
-Trinta e cinco dólares e nem um centavo a
-mais.
+- Ouça-me, seu babuíno de cabeça turva.
+- 35 dólares e nem um centavo a mais.
 
 179
 00:09:27,625 --> 00:09:29,417
-- Walter, vai ouvir? -Boa dor!
+- Walter, vai ouvir?
+- Que pena!
 
 180
 00:09:29,502 --> 00:09:32,003
-- Quanto o outro jornal vai te pagar? - Não
-há outro jornal.
+- Quanto o outro jornal vai te pagar?
+- Não há outro jornal.
 
 181
 00:09:32,088 --> 00:09:35,132
@@ -826,11 +875,12 @@ volta ao seu antigo salário.
 
 182
 00:09:35,216 --> 00:09:37,342
-- Tentando me matar de blackjack -Quero te
-mostrar uma coisa.
+- Tentando me enganar
+- Quero te mostrar uma coisa.
 
 183
 00:09:37,426 --> 00:09:39,344
+- Estou ocupado.
 - É um anel, dê uma boa olhada.
 
 184
@@ -870,36 +920,39 @@ o negócio do jornal.
 
 192
 00:10:04,912 --> 00:10:07,956
-- Eu sei o que desistir significaria para
-você.
+- Por que não?
+- Sei o que desistir significaria para você.
 
 193
 00:10:08,040 --> 00:10:10,125
-- O que significaria? - Isso mataria você!
+- O que significaria?
+- Isso mataria você!
 
 194
 00:10:10,209 --> 00:10:12,460
 - Não pode me vender isso, Walter Burns.
+- Quem disse que não posso?
 
 195
 00:10:12,545 --> 00:10:14,546
-- Você é um jornalista. - É por isso que
-estou desistindo.
+- Você é um jornalista.
+- Por isso estou desistindo.
 
 196
 00:10:14,630 --> 00:10:17,716
-Quero ir a algum lugar onde eu possa ser
+- Quero ir a algum lugar onde eu possa ser
 mulher.
+- Quer dizer, ser um traidor.
 
 197
 00:10:17,800 --> 00:10:19,801
-- Um traidor de quê? - Um traidor do
-jornalismo.
+- Um traidor de quê?
+- Traidor do jornalismo.
 
 198
 00:10:19,886 --> 00:10:23,346
-- Você é jornalista, Hildy, o que isso
-significa?
+- Você é jornalista, Hildy!
+- O que isso significa?
 
 199
 00:10:23,431 --> 00:10:26,391
@@ -957,7 +1010,8 @@ Onde conheceu esse homem?
 
 211
 00:10:56,714 --> 00:10:58,798
--Bermuda. -Rich, não é?
+- Bermudas.
+- Rico, não é?
 
 212
 00:10:58,883 --> 00:11:02,677
@@ -966,16 +1020,18 @@ cerca de 5.000 por ano.
 
 213
 00:11:02,762 --> 00:11:05,680
+- Qual é a fala dele?
 - Ele está no ramo de seguros.
 
 214
 00:11:05,765 --> 00:11:07,515
--Negócios de seguros?
+- Negócios de seguros?
+- Uh-huh.
 
 215
 00:11:07,600 --> 00:11:10,518
-- É um bom negócio, não é? - Claro, é
-honesto.
+- É um bom negócio, não é?
+- Oh, certamente, é honesto.
 
 216
 00:11:10,603 --> 00:11:12,520
@@ -1060,15 +1116,18 @@ Acho que não há mais nada na história.
 
 234
 00:12:05,616 --> 00:12:08,451
-- Até mais, Walter. - Até mais, Hildy.
+- Até mais, Walter.
+- Até mais, Hildy.
 
 235
 00:12:08,536 --> 00:12:11,288
 - E melhor sorte para você da próxima vez.
+- - Obrigado.
 
 236
 00:12:12,123 --> 00:12:14,374
--Hildy. - Huh?
+- Oh, Hildy.
+- Huh?
 
 237
 00:12:14,458 --> 00:12:19,462
@@ -1096,6 +1155,7 @@ minha esposa se casa.
 
 242
 00:12:34,061 --> 00:12:38,273
+- Onde ele está?
 - Ele está no trabalho, me esperando lá
 fora.
 
@@ -1109,8 +1169,8 @@ Não, Walter, não faria bem algum.
 
 245
 00:12:42,862 --> 00:12:45,530
-- Não tem medo, não é? - Com medo? Claro que
-não.
+- Não tem medo, não é?
+- - Claro que não.
 
 246
 00:12:45,614 --> 00:12:48,199
@@ -1119,11 +1179,12 @@ Então, vamos ver esse paragon.
 247
 00:12:48,284 --> 00:12:50,452
 - Ele é tão bom quanto você diz?
+- Ele está melhor.
 
 248
 00:12:50,536 --> 00:12:52,746
-- Então o que ele quer com você? - Agora
-você me pegou.
+- Então o que ele quer com você?
+- Agora você me pegou.
 
 249
 00:12:52,830 --> 00:12:54,873
@@ -1135,15 +1196,18 @@ Sinto muito, Hildy.
 
 251
 00:12:57,335 --> 00:12:58,918
-- Eu suponho que Bruce  Qual é o nome dele?
+- Acho que Bruce, qual é o nome dele?
+- Baldwin.
 
 252
 00:12:59,003 --> 00:13:00,754
-- Acho que ele abre portas para você.
+- Suponho que ele abre portas para você.
+- Ele tem.
 
 253
 00:13:00,838 --> 00:13:04,090
 - Quando está com uma dama, tira o chapéu.
+- Oh, sinto muito.
 
 254
 00:13:04,175 --> 00:13:06,634
@@ -1166,8 +1230,8 @@ mesma.
 
 258
 00:13:18,856 --> 00:13:22,025
-- Como vai, senhor? - Deve ser algum erro.
-Já sou casado.
+- Como vai, senhor?
+- Deve ser um erro, já sou casado.
 
 259
 00:13:22,109 --> 00:13:24,402
@@ -1180,7 +1244,8 @@ de novo, Sr. Baldwin.
 
 261
 00:13:28,783 --> 00:13:30,158
-- Não, meu nome é Sr. Burns.
+- Não, meu nome é
+- Sr. Burns.
 
 262
 00:13:30,242 --> 00:13:33,328
@@ -1189,8 +1254,8 @@ cartão.
 
 263
 00:13:33,412 --> 00:13:35,038
-- Sr. Queimaduras. Sr. Queimaduras. - Meu
-nome é
+- Sr. Burns.
+- Meu nome é
 
 264
 00:13:35,122 --> 00:13:37,624
@@ -1199,25 +1264,28 @@ Baldwin.
 
 265
 00:13:37,708 --> 00:13:40,293
-- Não ouvi o que você disse. - Eu ia dizer
-que meu nome
+- Não ouvi o que você disse.
+- Eu ia dizer que meu nome
 
 266
 00:13:40,378 --> 00:13:43,546
--O que há com você? - Sou Bruce Baldwin.
+- O que há com você?
+- Sou Bruce Baldwin.
 
 267
 00:13:43,631 --> 00:13:45,215
 - Você é Bruce Baldwin.
+- - Sim.
 
 268
 00:13:45,299 --> 00:13:48,635
-- Quem é ele? Quem é você? - Meu nome é Pete
-Davis.
+- - Quem é ele?
+- Meu nome é Pete Davis.
 
 269
 00:13:48,719 --> 00:13:51,304
 - Sr. Davis, isso é da sua conta?
+- Não.
 
 270
 00:13:51,389 --> 00:13:53,973
@@ -1244,6 +1312,7 @@ Não se importa se eu te chamar de Bruce?
 275
 00:14:04,485 --> 00:14:07,320
 - Afinal, somos praticamente parentes.
+- Não, de jeito nenhum.
 
 276
 00:14:07,405 --> 00:14:10,156
@@ -1272,8 +1341,8 @@ dizer velho há anos.
 281
 00:14:20,835 --> 00:14:24,337
 - Você sempre carrega um guarda-chuva,
-Bruce? - Bem, parecia um pouco nublado esta
-manhã.
+Bruce?
+- Bem, parecia um pouco nublado esta manhã.
 
 282
 00:14:24,422 --> 00:14:26,172
@@ -1286,18 +1355,19 @@ emergência.
 
 284
 00:14:29,885 --> 00:14:32,595
-- Acho melhor irmos andando. - Sim, é melhor
-irmos.
+- Acho melhor irmos andando.
+- Sim, é melhor irmos.
 
 285
 00:14:32,680 --> 00:14:35,723
-- Vou levá-los para almoçar, não disse a
+- Onde estamos indo?
+- Vou levá-los para almoçar, não contou a
 ele?
 
 286
 00:14:35,808 --> 00:14:39,018
-- Não, ela não fez. - Acho que ela queria te
-surpreender.
+- Não, ela não fez.
+- Acho que ela queria te surpreender.
 
 287
 00:14:39,103 --> 00:14:41,479
@@ -1317,11 +1387,13 @@ Olá, Gus.
 
 291
 00:14:52,032 --> 00:14:55,243
-Não me diga que é você, Hildy, não é outra.
+- Não me diga que é você, Hildy.
+- Não é outro, como tem sido?
 
 292
 00:14:55,327 --> 00:14:57,078
-- Não posso reclamar, estou com fome.
+- Não posso reclamar.
+- Eu posso, estou com fome.
 
 293
 00:14:57,163 --> 00:14:59,164
@@ -1329,19 +1401,23 @@ Arranja-me um sanduíche de carne assada.
 
 294
 00:14:59,248 --> 00:15:01,708
-- Com pão branco, ali, Bruce.
+- Desculpe.
+- - Com pão branco.
 
 295
 00:15:01,792 --> 00:15:04,419
-- Você, Hildy? - Vou ter o mesmo, eu acho.
+- Você, Hildy?
+- Vou ter o mesmo, eu acho.
 
 296
 00:15:04,503 --> 00:15:07,005
+- Você, senhor?
 - Sim, tudo bem para mim.
 
 297
 00:15:07,089 --> 00:15:09,924
 - Traga mostarda também, Gus.
+- Sim, senhor.
 
 298
 00:15:10,009 --> 00:15:12,302
@@ -1354,11 +1430,13 @@ ri)
 
 300
 00:15:15,055 --> 00:15:17,932
-- Bem, como está a sensação, Bruce?
+- Bem, como se sente, Bruce?
+- - Sim, senhor.
 
 301
 00:15:18,017 --> 00:15:21,186
 - Você está ficando uma ótima garotinha.
+- Eu percebo isso.
 
 302
 00:15:21,270 --> 00:15:25,857
@@ -1382,12 +1460,14 @@ sobre ela.
 
 306
 00:15:36,118 --> 00:15:38,786
+- Isso é bom.
 - Sim, você está recebendo outra coisa
 também.
 
 307
 00:15:38,871 --> 00:15:41,873
 - Você está ganhando um grande jornalista.
+- Sem orquídeas, Walter.
 
 308
 00:15:41,957 --> 00:15:45,752
@@ -1398,6 +1478,7 @@ vê-la ir.
 00:15:45,836 --> 00:15:48,129
 - Eu gostaria de acreditar que você quis
 dizer isso.
+- Eu falo sério.
 
 310
 00:15:48,214 --> 00:15:50,298
@@ -1414,9 +1495,9 @@ um homem para quem eu trabalharia.
 
 313
 00:15:56,138 --> 00:15:59,724
-- Eu te mataria se trabalhasse para mais
-alguém. - Ouviu isso, Bruce? Esse é o meu
-diploma.
+- Eu te mataria se você trabalhasse para
+mais alguém.
+- Ouviu, Bruce?
 
 314
 00:15:59,808 --> 00:16:02,519
@@ -1425,6 +1506,7 @@ Deve ser um negócio se for
 315
 00:16:02,603 --> 00:16:06,189
 - Hildy, tem certeza que quer parar?
+- O que quer dizer?
 
 316
 00:16:06,273 --> 00:16:09,609
@@ -1439,7 +1521,7 @@ ser, como você disse, um ser humano.
 318
 00:16:14,573 --> 00:16:19,077
 - E vou fazer você correr esse risco.
--Certamente. Não a deixaria ficar.
+- Claro, não a deixaria ficar.
 
 319
 00:16:19,161 --> 00:16:23,665
@@ -1448,16 +1530,18 @@ todas as coisas que eu não podia dar a ela.
 
 320
 00:16:23,749 --> 00:16:27,502
-- Sim, tudo que ela sempre quis era uma
-casa. - Vou tentar dar um.
+- Tudo o que ela sempre quis foi uma casa.
+- Vou tentar dar um.
 
 321
 00:16:27,586 --> 00:16:30,338
 - Sei que vai, onde vai morar?
+- Albany.
 
 322
 00:16:30,422 --> 00:16:33,466
--Albany, tem uma família lá em cima?
+- Albany, tem uma família lá em cima?
+- Só minha mãe.
 
 323
 00:16:33,551 --> 00:16:36,010
@@ -1514,8 +1598,10 @@ Albany é uma cidade de seguros muito boa.
 
 335
 00:17:12,506 --> 00:17:16,843
-- A maioria das pessoas lá tiram cedo. -
-Sim, bem, eu posso ver por que eles fariam.
+- A maioria das pessoas lá tiram cedo na
+vida.
+- Sim, bem, eu posso ver por que eles
+fariam.
 
 336
 00:17:16,927 --> 00:17:18,553
@@ -1555,7 +1641,8 @@ vivo, mas depois.
 
 343
 00:17:41,452 --> 00:17:42,869
-- É o que conta. - Claro.
+- É isso que conta.
+- - Claro.
 
 344
 00:17:42,953 --> 00:17:44,579
@@ -1564,9 +1651,11 @@ vivo, mas depois.
 345
 00:17:44,663 --> 00:17:46,247
 - Eu não entendo.
+- Ouch!
 
 346
 00:17:47,249 --> 00:17:50,209
+- Boa jogada.
 - Sinto muito, Gus, meu pé deve ter
 escorregado.
 
@@ -1576,25 +1665,29 @@ Oh. Tudo bem. O que gostaria de beber?
 
 348
 00:17:53,631 --> 00:17:56,174
-- Café, Gus. - Devo colocar rum? É um dia
-desagradável.
+- Café, Gus.
+- - Devo colocar rum?
 
 349
 00:17:56,258 --> 00:17:57,717
+- - Claro.
 - Eu também, Gus, por favor.
 
 350
 00:17:57,801 --> 00:17:59,385
-- E você, senhor? - Não para mim, obrigado.
+- E você, senhor?
+- Não para mim, obrigado.
 
 351
 00:17:59,470 --> 00:18:02,138
+- Vá em frente, Bruce.
 - Não, tenho muito que fazer esta tarde.
 
 352
 00:18:02,222 --> 00:18:05,516
 - Tenho que comprar os bilhetes, verificar a
 bagagem.
+- Faça isso amanhã, há muito tempo.
 
 353
 00:18:05,601 --> 00:18:09,812
@@ -1611,12 +1704,13 @@ Vai sair hoje às 4:00?
 
 356
 00:18:13,984 --> 00:18:15,818
-- Digamos, são apenas duas horas.
+- Mm-hmm.
+- - São só duas horas.
 
 357
 00:18:15,903 --> 00:18:18,988
-- Não nos dá muito tempo. - Não, e eu tenho
-muito o que fazer
+- Não nos dá muito tempo.
+- Não, e eu tenho muito o que fazer
 
 358
 00:18:19,073 --> 00:18:21,991
@@ -1625,7 +1719,8 @@ frente.
 
 359
 00:18:22,076 --> 00:18:25,286
-- Não é nada de novo, não se preocupe, Gus.
+- Não é nada de novo.
+- - Não importa.
 
 360
 00:18:25,371 --> 00:18:27,455
@@ -1658,7 +1753,8 @@ Vai dormir hoje e depois se casar amanhã?
 
 367
 00:18:43,889 --> 00:18:47,016
-- Bem, não é assim. - Bem, como é?
+- Bem, não é assim.
+- Bem, como é?
 
 368
 00:18:47,101 --> 00:18:49,602
@@ -1671,7 +1767,8 @@ vem.
 
 370
 00:18:52,189 --> 00:18:55,441
-- Mãe? - Não, minha mãe. Minha mãe.
+- Sua mãe chutou o balde.
+- Não, minha mãe.
 
 371
 00:18:55,526 --> 00:18:57,985
@@ -1704,6 +1801,7 @@ Sr. Burns, telefone.
 
 377
 00:19:12,710 --> 00:19:14,085
+- Para mim?
 - Sim, senhor.
 
 378
@@ -1748,6 +1846,7 @@ para Albany de sair da cidade?
 387
 00:19:42,531 --> 00:19:45,074
 - Podemos dinamizá-lo.
+- Podemos?
 
 388
 00:19:45,159 --> 00:19:48,369
@@ -1779,17 +1878,18 @@ Obrigado, Gus.
 
 394
 00:20:05,137 --> 00:20:07,388
-- Isso é um mau negócio. - O que houve,
-Walter?
+- Isso é um mau negócio.
+- O que houve, Walter?
 
 395
 00:20:07,473 --> 00:20:10,558
-- O caso Earl Williams. - Eu estive lendo
-sobre isso.
+- O caso Earl Williams.
+- Eu tenho lido sobre isso.
 
 396
 00:20:10,642 --> 00:20:12,685
-- É muito ruim. - Qual é o problema?
+- É muito ruim.
+- Qual é o problema?
 
 397
 00:20:12,770 --> 00:20:16,147
@@ -1803,11 +1903,13 @@ e eles vão enforcá-lo amanhã.
 
 399
 00:20:19,568 --> 00:20:20,902
-- Que pena. - Seu papel
+- Que pena.
+- Seu jornal.
 
 400
 00:20:20,986 --> 00:20:23,154
 - Você tem ficado do lado dele, não é?
+- Mm-hmm.
 
 401
 00:20:23,238 --> 00:20:26,616
@@ -1841,6 +1943,7 @@ não era responsável.
 
 407
 00:20:39,630 --> 00:20:43,591
+- Não é tão fácil.
 - Talvez não seja tão difícil também.
 
 408
@@ -1860,8 +1963,8 @@ outros.
 
 411
 00:20:51,767 --> 00:20:54,143
--Suponha que ele faça? - Qual é o seu plano,
-Hildy?
+- E se ele quiser?
+- Qual é o seu plano, Hildy?
 
 412
 00:20:54,228 --> 00:20:58,815
@@ -1886,16 +1989,18 @@ salvar a vida daquele pobre diabo.
 
 416
 00:21:07,699 --> 00:21:09,951
-- Uh-uh-uh. Não. - Você poderia...
+- - Não.
+- Você poderia, sim.
 
 417
 00:21:10,035 --> 00:21:11,744
 - Você vai embora, eu esqueci.
+- Isso mesmo.
 
 418
 00:21:11,829 --> 00:21:16,374
-- Quanto tempo levaria a entrevista? - Uma
-hora. Outro para escrevê-lo. Só isso.
+- Quanto tempo levaria a entrevista?
+- Uma hora, outra para escrever.
 
 419
 00:21:16,458 --> 00:21:19,252
@@ -1913,12 +2018,14 @@ escreva a entrevista.
 
 422
 00:21:24,091 --> 00:21:26,884
-- Você ainda é uma boa repórter. - Sabe que
-não posso escrever esse tipo de coisa.
+- Você ainda é um bom repórter.
+- Sabe que não posso escrever esse tipo de
+coisa.
 
 423
 00:21:26,969 --> 00:21:30,012
-- É preciso um toque de mulher, esse coração
+- É preciso o toque de uma mulher, esse
+coração
 - Não seja poético.
 
 424
@@ -1943,7 +2050,8 @@ enforcado amanhã.
 
 428
 00:21:43,610 --> 00:21:46,696
-- Walter, você discute com ela.
+- Walter, olhe.
+- Você discute com ela.
 
 429
 00:21:46,780 --> 00:21:49,073
@@ -1976,11 +2084,13 @@ vidas.
 
 435
 00:22:01,378 --> 00:22:03,588
--Pare, Walter, o lugar todo vai te ouvir.
+- Pare, Walter, o lugar todo vai te ouvir.
+- Parar o quê?
 
 436
 00:22:03,672 --> 00:22:05,464
-- Que ato. - Huh? Huh?
+- Que ato.
+- - Huh?
 
 437
 00:22:05,549 --> 00:22:09,302
@@ -2001,7 +2111,8 @@ Hildy, você ganhou, estou lambida.
 
 441
 00:22:18,770 --> 00:22:23,566
-- Não, os gêmeos eram do Walter, todos dele.
+- Não, os gêmeos eram de Walter.
+- Oh, não foi nada.
 
 442
 00:22:23,650 --> 00:22:26,569
@@ -2009,14 +2120,14 @@ Vamos esquecer, vamos começar tudo de novo.
 
 443
 00:22:26,653 --> 00:22:29,280
-- Vou oferecer uma proposta de negócios. -
-Não estamos interessados.
+- Vou oferecer uma proposta de negócios.
+- Não estamos interessados.
 
 444
 00:22:29,364 --> 00:22:33,034
-- Você vai estar interessado. Você é um
-jovem inteligente. - Não escute. Eu o
-conheço desde muito tempo.
+- Você vai se interessar, você é um jovem
+inteligente.
+- Não escute, eu o conheço desde o passado.
 
 445
 00:22:33,118 --> 00:22:36,579
@@ -2039,6 +2150,7 @@ Espere um minuto, Bruce.
 449
 00:22:45,005 --> 00:22:47,465
 - Walter, qual é a política?
+- - $25,000.
 
 450
 00:22:47,549 --> 00:22:48,799
@@ -2048,6 +2160,7 @@ Espere um minuto, Bruce.
 00:22:48,884 --> 00:22:52,094
 - Qual é a comissão sobre uma política de
 US$ 100 mil?
+- - Por volta de US$ 1.000.
 
 452
 00:22:52,179 --> 00:22:55,097
@@ -2057,10 +2170,12 @@ O que há de errado com US$ 1.000?
 00:22:55,182 --> 00:22:59,101
 - Quanto tempo levaria para que ele fosse
 examinado?
+- Posso chamar um médico em 20 minutos.
 
 454
 00:22:59,186 --> 00:23:01,520
-- Bem, pegue-o. - Fique fora disso.
+- Bem, pegue-o.
+- Fique fora disso.
 
 455
 00:23:01,605 --> 00:23:04,857
@@ -2074,8 +2189,8 @@ dele.
 
 457
 00:23:07,945 --> 00:23:11,489
-- Digamos que estou melhor do que nunca.
--Nunca foi nada para se gabar.
+- Diga, estou melhor do que nunca.
+- Nunca foi nada para se gabar.
 
 458
 00:23:11,573 --> 00:23:15,451
@@ -2094,14 +2209,13 @@ certificado.
 
 461
 00:23:22,084 --> 00:23:25,544
-- O que você acha que eu sou, um bandido? -
-Sim. Sem cheque certificado, sem história.
-Entendeu?
+- O que você acha que eu sou, um bandido?
+- Sem cheque, sem história, entendeu?
 
 462
 00:23:25,629 --> 00:23:29,048
-- Vai ser certificado, quero minhas
-digitais?
+- Vai ser certificado, quer minhas digitais?
+- Não, ainda tenho isso.
 
 463
 00:23:29,132 --> 00:23:31,133
@@ -2109,17 +2223,18 @@ Gus, quanto devo a você?
 
 464
 00:23:32,052 --> 00:23:35,972
-- Obrigado, querida. Oh, Bruce, desculpe.
+- Obrigado, querida.
+- Oh, desculpe.
 
 465
 00:23:36,056 --> 00:23:39,225
-- Quanto dinheiro tem com você? - Tudo o que
-temos  $500.
+- Quanto dinheiro você tem com você?
+- Tudo o que temos são 500 dólares.
 
 466
 00:23:39,309 --> 00:23:41,227
-- Me dê os $500. - Tenho que comprar os
-ingressos.
+- Me dê os $500.
+- Tenho que comprar os ingressos.
 
 467
 00:23:41,311 --> 00:23:43,854
@@ -2142,24 +2257,28 @@ Certo, mas lembre-se, é tudo o que temos.
 
 471
 00:23:52,656 --> 00:23:54,281
-- Eu sei. - Oh, Bruce.
+- Eu sei.
+- Oh, Bruce.
 
 472
 00:23:54,366 --> 00:23:55,825
-- Você tem uma mudança de dez?
+- Tem trocado de dez?
+- Eu só...
 
 473
 00:23:55,909 --> 00:23:59,120
-- Entende o que quero dizer, não é, Bruce? -
-Eu dei tudo que tinha para Hildy.
+- Entende o que quero dizer, não é, Bruce?
+- Eu dei tudo o que tinha para Hildy.
 
 474
 00:23:59,204 --> 00:24:00,913
-- Tudo o que me resta é  -Vamos, Hildy.
+- Tudo o que me resta é
+- Vamos, Hildy.
 
 475
 00:24:00,998 --> 00:24:03,624
-- Eu não. Assine. - Tudo bem.
+- Não eu, assine.
+- Tudo bem.
 
 476
 00:24:05,836 --> 00:24:07,253
@@ -2167,19 +2286,23 @@ Para o garçom.
 
 477
 00:24:07,337 --> 00:24:09,880
-- Vamos, Bruce. Realmente.
+- (Bruce ri)
+- Vamos, Bruce.
 
 478
 00:24:13,552 --> 00:24:15,720
 - Vou abrir por um centavo.
+- Eu entrei.
 
 479
 00:24:15,804 --> 00:24:18,347
-- Eu fico. - Wilcox 3-400.
+- Eu fico.
+- Wilcox 3-400.
 
 480
 00:24:18,432 --> 00:24:20,391
-- Estou dentro. Dois.
+- (telefone tocando)
+- - Estou dentro.
 
 481
 00:24:20,475 --> 00:24:23,352
@@ -2188,7 +2311,8 @@ está fazendo nada, Ernie.
 
 482
 00:24:23,437 --> 00:24:25,354
--E um para o traficante.
+- Eu vou levar dois.
+- E um para o traficante.
 
 483
 00:24:25,439 --> 00:24:29,775
@@ -2243,7 +2367,8 @@ Me dê a mesa.
 
 494
 00:24:55,552 --> 00:24:58,387
-- Esse cara é bom? - Descubra por si mesmo.
+- Esse cara é bom?
+- Descubra por si mesmo.
 
 495
 00:24:58,472 --> 00:25:01,724
@@ -2259,6 +2384,7 @@ Ele disse que eram sãs.
 00:25:03,518 --> 00:25:07,021
 - Aqui está a situação na véspera do
 enforcamento.
+- Vou pegar um pouco de fudge.
 
 498
 00:25:07,105 --> 00:25:09,815
@@ -2280,6 +2406,7 @@ geral dos radicais
 
 502
 00:25:17,032 --> 00:25:18,657
+- Pronto?
 - Na hora da execução.
 
 503
@@ -2300,50 +2427,57 @@ lobo.
 
 506
 00:25:30,128 --> 00:25:32,046
-- O que você tem? - Isso é bom?
+- O que você tem?
+- Isso é bom?
 
 507
 00:25:32,130 --> 00:25:35,674
-- Claro que parece bom daqui. -Hildy, quando
-você voltou?
+- - Está muito bom daqui.
+- Hildy, quando você voltou?
 
 508
 00:25:35,759 --> 00:25:38,010
-- Oi, Ernie. -Hiya, Hildy. Prazer em vê-lo.
+- Oi, Ernie.
+- Oi, Hildy, prazer em vê-la.
 
 509
 00:25:38,095 --> 00:25:40,888
-- Eu paguei 12 dólares por esse chapéu.
+- Onde conseguiu o chapéu?
+- Paguei 12 dólares por esse chapéu.
 
 510
 00:25:40,972 --> 00:25:43,432
+- Voltando ao trabalho?
 - É só uma aparição de despedida.
 
 511
 00:25:43,517 --> 00:25:45,726
--Vou fazer negócios sozinho. - O que está
-fazendo?
+- Vou fazer negócios por mim mesmo.
+- O que está fazendo?
 
 512
 00:25:45,811 --> 00:25:48,187
-- Vou me casar amanhã. - O que? De novo?
+- Vou me casar amanhã.
+- - De novo?
 
 513
 00:25:48,271 --> 00:25:50,815
-- Ela nunca vai aprender. - Estamos
-convidados para o casamento?
+- Ela nunca vai aprender.
+- Estamos convidados para o casamento?
 
 514
 00:25:50,899 --> 00:25:53,734
 - Posso usar você como dama de honra, Roy.
+- Uh-oh.
 
 515
 00:25:53,819 --> 00:25:56,904
-- Como está, Murphy? - Por que está se
-casando, Hildy?
+- Como está, Murphy?
+- Por que está se casando, Hildy?
 
 516
 00:25:56,988 --> 00:26:00,324
+- Não é da sua conta.
 - Você não está nos enganando, está, Hildy?
 
 517
@@ -2353,17 +2487,19 @@ Albany no trem das 6:00 hoje.
 
 518
 00:26:04,663 --> 00:26:06,872
-- O que quer dizer com três? - Para mim e
-para meu namorado.
+- O que quer dizer com três?
+- Para mim e para meu namorado.
 
 519
 00:26:06,957 --> 00:26:10,709
-- E chapéus fora, rapazes, sua querida mãe.
+- E tiram o chapéu, rapazes, sua querida
+mãe.
+- Isso é bom.
 
 520
 00:26:10,794 --> 00:26:13,963
-- Que tipo de casamento é esse? - Vai ficar
-tudo bem. Vou me acalmar.
+- Que tipo de casamento é esse?
+- Vai ficar tudo bem, vou me acalmar.
 
 521
 00:26:14,047 --> 00:26:15,965
@@ -2376,8 +2512,8 @@ ninar e saindo com didies?
 
 523
 00:26:19,219 --> 00:26:21,470
-- Trocando mentiras sobre a cerca dos
-fundos. - Uvas azedas.
+- Trocando mentiras por cima da cerca.
+- Uvas azedas.
 
 524
 00:26:21,555 --> 00:26:23,472
@@ -2395,7 +2531,8 @@ Central School está?
 
 527
 00:26:28,687 --> 00:26:32,439
-- Não há escola a esta hora do dia.
+- Nenhuma escola nesta hora do dia.
+- - Por que se importa?
 
 528
 00:26:32,524 --> 00:26:34,650
@@ -2403,6 +2540,7 @@ Achei que seria um bom fogo, só isso.
 
 529
 00:26:34,734 --> 00:26:36,569
+- (ludos)
 - O que é isso?
 
 530
@@ -2413,6 +2551,7 @@ manhã.
 531
 00:26:39,406 --> 00:26:42,032
 - Vou perder um bom enforcamento, Hildy.
+- Não estou interessado.
 
 532
 00:26:42,117 --> 00:26:44,118
@@ -2433,21 +2572,23 @@ Muito pouco respeito pela imprensa por aqui.
 
 536
 00:26:58,800 --> 00:27:01,343
-- Alguém me ligou? - Não que eu saiba.
+- Alguém me ligou?
+- Não que eu saiba.
 
 537
 00:27:01,428 --> 00:27:05,055
-- Walter sabe que vai se casar? - Acabei de
-almoçar com ele.
+- Walter sabe que vai se casar?
+- Acabei de almoçar com ele.
 
 538
 00:27:05,140 --> 00:27:08,225
-- Ele sabe que você está desistindo? - Sim,
-eu disse a ele. Mais alguma pergunta?
+- Ele sabe que você está desistindo?
+- Sim, eu disse a ele.
 
 539
 00:27:08,310 --> 00:27:10,394
-- Devo negociar com você? - Não tenho tempo.
+- Devo negociar com você?
+- Não tenho tempo.
 
 540
 00:27:10,478 --> 00:27:12,438
@@ -2465,8 +2606,8 @@ alienista do estado, sim.
 
 543
 00:27:18,111 --> 00:27:20,321
-- Quem é ele? O que ele faz? - Ele era um
-contador.
+- - O que ele faz?
+- Ele era um contador.
 
 544
 00:27:20,405 --> 00:27:24,241
@@ -2476,7 +2617,8 @@ Ele começa em US $ 20 por semana e depois de
 
 545
 00:27:24,326 --> 00:27:25,451
--Tem mais chiclete?
+- Tem mais chiclete?
+- Não.
 
 546
 00:27:25,535 --> 00:27:28,495
@@ -2486,6 +2628,7 @@ Williams perde o emprego.
 547
 00:27:28,580 --> 00:27:30,414
 - Não pode pegar outro?
+- Não.
 
 548
 00:27:30,498 --> 00:27:31,832
@@ -2506,20 +2649,22 @@ E faz alguns dos seus.
 
 552
 00:27:39,216 --> 00:27:41,050
-- Estou dentro.
+- Um centavo.
+- Eu entrei.
 
 553
 00:27:42,010 --> 00:27:42,051
-- Mais alguma coisa, doutor? - Não, isso é
-tudo, Sr. Queimaduras.
+- Algo mais, doutor?
+- Não, isso é tudo, Sr. Burns.
 
 554
 00:27:42,052 --> 00:27:45,971
-- Mais alguma coisa, doutor? - Não, isso é
-tudo, Sr. Queimaduras.
+- Algo mais, doutor?
+- Não, isso é tudo, Sr. Burns.
 
 555
 00:27:46,056 --> 00:27:49,016
+- Tudo bem?
 - Não tem nada com que se preocupar.
 
 556
@@ -2528,17 +2673,18 @@ Bom, bom. Como vai, Bruce?
 
 557
 00:27:51,311 --> 00:27:54,647
-- Só mais uma coisa. - Bom dia, Sr. Burns,
-Sr. Baldwin.
+- Só mais uma coisa.
+- Bom dia, Sr. Burns, Sr. Baldwin.
 
 558
 00:27:54,731 --> 00:27:57,107
-- Adeus, doutor, muito obrigado.
+- Adeus, doutor.
+- Bom dia, doutor.
 
 559
 00:27:57,192 --> 00:28:00,069
-- Quem é o beneficiário? - Com licença? Como
-é?
+- Quem é o beneficiário?
+- Com licença, com licença.
 
 560
 00:28:00,153 --> 00:28:03,489
@@ -2561,8 +2707,8 @@ que for?
 
 564
 00:28:12,582 --> 00:28:16,919
-- Eu acho que eu deveria cuidar dela. - Mas
-você vai cuidar dela, Bruce.
+- Eu sinto que deveria cuidar dela.
+- Mas você vai cuidar dela, Bruce.
 
 565
 00:28:17,003 --> 00:28:20,047
@@ -2591,8 +2737,8 @@ independente.
 
 570
 00:28:32,227 --> 00:28:35,145
-- Bem, eu também sou independente. - Eu sei
-que você é, Bruce. Eu sei que você é.
+- Bem, eu também sou independente.
+- Eu sei que você é, Bruce.
 
 571
 00:28:35,230 --> 00:28:37,690
@@ -2627,8 +2773,8 @@ Lavender e rendas velhas.
 
 578
 00:28:56,710 --> 00:28:59,503
-- Não consegue vê-la, Bruce? - Sim. Sim, eu
-posso.
+- Não consegue vê-la, Bruce?
+- Sim, posso.
 
 579
 00:28:59,587 --> 00:29:01,422
@@ -2645,8 +2791,8 @@ com dinheiro?
 
 582
 00:29:08,096 --> 00:29:11,807
-- Claro que sim, Bruce. - Claro, se você
-colocar dessa forma.
+- Claro que sim, Bruce.
+- Claro, se você colocar dessa forma.
 
 583
 00:29:12,517 --> 00:29:15,102
@@ -2693,7 +2839,8 @@ entrar em cena.
 
 593
 00:29:49,054 --> 00:29:52,139
-- Ei, Walter. - Nunca será. O que quer?
+- Ei, Walter.
+- - O que você quer?
 
 594
 00:29:52,223 --> 00:29:54,767
@@ -2706,19 +2853,23 @@ Com licença, Bruce.
 596
 00:29:58,521 --> 00:30:00,105
 - Você entendeu?
+- Sim.
 
 597
 00:30:00,190 --> 00:30:02,024
-- Onde está? Vamos. - Ali.
+- - Onde está?
+- Ali.
 
 598
 00:30:02,108 --> 00:30:05,694
+- Certificado?
 - Claro, mas Walter, isso é por US$ 2.500.
 
 599
 00:30:07,989 --> 00:30:11,158
-Bruce, aqui estamos, certificados e tudo
+- Bruce, aqui estamos, certificados e tudo
 mais.
+- Certificado.
 
 600
 00:30:12,035 --> 00:30:17,414
@@ -2729,6 +2880,7 @@ você.
 601
 00:30:17,499 --> 00:30:19,625
 - Mas ela saberá um dia.
+- Ah, sim.
 
 602
 00:30:19,709 --> 00:30:22,086
@@ -2746,11 +2898,13 @@ tribunais criminais.
 
 605
 00:30:27,467 --> 00:30:30,803
-- Sente-se, a operadora vai buscá-la.
+- Sente-se, o operador vai buscá-la.
+- - Obrigado.
 
 606
 00:30:32,055 --> 00:30:33,931
 - Com licença, sim?
+- - Sim.
 
 607
 00:30:34,015 --> 00:30:37,393
@@ -2766,7 +2920,8 @@ Comece a gritar.
 
 610
 00:30:40,897 --> 00:30:43,023
-- Hildegarde. - Obrigado.
+- Hildegarde.
+- - Obrigado.
 
 611
 00:30:43,858 --> 00:30:46,485
@@ -2774,8 +2929,8 @@ Hildy Johnson falando. Oh, olá, Bruce.
 
 612
 00:30:46,569 --> 00:30:49,071
-- Tenho um centavo. - Estamos jogando há uma
-hora!
+- Tenho um centavo.
+- Estamos jogando há uma hora!
 
 613
 00:30:49,155 --> 00:30:51,407
@@ -2803,6 +2958,7 @@ você?
 618
 00:31:02,961 --> 00:31:05,254
 - Estou no escritório do Sr. Burns.
+- Ele está aí?
 
 619
 00:31:06,131 --> 00:31:10,592
@@ -2828,7 +2984,8 @@ No seu chapéu, traz boa sorte.
 
 624
 00:31:25,024 --> 00:31:27,276
-- Nunca ouvi isso antes. - Nem eu.
+- Nunca ouvi isso antes.
+- Nem eu.
 
 625
 00:31:27,360 --> 00:31:31,905
@@ -2849,31 +3006,34 @@ Oh, sim. Tudo bem. Uh-huh.
 
 629
 00:31:52,177 --> 00:31:56,263
-- Sim, sim, eu vou dizer a ele. Adeus. -
-Está tudo bem?
+- Sim, sim, eu vou dizer a ele.
+- Tudo bem?
 
 630
 00:31:56,347 --> 00:31:58,807
--Hildy disse para dizer que ela vai
+- Hildy disse para dizer que ela vai
 trabalhar.
+- Tudo bem.
 
 631
 00:31:58,892 --> 00:32:00,976
 - Bem, eu devo ir agora.
+- Tudo bem.
 
 632
 00:32:01,060 --> 00:32:04,188
-Bruce, não se esqueça disso, pode chover.
+- Bruce, não se esqueça disso, pode chover.
+- Oh, obrigado.
 
 633
 00:32:04,272 --> 00:32:08,817
-- Não se importa se eu não te mostrar? -
-Não. Obrigado por tudo.
+- Não se importa se eu não te mostrar?
+- Não, obrigado por tudo.
 
 634
 00:32:08,902 --> 00:32:11,028
-- Com licença, o que disse? - Eu disse,
-obrigado por tudo.
+- Com licença, o que disse?
+- Eu disse, obrigado por tudo.
 
 635
 00:32:11,112 --> 00:32:14,156
@@ -2881,20 +3041,23 @@ Não me agradeça, eu deveria agradecê-lo.
 
 636
 00:32:14,240 --> 00:32:16,700
-- Até mais. - Até mais.
+- Até mais.
+- Até mais.
 
 637
 00:32:29,005 --> 00:32:32,508
--Olá, Hildy, o que está fazendo aqui?
+- Olá, Cooley.
+- -O que está fazendo aqui?
 
 638
 00:32:32,592 --> 00:32:35,719
-- Quero uma entrevista com Earl Williams. -
-Mm-mmm. Chega de entrevistas.
+- Quero uma entrevista com Earl Williams.
+- Sem mais entrevistas.
 
 639
 00:32:35,803 --> 00:32:36,970
--Ordens do xerife.
+- Por que não?
+- Ordens do xerife.
 
 640
 00:32:37,055 --> 00:32:39,681
@@ -2906,12 +3069,13 @@ Diga, é o seu dinheiro?
 
 642
 00:32:41,351 --> 00:32:42,809
-- Não acho que seja  - Vinte dólares.
+- Não acho que seja.
+- Vinte dólares.
 
 643
 00:32:42,894 --> 00:32:45,145
-- Sim, acho que sim. - Foi o que pensei.
-Vamos.
+- Sim, acho que talvez seja.
+- Foi o que pensei.
 
 644
 00:32:45,230 --> 00:32:47,856
@@ -2919,11 +3083,13 @@ Ei, Joe, abra aqui.
 
 645
 00:32:47,941 --> 00:32:49,983
-- Agora, Hildy, não demore.
+- Agora, Hildy, não fique.
+- Não vou demorar.
 
 646
 00:32:55,156 --> 00:32:57,074
-- Olá, Earl. - Olá.
+- Olá, Earl.
+- Olá.
 
 647
 00:32:57,158 --> 00:33:00,035
@@ -2932,8 +3098,8 @@ com você por alguns minutos?
 
 648
 00:33:00,119 --> 00:33:03,789
-- Não. Não tenho mais nada para fazer. -
-Acho que é isso.
+- Não, não tenho mais nada para fazer.
+- Acho que é isso.
 
 649
 00:33:07,835 --> 00:33:11,713
@@ -2943,8 +3109,8 @@ qualquer outra pessoa.
 
 650
 00:33:11,798 --> 00:33:14,258
-- Não queria matar aquele policial, é claro
-que não.
+- Não queria matar aquele policial, não é?
+- Claro que não.
 
 651
 00:33:14,342 --> 00:33:16,343
@@ -2970,8 +3136,8 @@ Depois de perder o emprego, o que fez?
 
 656
 00:33:29,607 --> 00:33:33,360
-- Tentei achar outro emprego. - Como você
-passou o tempo?
+- Tentei achar outro emprego.
+- Como você passou seu tempo?
 
 657
 00:33:33,444 --> 00:33:37,406
@@ -2985,7 +3151,9 @@ discursos?
 
 659
 00:33:40,577 --> 00:33:43,912
-- Quer dizer que esses caras falam demais?
+- Quer dizer, aqueles caras que falam
+demais?
+- Sim.
 
 660
 00:33:43,997 --> 00:33:45,914
@@ -2994,6 +3162,7 @@ Bem, eu não prestei atenção.
 661
 00:33:45,999 --> 00:33:48,250
 - Ouviu algo que eles disseram?
+- - Sim.
 
 662
 00:33:48,334 --> 00:33:51,712
@@ -3002,11 +3171,13 @@ particular?
 
 663
 00:33:51,796 --> 00:33:53,922
-- Havia um cara do que ele falou?
+- Havia um cara.
+- Do que ele falou?
 
 664
 00:33:54,007 --> 00:33:57,593
 - Ele falou sobre produção para uso.
+- Produção para uso.
 
 665
 00:33:57,677 --> 00:34:01,054
@@ -3014,8 +3185,8 @@ Sim, ele disse que tudo deveria ser usado.
 
 666
 00:34:01,139 --> 00:34:05,392
-- Faz bastante sentido. - Sim. Ele era um
-bom orador.
+- Faz bastante sentido.
+- Sim, ele era um bom orador.
 
 667
 00:34:05,476 --> 00:34:10,147
@@ -3024,7 +3195,8 @@ aquele policial vindo até você,
 
 668
 00:34:10,231 --> 00:34:12,399
-- O que você achou? - Não sei exatamente.
+- O que você achou?
+- Não sei exatamente.
 
 669
 00:34:12,483 --> 00:34:15,694
@@ -3033,23 +3205,28 @@ sido "produção para uso"?
 
 670
 00:34:15,778 --> 00:34:19,406
-- Não sei, para que serve uma arma, Earl?
+- Não sei, eu...
+- Para que serve uma arma, Earl?
 
 671
 00:34:19,490 --> 00:34:20,782
 - Uma arma?
+- Mmm.
 
 672
 00:34:20,867 --> 00:34:23,577
-- Para atirar, é claro.
+- - Para atirar, é claro.
+- Oh.
 
 673
 00:34:23,661 --> 00:34:26,121
-- E talvez por isso você tenha usado.
+- E talvez seja por isso que você usou.
+- Talvez.
 
 674
 00:34:26,205 --> 00:34:29,666
-- Parece razoável. - Sim. Sim, é.
+- Parece razoável.
+- Sim, é sim.
 
 675
 00:34:29,751 --> 00:34:32,210
@@ -3061,7 +3238,8 @@ Nunca tinha uma arma na mão.
 
 677
 00:34:35,715 --> 00:34:37,924
-- Claro que é. - Sim, foi o que pensei.
+- Claro que é.
+- Sim, foi o que pensei.
 
 678
 00:34:38,009 --> 00:34:39,468
@@ -3069,34 +3247,40 @@ Produção para uso.
 
 679
 00:34:39,552 --> 00:34:41,928
-- É simples, não é? - Muito simples.
+- É simples, não é?
+- Muito simples.
 
 680
 00:34:42,013 --> 00:34:44,806
-- Não há nada de louco nisso, não é? - Não,
-nada.
+- Não há nada de louco nisso, não é?
+- Não, nada mesmo.
 
 681
 00:34:44,891 --> 00:34:47,559
 - Você vai escrever sobre isso no seu
 jornal, não vai?
+- Pode apostar que sim.
 
 682
 00:34:47,644 --> 00:34:51,188
-- Quem te mandou as rosas? - Srta. Mollie
-Malloy. Ela é uma pessoa maravilhosa.
+- Quem te mandou as rosas?
+- Srta. Mollie Malloy, é uma pessoa
+maravilhosa.
 
 683
 00:34:51,272 --> 00:34:54,566
-- É a foto dela? - Sim. Ela é linda, não é?
+- É a foto dela?
+- Sim, ela é linda, não é?
 
 684
 00:34:54,651 --> 00:34:56,652
-- O tempo acabou, Hildy. - Tudo bem.
+- O tempo acabou, Hildy.
+- Tudo bem.
 
 685
 00:34:57,945 --> 00:35:01,156
-- Eu gosto de falar com você.
+- Acho que é tudo.
+- Gosto de falar com você.
 
 686
 00:35:01,240 --> 00:35:02,949
@@ -3112,13 +3296,13 @@ Boa sorte.
 
 689
 00:35:10,041 --> 00:35:10,248
-- Três senhoras, rapazes. - Você se saiu
-bem, não foi?
+- Três senhoras, rapazes.
+- Você se saiu bem, não foi?
 
 690
 00:35:10,249 --> 00:35:12,834
-- Três senhoras, rapazes. - Você se saiu
-bem, não foi?
+- Três senhoras, rapazes.
+- Você se saiu bem, não foi?
 
 691
 00:35:12,919 --> 00:35:15,003
@@ -3136,24 +3320,28 @@ quando ele queria ir para Hollywood.
 
 694
 00:35:20,218 --> 00:35:22,260
-- Ele tinha sido preso por incêndio
-criminoso.
+- Ele foi preso por incêndio criminoso.
+- Falsificação.
 
 695
 00:35:22,345 --> 00:35:23,595
-- Foi isso? - Sim.
+- Foi isso?
+- Sim.
 
 696
 00:35:23,680 --> 00:35:26,014
-- Me dê um pouco de troca.
+- Me dê um troco.
+- Oi, Mac.
 
 697
 00:35:26,099 --> 00:35:28,350
 - Ei, Stairway Sam.
+- Huh?
 
 698
 00:35:28,434 --> 00:35:30,477
 - Importa-se de acender algumas luzes?
+- - Claro.
 
 699
 00:35:30,561 --> 00:35:32,479
@@ -3162,12 +3350,14 @@ lugar.
 
 700
 00:35:32,563 --> 00:35:35,941
--Quem é esse cara com quem Hildy vai se
+- Quem é esse cara com quem Hildy vai se
 casar?
+- Não sei, Bruce alguma coisa.
 
 701
 00:35:36,025 --> 00:35:38,276
 - Dou o casamento seis meses.
+- Por que?
 
 702
 00:35:38,361 --> 00:35:40,862
@@ -3199,7 +3389,8 @@ importaria com uma loira bonita e grande.
 
 708
 00:35:56,713 --> 00:36:00,841
-Aposto que 10 para 1 não dura seis meses.
+- Com olhos castanhos.
+- Aposto que 10 para 1 não dura seis meses.
 
 709
 00:36:00,925 --> 00:36:03,844
@@ -3209,21 +3400,23 @@ esperando por aquele cara
 710
 00:36:03,928 --> 00:36:06,722
 - Bem, bem, Srta. Mollie Malloy.
+- Olá, Mollie.
 
 711
 00:36:06,806 --> 00:36:09,641
--Oi, Mollie. Como estão os truques? - Eu
-tenho procurado por vocês vagabundos.
+- Oi, Mollie, como estão os truques?
+- Eu tenho procurado por vocês vagabundos.
 
 712
 00:36:09,726 --> 00:36:12,102
--Venha pagar uma ligação para Williams? -
-Ele está do outro lado do pátio.
+- Veio para pagar uma ligação sobre
+Williams?
+- Ele está do outro lado do pátio.
 
 713
 00:36:12,186 --> 00:36:14,438
-- É melhor se apressar. - Rosas bonitas que
-você enviou para Earl.
+- É melhor se apressar.
+- Rosas bonitas que você enviou para Earl.
 
 714
 00:36:14,522 --> 00:36:16,523
@@ -3231,16 +3424,18 @@ O que quer que eles façam amanhã de manhã?
 
 715
 00:36:16,607 --> 00:36:19,443
-- Muitos sábios, não é? - Você está
-terminando o jogo, Mollie.
+- Muitos caras sábios, não é?
+- Você está terminando o jogo, Mollie.
 
 716
 00:36:19,527 --> 00:36:21,611
-- O que quer? - Eu vim para
+- O que quer?
+- Eu vim para
 
 717
 00:36:23,114 --> 00:36:26,867
-Vim te dizer o que penso de todos vocês.
+- Vim te dizer o que penso de todos vocês.
+- Mantenha sua camisa.
 
 718
 00:36:26,951 --> 00:36:29,828
@@ -3268,6 +3463,7 @@ Você inventou isso.
 723
 00:36:42,175 --> 00:36:45,761
 - E sobre ter um ninho de amor com ele.
+- Você fez, não foi?
 
 724
 00:36:45,845 --> 00:36:48,555
@@ -3276,6 +3472,7 @@ o jogaram na casa da morte.
 
 725
 00:36:48,639 --> 00:36:51,641
+- Isso é mentira!
 - Todo mundo sabe que você é a namorada
 dele.
 
@@ -3286,6 +3483,7 @@ Conheci o Sr. Williams uma vez na vida.
 727
 00:36:53,603 --> 00:36:54,895
 - Quantos?
+- Dois.
 
 728
 00:36:54,979 --> 00:36:58,523
@@ -3295,6 +3493,7 @@ chapéu e o casaco, como um cachorro doente.
 729
 00:36:58,608 --> 00:37:00,692
 - Um dia antes do tiroteio.
+- Me dê uma.
 
 730
 00:37:00,777 --> 00:37:04,613
@@ -3308,7 +3507,8 @@ estar no mesmo emprego por 14 anos.
 
 732
 00:37:08,868 --> 00:37:10,452
--Apostas de 20 centavos.
+- Quem aposta?
+- Aposte 20 centavos.
 
 733
 00:37:10,536 --> 00:37:13,038
@@ -3339,8 +3539,8 @@ vi até aquele dia no julgamento.
 
 739
 00:37:29,096 --> 00:37:31,807
-Claro que fui testemunha dele! - E que
-testemunha.
+- Claro que fui testemunha dele!
+- E que testemunha.
 
 740
 00:37:31,891 --> 00:37:33,850
@@ -3353,13 +3553,14 @@ e não como um animal, e eu disse isso!
 
 742
 00:37:37,063 --> 00:37:39,981
-- Aqui é a sala de imprensa, estamos
-ocupados!
+- Aqui é a sala de imprensa.
+- Vá ver seu namorado.
 
 743
 00:37:40,066 --> 00:37:43,527
-- Ele tem um quarto bonito, não vai demorar
-muito, ele deixou uma ligação para as 7h.
+- Sim, ele tem um bom quarto.
+- Ele não vai demorar muito, ele deixou uma
+ligação para as 7h.
 
 744
 00:37:43,611 --> 00:37:47,531
@@ -3398,13 +3599,13 @@ Certo, saia daqui.
 
 752
 00:38:16,686 --> 00:38:19,229
-- Tire as mãos de mim! - Vamos, Mollie,
-vamos sair daqui.
+- Tire as mãos de mim!
+- Vamos, Mollie, vamos sair daqui.
 
 753
 00:38:19,313 --> 00:38:21,356
-- Eles não são humanos, eu sei, são
-jornalistas.
+- Eles não são humanos.
+- Eu sei, são jornalistas.
 
 754
 00:38:21,440 --> 00:38:24,860
@@ -3414,7 +3615,8 @@ escrever mentiras!
 
 755
 00:38:24,944 --> 00:38:27,946
-- Eu sei, Mollie. - Por que não me ouvem?
+- Eu sei, Mollie.
+- Por que não me ouvem?
 
 756
 00:38:28,030 --> 00:38:30,657
@@ -3435,6 +3637,7 @@ Ela voltará em um minuto.
 760
 00:38:57,643 --> 00:39:00,061
 - Querem jogar mais cartas?
+- Não.
 
 761
 00:39:00,146 --> 00:39:02,647
@@ -3475,7 +3678,8 @@ Desculpe, desculpe.
 
 770
 00:39:46,275 --> 00:39:48,944
-- Ooh! Ow! - Oi, xerife. Como vai?
+- Ooh!
+- Oi, xerife, como vai?
 
 771
 00:39:49,028 --> 00:39:52,781
@@ -3484,22 +3688,24 @@ aqui?
 
 772
 00:39:52,865 --> 00:39:55,575
-Bruce estava com problemas, e a preguiça se
-apressa em defender o filhote.
+- Bruce estava com problemas.
+- Lioness corre para defender o filhote.
 
 773
 00:39:55,660 --> 00:39:58,078
-- Mas o cara esquece o Hankie, a mamãe vai
+- Mas...
+- O homem esquece o Hankie, a mamãe vai
 limpar o nariz.
 
 774
 00:39:58,162 --> 00:40:02,499
-- Ainda dou seis meses para esse casamento.
+- Ainda dou esse casamento seis meses.
 - Não sei do que estão falando.
 
 775
 00:40:02,583 --> 00:40:05,627
-- O que quer, Pete? - Oh, uh, uh
+- O que quer, Pete?
+- Oh, uh, uh
 
 776
 00:40:05,711 --> 00:40:07,921
@@ -3508,7 +3714,8 @@ rapazes.
 
 777
 00:40:08,005 --> 00:40:09,255
--Pete? - Huh? O que?
+- Pete?
+- O que foi?
 
 778
 00:40:09,340 --> 00:40:13,218
@@ -3563,6 +3770,7 @@ Ele não vai achá-lo louco porque não é.
 
 789
 00:40:38,369 --> 00:40:40,412
+- (todos rindo)
 - Agora, seja sério, rapazes.
 
 790
@@ -3586,6 +3794,7 @@ favor.
 794
 00:40:51,382 --> 00:40:53,925
 - E por favor, não me chame de Pinky!
+- Por que não?
 
 795
 00:40:54,010 --> 00:40:56,720
@@ -3595,6 +3804,7 @@ Hartwell.
 796
 00:40:56,804 --> 00:40:59,055
 - Para que serve o "B"?
+- Bull.
 
 797
 00:40:59,140 --> 00:41:02,934
@@ -3612,20 +3822,23 @@ encontraram o relógio nele.
 
 800
 00:41:08,774 --> 00:41:11,151
-- Mas eu nunca roubei, por favor, Bruce.
+- Mas eu nunca roubei
+- Por favor, Bruce, e quem o acusou?
 
 801
 00:41:11,235 --> 00:41:13,486
--Diamond Louie, o maior bandido da cidade. -
-Eu sei. Não é bom, Hildy.
+- Diamond Louie, o maior bandido da cidade.
+- Não é bom, Hildy.
 
 802
 00:41:13,571 --> 00:41:15,655
-- Não me deixe sair com "Hildy".
+- Não me deixe sair, vai deixá-lo sair?
+- Não.
 
 803
 00:41:15,740 --> 00:41:17,282
-- Nunca roubei Bruce, por favor.
+- Eu nunca roubei
+- Bruce, por favor.
 
 804
 00:41:17,366 --> 00:41:19,951
@@ -3641,11 +3854,12 @@ comigo.
 00:41:22,705 --> 00:41:25,832
 - Não consigo pensar em inimigos que eu
 tenha.
+- Tenho certeza que não tem nenhum, Br.
 
 807
 00:41:25,916 --> 00:41:29,044
-- Você tem o cheque? - Oh, sim. Eu tenho
-isso aqui.
+- Você tem o cheque?
+- Sim, eu tenho aqui.
 
 808
 00:41:29,128 --> 00:41:32,172
@@ -3668,15 +3882,18 @@ poderia.
 
 812
 00:41:41,599 --> 00:41:43,725
+- Por que?
 - Bem, ele é um cara muito legal, Hildy.
 
 813
 00:41:43,809 --> 00:41:46,102
-- Oh! - Oh, sim. Eu descobri isso.
+- Oh!
+- Sim, descobri isso.
 
 814
 00:41:46,187 --> 00:41:49,105
-- O que houve? - Perdi minha carteira!
+- O que houve?
+- Perdi minha carteira!
 
 815
 00:41:49,190 --> 00:41:53,693
@@ -3685,8 +3902,8 @@ melhor me dar o cheque também.
 
 816
 00:41:53,778 --> 00:41:56,404
-- E essa foto de nós em Bermudas - Não se
-preocupe, Bruce.
+- E essa foto nossa nas Bermudas
+- Não se incomode, Bruce.
 
 817
 00:41:56,489 --> 00:41:58,823
@@ -3744,8 +3961,9 @@ bondosa que ela já conheceu."
 
 829
 00:42:35,986 --> 00:42:39,739
-- Eu pergunto, essa garota pode escrever uma
-entrevista?
+- Eu pergunto a vocês, aquela garota pode
+escrever uma entrevista?
+- Ela vai fazer até que alguém apareça.
 
 830
 00:42:39,824 --> 00:42:42,283
@@ -3906,12 +4124,13 @@ vou pensar.
 
 862
 00:44:12,625 --> 00:44:15,251
-- Cadê meu chapéu? - Estou? Alô?
+- Onde está meu chapéu?
+- Alô?
 
 863
 00:44:15,336 --> 00:44:17,921
-- Oh, Sr. Queimaduras? Sim, ela ainda está
-aqui. - Me dê isso!
+- Sr. Burns? Sim, ela ainda está aqui.
+- Me dê isso!
 
 864
 00:44:20,341 --> 00:44:22,008
@@ -3927,8 +4146,8 @@ Onde está o meu Oh, lá está.
 
 867
 00:44:25,888 --> 00:44:28,556
-- Olá, doutor. Desculpem o atraso. - Está
-tudo bem.
+- Olá, doutor, desculpe o atraso.
+- Está tudo bem.
 
 868
 00:44:28,641 --> 00:44:31,059
@@ -3942,7 +4161,8 @@ conveniência deles.
 
 870
 00:44:33,896 --> 00:44:35,855
-- Olá, Earl. - Olá.
+- Olá, Earl.
+- Olá.
 
 871
 00:44:35,940 --> 00:44:38,274
@@ -3952,6 +4172,7 @@ Chicago.
 872
 00:44:38,359 --> 00:44:40,276
 - Sempre atrás de mim para entrevistas.
+- Sim, eu também.
 
 873
 00:44:40,361 --> 00:44:43,529
@@ -3960,11 +4181,12 @@ quando terminasse aqui.
 
 874
 00:44:43,614 --> 00:44:45,949
-- Não se importa, não é? - Bem, isso não é
-ético, doutor.
+- Não se importa, não é?
+- Bem, isso não é ético, doutor.
 
 875
 00:44:46,033 --> 00:44:48,243
+- Oh?
 - Todas as declarações devem vir de mim.
 
 876
@@ -3978,8 +4200,8 @@ do caso e você...
 
 878
 00:44:54,708 --> 00:44:58,211
-- Tiraríamos nossas fotos juntas? - Sim,
-sim, apertando as mãos.
+- Tiraríamos nossas fotos juntas?
+- Sim, sim, apertando as mãos.
 
 879
 00:44:58,295 --> 00:45:00,213
@@ -4004,6 +4226,7 @@ mais algumas perguntas para você.
 00:45:11,016 --> 00:45:13,184
 - Xerife, você se importa em apagar as
 luzes?
+- Claro, doutor.
 
 884
 00:45:13,269 --> 00:45:15,687
@@ -4029,10 +4252,12 @@ Sou inocente, não foi minha culpa.
 
 889
 00:45:28,158 --> 00:45:29,867
-- Bem, Murph. - Envie-nos um cartão postal.
+- Bem, Murph.
+- Envie-nos um cartão postal.
 
 890
 00:45:29,952 --> 00:45:31,619
+- Isso eu vou fazer.
 - Até mais, "Yonson".
 
 891
@@ -4047,7 +4272,8 @@ sucesso.
 
 893
 00:45:37,001 --> 00:45:39,002
-- Adeus, seus escravos assalariados.
+- Adeus!
+- Até mais, seus escravos assalariados.
 
 894
 00:45:39,086 --> 00:45:42,547
@@ -4062,7 +4288,8 @@ esqueça seu amigo, Hildy Johnson.
 
 896
 00:45:46,677 --> 00:45:49,304
-Quando a estrada além se desdobrar
+- Não vamos.
+- Quando a estrada além se desdobra
 
 897
 00:45:49,388 --> 00:45:53,016
@@ -4074,7 +4301,8 @@ Quando a estrada além se desdobrar
 
 899
 00:45:55,227 --> 00:45:58,396
-- Cuidado! É um jailbreak!
+- (Fogo continua)
+- Cuidado, é um jailbreak!
 
 900
 00:46:01,817 --> 00:46:05,111
@@ -4091,7 +4319,8 @@ Bloqueie o portão, ele vai tentar o portão!
 
 903
 00:46:09,533 --> 00:46:11,826
-- Quem fugiu? Quem era? - Earl Williams!
+- Quem escapou?
+- Earl Williams!
 
 904
 00:46:11,910 --> 00:46:14,120
@@ -4099,22 +4328,25 @@ Bloqueie o portão, ele vai tentar o portão!
 
 905
 00:46:15,164 --> 00:46:17,874
-- Olá. Rápido. Isso é importante. - Me dê a
-mesa.
+- -Alô, rápido, isso é importante.
+- Me dê a mesa.
 
 906
 00:46:18,000 --> 00:46:20,084
-- Flash. Earl Williams acabou de escapar.
--Jailbreak. - Ainda não sei.
+- Earl Williams acabou de escapar.
+- Jailbreak.
+- Ainda não sei.
 
 907
 00:46:20,169 --> 00:46:21,878
-- Te ligo de volta. - William levou um pó. -
-Fui sobre a parede.
+- Te ligo de volta.
+- Williams tomou um pó.
+- Fui sobre a parede.
 
 908
 00:46:21,962 --> 00:46:23,713
-- Eu não sei de nada ainda!
+- Não sei de nada ainda!
+- Te ligo de volta.
 
 909
 00:46:23,797 --> 00:46:25,757
@@ -4202,8 +4434,8 @@ até a rua.
 
 928
 00:47:55,556 --> 00:47:57,640
-- Se o fizerem, não vão falar. - Olá,
-querida. Me dê a mesa.
+- Se o fizerem, não vão falar.
+- Olá, querida, me dê a mesa.
 
 929
 00:47:57,724 --> 00:47:59,892
@@ -4255,12 +4487,13 @@ do prefeito.
 
 939
 00:48:19,329 --> 00:48:21,998
-- Depois de tudo que fiz por você. - Howard
-Schuster, tio do xerife.
+- Depois de tudo que fiz por você.
+- Howard Schuster, tio do xerife.
 
 940
 00:48:22,082 --> 00:48:23,833
-- Do lado da mãe dele. - Olá, Jim?
+- Do lado da mãe dele.
+- Olá, Jim?
 
 941
 00:48:23,917 --> 00:48:25,835
@@ -4295,12 +4528,13 @@ policiais do xerife Hartwell.
 
 948
 00:48:39,516 --> 00:48:42,268
-- Lá se vai outra senhora de esfoliação!
+- Lá se vai outra senhora de scrup!
+- Foi só uma ferida na carne.
 
 949
 00:48:42,352 --> 00:48:45,146
-- Eles a levaram ao hospital. -McCue
-falando. Me dê a mesa.
+- Eles a levaram para o hospital.
+- McCue falando, me dê a mesa.
 
 950
 00:48:45,230 --> 00:48:46,898
@@ -4318,11 +4552,13 @@ Williams foi visto embarcando
 
 953
 00:48:51,904 --> 00:48:54,489
-- Liga de volta!
+- (fogo)
+- Te ligo de volta!
 
 954
 00:48:54,573 --> 00:48:57,241
-- Pensei que tivesse ido embora.
+- Pensei que tinha ido embora.
+- Eu também pensei.
 
 955
 00:48:57,326 --> 00:48:59,368
@@ -4431,7 +4667,7 @@ Hartwell  "B" para cérebros.
 
 977
 00:50:04,309 --> 00:50:07,144
-Não brinca!
+[Ri pelo nariz] Não brinca!
 
 978
 00:50:08,480 --> 00:50:11,315
@@ -4486,8 +4722,8 @@ está esperando em um táxi por mim.
 
 989
 00:50:37,926 --> 00:50:41,262
-- Estamos com pressa. - Espere um minuto.
-Ei, venha aqui.
+- Estamos com pressa.
+- Espere um pouco.
 
 990
 00:50:41,346 --> 00:50:44,390
@@ -4496,7 +4732,8 @@ ao prédio dos tribunais criminais.
 
 991
 00:50:44,474 --> 00:50:46,392
-- O nome dele é Bruce Baldwin. - Como ele é?
+- O nome dele é Bruce Baldwin.
+- Como ele é?
 
 992
 00:50:46,476 --> 00:50:49,228
@@ -4505,6 +4742,7 @@ Sabe, Ralph Bellamy.
 
 993
 00:50:49,313 --> 00:50:50,855
+- Oh, ele?
 - Você pode lidar com isso?
 
 994
@@ -4539,8 +4777,8 @@ Só a falsificação 450. Onde posso obtê-lo?
 
 1001
 00:51:09,041 --> 00:51:12,251
-- Oh, eu tenho isso em mim. - Basta uma
-coincidência. Leve para Hildy.
+- Oh, eu tenho isso em mim.
+- É uma coincidência, leve para Hildy.
 
 1002
 00:51:12,336 --> 00:51:14,754
@@ -4558,8 +4796,8 @@ dinheiro chegar.
 
 1005
 00:51:23,889 --> 00:51:26,641
-- Olá, Hildy. Ainda está aqui? - Não, estou
-em Niagara Falls.
+- Olá, Hildy, ainda está aqui?
+- Não, estou em Niagara Falls.
 
 1006
 00:51:26,725 --> 00:51:30,603
@@ -4604,12 +4842,14 @@ algum lugar.
 
 1014
 00:51:51,500 --> 00:51:53,459
+- (anels de telefone)
 - Aqui está o pagamento.
 
 1015
 00:51:53,543 --> 00:51:57,380
 - Eles chamaram o garoto Peter Hartwell
 DeWolfe.
+- Sala de imprensa.
 
 1016
 00:51:57,464 --> 00:52:00,383
@@ -4695,17 +4935,18 @@ naquele Walter Burns
 
 1035
 00:52:59,526 --> 00:53:02,319
-- Espere um minuto, posso ajudar com o que
-quiser?
+- Espere um pouco, posso ajudar?
+- Quanto dinheiro você tem?
 
 1036
 00:53:02,404 --> 00:53:03,612
-- $ 1,80. - Sessenta e quatro centavos.
+- $1,80.
+- Sessenta e quatro centavos.
 
 1037
 00:53:03,697 --> 00:53:06,449
-- Bem-vindo a ele. - Obrigado. É melhor
-comprar uma anuidade.
+- Bem-vindo a ele.
+- É melhor comprar uma anuidade.
 
 1038
 00:53:06,533 --> 00:53:09,952
@@ -4718,17 +4959,18 @@ talvez ele nos dê um.
 
 1040
 00:53:12,789 --> 00:53:14,665
-- Que tal um depoimento, prefeito?
+- Que tal uma declaração, prefeito?
+- Não me importe agora.
 
 1041
 00:53:14,750 --> 00:53:17,084
-- Tenho muito em mente. - Sua honra não dirá
-nada.
+- Tenho muito em mente.
+- Sua honra não dirá nada.
 
 1042
 00:53:17,169 --> 00:53:19,170
-- Você viu o xerife Hartwell? - É difícil
-dizer.
+- Você viu o Xerife Hartwell?
+- É difícil dizer.
 
 1043
 00:53:19,254 --> 00:53:21,088
@@ -4741,8 +4983,8 @@ Meritíssimo?
 
 1045
 00:53:23,216 --> 00:53:26,886
-- Claro, vamos pressionar em 20 minutos. -
-Não tenho nada a dizer. Não neste momento.
+- Claro, vamos pressionar em 20 minutos.
+- Não tenho nada a dizer, não neste momento.
 
 1046
 00:53:26,970 --> 00:53:29,096
@@ -4755,12 +4997,13 @@ fuga?
 
 1048
 00:53:30,891 --> 00:53:33,476
-Esperem um pouco, rapazes, não tão rápido,
-nos dêem uma declaração sobre a eleição.
+- Esperem um pouco, rapazes.
+- Nos dê uma declaração sobre a eleição.
 
 1049
 00:53:33,560 --> 00:53:36,061
 - Que efeito isso terá sobre os eleitores?
+- Nenhum.
 
 1050
 00:53:36,146 --> 00:53:39,607
@@ -4774,6 +5017,7 @@ cidade?
 
 1052
 00:53:41,943 --> 00:53:43,611
+- Baloney.
 - Olhe, Sr. Prefeito, por favor.
 
 1053
@@ -4816,6 +5060,7 @@ revolta vermelha amanhã?
 
 1061
 00:54:05,801 --> 00:54:08,052
+- Que revolta vermelha?
 - Não haverá revolta vermelha.
 
 1062
@@ -4826,6 +5071,7 @@ milícia.
 1063
 00:54:10,639 --> 00:54:12,515
 - Me faça reescrever.
+- Pode me citar.
 
 1064
 00:54:12,599 --> 00:54:14,934
@@ -4867,46 +5113,53 @@ prefeito.
 
 1072
 00:54:37,916 --> 00:54:40,459
--Desculpem, rapazes, tenho muito que fazer.
+- Desculpem, rapazes, tenho muito que fazer.
+- Pare de ficar parado, Pinky!
 
 1073
 00:54:40,544 --> 00:54:42,086
-- Quem projetou isso? - Foram os Reds?
+- Quem projetou isso?
+- Foram os Reds?
 
 1074
 00:54:42,170 --> 00:54:43,462
-- Quem era você?
+- Não!
+- - Quem era?
 
 1075
 00:54:43,547 --> 00:54:46,090
-- Eu? Não! Eu o localizei. - Williams?
+- Não, eu o localizei.
+- Williams?
 
 1076
 00:54:46,174 --> 00:54:49,093
+- Para onde?
 - Onde ele morava, eu tinha uma dica.
 
 1077
 00:54:49,177 --> 00:54:51,804
+- Por que não disse?
 - O esquadrão de rifles está saindo.
 
 1078
 00:54:51,888 --> 00:54:54,181
-- Tire-me daqui! - Apanhe-os se se apressar.
-Por favor.
+- Tire-me daqui!
+- Pegue-os se você se apressar.
 
 1079
 00:54:54,266 --> 00:54:57,184
-- Pete, quero falar com você. - Tenho muito
-o que fazer.
+- Pete, quero falar com você.
+- Tenho muito o que fazer.
 
 1080
 00:54:57,269 --> 00:54:59,311
-- Veja aqui, Fred. - Pete, você acabou.
+- Veja aqui, Fred.
+- Pete, você acabou.
 
 1081
 00:54:59,396 --> 00:55:03,023
-- Quer dizer que já terminei? - Estou
-tirando seu nome do bilhete.
+- Quer dizer que eu terminei?
+- Estou tirando seu nome do bilhete.
 
 1082
 00:55:03,108 --> 00:55:05,192
@@ -4934,6 +5187,7 @@ caso.
 
 1087
 00:55:15,662 --> 00:55:17,913
+- (Brincar)
 - Há 200 mil votos em jogo.
 
 1088
@@ -4951,10 +5205,12 @@ O que quer dizer? Ele fugiu!
 
 1091
 00:55:25,046 --> 00:55:26,922
-- O que você quer?
+- O que quer?
+- Eu...
 
 1092
 00:55:27,007 --> 00:55:29,216
+- O que quer?
 - Você é o xerife Hartwell?
 
 1093
@@ -4968,17 +5224,18 @@ xerife. Tenho uma mensagem do governador.
 
 1095
 00:55:34,681 --> 00:55:37,433
-- O que vem do governador? - Foi um alívio
-para Earl Williams.
+- O que vem do governador?
+- Foi um alívio para Earl Williams.
 
 1096
 00:55:37,517 --> 00:55:39,351
-- Para quem? -Earl Williams' reprime.
+- Para quem?
+- Earl Williams' reprimenda.
 
 1097
 00:55:39,436 --> 00:55:41,854
-- Você disse que não haveria um alívio. - Eu
-não sabia disso.
+- Você disse que não haveria um alívio.
+- Eu não sabia disso.
 
 1098
 00:55:41,938 --> 00:55:44,398
@@ -4987,16 +5244,20 @@ fazer com você.
 
 1099
 00:55:44,482 --> 00:55:46,901
--Quem mais estava lá quando ele te deu isso?
+- Quem mais estava lá quando ele te deu
+isso?
+- Ele estava pescando.
 
 1100
 00:55:46,985 --> 00:55:50,195
-- Chame o governador, ele não está lá, ele
-está fora, atirando em patos.
+- Chame o governador.
+- Ele não está lá, está fora de tiro de
+pato.
 
 1101
 00:55:50,280 --> 00:55:52,615
 - Comprei um chapéu vermelho.
+- Tiro em pato.
 
 1102
 00:55:52,699 --> 00:55:55,367
@@ -5015,6 +5276,7 @@ anos, mas jogou pinochle.
 1105
 00:56:01,416 --> 00:56:03,751
 - Eu nunca conheci o homem.
+- Política pura.
 
 1106
 00:56:03,835 --> 00:56:06,503
@@ -5023,12 +5285,13 @@ pensar rápido.
 
 1107
 00:56:06,588 --> 00:56:09,715
-- O que vamos dizer aos repórteres? - A
-festa acabou por sua causa.
+- O que vamos dizer aos repórteres?
+- A festa acabou por sua causa.
 
 1108
 00:56:09,799 --> 00:56:13,010
--Diga que quero sua renúncia agora.
+- Oh, Fred!
+- Diga que quero sua renúncia agora.
 
 1109
 00:56:13,094 --> 00:56:15,554
@@ -5040,7 +5303,8 @@ O que? Para onde? Para onde?
 
 1111
 00:56:18,099 --> 00:56:19,892
-- Santo Moisés, segure a escuta!
+- - Santo Moisés, segure a escuta!
+- O que foi?
 
 1112
 00:56:19,976 --> 00:56:23,354
@@ -5050,32 +5314,36 @@ casa dele.
 1113
 00:56:23,438 --> 00:56:25,940
 - Diga para segurarem o telefone.
+- Eu fiz, segure a escuta!
 
 1114
 00:56:26,024 --> 00:56:28,233
--Cobre esse transmissor!
+- Cobrir o transmissor!
+- Cobrir
 
 1115
 00:56:28,318 --> 00:56:31,904
-- Ouça. Você nunca chegou com isso. - Sim,
-eu disse. Lembra?
+- Ouça, você nunca chegou com isso.
+- Sim, eu fiz.
 
 1116
 00:56:31,988 --> 00:56:34,990
-- Entrei por aquela porta. - Quanto dinheiro
-você ganha?
+- Eu entrei por aquela porta.
+- Quanto dinheiro você ganha?
 
 1117
 00:56:35,075 --> 00:56:36,200
+- Huh?
 - Qual é o seu salário?
 
 1118
 00:56:36,284 --> 00:56:39,119
-- Quarenta dólares por semana. -Quer ganhar
-$350 por mês?
+- Quarenta dólares por semana.
+- Gostaria de ganhar US$ 350 por mês?
 
 1119
 00:56:39,204 --> 00:56:42,623
+- Quase US$ 100 por semana.
 - Não, eu não podia pagar quem, eu?
 
 1120
@@ -5085,20 +5353,24 @@ escritório da seladora da cidade.
 
 1121
 00:56:46,127 --> 00:56:47,628
-- No selador da cidade.
+- No quê?
+- Cidade selante.
 
 1122
 00:56:47,712 --> 00:56:49,755
-- Eu deveria trabalhar, espere um minuto!
+- Eu deveria trabalhar.
+- Espere um minuto, estou em conferência!
 
 1123
 00:56:49,839 --> 00:56:51,924
 - Minha esposa não quer que eu faça isso.
+- Por que não?
 
 1124
 00:56:52,008 --> 00:56:54,718
-Minha esposa mora no campo com minha
+- Minha esposa mora no país com minha
 família.
+- Tudo bem.
 
 1125
 00:56:54,803 --> 00:56:57,137
@@ -5106,6 +5378,7 @@ Traga-a aqui, pagaremos todas as despesas.
 
 1126
 00:56:57,222 --> 00:57:00,015
+- Não, acho que não.
 - Pelo amor de Deus, por que não?
 
 1127
@@ -5132,15 +5405,18 @@ O que você diz?
 
 1132
 00:57:11,778 --> 00:57:14,279
-- Me coloca em um buraco peculiar.
+- Me coloca em um tipo de buraco peculiar.
+- Não, não tem.
 
 1133
 00:57:14,364 --> 00:57:16,240
 - Lembre-se, você nunca entregou isso.
+- Sim, eu disse.
 
 1134
 00:57:16,324 --> 00:57:18,826
 - Não, você foi pego no trânsito.
+- Não, eu vim.
 
 1135
 00:57:18,910 --> 00:57:21,704
@@ -5149,7 +5425,8 @@ ver.
 
 1136
 00:57:21,788 --> 00:57:23,747
-- Espere um minuto. - Mas como eu sei?
+- Espere um minuto.
+- Mas como eu sei
 
 1137
 00:57:23,832 --> 00:57:26,083
@@ -5158,10 +5435,12 @@ Venha me ver amanhã. Qual o seu nome?
 1138
 00:57:26,167 --> 00:57:27,793
 - Pettibone, qual é o seu?
+- Pettibone?
 
 1139
 00:57:27,877 --> 00:57:28,919
-- Sério?
+- - Sério?
+- Não.
 
 1140
 00:57:29,004 --> 00:57:31,380
@@ -5171,6 +5450,7 @@ manter a boca fechada.
 1141
 00:57:31,464 --> 00:57:33,048
 - Estou cansada de qualquer maneira.
+- Vá para este endereço.
 
 1142
 00:57:33,133 --> 00:57:36,468
@@ -5179,17 +5459,19 @@ mandou.
 
 1143
 00:57:36,553 --> 00:57:39,888
-- Aqui estão $50 por conta. - Pode esperar,
-Olsen? Eu te conto em um minuto.
+- Aqui estão US$ 50 por conta.
+- Pode esperar, Olsen?
 
 1144
 00:57:39,973 --> 00:57:42,641
 - Você esqueceu de me dizer o que faz um
 selador da cidade.
+- Eu explico amanhã.
 
 1145
 00:57:42,726 --> 00:57:44,560
-- É difícil? - Não, não, calma. Muito fácil.
+- É difícil?
+- Não, não, fácil.
 
 1146
 00:57:44,644 --> 00:57:46,854
@@ -5198,26 +5480,28 @@ esposa
 
 1147
 00:57:46,938 --> 00:57:48,564
-- Vamos consertar isso também.
+- Nós vamos consertar isso também.
+- Minha esposa?
 
 1148
 00:57:48,648 --> 00:57:52,109
-- Sim, conserte qualquer coisa. Vá em
-frente. -Fred, eles ainda estão no telefone.
+- - Sim, conserte qualquer coisa.
+- Fred, eles ainda estão no telefone.
 
 1149
 00:57:52,193 --> 00:57:54,361
 - Diga para atirarem para matar.
+- O que?
 
 1150
 00:57:54,446 --> 00:57:56,405
-- Você ouviu o que eu disse. - Mas o alívio,
-Fred.
+- Você ouviu o que eu disse.
+- Mas o alívio, Fred.
 
 1151
 00:57:56,489 --> 00:57:59,742
-- Faça o que eu digo. - Olá, Olsen? Atire
-para matar.
+- Faça o que eu digo.
+- Alô, Olsen, atire para matar.
 
 1152
 00:57:59,826 --> 00:58:02,536
@@ -5233,7 +5517,9 @@ Oi, Hildy.
 
 1155
 00:58:09,377 --> 00:58:11,670
-- Sua hiena descruzada, eu gostaria de...
+- Sua hiena de cruzamento duplo, eu gostaria
+de
+- O que houve?
 
 1156
 00:58:11,755 --> 00:58:14,339
@@ -5242,11 +5528,13 @@ puxou para o Sr. Baldwin desta vez?
 
 1157
 00:58:14,424 --> 00:58:15,966
+- Quem, eu?
 - Você e aquele seu albino.
 
 1158
 00:58:16,051 --> 00:58:17,551
 - Está falando de Evangeline?
+- Nenhum outro.
 
 1159
 00:58:17,635 --> 00:58:20,679
@@ -5265,10 +5553,12 @@ também.
 1162
 00:58:25,226 --> 00:58:26,852
 - Trouxe esse dinheiro?
+- Oh, sim.
 
 1163
 00:58:26,936 --> 00:58:29,813
--400 dólares.
+- 400 dólares.
+- 450.
 
 1164
 00:58:30,398 --> 00:58:33,358
@@ -5276,18 +5566,19 @@ Não pode culpar um cara por tentar.
 
 1165
 00:58:33,443 --> 00:58:35,611
-- É melhor me dar um recibo. - Vou te dar
-uma cicatriz.
+- É melhor me dar um recibo.
+- Vou te dar uma cicatriz.
 
 1166
 00:58:35,695 --> 00:58:38,489
--E eu vou levar a carteira do Sr. Baldwin
-também.
+- Tenho muitos deles.
+- E eu também vou levar a carteira do Sr.
+Baldwin.
 
 1167
 00:58:38,573 --> 00:58:41,408
-- Sr. O Baldwin o quê? - A bolsa dele.
-Vamos. Vamos, Louie.
+- O quê do Sr. Baldwin?
+- A carteira. Vamos, Louie!
 
 1168
 00:58:41,493 --> 00:58:44,787
@@ -5325,7 +5616,8 @@ Burns me teria em Alcatraz em uma hora.
 
 1175
 00:59:01,304 --> 00:59:02,888
-- Não é uma má ideia. - Aqui, pegue.
+- Não é uma má ideia.
+- Aqui, pegue.
 
 1176
 00:59:02,972 --> 00:59:04,473
@@ -5368,7 +5660,8 @@ Sim, é isso mesmo, produção para uso.
 
 1185
 00:59:38,508 --> 00:59:40,592
-- Não quer machucar seu amigo.
+- Você não quer machucar seu amigo.
+- Não se mexa!
 
 1186
 00:59:40,677 --> 00:59:43,887
@@ -5410,8 +5703,8 @@ ninguém.
 
 1194
 01:00:06,035 --> 01:00:09,079
-- Foi o que pensei. - Espere um minuto. Onde
-você vai?
+- Foi o que pensei.
+- Espere um minuto, onde você vai?
 
 1195
 01:00:09,164 --> 01:00:11,707
@@ -5427,7 +5720,8 @@ Mas não quero isso, só quero ficar em paz.
 
 1198
 01:00:16,629 --> 01:00:19,339
-- Não vou pegar ninguém. - Sim, você vai.
+- Não vou pegar ninguém.
+- Sim, você vai, vai atrás de mim de novo.
 
 1199
 01:00:19,424 --> 01:00:21,758
@@ -5435,6 +5729,7 @@ Mas não quero isso, só quero ficar em paz.
 
 1200
 01:00:22,802 --> 01:00:24,511
+- (cantar a arma)
 - Me dê isso.
 
 1201
@@ -5443,12 +5738,13 @@ Acho que disparei todas as conchas.
 
 1202
 01:00:28,266 --> 01:00:30,767
-- Não pude passar por aquele tiro, saberão
-que está aqui!
+- Eu não poderia passar
+- Eles saberão que você está aqui!
 
 1203
 01:00:30,852 --> 01:00:34,188
 - Não me importo, não tenho medo de morrer.
+- Pare com isso.
 
 1204
 01:00:34,272 --> 01:00:36,648
@@ -5457,8 +5753,8 @@ entregou a arma.
 
 1205
 01:00:36,733 --> 01:00:38,650
-- Fique quieto. - Me acordando no meio da
-noite.
+- Fique quieto.
+- Me acordando no meio da noite.
 
 1206
 01:00:38,735 --> 01:00:40,819
@@ -5467,8 +5763,9 @@ entendem.
 
 1207
 01:00:40,904 --> 01:00:44,323
-- Queria que me levassem de volta e me
-enforcassem.
+- Cale a boca.
+- Eu gostaria que eles me levassem de volta
+e me enforcassem.
 
 1208
 01:00:44,407 --> 01:00:46,241
@@ -5476,8 +5773,8 @@ Eles vão se você não ficar quieto.
 
 1209
 01:00:46,326 --> 01:00:49,620
-- Não poderia passar por outro dia assim. -
-Talvez você ache que eu poderia.
+- Não poderia passar por outro dia assim.
+- Talvez você ache que eu poderia.
 
 1210
 01:00:50,496 --> 01:00:52,497
@@ -5513,7 +5810,8 @@ assassino!
 
 1217
 01:01:10,183 --> 01:01:12,601
-- Fique quieto, Earl. Espere um minuto!
+- (Brincar)
+- Fique no chão, Earl.
 
 1218
 01:01:12,685 --> 01:01:15,979
@@ -5527,7 +5825,8 @@ batendo na porta?
 
 1220
 01:01:18,107 --> 01:01:20,317
-- Vamos! Deixe-me entrar! - Quem é?
+- Deixe-me entrar!
+- Quem é?
 
 1221
 01:01:20,401 --> 01:01:23,237
@@ -5535,25 +5834,28 @@ Sou eu, Mollie Malloy, abra a porta!
 
 1222
 01:01:24,239 --> 01:01:26,490
-- O que quer, Mollie? -Tenho que achar
+- O que quer, Mollie?
+- Tenho que encontrar
 
 1223
 01:01:26,574 --> 01:01:28,575
-- Onde estão todos? - Eles não estão aqui.
-Todos se foram.
+- Onde estão todos?
+- Eles não estão aqui, todos se foram.
 
 1224
 01:01:28,660 --> 01:01:31,578
 - Por favor, me diga onde eles foram.
+- Não sei, estou ocupado.
 
 1225
 01:01:31,663 --> 01:01:33,664
-- Importa-se de correr? - Eles o cercaram.
+- Se importa de correr?
+- Eles o cercaram.
 
 1226
 01:01:33,748 --> 01:01:36,750
-- Eles vão matá-lo como um cachorro. - Eles
-estão procurando por você também. Saia.
+- Eles vão matá-lo como um cachorro.
+- Eles estão procurando por você também.
 
 1227
 01:01:36,834 --> 01:01:39,628
@@ -5566,8 +5868,8 @@ Quarto.
 
 1229
 01:01:42,632 --> 01:01:45,425
-- Oh, é onde ele costumava  - Earl: Mollie.
-Mollie, não vá.
+- Oh, é onde ele costumava
+- Mollie, não vá.
 
 1230
 01:01:45,510 --> 01:01:47,970
@@ -5575,7 +5877,8 @@ Entre, Mollie, arrume uma cadeira.
 
 1231
 01:01:50,598 --> 01:01:52,724
-- Olá, Mollie. - Como entrou aqui?
+- Olá, Mollie.
+- Como entrou aqui?
 
 1232
 01:01:52,809 --> 01:01:56,186
@@ -5584,11 +5887,13 @@ Realmente não.
 
 1233
 01:01:56,271 --> 01:01:58,397
-- Eu sei. -Hildy (suspiro): Fique quieto.
+- Eu sei.
+- - Cale-se.
 
 1234
 01:01:58,481 --> 01:02:01,024
-- Você acredita em mim, não é, Mollie?
+- Acredita em mim, não acredita, Mollie?
+- Claro, eu acredito em você.
 
 1235
 01:02:01,109 --> 01:02:03,944
@@ -5605,7 +5910,8 @@ quieto.
 
 1238
 01:02:10,868 --> 01:02:12,953
-- Quero tirá-lo daqui. - Está louco?
+- Quero tirá-lo daqui.
+- Está louco?
 
 1239
 01:02:13,037 --> 01:02:15,163
@@ -5615,6 +5921,7 @@ sem ser visto.
 1240
 01:02:15,248 --> 01:02:16,748
 - Mas eles vão encontrá-lo.
+- Eu sei.
 
 1241
 01:02:16,833 --> 01:02:18,583
@@ -5635,12 +5942,13 @@ Quem trancou a porta?
 
 1245
 01:02:24,549 --> 01:02:26,591
+- (batendo)
 - É tarde demais.
 
 1246
 01:02:26,676 --> 01:02:29,011
-- Não, não é. Earl, entre nesta mesa. - Qual
-é o uso?
+- Earl, entre nesta mesa.
+- Qual é o uso?
 
 1247
 01:02:29,095 --> 01:02:31,096
@@ -5648,59 +5956,68 @@ Vamos, entre.
 
 1248
 01:02:35,852 --> 01:02:38,603
-- Abram! - Se junte. Tudo bem.
+- Abram!
+- - Se organize.
 
 1249
 01:02:38,688 --> 01:02:40,105
+- (chorando)
 - Sente-se.
 
 1250
 01:02:40,189 --> 01:02:43,191
-- Tudo bem, tudo bem. Estou indo.
+- (Pounding continua)
+- Tudo bem, tudo bem, estou indo.
 
 1251
 01:02:45,570 --> 01:02:49,364
-- Está tentando derrubar o prédio? - Obtendo
-exclusividade. Temos ligações para
+- Está tentando derrubar o prédio?
+- Temos ligações para o meu quarto.
 
 1252
 01:02:49,449 --> 01:02:51,491
-- O que ela está fazendo aqui? - Pegue
-alguns sais com cheiro.
+- O que ela está fazendo aqui?
+- Pegue alguns sais com cheiro.
 
 1253
 01:02:51,576 --> 01:02:53,994
-- O que houve? - Veio aqui e teve histeria.
+- O que houve?
+- Veio aqui e teve histeria.
 
 1254
 01:02:54,078 --> 01:02:55,912
+- Parece muito doente.
 - Como se sente, garoto?
 
 1255
 01:02:55,997 --> 01:02:57,956
-- Não me sinto tão bem. - Arranja água?
+- Não me sinto tão bem.
+- Arranja água?
 
 1256
 01:02:58,041 --> 01:02:59,541
-- Eu vou buscá-lo. -Faz algo por você?
+- Eu vou buscá-lo.
+- Faz algo por você?
 
 1257
 01:02:59,625 --> 01:03:01,209
+- Não.
 - Você não parece doente para mim.
 
 1258
 01:03:01,294 --> 01:03:03,462
-- Você não encontrou a Williams, não é
-engraçado?
+- Você não encontrou a Williams, não é?
+- Não é engraçado?
 
 1259
 01:03:03,546 --> 01:03:05,464
-- Sim? Onde ele está? - Deixe-me em paz,
-sim?
+- Onde ele está?
+- Deixe-me em paz, sim?
 
 1260
 01:03:05,548 --> 01:03:07,883
-- Tudo bem. Me dê a mesa. - Não faz mal.
+- Me dê a mesa.
+- Não há mal em pedir.
 
 1261
 01:03:07,967 --> 01:03:09,968
@@ -5718,8 +6035,8 @@ seu ouvido.
 
 1264
 01:03:16,601 --> 01:03:19,186
-- Hildy, pensei que tinha ido embora. -
-Esperando dinheiro do Walter.
+- Hildy, pensei que tinha ido embora.
+- Esperava dinheiro do Walter.
 
 1265
 01:03:19,270 --> 01:03:21,396
@@ -5727,7 +6044,8 @@ Que perseguição. Me dê Emil.
 
 1266
 01:03:21,481 --> 01:03:23,398
-- Alguma novidade, rapazes?
+- (falando)
+- Alguma notícia, rapazes?
 
 1267
 01:03:23,483 --> 01:03:25,942
@@ -5741,6 +6059,7 @@ conecte. Olá, Mollie, como está?
 1269
 01:03:29,864 --> 01:03:32,115
 - Ei, pessoal, isso parece bom.
+- Te ligo de volta.
 
 1270
 01:03:32,200 --> 01:03:35,410
@@ -5750,23 +6069,24 @@ sob sua praça.
 
 1271
 01:03:35,495 --> 01:03:37,496
-- Diga para ela se levantar. - Procuramos em
-todos os outros lugares.
+- Diga para ela se levantar.
+- Nós procuramos em todos os outros lugares.
 
 1272
 01:03:37,580 --> 01:03:40,665
-- Não quer sair com ele? - Tenho que ficar
-por aqui. Eu vou cobrir esse fim.
+- Não quer sair com ele?
+- Tenho que ficar por aqui, vou cobrir esse
+fim.
 
 1273
 01:03:40,750 --> 01:03:43,543
-- Já gastei US$ 1,40 em táxis. - Não vamos
-mais sair.
+- Já gastei US$ 1,40 em táxis.
+- Não vamos mais sair.
 
 1274
 01:03:43,628 --> 01:03:45,962
-- Não importa, Sargento. Rasgue. - Quem
-tirou as sombras?
+- Não importa, Sargento, rasgue.
+- Quem puxou as sombras?
 
 1275
 01:03:46,047 --> 01:03:47,881
@@ -5800,8 +6120,9 @@ chegou ao chão?
 
 1281
 01:04:07,402 --> 01:04:10,362
--Estou fingindo que não há nenhum Earl
+- Estou fingindo que não há nenhum Earl
 Williams.
+- Ele poderia pular para este telhado.
 
 1282
 01:04:10,446 --> 01:04:11,655
@@ -5838,8 +6159,8 @@ quietos.
 
 1289
 01:04:26,087 --> 01:04:29,339
-- Não vou vagar por toda parte. - Um grande
-grupo de repórteres que você é.
+- Não vou vagar por toda parte.
+- Um grande grupo de repórteres que você é.
 
 1290
 01:04:29,424 --> 01:04:32,134
@@ -5862,12 +6183,13 @@ como Williams pegou a arma.
 
 1294
 01:04:39,976 --> 01:04:42,352
-- Você contrabandeou a arma para Williams?
+- Você contrabandeou a arma para a Williams?
+- Eu não fiz nada.
 
 1295
 01:04:42,437 --> 01:04:44,771
-- Venha limpar, Mollie. - Deixe a garota em
-paz.
+- Venha limpar, Mollie.
+- Deixe a garota em paz.
 
 1296
 01:04:44,856 --> 01:04:46,273
@@ -5875,7 +6197,8 @@ Então?
 
 1297
 01:04:46,357 --> 01:04:49,234
-- Sra. Baldwin, mãe, não me "mãe".
+- Sra. Baldwin.
+- Não me diga "mãe".
 
 1298
 01:04:49,318 --> 01:04:51,945
@@ -5889,8 +6212,8 @@ deveria se casar amanhã.
 
 1300
 01:04:54,824 --> 01:04:57,784
-- Estarei com você em cinco minutos. - Você
-não precisa ir.
+- Estarei com você em cinco minutos.
+- Você não precisa ir.
 
 1301
 01:04:57,869 --> 01:05:00,787
@@ -5899,8 +6222,8 @@ para sempre, até onde eu sei.
 
 1302
 01:05:00,872 --> 01:05:03,623
-- Você e aquele assassino que pegou. - O que
-é isso? Que assassino?
+- Você e aquele assassino que pegou.
+- O que é isso?
 
 1303
 01:05:03,708 --> 01:05:06,501
@@ -5909,22 +6232,23 @@ assassinos.
 
 1304
 01:05:06,586 --> 01:05:08,879
-- Que assassino você pegou? - Não sei do que
-ela está falando.
+- Que assassino você pegou?
+- Não sei do que ela está falando.
 
 1305
 01:05:08,963 --> 01:05:11,339
-- Eu nunca disse nada disso. - Estou citando
-meu filho.
+- Eu nunca disse nada disso.
+- Estou citando meu filho.
 
 1306
 01:05:11,424 --> 01:05:14,009
 - E ele nunca mentiu para mim.
+- Isso é ridículo.
 
 1307
 01:05:14,093 --> 01:05:16,344
-- Eu nunca disse nada assim! - Sim, você
-fez.
+- Eu nunca disse nada assim!
+- Sim, você fez.
 
 1308
 01:05:16,429 --> 01:05:21,183
@@ -5934,11 +6258,12 @@ o assassino, ela tem tudo em jogo.
 1309
 01:05:21,267 --> 01:05:24,019
 - Quem você está segurando?
+- Deixe-me ir.
 
 1310
 01:05:24,103 --> 01:05:26,855
-- Não sei onde ele está. -Pare com isso.
-Pare!
+- Não sei onde ele está.
+- Pare com isso!
 
 1311
 01:05:26,939 --> 01:05:29,649
@@ -5952,15 +6277,17 @@ Sou o único que sabe.
 1313
 01:05:31,444 --> 01:05:33,069
 - Onde está a Williams?
+- Tente descobrir.
 
 1314
 01:05:33,154 --> 01:05:35,739
-- Vamos, Mollie, fale, agora quer que eu
-fale?
+- Vamos, Mollie.
+- Agora quer que eu fale?
 
 1315
 01:05:35,823 --> 01:05:37,657
-- Claro, não é engraçado.
+- - Claro.
+- Não é engraçado.
 
 1316
 01:05:37,742 --> 01:05:41,328
@@ -5969,18 +6296,18 @@ minuto, e agora quer que eu fale.
 
 1317
 01:05:41,412 --> 01:05:43,622
-- Não diga nada a eles, Mollie. - Eu sei o
-que estou fazendo.
+- Não diga nada a eles, Mollie.
+- Eu sei o que estou fazendo.
 
 1318
 01:05:43,706 --> 01:05:46,166
-- Fique fora disso, Hildy. - Por que não me
-ouviu?
+- Fique fora disso, Hildy.
+- Por que não me ouviu?
 
 1319
 01:05:46,250 --> 01:05:48,585
-- Solte isso! - Mantenha as mãos longe de
-mim.
+- Pare com isso!
+- Mantenha suas mãos longe de mim.
 
 1320
 01:05:48,669 --> 01:05:51,171
@@ -5988,7 +6315,8 @@ Para que você possa escrever mais mentiras.
 
 1321
 01:05:51,255 --> 01:05:53,465
-- Para que possa vender mais papéis.
+- Então você pode vender mais papéis.
+- Não importa.
 
 1322
 01:05:53,549 --> 01:05:57,427
@@ -6010,19 +6338,23 @@ Chame a ambulância, alguém, alguém.
 
 1326
 01:06:09,023 --> 01:06:12,692
+- Ela está morta.
 - Não, ela não está morta, está se mexendo!
 
 1327
 01:06:16,155 --> 01:06:17,864
 - Querida, você viu isso?
+- Onde ele está?
 
 1328
 01:06:17,949 --> 01:06:19,616
-- Ela pulou pela janela. - Onde ele está?
+- Ela pulou pela janela.
+- Onde ele está?
 
 1329
 01:06:19,700 --> 01:06:22,077
--Hildy, onde você tem a Williams?
+- Ela não está morta.
+- Hildy, onde você conseguiu Williams?
 
 1330
 01:06:22,161 --> 01:06:24,955
@@ -6031,25 +6363,28 @@ se matou.
 
 1331
 01:06:25,039 --> 01:06:27,207
+- Como está?
 - Me tire daqui, não aguento mais.
 
 1332
 01:06:27,291 --> 01:06:29,376
-- Fique quieto, está bem sentado.
+- Fique quieto, você está bem.
+- O que tem aí?
 
 1333
 01:06:29,460 --> 01:06:32,379
-- Quem é você? Quem é ela? - Esta é a Sra.
-Baldwin, a mãe de Bruce.
+- Quem é você?
+- Esta é a Sra. Baldwin, a mãe de Bruce.
 
 1334
 01:06:32,463 --> 01:06:33,838
 - O que está fazendo?
+- Cale a boca!
 
 1335
 01:06:33,923 --> 01:06:36,883
-- Não vou! Você está fazendo algo errado. -
-Tire-a daqui.
+- Não vou, você está fazendo algo errado.
+- Tire-a daqui.
 
 1336
 01:06:36,968 --> 01:06:39,344
@@ -6065,17 +6400,18 @@ Faça com que ela não fale com ninguém.
 
 1339
 01:06:44,684 --> 01:06:46,518
-- Não pode fazer isso. - O que eu digo a
-eles?
+- Não pode fazer isso.
+- O que eu digo a eles?
 
 1340
 01:06:46,602 --> 01:06:49,396
-- Diga que é um caso de Dt. - Não se
-preocupe, mãe. Isso é apenas temporário!
+- Diga que é um caso de Dt.
+- Não se preocupe, mãe, isso é temporário!
 
 1341
 01:06:50,147 --> 01:06:53,066
-- Walter, me solte. - Aonde pensa que vai?
+- Walter, me solte.
+- Onde você acha que vai?
 
 1342
 01:06:53,150 --> 01:06:55,902
@@ -6085,6 +6421,7 @@ cadeia.
 1343
 01:06:55,987 --> 01:06:58,989
 - Por que você teve que fazer isso comigo?
+- Tirar Bruce da cadeia?
 
 1344
 01:06:59,073 --> 01:07:02,576
@@ -6093,8 +6430,9 @@ descansando em uma delegacia tranquila?
 
 1345
 01:07:02,660 --> 01:07:05,787
-- Isso é guerra, não pode me abandonar
+- Isto é guerra, não pode me abandonar
 agora.
+- Saia desse trapézio.
 
 1346
 01:07:05,871 --> 01:07:08,707
@@ -6112,7 +6450,8 @@ bagunça.
 
 1349
 01:07:13,546 --> 01:07:15,839
-- Seu idiota babaca, o que quer dizer?
+- Seu idiota babaca.
+- Exatamente o que eu disse.
 
 1350
 01:07:15,923 --> 01:07:18,216
@@ -6127,6 +6466,7 @@ em uma mesa?
 01:07:21,470 --> 01:07:24,681
 - Você pegou a cidade pelo assento das
 calças.
+- Claro, eu sei.
 
 1353
 01:07:24,765 --> 01:07:27,601
@@ -6144,6 +6484,7 @@ Livingston descobriu Stanley.
 
 1356
 01:07:31,897 --> 01:07:35,442
+- É o contrário.
 - Não seja técnico em um momento como este.
 
 1357
@@ -6185,7 +6526,8 @@ suas esposas.
 
 1364
 01:07:56,255 --> 01:07:58,256
-- Vamos crucificar a multidão.
+- Exponha-os, hein?
+- Vamos crucificar essa multidão.
 
 1365
 01:07:58,341 --> 01:08:01,343
@@ -6196,6 +6538,7 @@ para que o Post possa quebrar a história.
 01:08:01,427 --> 01:08:04,429
 - Vamos deixar o governador entrar na
 captura.
+- Eu entendo.
 
 1367
 01:08:04,513 --> 01:08:06,556
@@ -6224,13 +6567,14 @@ trem das 8:00 ou 9:00.
 
 1372
 01:08:17,026 --> 01:08:19,736
-- Walter, nunca imaginei isso. - Você ainda
-é um cara de boneca, é por isso.
+- Walter, nunca imaginei que fosse assim.
+- Você ainda é um cara de boneca, é por
+isso.
 
 1373
 01:08:19,820 --> 01:08:22,447
--Seríamos os meninos de cabelos brancos. -
-Eles dariam nomes a você.
+- Seríamos os meninos de cabelos brancos.
+- Eles dariam nomes a você.
 
 1374
 01:08:22,531 --> 01:08:25,909
@@ -6243,11 +6587,12 @@ Amanhã de manhã, um charuto Hildy Johnson.
 
 1376
 01:08:29,038 --> 01:08:31,956
-- "Acalme-se com Hildy Johnson." - Pare com
-isso.
+- "Acenda-se com Hildy Johnson."
+- Pare com isso, temos muito o que fazer.
 
 1377
 01:08:32,041 --> 01:08:34,417
+- Agora você está falando.
 - Não podemos deixar a Williams aqui.
 
 1378
@@ -6256,8 +6601,8 @@ Vamos levá-lo ao meu escritório particular.
 
 1379
 01:08:36,712 --> 01:08:40,590
-- No final. Como vai levá-lo? - Vamos
-carregar a mesa.
+- Como vai levá-lo?
+- Vamos levar a mesa.
 
 1380
 01:08:40,675 --> 01:08:42,926
@@ -6272,12 +6617,13 @@ pista.
 
 1382
 01:08:46,889 --> 01:08:50,183
-- Quanto você quer? - Todas as palavras que
-você tem. Olá! Me dê Duffy.
+- Quanto você quer?
+- - Me dê Duffy.
 
 1383
 01:08:50,267 --> 01:08:53,103
 - Posso chamar o prefeito de ave de rapina?
+- Chame-o de qualquer coisa que você quiser.
 
 1384
 01:08:53,187 --> 01:08:55,563
@@ -6324,11 +6670,13 @@ se mude.
 
 1393
 01:09:18,838 --> 01:09:20,213
-- Não importa o que  - Hildy!
+- Não importa o que
+- Hildy!
 
 1394
 01:09:20,297 --> 01:09:22,424
-- O que quer? - Olá, Bruce.
+- O que quer?
+- Olá, Bruce.
 
 1395
 01:09:22,508 --> 01:09:24,884
@@ -6336,13 +6684,13 @@ Esqueça o terremoto chinês.
 
 1396
 01:09:24,969 --> 01:09:27,804
-- Quero fazer uma pergunta. - Como saiu da
-prisão?
+- Quero fazer uma pergunta.
+- Como saiu da prisão?
 
 1397
 01:09:27,888 --> 01:09:30,473
-- Não através de sua ajuda. - Não pode
-entrar aqui. Estamos ocupados.
+- Não através de qualquer ajuda sua.
+- Não pode entrar aqui, estamos ocupados.
 
 1398
 01:09:30,558 --> 01:09:34,686
@@ -6351,8 +6699,8 @@ fiança.
 
 1399
 01:09:34,770 --> 01:09:37,480
-Não me importa se há um milhão de mortos,
-não sei o que vão pensar.
+- Não me importo se há um milhão de mortos.
+- Não sei o que vão pensar.
 
 1400
 01:09:37,565 --> 01:09:40,108
@@ -6361,49 +6709,54 @@ delegacia.
 
 1401
 01:09:40,192 --> 01:09:42,861
-- Estamos esperando por essa história. -
-Vamos explicar tudo a eles, Bruce.
+- Estamos esperando por essa história.
+- Vamos explicar tudo a eles, Bruce.
 
 1402
 01:09:42,945 --> 01:09:44,988
-- Onde está a mãe? Ela estava vindo aqui. -
-Ela foi embora.
+- - Onde está a mamãe?
+- Ela foi embora.
 
 1403
 01:09:45,072 --> 01:09:46,781
 - Não consigo te ouvir, Duffy.
+- Para onde ela foi?
 
 1404
 01:09:46,866 --> 01:09:49,200
-- Não, não, lixo o corredor polonês.
+- Em algum lugar.
+- Não, não, descarregue o corredor polonês.
 
 1405
 01:09:49,285 --> 01:09:52,162
 - Diga-me para onde minha mãe estava indo.
+- Ela não podia dizer.
 
 1406
 01:09:52,246 --> 01:09:54,664
-- Isso é mais importante. - Ela recebeu o
-dinheiro de você?
+- Isso é mais importante.
+- Ela conseguiu o dinheiro de você?
 
 1407
 01:09:54,749 --> 01:09:57,292
-- Não, ela saiu com pressa. - Eu fico com
-esse dinheiro.
+- Não, ela saiu com pressa.
+- Eu fico com esse dinheiro.
 
 1408
 01:09:57,376 --> 01:10:00,003
+- Está bem ali na minha bolsa.
 - Eu posso lidar com as coisas por aqui.
 
 1409
 01:10:00,087 --> 01:10:03,173
-- Eu também vou receber o cheque. - Eu dou a
-você. Aqui estão os ingressos.
+- Eu vou pegar o cheque certificado também.
+- Vou dar a você, aqui estão os ingressos.
 
 1410
 01:10:03,257 --> 01:10:06,676
 - Você vai encontrar seu dinheiro na
 carteira.
+- Esta é a minha carteira!
 
 1411
 01:10:06,761 --> 01:10:10,263
@@ -6416,11 +6769,13 @@ Só queria olhar para ele.
 
 1413
 01:10:12,516 --> 01:10:14,851
-- Hildy, estou levando o Walter.
+- Hildy, estou levando
+- O que você disse?
 
 1414
 01:10:14,935 --> 01:10:17,937
--Hildy, vou pegar o trem das 9:00.
+- Hildy, vou pegar o trem das 9:00.
+- Claro, claro.
 
 1415
 01:10:18,022 --> 01:10:20,648
@@ -6437,16 +6792,18 @@ Ei, deixe-a em paz, sim, amigo?
 
 1418
 01:10:27,406 --> 01:10:29,866
-- Me faça um favor, Bruce? - Responda-me uma
-pergunta.
+- Me faça um favor, Bruce?
+- Responda-me uma pergunta.
 
 1419
 01:10:29,950 --> 01:10:32,535
-- Você não quer vir comigo, não é?
+- Não quer vir comigo, não é?
+- Eu preciso disso!
 
 1420
 01:10:32,620 --> 01:10:34,746
 - Você não, não é?
+- Não!
 
 1421
 01:10:34,830 --> 01:10:37,248
@@ -6459,11 +6816,12 @@ Hildy, me diga a verdade.
 
 1423
 01:10:38,834 --> 01:10:41,878
-- Você já me amou, Hildy? - Agora olhe aqui,
-meu bom homem!
+- Você já me amou, Hildy?
+- Agora olhe aqui, meu bom homem!
 
 1424
 01:10:41,962 --> 01:10:44,464
+- Cale a boca, Burns!
 - Como posso fazer algo com essa raquete?
 
 1425
@@ -6514,6 +6872,7 @@ Eu fico, sou como algo na caixa de gelo.
 
 1435
 01:11:09,698 --> 01:11:11,407
+- Sim.
 - Você não me ama.
 
 1436
@@ -6532,17 +6891,18 @@ como um ser humano.
 
 1439
 01:11:18,791 --> 01:11:21,251
--Sebastian pulando!
+- Tudo bem!
+- Sebastian pulando!
 
 1440
 01:11:21,335 --> 01:11:23,461
-- Estou tentando me concentrar! - Eu vejo o
-que está acontecendo agora.
+- Estou tentando me concentrar!
+- Eu vejo o que está acontecendo agora.
 
 1441
 01:11:23,546 --> 01:11:26,673
-- Você é igual a ele e a todos os outros. -
-Claro, claro. É o que eu sou.
+- Você é como ele e todo o resto.
+- Claro, claro, é o que eu sou.
 
 1442
 01:11:26,757 --> 01:11:30,093
@@ -6551,12 +6911,14 @@ Isso é interesse humano.
 
 1443
 01:11:30,177 --> 01:11:33,054
-- Você se apossa do Butch O'Connor? - Se
-você tivesse alguma simpatia ou compreensão
+- Você se apossou de Butch O'Connor?
+- Se você tivesse alguma simpatia ou
+compreensão
 
 1444
 01:11:33,138 --> 01:11:35,098
 - Eu entendo, tudo bem.
+- Espera.
 
 1445
 01:11:35,182 --> 01:11:37,058
@@ -6573,7 +6935,8 @@ se chamava?
 
 1448
 01:11:41,981 --> 01:11:44,774
-- Acho que nunca me amou. - Não importa!
+- Acho que nunca me amou.
+- Não importa!
 
 1449
 01:11:44,859 --> 01:11:46,860
@@ -6614,6 +6977,7 @@ temos que esperar 15 minutos.
 1456
 01:12:09,216 --> 01:12:12,218
 - Os meninos virão aqui para telefonar.
+- Eu cuido deles.
 
 1457
 01:12:13,178 --> 01:12:15,722
@@ -6630,16 +6994,18 @@ ar suficiente?
 
 1460
 01:12:22,813 --> 01:12:25,982
-- Não muito, melhor, você está bem.
+- Não muito.
+- - Está bem, está bem.
 
 1461
 01:12:26,066 --> 01:12:29,152
-- Como vai, querida? - Tudo bem, eu acho.
-Onde está Bruce?
+- Como vai, querida?
+- Certo, acho que onde está Bruce?
 
 1462
 01:12:29,236 --> 01:12:30,987
-- Ele saiu. - Ele vai voltar?
+- Ele saiu.
+- Ele vai voltar?
 
 1463
 01:12:31,071 --> 01:12:33,948
@@ -6658,13 +7024,14 @@ espalhando seu reinado de terror,
 
 1466
 01:12:39,121 --> 01:12:42,165
--Earl Williams estava à espreita a menos de
-20 metros -Não vai mencionar o Post?
+- Earl Williams estava à espreita a menos de
+20 metros.
+- Não vai falar do Post?
 
 1467
 01:12:42,249 --> 01:12:45,001
-- O jornal não recebe crédito? - Eu fiz isso
-no segundo parágrafo.
+- O jornal não recebe crédito?
+- Eu fiz isso no segundo parágrafo.
 
 1468
 01:12:45,085 --> 01:12:46,377
@@ -6682,8 +7049,8 @@ Qual a ideia de trancar essa porta?
 
 1471
 01:12:55,804 --> 01:12:58,056
-- Quem é esse? -Bensinger. Essa é a mesa
-dele.
+- Quem é esse?
+- Bensinger, essa é a mesa dele.
 
 1472
 01:12:58,140 --> 01:13:00,683
@@ -6691,12 +7058,13 @@ dele.
 
 1473
 01:13:00,768 --> 01:13:03,186
-- Como disse que se chamava? - Bensinger, do
-Tribune.
+- Como disse que se chamava?
+- Bensinger, do Tribune.
 
 1474
 01:13:03,270 --> 01:13:06,773
--Tribune, quem está aí?
+- Tribuno, hein?
+- Quem está aí?
 
 1475
 01:13:06,857 --> 01:13:10,568
@@ -6709,11 +7077,13 @@ Burns.
 
 1477
 01:13:12,738 --> 01:13:14,697
-- Olá, Bensinger. -Você conhece meu...
+- Olá, Bensinger.
+- Oh, você conhece meu
 
 1478
 01:13:14,782 --> 01:13:17,075
--Desculpe-me, eu só quero pegar meu
+- (chuckling)
+- Desculpe, só quero pegar meu
 
 1479
 01:13:17,159 --> 01:13:19,994
@@ -6722,7 +7092,8 @@ Burns.
 
 1480
 01:13:20,079 --> 01:13:21,788
-- Sim. - Como assim?
+- - Sim.
+- Como assim?
 
 1481
 01:13:21,872 --> 01:13:24,290
@@ -6731,8 +7102,8 @@ esta tarde.
 
 1482
 01:13:24,375 --> 01:13:28,127
-- Sério. Nada prejudicial, espero. - Pelo
-contrário.
+- Nada prejudicial, espero.
+- Pelo contrário.
 
 1483
 01:13:28,212 --> 01:13:30,880
@@ -6742,11 +7113,12 @@ no jornal esta manhã.
 1484
 01:13:30,965 --> 01:13:34,509
 - Você se importava com o poema, Sr. Burns?
+- O poema?
 
 1485
 01:13:34,593 --> 01:13:37,428
-- O poema foi ótimo. - Gosto do final,
-especialmente.
+- O poema foi ótimo.
+- Gosto do final, especialmente.
 
 1486
 01:13:37,513 --> 01:13:39,472
@@ -6764,11 +7136,12 @@ brancos."
 
 1489
 01:13:45,813 --> 01:13:47,313
-- Quebrando o coração?
+- De partir o coração?
+- Uh-huh.
 
 1490
 01:13:47,398 --> 01:13:49,691
-- Tudo bem. Gostaria de trabalhar para mim?
+- Tudo bem, gostaria de trabalhar para mim?
 - O que?
 
 1491
@@ -6779,6 +7152,7 @@ muitas sobrancelhas como Johnson aqui.
 1492
 01:13:53,654 --> 01:13:56,322
 - Está falando sério, Sr. Burns?
+- - Sério?
 
 1493
 01:13:56,407 --> 01:13:59,117
@@ -6787,11 +7161,13 @@ vê-lo.
 
 1494
 01:13:59,201 --> 01:14:00,952
--Bensinger. -Mervyn, não é?
+- Bensinger.
+- Mervyn, não é?
 
 1495
 01:14:01,036 --> 01:14:03,413
-- Sim. Não, Roy. Roy V. -Certamente.
+- Não, Roy V.
+- Claro.
 
 1496
 01:14:03,497 --> 01:14:05,623
@@ -6814,6 +7190,7 @@ imediatamente.
 1500
 01:14:13,841 --> 01:14:15,800
 - Quanto você ganha no Tribune?
+- 75.
 
 1501
 01:14:15,884 --> 01:14:19,095
@@ -6841,11 +7218,12 @@ eles estão se aproximando.
 
 1506
 01:14:29,732 --> 01:14:32,692
--Conheça o animal na baía. - Um estilo Jack
-London?
+- - Dê a sensação do animal na baía.
+- Tipo um estilo Jack London?
 
 1507
 01:14:32,776 --> 01:14:34,610
+- Exato.
 - Vou pegar meu dicionário de rimas.
 
 1508
@@ -6855,6 +7233,7 @@ Não tem que rimar.
 1509
 01:14:36,697 --> 01:14:39,032
 - Bem, estou profundamente grato, Sr. Burns.
+- Bom.
 
 1510
 01:14:39,116 --> 01:14:42,744
@@ -6867,8 +7246,8 @@ Eu gosto de francês.
 
 1512
 01:14:44,830 --> 01:14:47,331
-- Vou mantê-lo em mente. -Au revoir, mon
-capitaine.
+- Vou mantê-lo em mente.
+- Au revoir, mon capitaine.
 
 1513
 01:14:47,416 --> 01:14:48,916
@@ -6958,8 +7337,8 @@ Eles vão dar o meu nome às ruas.
 
 1532
 01:15:37,174 --> 01:15:39,217
--Volte ao trabalho. - Não vou voltar ao
-trabalho.
+- Voltem ao trabalho.
+- Não vou voltar ao trabalho.
 
 1533
 01:15:39,301 --> 01:15:41,219
@@ -6967,6 +7346,7 @@ trabalho.
 
 1534
 01:15:41,303 --> 01:15:43,429
+- Quem é?
 - Sou eu, chefe, é Louie.
 
 1535
@@ -6975,11 +7355,12 @@ Louie.
 
 1536
 01:15:46,475 --> 01:15:48,643
-- Santo Deus! O que há com você? - Onde está
-a Sra. Baldwin?
+- - O que há com você?
+- Onde está a Sra. Baldwin?
 
 1537
 01:15:48,727 --> 01:15:50,144
+- O que aconteceu?
 - Você esteve em uma briga?
 
 1538
@@ -6989,8 +7370,8 @@ hora.
 
 1539
 01:15:52,898 --> 01:15:55,483
-- Tire esse mush da sua boca. - Onde está a
-velha?
+- Tire esse mush da sua boca.
+- Onde está a velha?
 
 1540
 01:15:55,567 --> 01:15:58,277
@@ -6999,7 +7380,8 @@ apanhamos ao meio.
 
 1541
 01:15:58,362 --> 01:16:00,113
-- Ela estava ferida? - Onde ela está?
+- Ela estava ferida?
+- Onde ela está?
 
 1542
 01:16:00,197 --> 01:16:03,116
@@ -7008,7 +7390,8 @@ como laranjas.
 
 1543
 01:16:03,200 --> 01:16:04,826
-- O que fez com ela? -Procure-me.
+- O que fez com ela?
+- Procure-me.
 
 1544
 01:16:04,910 --> 01:16:06,911
@@ -7017,11 +7400,12 @@ Quando cheguei, estava correndo pela rua 34.
 1545
 01:16:06,995 --> 01:16:08,204
 - Você estava com ela?
+- Eu estava?
 
 1546
 01:16:08,288 --> 01:16:10,373
-- Você estava no táxi. - O motorista ficou
-frio.
+- Você estava no táxi.
+- O motorista ficou frio.
 
 1547
 01:16:10,457 --> 01:16:14,127
@@ -7045,7 +7429,8 @@ entende?
 
 1551
 01:16:22,803 --> 01:16:25,304
-- Ela foi morta? - Ela estava? Você notou?
+- Ela foi morta?
+- - Você notou?
 
 1552
 01:16:25,389 --> 01:16:28,432
@@ -7107,7 +7492,8 @@ Louie, onde aconteceu?
 
 1565
 01:16:59,840 --> 01:17:02,550
-- Oeste e 34o. - Tenho que sair daqui.
+- Ocidental e 34o.
+- Tenho que sair daqui.
 
 1566
 01:17:02,634 --> 01:17:05,052
@@ -7119,7 +7505,8 @@ Podemos fazer mais aqui, agora fique calmo.
 
 1568
 01:17:08,098 --> 01:17:11,058
-- Estou? Alô? -Maine 4557.
+- Alô?
+- Maine 4557.
 
 1569
 01:17:11,143 --> 01:17:13,436
@@ -7127,8 +7514,8 @@ Bem, Butch, onde está você?
 
 1570
 01:17:13,520 --> 01:17:16,397
-- Hospital de Missão, sala de recepção, por
-favor.
+- Hospital da Missão, por favor.
+- O que está fazendo aí?
 
 1571
 01:17:16,481 --> 01:17:17,773
@@ -7145,18 +7532,19 @@ morte.
 
 1574
 01:17:22,613 --> 01:17:24,655
+- Ninguém?
 - Não consigo ouvir.
 
 1575
 01:17:24,740 --> 01:17:28,284
-- Na manhã 2469. - Eles têm quem? Fale. Um o
-quê?
+- Manhã 2469.
+- Eles têm quem?
 
 1576
 01:17:28,368 --> 01:17:31,495
-- Não pode parar para uma dama agora. -
-Hospital comunitário. Sala de recepção, por
-favor.
+- Não pode parar para uma dama agora.
+- Hospital comunitário, sala de recepção,
+por favor.
 
 1577
 01:17:31,580 --> 01:17:34,874
@@ -7171,6 +7559,7 @@ depois de tudo que passamos?
 1579
 01:17:37,878 --> 01:17:40,129
 - Uma senhora velha foi trazida para lá?
+- Butch.
 
 1580
 01:17:40,214 --> 01:17:44,008
@@ -7179,7 +7568,8 @@ até aqui.
 
 1581
 01:17:44,092 --> 01:17:47,678
-- Deixe-a em paz, eu falo com ela.
+- Olhe ao redor, sim?
+- Coloque-a, eu falo com ela.
 
 1582
 01:17:47,763 --> 01:17:50,973
@@ -7211,12 +7601,13 @@ grande
 
 1588
 01:18:07,491 --> 01:18:09,825
-- Duffy! - Quer calar a boca? Estou tentando
-ouvir!
+- Duffy!
+- - Quer calar a boca?
 
 1589
 01:18:09,910 --> 01:18:12,703
-- É cooperação, Duffy!
+- Isso é cooperação.
+- Ninguém?
 
 1590
 01:18:12,788 --> 01:18:15,665
@@ -7229,19 +7620,22 @@ contratar alguém com uma doença.
 
 1592
 01:18:19,211 --> 01:18:21,504
-- Me dê Olympia 218.
+- Dê-me Olympia 218.
+- Louie.
 
 1593
 01:18:21,588 --> 01:18:23,547
-- Sim, chefe. -Louie, depende de você.
+- Sim, chefe.
+- Louie, depende de você.
 
 1594
 01:18:23,632 --> 01:18:26,133
-- O que quiser, chefe. -Calma. Pegue alguns
-caras.
+- Tudo o que disser, chefe.
+- - Apanhe alguns caras.
 
 1595
 01:18:26,218 --> 01:18:28,386
+- Quem você quer?
 - Qualquer um com cabelo no peito.
 
 1596
@@ -7252,6 +7646,7 @@ daqui.
 
 1597
 01:18:31,723 --> 01:18:34,016
+- É importante?
 - Louie, você é a melhor amiga que tenho.
 
 1598
@@ -7265,8 +7660,9 @@ suficientes para mover a mesa.
 
 1600
 01:18:38,438 --> 01:18:42,358
--Você me conhece, chefe, a camisa das minhas
-costas.
+- Você me conhece, chefe, a camisa das
+minhas costas.
+- Certo, não se depare com nada.
 
 1601
 01:18:42,442 --> 01:18:45,194
@@ -7284,26 +7680,28 @@ fazer isso sozinho.
 
 1604
 01:18:49,366 --> 01:18:51,492
+- Faça o que quiser.
 - Podemos começar um incêndio.
 
 1605
 01:18:51,576 --> 01:18:54,578
-- Peça aos bombeiros para tirá-lo. - Não dou
-a mínima para o que você faz.
+- Peça aos bombeiros para tirá-lo.
+- Não dou a mínima para o que você faz.
 
 1606
 01:18:54,663 --> 01:18:57,999
-- Veja se podemos levantá-lo. - O que?
-Ninguém? Oh, não importa!
+- Veja se podemos levantá-lo.
+- - Ninguém, não importa!
 
 1607
 01:18:58,083 --> 01:18:59,709
-- Vai me ajudar? - Não, não estou.
+- Vai me ajudar?
+- Não, não estou.
 
 1608
 01:18:59,793 --> 01:19:02,545
-- Quer que eu esforce as costas? - Vou
-encontrar a Sra. Baldwin.
+- Quer que eu esforce as costas?
+- Vou encontrar a Sra. Baldwin.
 
 1609
 01:19:02,629 --> 01:19:04,922
@@ -7312,13 +7710,16 @@ Vou até o necrotério e a encontro.
 1610
 01:19:05,007 --> 01:19:08,050
 - Queremos conversar um minuto.
+- O que é isso?
 
 1611
 01:19:08,135 --> 01:19:10,678
 - Tire as mãos de cima de mim!
+- Agora olhe aqui, Johnson.
 
 1612
 01:19:10,762 --> 01:19:12,555
+- Ei, você!
 - Você quer dizer eu?
 
 1613
@@ -7332,16 +7733,18 @@ quem você é ou de que jornal é editor.
 
 1615
 01:19:20,397 --> 01:19:22,440
-- Deixe-me ir, pode ser?
+- Me solte, sim?
+- Segure-a.
 
 1616
 01:19:22,524 --> 01:19:25,526
-- Aconteceu algo com minha sogra. - Pode
-estar saindo para pegar a Williams.
+- Algo aconteceu com minha sogra.
+- Pode estar saindo para pegar a Williams.
 
 1617
 01:19:25,610 --> 01:19:27,987
-Ela e Mollie estavam aqui conversando.
+- Ela tinha a porta trancada.
+- Ela e Mollie estavam aqui conversando.
 
 1618
 01:19:28,071 --> 01:19:30,698
@@ -7354,8 +7757,8 @@ aqui.
 
 1620
 01:19:33,160 --> 01:19:35,619
-- Veja aqui, Johnson. - Um momento,
-Hartwell.
+- Veja aqui, Johnson.
+- Um momento, Hartwell.
 
 1621
 01:19:35,704 --> 01:19:38,664
@@ -7366,6 +7769,7 @@ maneira correta.
 01:19:38,749 --> 01:19:41,751
 - Caso contrário, terei que pedir para você
 sair.
+- Vai me perguntar o quê?
 
 1623
 01:19:41,835 --> 01:19:43,669
@@ -7378,22 +7782,23 @@ entrar ou sair.
 
 1625
 01:19:47,007 --> 01:19:49,425
-- Vamos ver isso. -Pinky, dê-lhe o terceiro
-grau.
+- Vamos ver isso.
+- Pinky, dê-lhe o terceiro grau.
 
 1626
 01:19:49,509 --> 01:19:53,054
-- Faça-os falar, você tem Williams, - Eu vou
-chegar ao fundo disso.
+- Faça-os falar, você tem Williams,
+- Vou chegar ao fundo disso.
 
 1627
 01:19:53,138 --> 01:19:55,723
-- Vai falar? - O que quer que eu diga?
+- Você vai falar?
+- O que quer que eu diga?
 
 1628
 01:19:55,807 --> 01:19:58,225
-- O que sabe sobre Williams? - O que sabe
-sobre Williams?
+- O que sabe sobre Williams?
+- O que sabe sobre Williams?
 
 1629
 01:19:58,310 --> 01:20:00,936
@@ -7401,25 +7806,28 @@ Agora vamos tirar ela daqui.
 
 1630
 01:20:01,021 --> 01:20:04,273
-- Tenho maneiras de fazê-la falar. - Não
-ouse me tocar ou...
+- Tenho maneiras de fazê-la falar.
+- Não ouse me tocar ou
 
 1631
 01:20:04,358 --> 01:20:06,067
 - Ela tem uma arma!
+- Agarre!
 
 1632
 01:20:06,151 --> 01:20:09,779
-- Não, não tem! Walter! - Tudo bem, Burns.
-Eu fico com essa arma.
+- Não, você não tem!
+- Certo, Burns, eu levo a arma.
 
 1633
 01:20:11,156 --> 01:20:14,033
+- Onde conseguiu essa arma?
 - Tenho o direito de carregar uma arma.
 
 1634
 01:20:14,117 --> 01:20:16,077
-- Não esta arma. - Posso explicar isso.
+- Não esta arma.
+- Posso explicar isso.
 
 1635
 01:20:16,161 --> 01:20:20,039
@@ -7437,16 +7845,17 @@ na saída!
 
 1638
 01:20:25,087 --> 01:20:28,839
-- Está tentando me fazer mentir? - Eu
-deveria saber minha própria arma
+- Está tentando me fazer mentir?
+- Eu deveria saber minha própria arma
 
 1639
 01:20:28,924 --> 01:20:32,051
-- Oh! Então foi aí que Williams pegou a
-arma. - Hildy pegou da Williams.
+- Então foi aí que Williams pegou a arma.
+- Hildy pegou da Williams.
 
 1640
 01:20:32,135 --> 01:20:35,388
+- Onde está Earl Williams?
 - Você está latindo na árvore errada,
 Hartwell.
 
@@ -7477,10 +7886,12 @@ justiça nem esconde criminosos.
 1646
 01:20:50,904 --> 01:20:53,322
 - Você deveria saber disso.
+- Você está preso.
 
 1647
 01:20:53,407 --> 01:20:55,408
-- E você também! - Quem está preso?
+- E você também!
+- Quem está preso?
 
 1648
 01:20:55,492 --> 01:20:58,994
@@ -7489,8 +7900,8 @@ quadradas e cabeça de espinha!
 
 1649
 01:20:59,079 --> 01:21:01,539
-- Você percebe o que está fazendo? - Vou te
-mostrar o que estou fazendo!
+- Você percebe o que está fazendo?
+- Vou te mostrar o que estou fazendo!
 
 1650
 01:21:01,623 --> 01:21:03,916
@@ -7500,7 +7911,8 @@ Post também!
 1651
 01:21:04,000 --> 01:21:07,294
 - Vou ver se você está multado em US$
-10.000! - Não verá nada disso.
+10.000!
+- Não verá nada disso.
 
 1652
 01:21:07,379 --> 01:21:09,797
@@ -7509,7 +7921,8 @@ Post.
 
 1653
 01:21:09,881 --> 01:21:11,507
-- É sua mesa? - Não!
+- É sua mesa?
+- Não!
 
 1654
 01:21:11,591 --> 01:21:14,635
@@ -7518,7 +7931,8 @@ tirar essa mesa!
 
 1655
 01:21:14,719 --> 01:21:16,262
--Tente. - Eu vou!
+- Tente.
+- Eu vou!
 
 1656
 01:21:16,346 --> 01:21:19,515
@@ -7527,17 +7941,18 @@ atrás das grades!
 
 1657
 01:21:19,599 --> 01:21:21,225
-- Ele também pode. - É mesmo?
+- Ele também pode.
+- É mesmo?
 
 1658
 01:21:21,309 --> 01:21:24,311
-- Verei que Roosevelt ouve sobre isso. -
-Diga a ele. Vamos, rapazes!
+- Vou ver se Roosevelt sabe.
+- Vamos, rapazes!
 
 1659
 01:21:24,396 --> 01:21:26,272
--Confisque esta mesa. - Esta é sua última
-chance.
+- Confessar esta mesa.
+- Esta é sua última chance.
 
 1660
 01:21:26,356 --> 01:21:28,566
@@ -7547,10 +7962,12 @@ acessórios.
 1661
 01:21:28,650 --> 01:21:31,277
 - Vamos dar uma chance, rapazes!
+- Tudo bem.
 
 1662
 01:21:31,361 --> 01:21:33,362
-- Abra essa porta!
+- (batendo na porta)
+- Abram esta porta!
 
 1663
 01:21:34,614 --> 01:21:37,032
@@ -7562,29 +7979,33 @@ Mãe, estou feliz em vê-la. Você está bem?
 
 1665
 01:21:41,746 --> 01:21:45,082
-- Esta senhora afirma que foi sequestrada.
+- Qual é a ideia aqui?
+- Esta senhora diz que foi sequestrada.
 
 1666
 01:21:45,167 --> 01:21:48,043
--Me arrastaram pelas escadas. - Só um
-minuto.
+- Eles me arrastaram pelas escadas.
+- Só um minuto.
 
 1667
 01:21:48,128 --> 01:21:51,130
-- Esse homem tem algo a ver com isso? - Ele
-estava no comando de tudo!
+- Esse homem teve algo a ver com isso?
+- Ele estava no comando de tudo!
 
 1668
 01:21:51,214 --> 01:21:53,591
--Ele disse para me raptarem.
+- Ele disse para me raptarem.
+- Com licença, senhora.
 
 1669
 01:21:53,675 --> 01:21:56,427
-- Você está se referindo a mim?
+- Está se referindo a mim?
+- Você sabe que sim.
 
 1670
 01:21:56,511 --> 01:21:59,722
-- E quanto a isso, Burns, sequestro, hein?
+- Que tal isso, Burns?
+- Tentando me enquadrar, hein?
 
 1671
 01:21:59,806 --> 01:22:02,183
@@ -7597,7 +8018,8 @@ pela janela.
 
 1673
 01:22:06,229 --> 01:22:09,273
-Chame o prefeito, traga-o aqui, senhora.
+- Chame o prefeito, traga-o aqui.
+- Olhe aqui, madame.
 
 1674
 01:22:09,357 --> 01:22:12,485
@@ -7615,8 +8037,8 @@ Como ousa falar assim comigo?
 
 1677
 01:22:18,408 --> 01:22:20,868
-- Ele é louco, mãe. - Posso te dizer algo
-mais.
+- Ele é louco, mãe.
+- Posso te dizer algo mais.
 
 1678
 01:22:20,952 --> 01:22:22,912
@@ -7629,24 +8051,28 @@ estavam escondendo ele!
 
 1680
 01:22:26,666 --> 01:22:31,378
+- Aqui?
 - Você é um mentiroso, e sabe disso!
 
 1681
 01:22:31,463 --> 01:22:33,672
+- (bate três vezes)
 - O que foi isso?
 
 1682
 01:22:33,757 --> 01:22:35,174
 - Ele está lá dentro.
+- Me dê a mesa.
 
 1683
 01:22:35,258 --> 01:22:38,761
-- Me dê o telefone. Que pausa. - Afastem-se,
-pessoal. Tirem suas armas.
+- Me dê o telefone.
+- Afastem-se, tirem suas armas.
 
 1684
 01:22:38,845 --> 01:22:41,096
-- Ele é inofensivo. - Atirem direto na mesa.
+- Ele é inofensivo.
+- Atire direto na mesa.
 
 1685
 01:22:41,181 --> 01:22:42,806
@@ -7655,7 +8081,8 @@ arma dele.
 
 1686
 01:22:42,891 --> 01:22:44,850
-- Vá em frente, seu velho de cabelos
+- Oh, meu Deus!
+- Vá em frente, seu velhote de cabelos
 grisalhos!
 
 1687
@@ -7668,47 +8095,55 @@ Mãe, eu tenho procurado por você.
 
 1689
 01:22:49,272 --> 01:22:50,981
-- O que aconteceu? - Olá, Jake? Espere.
+- O que aconteceu?
+- -Olá, Jake?
 
 1690
 01:22:51,066 --> 01:22:52,900
--Hildy, ligue para Duffy!
+- Hildy, chame Duffy!
+- Não, não tem!
 
 1691
 01:22:52,984 --> 01:22:55,861
-- Quer nos ver presos? - Todos, apontem para
-o centro.
+- Quer nos ver presos?
+- Todos, apontem para o centro.
 
 1692
 01:22:55,946 --> 01:22:59,114
+- Isso é assassinato.
 - Um de vocês fica em cada extremidade da
 mesa.
 
 1693
 01:22:59,199 --> 01:23:00,616
-- Nós temos você coberto, Williams!
+- - Estou indo.
+- Nós te protegemos, Williams!
 
 1694
 01:23:00,700 --> 01:23:02,743
-- Tenha em um minuto. - Não tente se mexer.
+- Tenha em um minuto.
+- Não tente se mover.
 - A qualquer hora.
 
 1695
 01:23:02,827 --> 01:23:04,537
-- Contarei três. - Está quente!
+- Contarei três.
+- Está quente!
 
 1696
 01:23:04,621 --> 01:23:06,080
 - Pronto para uma emergência.
+- Um, dois.
 
 1697
 01:23:06,164 --> 01:23:07,414
-- A qualquer momento. -Três! -Acordem!
+- A qualquer momento.
+- Três, pronto!
 
 1698
 01:23:08,041 --> 01:23:11,043
-- Eu te peguei, Williams! - Vá em frente,
-atire em mim.
+- Eu te peguei, Williams!
+- Vá em frente, atire em mim.
 
 1699
 01:23:11,127 --> 01:23:14,421
@@ -7718,6 +8153,7 @@ escondido em uma mesa.
 
 1700
 01:23:14,506 --> 01:23:17,424
+- De pé.
 - Não tente nada engraçado.
 
 1701
@@ -7743,7 +8179,8 @@ Duffy, o Post entregou Williams ao xerife!
 
 1706
 01:23:27,435 --> 01:23:28,978
--Coloque as algemas nessas pessoas.
+- Coloque as algemas nessas pessoas.
+- Mais tarde.
 
 1707
 01:23:29,062 --> 01:23:32,523
@@ -7757,11 +8194,13 @@ deu o esconderijo da Williams.
 
 1709
 01:23:36,528 --> 01:23:38,153
-- Onde está a velha senhora?
+- Onde está a velha?
+- Ela saiu!
 
 1710
 01:23:38,238 --> 01:23:40,531
-- Liga-me de volta, eu ligo-te de volta!
+- Fora?
+- Me liga de volta, eu te ligo de volta!
 
 1711
 01:23:45,662 --> 01:23:48,497
@@ -7782,7 +8221,8 @@ Oh, estou?
 
 1715
 01:23:54,629 --> 01:23:57,006
-- Olá, Fred. - Bom trabalho, Pete.
+- Olá, Fred.
+- Bom trabalho, Pete.
 
 1716
 01:23:57,090 --> 01:23:59,133
@@ -7791,8 +8231,8 @@ orgulhoso de você.
 
 1717
 01:23:59,217 --> 01:24:00,884
-- Parece natural, não é? - Uma visão para os
-olhos doloridos.
+- Parece natural, não é?
+- Uma visão para os olhos doloridos.
 
 1718
 01:24:00,969 --> 01:24:03,387
@@ -7852,7 +8292,8 @@ Post.
 
 1730
 01:24:26,745 --> 01:24:29,038
--Sua sorte não está com você agora.
+- Sua sorte não está com você agora.
+- Aqui é Hartwell.
 
 1731
 01:24:29,122 --> 01:24:31,332
@@ -7875,11 +8316,13 @@ alimentação.
 
 1735
 01:24:38,632 --> 01:24:40,466
-- Eu vou te dizer o que você vai fazer.
+- Vou te dizer o que você vai fazer.
+- O que?
 
 1736
 01:24:40,550 --> 01:24:43,010
--Fazendo vassouras na penitenciária
+- Bem, vá em frente.
+- Fazendo vassouras na penitenciária
 estadual!
 
 1737
@@ -7916,25 +8359,28 @@ Homens maiores do que você descobriram qual
 
 1744
 01:25:00,945 --> 01:25:03,197
-- Presidentes. Reis! - Aqui está o alívio.
+- Presidentes, reis!
+- Aqui está o alívio.
 
 1745
 01:25:03,281 --> 01:25:06,283
-- Diga, você vai embora daqui. - Não pode me
-subornar. Minha esposa
+- Diga, você sai daqui.
+- Não pode me subornar.
 
 1746
 01:25:06,368 --> 01:25:09,787
-- Saia daqui! - Não, não vou! Aqui está o
-alívio.
+- Saia daqui!
+- Não, não vou, aqui está o alívio.
 
 1747
 01:25:09,871 --> 01:25:12,206
+- O que?
 - Não quero ser um selador da cidade.
 
 1748
 01:25:12,290 --> 01:25:14,041
 - Quem é esse homem?
+- Jogue-o fora.
 
 1749
 01:25:14,125 --> 01:25:16,585
@@ -7944,6 +8390,7 @@ você?
 1750
 01:25:16,670 --> 01:25:18,504
 - Eles não aceitariam isso.
+- Ele é louco.
 
 1751
 01:25:18,588 --> 01:25:20,506
@@ -7956,7 +8403,8 @@ história de pau e touro assim?
 
 1753
 01:25:23,259 --> 01:25:25,302
--SherIFF: Ele é um impostor!
+- Ele é um impostor!
+- Prenda-o.
 
 1754
 01:25:25,387 --> 01:25:27,805
@@ -7965,26 +8413,28 @@ ganhar uma eleição.
 
 1755
 01:25:27,889 --> 01:25:29,682
-- Isso é assassinato. - Nunca o vi antes.
+- Isso é assassinato.
+- Nunca o vi antes.
 
 1756
 01:25:29,766 --> 01:25:32,017
-- Se eu dissesse à minha esposa... - Qual é
-o seu nome?
+- Se eu contasse à minha esposa
+- Qual o seu nome?
 
 1757
 01:25:32,102 --> 01:25:34,687
-- Joe Pettibone. -Quando você entregou isso
-primeiro?
+- Joe Pettibone.
+- Quando você entregou isso primeiro?
 
 1758
 01:25:34,771 --> 01:25:36,772
-- Com quem falou? - Eles começaram a me
-subornar.
+- Com quem falou?
+- Começaram a me subornar.
 
 1759
 01:25:36,856 --> 01:25:38,607
 - Quem são eles?
+- - Eles.
 
 1760
 01:25:38,692 --> 01:25:41,360
@@ -7992,7 +8442,8 @@ Ele está falando como uma criança.
 
 1761
 01:25:41,444 --> 01:25:43,737
-- Da boca de bebês! - Oi, querida.
+- Fora da boca de bebês!
+- Oi, querida.
 
 1762
 01:25:43,822 --> 01:25:45,572
@@ -8005,6 +8456,7 @@ estou morto.
 
 1764
 01:25:49,327 --> 01:25:52,037
+- Não é, Pete?
 - Você enforcaria sua própria mãe para ser
 reeleita.
 
@@ -8012,11 +8464,13 @@ reeleita.
 01:25:52,122 --> 01:25:55,165
 - É uma coisa horrível de se dizer sobre
 qualquer um.
+- Você é maravilhosa.
 
 1766
 01:25:55,250 --> 01:25:59,128
 - Olhe aqui, Walter, você é um homem
 inteligente.
+- Não importa.
 
 1767
 01:25:59,212 --> 01:26:01,380
@@ -8025,10 +8479,12 @@ Agora vamos ter sua história, Sr. Pettibone.
 1768
 01:26:01,464 --> 01:26:04,174
 - Há 19 anos, casei com a Sra. Pettibone.
+- -Pular tudo isso.
 
 1769
 01:26:04,259 --> 01:26:07,261
--Só que ela não era a Sra. Pettibone.
+- Só que ela não era a Sra. Pettibone.
+- Quero dizer...
 
 1770
 01:26:07,345 --> 01:26:11,014
@@ -8051,21 +8507,26 @@ Pete, tire essas algemas dos meus amigos.
 
 1774
 01:26:20,191 --> 01:26:23,026
-Estou maravilhado com você, fazendo uma
+- Estou espantado com você, fazendo uma
 coisa dessas.
+- Ele não é horrível?
 
 1775
 01:26:23,111 --> 01:26:24,945
 - Você não sabe o quanto me sinto mal.
+- Não.
 
 1776
 01:26:25,029 --> 01:26:28,574
-Não há desculpa para Pete fugir do controle,
-só estava cumprindo meu dever, nada pessoal.
+- Não há desculpa para Pete voar fora do
+controle.
+- Só estava cumprindo meu dever, nada
+pessoal.
 
 1777
 01:26:28,658 --> 01:26:30,576
-- Tudo bem. - Como disse que se chamava?
+- Tudo bem.
+- Como disse que se chamava?
 
 1778
 01:26:30,660 --> 01:26:33,537
@@ -8073,7 +8534,8 @@ Aqui está uma foto da minha esposa.
 
 1779
 01:26:33,621 --> 01:26:35,748
-- Uma mulher bonita. - Você ainda não a viu.
+- Uma mulher bonita.
+- Você ainda não a viu.
 
 1780
 01:26:35,832 --> 01:26:37,458
@@ -8123,8 +8585,8 @@ entendemos perfeitamente.
 
 1790
 01:27:01,483 --> 01:27:04,443
-- Sim, e eu também. - Então, você o quê, seu
-moleque?
+- Sim, e eu também.
+- Então, você o quê, seu moleque?
 
 1791
 01:27:04,527 --> 01:27:07,821
@@ -8137,11 +8599,13 @@ e entregar este alívio.
 
 1793
 01:27:09,282 --> 01:27:11,366
+- Venha, Pete.
 - Se eu contasse à minha esposa
 
 1794
 01:27:11,451 --> 01:27:14,536
-- Não vai precisar. - Whoo-hoo-hoo!
+- Você não vai precisar.
+- - Whoo-hoo-hoo!
 
 1795
 01:27:14,621 --> 01:27:16,872
@@ -8150,7 +8614,8 @@ leiam o Morning Post amanhã.
 
 1796
 01:27:16,956 --> 01:27:18,749
-- Um aperto apertado. - Me dê Duffy.
+- Mas um aperto apertado.
+- Me dê Duffy.
 
 1797
 01:27:18,833 --> 01:27:21,168
@@ -8168,8 +8633,9 @@ Haggerty do médico legista?
 
 1800
 01:27:26,382 --> 01:27:30,636
-Sempre que você precisa desse cara, ele
-nunca está lá.
+- Sempre que precisar desse cara, ele nunca
+estará lá.
+- Provamos que ela foi envenenada.
 
 1801
 01:27:30,720 --> 01:27:33,931
@@ -8195,7 +8661,8 @@ Você vai ficar melhor, é melhor ir.
 
 1806
 01:27:45,985 --> 01:27:48,695
-- Para onde eu iria? - Para Bruce, é claro.
+- Para onde eu iria?
+- Para Bruce, é claro.
 
 1807
 01:27:48,780 --> 01:27:51,156
@@ -8211,6 +8678,7 @@ na delegacia quando você chegar em Albany.
 01:27:54,619 --> 01:27:58,539
 - Por que aquele cara não tem um telefone
 aí?
+- Eu tenho isso tão confuso.
 
 1810
 01:27:58,623 --> 01:28:02,167
@@ -8232,8 +8700,9 @@ Walter, só um minuto.
 
 1814
 01:28:11,344 --> 01:28:14,346
-Mande uma escuta ao cara, ele estará
+- Mande um telegrama ao cara, ele estará
 esperando.
+- Quem vai escrever a história?
 
 1815
 01:28:14,430 --> 01:28:17,307
@@ -8246,7 +8715,8 @@ pode fazer.
 
 1817
 01:28:19,435 --> 01:28:22,479
--Peguei, Walter, o mesmo velho ato.
+- Finalmente!
+- Entendi, Walter, o mesmo velho ato.
 
 1818
 01:28:22,564 --> 01:28:25,649
@@ -8276,6 +8746,7 @@ para você.
 1823
 01:28:35,910 --> 01:28:39,079
 - Eu fiz piada com Bruce.
+- Por que?
 
 1824
 01:28:39,163 --> 01:28:40,581
@@ -8310,7 +8781,8 @@ Adeus, querida, e boa sorte.
 
 1831
 01:28:59,267 --> 01:29:02,102
-- Oh, só um minuto.
+- (telefone tocando)
+- Só um minuto.
 
 1832
 01:29:02,896 --> 01:29:05,355
@@ -8318,8 +8790,8 @@ Olá. Quem? Hildy Johnson?
 
 1833
 01:29:05,440 --> 01:29:08,233
-- Não, ela acabou de sair. - Ainda estou
-aqui. Eu posso aceitar.
+- Não, ela acabou de sair.
+- Ainda estou aqui, posso aceitar.
 
 1834
 01:29:08,318 --> 01:29:10,193
@@ -8343,6 +8815,7 @@ Bruce, pensei que estava indo para Albany.
 
 1839
 01:29:21,789 --> 01:29:25,042
+- Por quê?
 - Por ter dinheiro falsificado.
 
 1840
@@ -8422,6 +8895,7 @@ E eu pensei que você não me amava.
 1857
 01:30:19,973 --> 01:30:23,058
 - Com o que estava pensando?
+- Não sei.
 
 1858
 01:30:23,935 --> 01:30:26,520
@@ -8463,6 +8937,7 @@ casar.
 1866
 01:30:44,831 --> 01:30:48,208
 - Podemos ir em lua de mel desta vez?
+- - Claro.
 
 1867
 01:30:48,292 --> 01:30:52,337
@@ -8475,15 +8950,18 @@ nossa lua de mel.
 
 1869
 01:30:54,799 --> 01:30:57,092
-- O que? - Não sei onde. Onde estamos indo?
+- O que?
+- Não sei para onde vamos.
 
 1870
 01:30:57,176 --> 01:30:59,636
-- Niagara Falls. - Niagara Falls, Duffy!
+- Cataratas do Niágara.
+- Cataratas do Niágara, Duffy!
 
 1871
 01:30:59,721 --> 01:31:02,305
 - Duas semanas inteiras, Walter?
+- Claro, você mereceu!
 
 1872
 01:31:02,390 --> 01:31:04,516
@@ -8499,8 +8977,9 @@ Greve? Que greve?
 
 1875
 01:31:09,731 --> 01:31:13,358
-Sei que está a caminho, mas não posso pedir
-à Hildy que nos casemos em Albany.
+- Sei que está a caminho, mas não posso
+perguntar à Hildy.
+- Vamos passar a lua de mel em Albany.
 
 1876
 01:31:13,443 --> 01:31:15,444

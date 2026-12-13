@@ -2129,7 +2129,7 @@ Olá!
 
 496
 01:02:00,922 --> 01:02:02,834
-Bonsoir, mademoiselle.
+Boa noite, senhorita.
 
 497
 01:02:11,307 --> 01:02:14,800
@@ -2573,7 +2573,7 @@ Oh, você não o encontra aqui.
 
 601
 01:19:29,094 --> 01:19:31,507
-Diese verdammte Schweinehund!
+Aquele porco maldito!
 
 602
 01:19:31,596 --> 01:19:34,213
