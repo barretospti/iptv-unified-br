@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 6,
+    "movie": 7,
     "series": 0
   },
   "faltam": {
-    "movie": 44,
+    "movie": 43,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 6,
+    "movie": 7,
     "series": 0
   },
   "novos_titulos": [
@@ -44,6 +44,11 @@
     },
     {
       "titulo": "A Viúva Alegre (1925)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-13"
+    },
+    {
+      "titulo": "Detour (1945)",
       "tipo": "movie",
       "primeira_data": "2026-12-13"
     }
@@ -96,6 +101,11 @@
     },
     "movie:a viuva alegre:1925": {
       "titulo": "A Viúva Alegre (1925)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-13"
+    },
+    "movie:detour:1945": {
+      "titulo": "Detour (1945)",
       "tipo": "movie",
       "primeira_data": "2026-12-13"
     }

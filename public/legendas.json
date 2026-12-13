@@ -70,6 +70,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:CUTE_DUDES_-_1_-_Valentine%27s_Day.webm"
   },
   {
+    "titulo": "Detour (1945)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Detour_%281945%29_by_Edgar_G._Ulmer.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0037638.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Detour_%281945%29_by_Edgar_G._Ulmer.webm"
+  },
+  {
     "titulo": "ESOcast 199 Light- Astronomers Capture First Image of a Black Hole",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/0/08/ESOcast_199_Light-_Astronomers_Capture_First_Image_of_a_Black_Hole.webm",
@@ -430,6 +440,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Love_Affair_%281939%29_by_Leo_McCarey.webm"
   },
   {
+    "titulo": "Male and Female (1919)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/4/44/Male_and_Female_%281919%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0010418.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Male_and_Female_%281919%29.webm"
+  },
+  {
     "titulo": "Marrocos (1930)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/a/af/Morocco_%281930%29.webm",
@@ -738,6 +758,16 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Most_Dangerous_Game_%281932%29.webm"
+  },
+  {
+    "titulo": "Way Down East (1920)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/2/27/Way_Down_East_%28film%2C_1920%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011841.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Way_Down_East_%28film%2C_1920%29.webm"
   },
   {
     "titulo": "Wife! Be Like a Rose! (1935)",
