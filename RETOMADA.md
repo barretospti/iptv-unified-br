@@ -14,6 +14,10 @@ Na busca de legendas, cada lote de 80 consultas comporta 64 filmes e 16 episódi
 
 ### Busca em lote e conferência da publicação
 
+Às 16h17 de Brasília conferi a [segunda publicação em lote](https://github.com/barretospti/iptv-unified-br/actions/runs/49151766144). A lista passou de 27 para 37 filmes e de 495 para 505 itens. Entraram Escravos do Desejo, Love Affair, Nasce uma Estrela, A Grande Jornada, Cyrano de Bergerac, Life with Father, Bahen, Prithvi Vallabh, Humanity and Paper Balloons e The Girl with the Hat Box. A última edição é muda. As outras nove têm áudio. Os dez passaram no teste local de dois segundos. Revistos por falante 700 trechos de Jejum de Amor. Os 39 testes passaram.
+
+Em relação a bc9475f foram 18 filmes adicionais com nota mínima 7,0 e 19.865 marcações PT-BR. As duas listas públicas tinham os 18 títulos uma única vez e os arquivos SRT eram idênticos aos locais. The Big Combo e A Grande Jornada estavam em verificados.m3u. O contador remoto do dia marcava quatro filmes e zero séries. Não somar esses quatro à variação da playlist.
+
 A [primeira rodada em lote](https://github.com/barretospti/iptv-unified-br/actions/runs/49150268640) levou a playlist de 487 a 495 itens e de 19 a 27 filmes. Entraram The Big Combo, The Most Dangerous Game, Jejum de Amor, Marrocos, A Greve, O Fim de São Petersburgo, Fragmento de um Império e The Little Minister. Os quatro últimos são filmes mudos sem faixa de áudio nesta edição. Os oito passaram no teste local dos dois segundos iniciais. Conferidos nas duas playlists públicas os oito vínculos únicos com as legendas e 5.174 marcações. Um dos oito apareceu em verificados.m3u. O contador diário remoto subiu para dois filmes.
 
 As traduções automáticas do inglês estão identificadas na playlist. [Créditos e revisões](public/legendas-livres/README.md). Conferir a leitura e a sincronização completa no Nova IPTV continua pendente. Não distribuir as faixas de O Estranho, Carnival of Souls, Priest of Darkness e The Million Ryo Pot sem esclarecer os créditos de terceiros. Alexander Nevsky tem diálogos além da duração do vídeo. Ivan, o Terrível tem legendas só até o minuto 25.
