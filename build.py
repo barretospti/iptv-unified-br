@@ -20,6 +20,7 @@ EPG = "https://dearbulut.github.io/iptv/epg/guide.xml.gz"
 EPG_BR = "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"
 # name, URL, scope, type, upstream checks, project
 SOURCES = [
+ ("runtime-br","https://raw.githubusercontent.com/josemtocco/m3u-fast-br/main/playlists/runtime-tv.m3u","br","live",False,"https://github.com/josemtocco/m3u-fast-br"),
  ("pluto-br","https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_br.m3u","br","live",False,"https://github.com/BuddyChewChew/app-m3u-generator"),
  ("m3upt","https://m3upt.com/iptv","world","live",False,"https://github.com/LITUATUI/M3UPT"),
  ("freecasthub","https://raw.githubusercontent.com/freecasthub/public-iptv/main/playlist.m3u","world","live",False,"https://github.com/freecasthub/public-iptv"),
@@ -231,7 +232,8 @@ def eligible(r):
     return True
 
 def label_key(r):
-    t=norm(r["attrs"].get("tvg-name") or r["title"])
+    name=r["attrs"].get("tvg-name","").strip()
+    t=norm(r["title"] if not name or name.isdigit() else name)
     t=re.sub(r"\b(?:2160p|1080p|720p|576p|480p|4k|uhd|fhd|hd|sd)\b"," ",t)
     t=re.sub(r"\[(?:not 24/7|geo-blocked)\]"," ",t)
     t=re.sub(r"[^a-z0-9]+"," ",t).strip()
@@ -287,7 +289,7 @@ def quality_audit(rows):
     live=list({r["url"]:r for r in live}.values())
     vod=list({r["url"]:r for r in vod}.values())
     candidates=sorted((r for r in live if not fresh(r)),key=lambda r:cache.get(key(r),{}).get("time",0))[:420]
-    candidates += sorted((r for r in vod if not fresh(r)),key=lambda r:(not any(media_evidence(r)),cache.get(key(r),{}).get("time",0)))[:100]
+    candidates += sorted((r for r in vod if not fresh(r)),key=lambda r:(not any(media_evidence(r)),r["kind"]!="series",cache.get(key(r),{}).get("time",0)))[:100]
     def inspect(r):
         status=probe(r)
         old=cache.get(key(r),{})
@@ -318,6 +320,10 @@ def quality_audit(rows):
         report["responderam"]+=int(r["responded"])
         report["vod_audio_pt_confirmado"]+=int(r["kind"] in ("movie","series") and r["audio_pt_confirmado"])
         report["vod_legenda_pt_confirmada"]+=int(r["kind"] in ("movie","series") and r["legenda_pt_confirmada"])
+    # Count distinct addresses, rather than repeated copies from multiple sources.
+    report["responderam"]=len({r["url"] for r in rows if r["responded"]})
+    report["vod_audio_pt_confirmado"]=len({r["url"] for r in rows if r["kind"] in ("movie","series") and r["audio_pt_confirmado"]})
+    report["vod_legenda_pt_confirmada"]=len({r["url"] for r in rows if r["kind"] in ("movie","series") and r["legenda_pt_confirmada"]})
     return report
 
 def identity(row):
@@ -373,6 +379,8 @@ def category(r):
 
 def brazilian_live(r):
     if r["kind"] not in ("live","radio"): return False
+    if r["source"]=="runtime-br":
+        return runtime_br_group(r) is not None
     if r["source"]=="pluto-br":
         # Region-specific FAST catalog; exclude explicitly foreign-language feeds.
         text=norm(r["title"]+" "+r["group"]+" "+r["attrs"].get("tvg-language",""))
@@ -394,11 +402,21 @@ def selected_for_brazil(r):
         return bool(r["pt"] or r["sub"])
     return r["kind"]=="live" and brazilian_live(r)
 
+def runtime_br_group(r):
+    # Explicit Brazilian channel IDs from the public Runtime FAST catalogue.
+    # Exclude Spanish and English variants, including the identically named
+    # foreign Runtime and Runtime Familia channels.
+    groups={"12972":"Séries","4676":"Filmes","6803":"Filmes","6807":"Filmes",
+            "12049":"Filmes","11808":"Infantil","4678":"Filmes","6801":"Filmes",
+            "6805":"Filmes","6582":"Séries","11709":"TV ao vivo","2968":"Filmes"}
+    return groups.get(r["attrs"].get("tvg-id",""))
+
 def simple_group(r):
     if r["kind"]=="movie": return "Filmes"
     if r["kind"]=="series": return "Séries"
     if r["kind"]=="radio": return "Rádios"
     c=norm(category(r))
+    if r["source"]=="runtime-br" and runtime_br_group(r): return runtime_br_group(r)
     if r["source"]=="pluto-br":
         g=norm(r["group"])
         t=norm(r["title"])
@@ -432,6 +450,9 @@ def write_list(path, rows):
 
 # Individually reviewed Brazilian works; attribution and licence retained.
 COMMONS_WORKS = [
+ ("Fantasma por Acaso (1946)", "Fantasma_Por_Acaso_(Filme_Completo).webm", "movie", "Moacyr Fenelon / Observatório da Cultura", "Public domain (Brazil)"),
+ ("Os Bandeirantes (1940)", "Os_Bandeirantes_(1940)_-_FILME_COMPLETO.webm", "movie", "Humberto Mauro / Historia do Cinema Brasileiro", "https://creativecommons.org/licenses/by/3.0/"),
+ ("Brasilianas (1945–1964) - coletânea", "AS_Brasilianas_de_Humberto_Mauro,_1945_-1964.webm", "movie", "Humberto Mauro / INCE", "Public domain (Brazil)"),
  ("Lisetta", "Lisetta_(Luiz_Paulino_dos_Santos,_Alcântara_Machado).webm", "movie", "Luiz Paulino dos Santos / Cinemateca Brasileira", "Public domain (Brazil)"),
  ("Quilombo Gurupá na sombra do arrozal (2020)", "Quilombo_Gurupá_na_sombra_do_arrozal.webm", "movie", "Amazônia Real", "https://creativecommons.org/licenses/by/3.0/"),
  ("O Quilombo é o Meu Lugar (2018)", "O_Quilombo_é_o_Meu_Lugar_-_os_impactos_da_mineração_em_Oriximiná.webm", "movie", "Amazônia Real", "https://creativecommons.org/licenses/by/3.0/"),
@@ -564,6 +585,7 @@ def main():
     counts["grupos"]={g:sum(simple_group(r)==g for r in rows) for g in ("TV ao vivo","Esportes","Filmes","Séries","Infantil")}
     counts["resposta_confirmada_playlist"]=sum(bool(r["responded"]) for r in rows)
     counts["pluto_br"]=sum(r["source"]=="pluto-br" for r in rows)
+    counts["runtime_br"]=sum(r["source"]=="runtime-br" for r in rows)
     counts["kenan_kel"]=sum(bool(re.search(r"kenan\s*(?:&|e|and)\s*kel",r["title"],re.I)) for r in rows)
     report={"updated_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
       "counts":counts,"sources":[status for _,status in loaded],"dedup":dedup,"quality_audit":audit,
