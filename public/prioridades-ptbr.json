@@ -695,6 +695,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Dracula (1931) (1931)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/dracula.-1931/Dracula%20(1931)/Dracula.1931.mp4",
+    "candidatas": [
+      {
+        "file_id": 3364238,
+        "idioma": "pt-br",
+        "arquivo": "Dracula.1931.720p.BluRay.x264-CiNEFiLE",
+        "release": "Dracula.1931.720p.BluRay.x264-CiNEFiLE",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5820999-dracula-1931-720p-bluray-x264-cinefile",
+        "downloads": 6405,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3362863,
+        "idioma": "pt-br",
+        "arquivo": "1931 - Dracula",
+        "release": "Dracula - 1931",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3157702-dracula-1931",
+        "downloads": 3266,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3363357,
+        "idioma": "pt-br",
+        "arquivo": "DRACULA - Classic Horror Series [1931-Eng-DVDrip]-haSak",
+        "release": "DRACULA - Classic Horror Series [1931-Eng-DVDrip]-haSak",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3644706-dracula-classic-horror-series-1931-eng-dvdrip-hasak",
+        "downloads": 2279,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Frankenstein ( 1931) English FULL HD (1931)",
     "tipo": "movie",
     "video": "https://archive.org/download/frankenstein-1931-english/Frankenstein%20(1931)%20English.mp4",
@@ -1034,6 +1075,47 @@
         "release": "Onibaba.1964.720p.BluRay.x264-PHOBOS",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5920153-onibaba-1964-720p-bluray-x264-phobos",
         "downloads": 1474,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Faust (1926) (1926)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/faust.-1926/Faust.1926.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 580532,
+        "idioma": "pt-br",
+        "arquivo": "Faust-1926",
+        "release": "Faust (1926) DVDRip (SiRiUs sHaRe)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3093414-faust-1926",
+        "downloads": 2765,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 581340,
+        "idioma": "pt-br",
+        "arquivo": "Faust.1926.Domestic.Release.1080p.Bluray.DTS.x264-GCJM",
+        "release": "Faust.1926.Domestic.Release.1080p.Bluray.DTS.x264-GCJM",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/faust-1926-domestic-release-1080p-bluray-dts-x264-gcjm",
+        "downloads": 1050,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 580575,
+        "idioma": "pt-br",
+        "arquivo": "FaustBRRogel",
+        "release": "Faust (1926, Murnau)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/faust-1926-murnau",
+        "downloads": 990,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -1914,66 +1996,6 @@
         "release": "Impact (1949)",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/13715332-impact-1949",
         "downloads": 15,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "Road House (1948) (1948)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/road-house-1948/Road%20House%20(1948).mp4",
-    "candidatas": [
-      {
-        "file_id": 4263011,
-        "idioma": "pt-br",
-        "arquivo": "Road House [Richard Widmark] (1948) DVDRip Oldies",
-        "release": "Road House [Richard Widmark] (1948) DVDRip Oldies",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/road-house-richard-widmark-1948-dvdrip-oldies",
-        "downloads": 607,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 4262950,
-        "idioma": "pt-br",
-        "arquivo": "Road House.1948.DVDRip.XviD.ptbr",
-        "release": "Road House.1948.DVDRip.XviD.ptbr",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/road-house-1948-dvdrip-xvid-ptbr",
-        "downloads": 536,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "The Pearl of Death (1944) (1944)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/the.-pearl.-of.-death.-1944/The%20Pearl%20Of%20Death%20(1944)/mp4/The.Pearl.Of.Death.1944.mp4",
-    "candidatas": [
-      {
-        "file_id": 4577674,
-        "idioma": "pt-br",
-        "arquivo": "Pearl Of Death - Bluray",
-        "release": "Pearl Of Death - Bluray",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/pearl-of-death-bluray",
-        "downloads": 597,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 7072659,
-        "idioma": "pt-br",
-        "arquivo": "The_Pearl_of_Death_(1944)_mp4_1h08m41s",
-        "release": "The_Pearl_of_Death_(1944)_mp4_1h08m41s",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the_pearl_of_death_-1944-_mp4_1h08m41s",
-        "downloads": 129,
         "hash_match": false,
         "temporada": null,
         "episodio": null

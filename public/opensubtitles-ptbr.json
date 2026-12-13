@@ -1676,6 +1676,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Dracula (1931) (1931)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/dracula.-1931/Dracula%20(1931)/Dracula.1931.mp4",
+    "candidatas": [
+      {
+        "file_id": 3364238,
+        "idioma": "pt-br",
+        "arquivo": "Dracula.1931.720p.BluRay.x264-CiNEFiLE",
+        "release": "Dracula.1931.720p.BluRay.x264-CiNEFiLE",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5820999-dracula-1931-720p-bluray-x264-cinefile",
+        "downloads": 6405,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3362863,
+        "idioma": "pt-br",
+        "arquivo": "1931 - Dracula",
+        "release": "Dracula - 1931",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3157702-dracula-1931",
+        "downloads": 3266,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3363357,
+        "idioma": "pt-br",
+        "arquivo": "DRACULA - Classic Horror Series [1931-Eng-DVDrip]-haSak",
+        "release": "DRACULA - Classic Horror Series [1931-Eng-DVDrip]-haSak",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3644706-dracula-classic-horror-series-1931-eng-dvdrip-hasak",
+        "downloads": 2279,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Frankenstein ( 1931) English FULL HD (1931)",
     "tipo": "movie",
     "video": "https://archive.org/download/frankenstein-1931-english/Frankenstein%20(1931)%20English.mp4",
@@ -2496,6 +2537,41 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Zeitgeist: Addendum (2008)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/Zeitgeist.Addendum/Zeitgeist.Addendum.mp4",
+    "candidatas": [
+      {
+        "file_id": 4291646,
+        "idioma": "pt-br",
+        "arquivo": "Zeitgeist.Addendum.DVDRip.XviD",
+        "release": "Zeitgeist II – Addendum (2008)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/zeitgeist-ii-addendum-2008",
+        "downloads": 3233,
+        "hash_match": false
+      },
+      {
+        "file_id": 4291317,
+        "idioma": "pt-br",
+        "arquivo": "Zeitgeist.Addendum.DVDRip.XviD",
+        "release": "Zeitgeist:Addendum",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3414301-zeitgeist-addendum",
+        "downloads": 2833,
+        "hash_match": false
+      },
+      {
+        "file_id": 4292149,
+        "idioma": "pt-br",
+        "arquivo": "Zeitgeist.Addendum.DVDRip.XviD",
+        "release": "Zeitgeist: Addendum",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3642123-zeitgeist-addendum",
+        "downloads": 2497,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Kwaidan (1964) (1964)",
     "tipo": "movie",
     "video": "https://archive.org/download/kwaidan-1964_202510/Kwaidan%201964.ia.mp4",
@@ -2630,6 +2706,47 @@
         "release": "Onibaba.1964.720p.BluRay.x264-PHOBOS",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5920153-onibaba-1964-720p-bluray-x264-phobos",
         "downloads": 1474,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Faust (1926) (1926)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/faust.-1926/Faust.1926.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 580532,
+        "idioma": "pt-br",
+        "arquivo": "Faust-1926",
+        "release": "Faust (1926) DVDRip (SiRiUs sHaRe)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3093414-faust-1926",
+        "downloads": 2765,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 581340,
+        "idioma": "pt-br",
+        "arquivo": "Faust.1926.Domestic.Release.1080p.Bluray.DTS.x264-GCJM",
+        "release": "Faust.1926.Domestic.Release.1080p.Bluray.DTS.x264-GCJM",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/faust-1926-domestic-release-1080p-bluray-dts-x264-gcjm",
+        "downloads": 1050,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 580575,
+        "idioma": "pt-br",
+        "arquivo": "FaustBRRogel",
+        "release": "Faust (1926, Murnau)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/faust-1926-murnau",
+        "downloads": 990,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -4216,6 +4333,25 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "The Unholy Three (1925)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.unholy.three.1925/The.Unholy.Three.(1925).mp4",
+    "candidatas": [
+      {
+        "file_id": 3477619,
+        "idioma": "pt-br",
+        "arquivo": "ThLhTnRh1925).pt",
+        "release": "ThLhTnRh1925).pt.br",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/thlhtnrh1925-pt-br",
+        "downloads": 154,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Lady Windermere's Fan (1925)",
     "tipo": "movie",
     "video": "https://archive.org/download/LadyWindermeresFan/LadyWindermeresFan_512kb.mp4",
@@ -4273,6 +4409,25 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Bimbo's Initiation (1931)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/BimbosInitiation_201802/Betty%20Boop%20Bimbo's%20Initiation%201932%20HD%20Grim%20Natwick%20Fleischer%20Studios.mp4",
+    "candidatas": [
+      {
+        "file_id": 1194875,
+        "idioma": "pt-br",
+        "arquivo": "Bimbos.Initiation.1932.1080p.Bluray.DTS.x264-GCJM",
+        "release": "Bimbo's.Initiation.1932.1080p.Bluray.DTS.x264-GCJM",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bimbo-s-initiation-1932-1080p-bluray-dts-x264-gcjm",
+        "downloads": 105,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Tower Prep - Complete Series - Episódio 9 - Part 9",
     "tipo": "series",
     "video": "https://archive.org/download/tower-prep-complete/Tower_Prep_S01E09_Dreams.mp4",
@@ -4304,6 +4459,44 @@
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6965292-oh-mr-porter",
         "downloads": 85,
         "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Falling Hare (1943)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/FallenHeir/fallen.MP4",
+    "candidatas": [
+      {
+        "file_id": 7506260,
+        "idioma": "pt-br",
+        "arquivo": "1206 Falling Hare",
+        "release": "Looney.Tunes.S01-S24.Golden.Collection.DVDRip.x264-JCH[rartv]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/8169781-looney-tunes-s01-s24-golden-collection-dvdrip-x264-jch-rartv",
+        "downloads": 53,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Wabbit Who Came to Supper (1942)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/CameToSupper/cametosup.MP4",
+    "candidatas": [
+      {
+        "file_id": 5222064,
+        "idioma": "pt-br",
+        "arquivo": "906 The Wabbit Who Came To Supper",
+        "release": "Looney.Tunes.S01-S24.Golden.Collection.DVDRip.x264-JCH[rartv]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/8167166-looney-tunes-s01-s24-golden-collection-dvdrip-x264-jch-rartv",
+        "downloads": 25,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"

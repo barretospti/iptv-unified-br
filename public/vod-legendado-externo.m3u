@@ -44,6 +44,9 @@ https://upload.wikimedia.org/wikipedia/commons/2/2f/096_-_SCP_Short_Film.webm
 #EXTINF:-1 author="Sergei Eisenstein" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Strike_%281925%29.webm" group-title="Filmes" tvg-type="movie",A Greve (1925) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015361.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/c/c9/Strike_%281925%29.webm
+#EXTINF:-1 author="Ernst Lubitsch" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Die_Austernprinzessin_%281919%29.webm" group-title="Filmes" tvg-type="movie",A Princesa das Ostras (1919) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0009893.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/a/ad/Die_Austernprinzessin_%281919%29.webm
 #EXTINF:-1 author="Mehboob Khan" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Bahen%2C_1941.webm" group-title="Filmes" tvg-type="movie",Bahen (1941) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0139047.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/1/10/Bahen%2C_1941.webm

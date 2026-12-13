@@ -1,7 +1,7 @@
 {
   "candidatos": {
     "movie:1921 camille:1921": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "1921 Camille (1921)"
     },
     "movie:1931 the criminal code:1931": {
@@ -21,7 +21,7 @@
       "titulo": "A Romance of the Redwoods (1917)"
     },
     "movie:are crooks dishonest:1918": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "Are Crooks Dishonest? (1918)"
     },
     "movie:as you like it:1936": {
@@ -33,7 +33,7 @@
       "titulo": "Atom Age Vampire (1960) (1960)"
     },
     "movie:before i hang:1940": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "Before I Hang (1940) (1940)"
     },
     "movie:behind green lights:1946": {
@@ -43,10 +43,6 @@
     "movie:big house u s a:1955": {
       "motivo": "abaixo_de_7",
       "titulo": "Big House, U. S. A. ( 1955) (1955)"
-    },
-    "movie:bimbo s initiation:1931": {
-      "motivo": "sem_nota_confirmada",
-      "titulo": "Bimbo's Initiation (1931)"
     },
     "movie:blonde ice:1948": {
       "motivo": "abaixo_de_7",
@@ -61,7 +57,7 @@
       "titulo": "Captive Wild Woman (1943) (1943)"
     },
     "movie:carmen:1915": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "Carmen (1915)"
     },
     "movie:children of the corn:1984": {
@@ -69,7 +65,7 @@
       "titulo": "Children of the Corn (1984) (1984)"
     },
     "movie:conquest of space:1955": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "CONQUEST OF SPACE (1955)"
     },
     "movie:creature from the haunted sea:1961": {
@@ -97,12 +93,8 @@
       "titulo": "Dr. Cyclops (1940) (1940)"
     },
     "movie:dr jekyll and mr hyde:1913": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "Dr Jekyll and Mr Hyde (1913)"
-    },
-    "movie:dracula:1931": {
-      "motivo": "sem_nota_confirmada",
-      "titulo": "Dracula (1931) (1931)"
     },
     "movie:dressed to kill:1946": {
       "motivo": "abaixo_de_7",
@@ -120,16 +112,8 @@
       "motivo": "abaixo_de_7",
       "titulo": "Esther and the King (1960)"
     },
-    "movie:falling hare:1943": {
-      "motivo": "sem_nota_confirmada",
-      "titulo": "Falling Hare (1943)"
-    },
-    "movie:faust:1926": {
-      "motivo": "sem_nota_confirmada",
-      "titulo": "Faust (1926) (1926)"
-    },
     "movie:fear and desire:1953": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "Fear And Desire (1953) (1953)"
     },
     "movie:flatliners:1990": {
@@ -137,7 +121,7 @@
       "titulo": "Flatliners (1990) (1990)"
     },
     "movie:flirting with fate:1916": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "Flirting with Fate (1916)"
     },
     "movie:flowers in the attic:1987": {
@@ -145,11 +129,11 @@
       "titulo": "Flowers In The Attic (1987) (1987)"
     },
     "movie:frankenstein:1910": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "Frankenstein (1910)"
     },
     "movie:granddad:1913": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "Granddad (1913)"
     },
     "movie:hercules in the haunted world:1961": {
@@ -193,7 +177,7 @@
       "titulo": "Johnny O'Clock (1947)"
     },
     "movie:jungle jitters:1938": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "Jungle Jitters (1938)"
     },
     "movie:jungle siren:1942": {
@@ -265,7 +249,7 @@
       "titulo": "Quicksand (1950)"
     },
     "movie:rudolph the red nosed reindeer:1948": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "Rudolph The Red-Nosed Reindeer (1948)"
     },
     "movie:santa and the three bears:1970": {
@@ -313,7 +297,7 @@
       "titulo": "Terror Island (1920)"
     },
     "movie:terror on the midway:1942": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "Terror on the Midway (1942)"
     },
     "movie:the abominable snowman:1957": {
@@ -329,11 +313,11 @@
       "titulo": "The Ape (1940)"
     },
     "movie:the betty boop limited:1932": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "The Betty Boop Limited (1932)"
     },
     "movie:the birth of a nation:1915": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "The Birth of a Nation (1915)"
     },
     "movie:the black castle:1952": {
@@ -349,7 +333,7 @@
       "titulo": "The Black Raven (1943)"
     },
     "movie:the black room:1935": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "The Black Room (1935) (1935)"
     },
     "movie:the blob:1958": {
@@ -381,7 +365,7 @@
       "titulo": "The Devil Bat (1940)"
     },
     "movie:the ducktators:1942": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "The Ducktators (1942)"
     },
     "movie:the fat spy:1966": {
@@ -397,7 +381,7 @@
       "titulo": "The Frozen Ghost (1945) (1945)"
     },
     "movie:the frozen north:1922": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "The Frozen North (1922)"
     },
     "movie:the ghoul:1933": {
@@ -417,7 +401,7 @@
       "titulo": "The Great Flamarion (1945)"
     },
     "movie:the haunted house:1921": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "The Haunted House (1921)"
     },
     "movie:the haunted palace:1963": {
@@ -497,7 +481,7 @@
       "titulo": "The Sheik (1921)"
     },
     "movie:the shock:1923": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "The Shock (1923)"
     },
     "movie:the sin of nora moran:1933": {
@@ -524,14 +508,6 @@
       "motivo": "abaixo_de_7",
       "titulo": "The Tomb of Ligeia (1964) (1964)"
     },
-    "movie:the unholy three:1925": {
-      "motivo": "sem_nota_confirmada",
-      "titulo": "The Unholy Three (1925)"
-    },
-    "movie:the wabbit who came to supper:1942": {
-      "motivo": "sem_nota_confirmada",
-      "titulo": "The Wabbit Who Came to Supper (1942)"
-    },
     "movie:the wasp woman:1959": {
       "motivo": "abaixo_de_7",
       "titulo": "The Wasp Woman (1959)"
@@ -557,7 +533,7 @@
       "titulo": "This is the Army (1943)"
     },
     "movie:tower of london:1962": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "Tower of London (1962) (1962)"
     },
     "movie:twice told tales:1963": {
@@ -565,7 +541,7 @@
       "titulo": "Twice Told Tales (1963) (1963)"
     },
     "movie:we dive at dawn:1943": {
-      "motivo": "sem_nota_confirmada",
+      "motivo": "abaixo_de_7",
       "titulo": "We Dive at Dawn (1943)"
     },
     "movie:white zombie:1932": {
@@ -583,10 +559,6 @@
     "movie:yongary monster from the deep:1967": {
       "motivo": "abaixo_de_7",
       "titulo": "Yongary Monster From the Deep (1967)"
-    },
-    "movie:zeitgeist addendum:2008": {
-      "motivo": "sem_nota_confirmada",
-      "titulo": "Zeitgeist: Addendum (2008)"
     }
   },
   "catalogo": {

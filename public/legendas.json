@@ -150,6 +150,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Strike_%281925%29.webm"
   },
   {
+    "titulo": "A Princesa das Ostras (1919)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Die_Austernprinzessin_%281919%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0009893.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Die_Austernprinzessin_%281919%29.webm"
+  },
+  {
     "titulo": "Bahen (1941)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bahen%2C_1941.webm",

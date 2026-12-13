@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-13T20:28:24.662593+00:00",
+  "updated_utc": "2026-12-13T20:38:00.551916+00:00",
   "counts": {
-    "playlist": 518,
+    "playlist": 519,
     "brasil": 435,
-    "portugues": 518,
+    "portugues": 519,
     "esportes": 16,
     "lutas": 3,
     "futebol": 6,
@@ -11,14 +11,14 @@
     "monitorados-respondendo": 17,
     "verificados": 361,
     "brasil-verificados": 344,
-    "filmes-pt": 50,
+    "filmes-pt": 51,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 50,
+    "filmes": 51,
     "canais-filmes": 38,
-    "filmes-vod": 50,
-    "vod-legendado-externo": 79,
+    "filmes-vod": 51,
+    "vod-legendado-externo": 80,
     "vod-ptbr-verificados": 13,
     "series": 32,
     "canais-series": 63,
@@ -26,9 +26,9 @@
     "infantil": 36,
     "internacional": 0,
     "radios": 0,
-    "legendas_externas": 79,
+    "legendas_externas": 80,
     "grupos_principais": 7,
-    "vod_total": 82,
+    "vod_total": 83,
     "canais_lineares": 436,
     "grupos": {
       "TV ao vivo": 283,
@@ -36,7 +36,7 @@
       "Canais de filmes": 38,
       "Canais de séries": 63,
       "Infantil": 36,
-      "Filmes": 50,
+      "Filmes": 51,
       "Séries": 32
     },
     "resposta_confirmada_playlist": 361,
@@ -228,12 +228,12 @@
     {
       "source": "commons-ptbr",
       "state": "curated",
-      "entries": 97,
-      "tracks": 94
+      "entries": 98,
+      "tracks": 95
     }
   ],
   "dedup": {
-    "importadas": 37353,
+    "importadas": 37354,
     "excluidas_por_filtro": 0,
     "duplicadas_removidas": 1463,
     "fora_escopo_previo": 28773,
@@ -243,15 +243,15 @@
   },
   "quality_audit": {
     "testados_nesta_execucao": 24,
-    "testados_cache": 2968,
-    "responderam": 2597,
+    "testados_cache": 2992,
+    "responderam": 2616,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
-    "links_confirmados": 95,
-    "itens_consultados": 2000
+    "links_confirmados": 96,
+    "itens_consultados": 2080
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -281,10 +281,10 @@
       "series": 35
     },
     "estado": "ok",
-    "consultas_nesta_execucao": 69,
+    "consultas_nesta_execucao": 80,
     "requisicoes_http": 160,
     "titulos_elegiveis": 2152,
-    "titulos_com_candidatas": 129,
+    "titulos_com_candidatas": 136,
     "candidatos_distintos_por_tipo": {
       "movie": 210,
       "series": 3
