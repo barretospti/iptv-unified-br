@@ -1452,6 +1452,77 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "The Collector (1965) (1965)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-collector.-1965/The.Collector.1965.mp4",
+    "candidatas": [
+      {
+        "file_id": 1425960,
+        "idioma": "pt-br",
+        "arquivo": "The Collector (1965) - Wyler BR",
+        "release": "The Collector (1965) - Wyler",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-collector-1965-wyler",
+        "downloads": 1537,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 1426003,
+        "idioma": "pt-br",
+        "arquivo": "The Collector.1965",
+        "release": "The Collector.1965.xvid.mp3.Domo.DVDrip",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-collector-1965-xvid-mp3-domo-dvdrip",
+        "downloads": 1272,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 1426893,
+        "idioma": "pt-br",
+        "arquivo": "The.Collector.1965.720p.BluRay.X264",
+        "release": "The.Collector.1965.720p.BluRay.X264",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6718026-the-collector-1965-720p-bluray-x264",
+        "downloads": 1095,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Kuroneko (1968) (1968)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/kuroneko-1968_202510/Kuroneko%201968.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 740622,
+        "idioma": "pt-br",
+        "arquivo": "kuroneko.1968.720p.bluray.criterion.x264-publichd-por",
+        "release": "kuroneko.1968.720p.bluray.criterion.x264-publichd",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/kuroneko-1968-720p-bluray-criterion-x264-publichd",
+        "downloads": 1530,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 740009,
+        "idioma": "pt-br",
+        "arquivo": "Kuroneko [Black Cat from the Grove]",
+        "release": "Yabu no naka no kuroneko",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3504986-yabu-no-naka-no-kuroneko",
+        "downloads": 1439,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Scarlet Street (1945) (1945)",
     "tipo": "movie",
     "video": "https://archive.org/download/scarlet-street-1945_202511/Scarlet%20Street%20(1945)/mp4/Scarlet%20Street%20-%201945.ia.mp4",
@@ -1485,6 +1556,47 @@
         "release": "Scarlet Street 1945 1080p BluRay x264 AAC - Ozlem",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6603128-scarlet-street-1945-1080p-bluray-x264-aac-ozlem",
         "downloads": 961,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Hourglass Sanatorium (1973) (1973)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-hourglass.-sanatorium.-1973/The%20Hourglass%20Sanatorium%20(1973)/The.Hourglass.Sanatorium.1973.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 3899660,
+        "idioma": "pt-br",
+        "arquivo": "Sanatorium_pod_klepsydra.pt",
+        "release": "Sanatorium_pod_klepsydra",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/sanatorium_pod_klepsydra",
+        "downloads": 1346,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 6960409,
+        "idioma": "pt-br",
+        "arquivo": "The.Hourglass.Sanatorium.1973.720p.BluRay.x264.AAC-[YTS.MX]_pt",
+        "release": "The.Hourglass.Sanatorium.1973.720p.BluRay.x264.AAC-[YTS.MX]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-hourglass-sanatorium-1973-720p-bluray-x264-aac-yts-mx-pt-br",
+        "downloads": 1080,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 12749470,
+        "idioma": "pt-br",
+        "arquivo": "The.Hourglass.Sanatorium.1973.1080p.BluRay.x265.AAC1.0-Pahe.in.pt-BR",
+        "release": "The.Hourglass.Sanatorium.1973.1080p.BluRay.x265.AAC1.0-Pahe.in.mkv",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-hourglass-sanatorium-1973-1080p-bluray-x265-aac1-0-pahe-in-mkv",
+        "downloads": 18,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -1881,47 +1993,6 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
-    "titulo": "Night Has a Thousand Eyes (1948) (1948)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/night.-has.-a.-thousand.-eyes.-1948/Night%20Has%20A%20Thousand%20Eyes%20(1948)/mp4/Night.Has.A.Thousand.Eyes.1948.mp4",
-    "candidatas": [
-      {
-        "file_id": 4255523,
-        "idioma": "pt-br",
-        "arquivo": "The night has a thousand eyes (1948). pt br subtitle",
-        "release": "THE NIGHT HAS A THOUSAND EYES",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-night-has-a-thousand-eyes",
-        "downloads": 578,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 4255563,
-        "idioma": "pt-br",
-        "arquivo": "The night has a thousand eyes (1948). ptbr subtitles",
-        "release": "Night Has a Thousand Eyes (1948) John Farrow - Edward G. Robinson, Gail Russell, John Lund. SPANISH",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/night-has-a-thousand-eyes-1948-john-farrow-edward-g-robinson-gail-russell-john-lund-spanish",
-        "downloads": 455,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 7584653,
-        "idioma": "pt-br",
-        "arquivo": "John Farrow - Night Has a Thousand Eyes 1948",
-        "release": "Night.Has.A.Thousand.Eyes.1948.1080p.BluRay.x265-RARBG",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/night-has-a-thousand-eyes-1948-1080p-bluray-x265-rarbg",
-        "downloads": 219,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
     "titulo": "Tower Prep - Complete Series - Episódio 1 - Part 1",
     "tipo": "series",
     "video": "https://archive.org/download/tower-prep-complete/Tower_Prep_S01E01_New_Kid.mp4",
@@ -1936,88 +2007,6 @@
         "hash_match": false,
         "temporada": 1,
         "episodio": 1
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "House of Strangers (1949) (1949)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/house-of-strangers-1949_202511/House%20of%20Strangers%20(1949)/House%20of%20Strangers%20-%201949.mp4",
-    "candidatas": [
-      {
-        "file_id": 3546194,
-        "idioma": "pt-br",
-        "arquivo": "House of Strangers (1949)",
-        "release": "House of Strangers",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3654387-house-of-strangers",
-        "downloads": 535,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 4771710,
-        "idioma": "pt-br",
-        "arquivo": "House.Of.Strangers.1949.720p.BluRay.x264-.YTS.AG",
-        "release": "House Of Strangers (1949) [YTS.AG]",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/house-of-strangers-1949-yts-ag",
-        "downloads": 506,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 3546161,
-        "idioma": "pt-br",
-        "arquivo": "House.of.Strangers.1949.FOX.FiLM.NOiR.DVDRip.XviD.AC3-C00LdUdE",
-        "release": "House.of.Strangers.1949.FOX.FiLM.NOiR.DVDRip.XviD.AC3-C00LdUdE",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/house-of-strangers-1949-fox-film-noir-dvdrip-xvid-ac3-c00ldude",
-        "downloads": 503,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "Mad Love (1935) (1935)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/mad.-love.-1935/Mad%20Love%20(1935)/mp4/Mad.Love.1935.mp4",
-    "candidatas": [
-      {
-        "file_id": 3976665,
-        "idioma": "pt-br",
-        "arquivo": "Mad Love (1935) DVDRip (SiRiUs sHaRe)",
-        "release": "Mad Love (1935) DVDRip (SiRiUs sHaRe)",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/mad-love-1935-dvdrip-sirius-share",
-        "downloads": 401,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 3976952,
-        "idioma": "pt-br",
-        "arquivo": "Mad Love (1935) DVDRip (SiRiUs sHaRe)",
-        "release": "Mad Love (1935) DVDRip (SiRiUs sHaRe)",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/7036578-mad-love-1935-dvdrip-sirius-share",
-        "downloads": 332,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 3976742,
-        "idioma": "pt-br",
-        "arquivo": "Mad Love (Karl Freund_ 1935) - Peter Lorre_PTBR",
-        "release": "Mad Love (Karl Freund, 1935) - Peter Lorre",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/mad-love-karl-freund-1935-peter-lorre",
-        "downloads": 327,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"

@@ -40,6 +40,26 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:ESOcast_199_Light-_Astronomers_Capture_First_Image_of_a_Black_Hole.webm"
   },
   {
+    "titulo": "JohnKnee & Ill - Looking",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/3/32/JohnKnee_%26_Ill_-_Looking.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AJohnKnee+%26+Ill+-+Looking.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:JohnKnee_%26_Ill_-_Looking.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:JohnKnee_%26_Ill_-_Looking.webm"
+  },
+  {
+    "titulo": "MarinaWeek 2021 - Episódio 1 Oceano Sustentável- perspectivas do Brasil e dos países Nórdicos",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/6/6c/MarinaWeek_2021_-_Epis%C3%B3dio_1_Oceano_Sustent%C3%A1vel-_perspectivas_do_Brasil_e_dos_pa%C3%ADses_N%C3%B3rdicos.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AMarinaWeek+2021+-+Epis%C3%B3dio+1+Oceano+Sustent%C3%A1vel-+perspectivas+do+Brasil+e+dos+pa%C3%ADses+N%C3%B3rdicos.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:MarinaWeek_2021_-_Epis%C3%B3dio_1_Oceano_Sustent%C3%A1vel-_perspectivas_do_Brasil_e_dos_pa%C3%ADses_N%C3%B3rdicos.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:MarinaWeek_2021_-_Epis%C3%B3dio_1_Oceano_Sustent%C3%A1vel-_perspectivas_do_Brasil_e_dos_pa%C3%ADses_N%C3%B3rdicos.webm"
+  },
+  {
     "titulo": "096 - SCP Short Film",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/2/2f/096_-_SCP_Short_Film.webm",
@@ -190,16 +210,6 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Johnknee_%26_Ill_-_Gift.webm"
   },
   {
-    "titulo": "JohnKnee & Ill - Looking",
-    "tipo": "series",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/3/32/JohnKnee_%26_Ill_-_Looking.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AJohnKnee+%26+Ill+-+Looking.webm&lang=pt-br&trackformat=srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:JohnKnee_%26_Ill_-_Looking.webm.pt-br.srt",
-    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:JohnKnee_%26_Ill_-_Looking.webm"
-  },
-  {
     "titulo": "Johnknee & Ill - Peace",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Johnknee_%26_Ill_-_Peace.webm",
@@ -248,16 +258,6 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:L%C3%A1bios_sem_Beijos_%281930%29_-_Humberto_Mauro_-_Filme_Brasileiro_Completo.webm.pt-br.srt",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:L%C3%A1bios_sem_Beijos_%281930%29_-_Humberto_Mauro_-_Filme_Brasileiro_Completo.webm"
-  },
-  {
-    "titulo": "MarinaWeek 2021 - Episódio 1 Oceano Sustentável- perspectivas do Brasil e dos países Nórdicos",
-    "tipo": "series",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/6/6c/MarinaWeek_2021_-_Epis%C3%B3dio_1_Oceano_Sustent%C3%A1vel-_perspectivas_do_Brasil_e_dos_pa%C3%ADses_N%C3%B3rdicos.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AMarinaWeek+2021+-+Epis%C3%B3dio+1+Oceano+Sustent%C3%A1vel-+perspectivas+do+Brasil+e+dos+pa%C3%ADses+N%C3%B3rdicos.webm&lang=pt-br&trackformat=srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:MarinaWeek_2021_-_Epis%C3%B3dio_1_Oceano_Sustent%C3%A1vel-_perspectivas_do_Brasil_e_dos_pa%C3%ADses_N%C3%B3rdicos.webm.pt-br.srt",
-    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:MarinaWeek_2021_-_Epis%C3%B3dio_1_Oceano_Sustent%C3%A1vel-_perspectivas_do_Brasil_e_dos_pa%C3%ADses_N%C3%B3rdicos.webm"
   },
   {
     "titulo": "McLintock! (1963)",

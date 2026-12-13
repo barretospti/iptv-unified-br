@@ -2004,6 +2004,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Cosmos: A Personal Voyage [1980] - Episódio 6 - S01E06 - Travellers' Tales",
+    "tipo": "series",
+    "video": "https://archive.org/download/cosmos_202209/S01E06%20-%20Travellers'%20Tales.mp4",
+    "candidatas": [
+      {
+        "file_id": 2040388,
+        "idioma": "pt-br",
+        "arquivo": "Carl Sagans Cosmos 1x06 - Travellers Tales",
+        "release": "Carl Sagan's Cosmos 1x06 - Traveller's Tales",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/carl-sagan-s-cosmos-1x06-traveller-s-tales",
+        "downloads": 3841,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 6
+      },
+      {
+        "file_id": 2040292,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos - 1x06",
+        "release": "Cosmos - 1x06",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1x06",
+        "downloads": 935,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 6
+      },
+      {
+        "file_id": 2040770,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos - 06 - Travellers Tales",
+        "release": "Cosmos - 06 - Travellers Tales",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-06-travellers-tales",
+        "downloads": 493,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 6
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "The Killing (1956) (1956)",
     "tipo": "movie",
     "video": "https://archive.org/download/thekilling1956/The%20Killing%20(1956).mp4",
@@ -2720,6 +2761,77 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "The Collector (1965) (1965)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-collector.-1965/The.Collector.1965.mp4",
+    "candidatas": [
+      {
+        "file_id": 1425960,
+        "idioma": "pt-br",
+        "arquivo": "The Collector (1965) - Wyler BR",
+        "release": "The Collector (1965) - Wyler",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-collector-1965-wyler",
+        "downloads": 1537,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 1426003,
+        "idioma": "pt-br",
+        "arquivo": "The Collector.1965",
+        "release": "The Collector.1965.xvid.mp3.Domo.DVDrip",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-collector-1965-xvid-mp3-domo-dvdrip",
+        "downloads": 1272,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 1426893,
+        "idioma": "pt-br",
+        "arquivo": "The.Collector.1965.720p.BluRay.X264",
+        "release": "The.Collector.1965.720p.BluRay.X264",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6718026-the-collector-1965-720p-bluray-x264",
+        "downloads": 1095,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Kuroneko (1968) (1968)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/kuroneko-1968_202510/Kuroneko%201968.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 740622,
+        "idioma": "pt-br",
+        "arquivo": "kuroneko.1968.720p.bluray.criterion.x264-publichd-por",
+        "release": "kuroneko.1968.720p.bluray.criterion.x264-publichd",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/kuroneko-1968-720p-bluray-criterion-x264-publichd",
+        "downloads": 1530,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 740009,
+        "idioma": "pt-br",
+        "arquivo": "Kuroneko [Black Cat from the Grove]",
+        "release": "Yabu no naka no kuroneko",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3504986-yabu-no-naka-no-kuroneko",
+        "downloads": 1439,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Scarlet Street (1945) (1945)",
     "tipo": "movie",
     "video": "https://archive.org/download/scarlet-street-1945_202511/Scarlet%20Street%20(1945)/mp4/Scarlet%20Street%20-%201945.ia.mp4",
@@ -2753,6 +2865,47 @@
         "release": "Scarlet Street 1945 1080p BluRay x264 AAC - Ozlem",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6603128-scarlet-street-1945-1080p-bluray-x264-aac-ozlem",
         "downloads": 961,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Hourglass Sanatorium (1973) (1973)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-hourglass.-sanatorium.-1973/The%20Hourglass%20Sanatorium%20(1973)/The.Hourglass.Sanatorium.1973.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 3899660,
+        "idioma": "pt-br",
+        "arquivo": "Sanatorium_pod_klepsydra.pt",
+        "release": "Sanatorium_pod_klepsydra",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/sanatorium_pod_klepsydra",
+        "downloads": 1346,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 6960409,
+        "idioma": "pt-br",
+        "arquivo": "The.Hourglass.Sanatorium.1973.720p.BluRay.x264.AAC-[YTS.MX]_pt",
+        "release": "The.Hourglass.Sanatorium.1973.720p.BluRay.x264.AAC-[YTS.MX]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-hourglass-sanatorium-1973-720p-bluray-x264-aac-yts-mx-pt-br",
+        "downloads": 1080,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 12749470,
+        "idioma": "pt-br",
+        "arquivo": "The.Hourglass.Sanatorium.1973.1080p.BluRay.x265.AAC1.0-Pahe.in.pt-BR",
+        "release": "The.Hourglass.Sanatorium.1973.1080p.BluRay.x265.AAC1.0-Pahe.in.mkv",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-hourglass-sanatorium-1973-1080p-bluray-x265-aac1-0-pahe-in-mkv",
+        "downloads": 18,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -3291,6 +3444,25 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Tower Prep - Complete Series - Episódio 6 - Part 6",
+    "tipo": "series",
+    "video": "https://archive.org/download/tower-prep-complete/Tower_Prep_S01E06_Book_Report.mp4",
+    "candidatas": [
+      {
+        "file_id": 3365874,
+        "idioma": "pt-br",
+        "arquivo": "Tower.Prep.S1E06.XviD-MADHACKER",
+        "release": "Tower.Prep.S1E06.XviD-MADHACKER",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/tower-prep-s1e06-xvid-madhacker",
+        "downloads": 419,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 6
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Mad Love (1935) (1935)",
     "tipo": "movie",
     "video": "https://archive.org/download/mad.-love.-1935/Mad%20Love%20(1935)/mp4/Mad.Love.1935.mp4",
@@ -3504,6 +3676,25 @@
         "hash_match": false,
         "temporada": 1,
         "episodio": 5
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Penalty (1920)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/ThePenalty/The_Penalty.mp4",
+    "candidatas": [
+      {
+        "file_id": 924064,
+        "idioma": "pt-br",
+        "arquivo": "The penalty 1920.pt.br",
+        "release": "The penalty 1920.pt.br",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-penalty-1920-pt-br",
+        "downloads": 208,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"

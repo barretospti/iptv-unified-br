@@ -93,6 +93,8 @@ http://186.219.52.187/futura/index.m3u8
 http://79.127.238.228:14551
 #EXTINF:-1 tvg-id="ChromaTV.br@SD" tvg-logo="https://i.imgur.com/SnaIMgj.png" tvg-country="BR" tvg-language="por" group-title="TV ao vivo",Chroma TV (480p)
 https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
+#EXTINF:-1 tvg-id="VRTChannel.br" tvg-logo="https://i.imgur.com/crszh3d.png" tvg-country="BR" group-title="TV ao vivo",VRT Channel
+https://sistemavrt2023.vrtchannel.tv.br:3626/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="ConectaMaisTV.br" tvg-logo="https://i.imgur.com/qHwTWlz.png" tvg-quality="720p" group-title="TV ao vivo",Conecta Mais TV
 https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8
 #EXTINF:-1 tvg-id="ElementalChannel.br" tvg-logo="https://i.imgur.com/8upyApg.png" group-title="TV ao vivo",Elemental Channel
@@ -703,5 +705,11 @@ https://upload.wikimedia.org/wikipedia/commons/9/98/CUTE_DUDES_-_1_-_Valentine%2
 #EXTINF:-1 author="European Southern Observatory (ESO)" license="https://creativecommons.org/licenses/by/4.0" source-url="https://commons.wikimedia.org/wiki/File:ESOcast_199_Light-_Astronomers_Capture_First_Image_of_a_Black_Hole.webm" series-title="ESOcast" episode-title="ESOcast 199 Light- Astronomers Capture First Image of a Black Hole" group-title="Séries" tvg-type="series",ESOcast 199 Light- Astronomers Capture First Image of a Black Hole [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AESOcast+199+Light-+Astronomers+Capture+First+Image+of+a+Black+Hole.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/0/08/ESOcast_199_Light-_Astronomers_Capture_First_Image_of_a_Black_Hole.webm
+#EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:JohnKnee_%26_Ill_-_Looking.webm" series-title="JohnKnee & Ill" episode-title="JohnKnee & Ill - Looking" group-title="Séries" tvg-type="series",JohnKnee & Ill - Looking [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AJohnKnee+%26+Ill+-+Looking.webm&lang=pt-br&trackformat=srt
+https://upload.wikimedia.org/wikipedia/commons/3/32/JohnKnee_%26_Ill_-_Looking.webm
+#EXTINF:-1 author="Cátedra UNESCO para Sustentabilidade do Oceano" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:MarinaWeek_2021_-_Epis%C3%B3dio_1_Oceano_Sustent%C3%A1vel-_perspectivas_do_Brasil_e_dos_pa%C3%ADses_N%C3%B3rdicos.webm" series-title="MarinaWeek 2021" episode-title="MarinaWeek 2021 - Episódio 1 Oceano Sustentável- perspectivas do Brasil e dos países Nórdicos" group-title="Séries" tvg-type="series",MarinaWeek 2021 - Episódio 1 Oceano Sustentável- perspectivas do Brasil e dos países Nórdicos [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AMarinaWeek+2021+-+Epis%C3%B3dio+1+Oceano+Sustent%C3%A1vel-+perspectivas+do+Brasil+e+dos+pa%C3%ADses+N%C3%B3rdicos.webm&lang=pt-br&trackformat=srt
+https://upload.wikimedia.org/wikipedia/commons/6/6c/MarinaWeek_2021_-_Epis%C3%B3dio_1_Oceano_Sustent%C3%A1vel-_perspectivas_do_Brasil_e_dos_pa%C3%ADses_N%C3%B3rdicos.webm
 #EXTINF:-1 tvg-id="RedBullTV.at@BR" tvg-name="Red Bull TV (BR)" tvg-country="AT" tvg-language="Portuguese" tvg-logo="https://i.postimg.cc/8c78JM28/image.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Esportes",Red Bull TV (BR)
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8

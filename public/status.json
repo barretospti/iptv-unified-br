@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T14:29:26.888276+00:00",
+  "updated_utc": "2026-12-13T17:23:15.319629+00:00",
   "counts": {
     "playlist": 481,
     "brasil": 435,
@@ -9,8 +9,8 @@
     "futebol": 6,
     "cinema": 33,
     "monitorados-respondendo": 17,
-    "verificados": 349,
-    "brasil-verificados": 341,
+    "verificados": 352,
+    "brasil-verificados": 342,
     "filmes-pt": 13,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
@@ -19,7 +19,7 @@
     "canais-filmes": 38,
     "filmes-vod": 13,
     "vod-legendado-externo": 42,
-    "vod-ptbr-verificados": 4,
+    "vod-ptbr-verificados": 6,
     "series": 32,
     "canais-series": 63,
     "series-vod": 32,
@@ -39,7 +39,7 @@
       "Filmes": 13,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 349,
+    "resposta_confirmada_playlist": 352,
     "pluto_br": 181,
     "runtime_br": 11,
     "kenan_kel": 1
@@ -118,7 +118,7 @@
     {
       "source": "nexonic-br",
       "state": "fresh",
-      "entries": 87
+      "entries": 85
     },
     {
       "source": "doubo-br",
@@ -148,7 +148,7 @@
     {
       "source": "nexonic-por",
       "state": "fresh",
-      "entries": 127
+      "entries": 125
     },
     {
       "source": "iptv-org-pt",
@@ -168,12 +168,12 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4336
+      "entries": 4396
     },
     {
       "source": "doubo-world",
       "state": "fresh",
-      "entries": 3994
+      "entries": 3932
     },
     {
       "source": "nexus-online",
@@ -208,7 +208,7 @@
     {
       "source": "nexonic-radio-br",
       "state": "fresh",
-      "entries": 932
+      "entries": 903
     },
     {
       "source": "commons-br",
@@ -233,25 +233,25 @@
     }
   ],
   "dedup": {
-    "importadas": 37389,
+    "importadas": 37354,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1475,
-    "fora_escopo_previo": 28804,
+    "duplicadas_removidas": 1472,
+    "fora_escopo_previo": 28801,
     "falhas_persistentes": 0,
-    "excluidas_por_escopo_idioma": 6602,
+    "excluidas_por_escopo_idioma": 6573,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 50,
-    "testados_cache": 2616,
-    "responderam": 2345,
+    "testados_nesta_execucao": 55,
+    "testados_cache": 2671,
+    "responderam": 2398,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
     "links_confirmados": 58,
-    "itens_consultados": 1280
+    "itens_consultados": 1360
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -282,11 +282,11 @@
     },
     "estado": "ok",
     "consultas_nesta_execucao": 80,
-    "requisicoes_http": 107,
+    "requisicoes_http": 106,
     "titulos_elegiveis": 2152,
-    "titulos_com_candidatas": 105,
+    "titulos_com_candidatas": 111,
     "candidatos_distintos_por_tipo": {
-      "movie": 192,
+      "movie": 202,
       "series": 3
     },
     "downloads": 0
@@ -299,41 +299,26 @@
     },
     "novos_confirmados": {
       "movie": 1,
-      "series": 3
+      "series": 0
     },
     "faltam": {
       "movie": 49,
-      "series": 47
+      "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
       "movie": 1,
-      "series": 3
+      "series": 0
     },
     "novos_titulos": [
       {
         "titulo": "A Noite dos Mortos-Vivos (1968)",
         "tipo": "movie",
         "primeira_data": "2026-12-13"
-      },
-      {
-        "titulo": "Brasil Hoje - Pirassununga (1973)",
-        "tipo": "series",
-        "primeira_data": "2026-12-13"
-      },
-      {
-        "titulo": "CUTE DUDES - 1 - Valentine's Day",
-        "tipo": "series",
-        "primeira_data": "2026-12-13"
-      },
-      {
-        "titulo": "ESOcast 199 Light- Astronomers Capture First Image of a Black Hole",
-        "tipo": "series",
-        "primeira_data": "2026-12-13"
       }
     ],
-    "criterio": "VOD na playlist, resposta de midia positiva e evidencia de legenda PT-BR; series distintas, nao episodios. Sincronizacao integral nao garantida."
+    "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
   },
-  "upstream_checked_entries": 168,
+  "upstream_checked_entries": 169,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
   "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz",
   "epg_brasil_alternativo": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"

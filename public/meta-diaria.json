@@ -6,35 +6,20 @@
   },
   "novos_confirmados": {
     "movie": 1,
-    "series": 3
+    "series": 0
   },
   "faltam": {
     "movie": 49,
-    "series": 47
+    "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
     "movie": 1,
-    "series": 3
+    "series": 0
   },
   "novos_titulos": [
     {
       "titulo": "A Noite dos Mortos-Vivos (1968)",
       "tipo": "movie",
-      "primeira_data": "2026-12-13"
-    },
-    {
-      "titulo": "Brasil Hoje - Pirassununga (1973)",
-      "tipo": "series",
-      "primeira_data": "2026-12-13"
-    },
-    {
-      "titulo": "CUTE DUDES - 1 - Valentine's Day",
-      "tipo": "series",
-      "primeira_data": "2026-12-13"
-    },
-    {
-      "titulo": "ESOcast 199 Light- Astronomers Capture First Image of a Black Hole",
-      "tipo": "series",
       "primeira_data": "2026-12-13"
     }
   ],
@@ -65,5 +50,5 @@
       "primeira_data": "2026-12-13"
     }
   },
-  "criterio": "VOD na playlist, resposta de midia positiva e evidencia de legenda PT-BR; series distintas, nao episodios. Sincronizacao integral nao garantida."
+  "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
 }
