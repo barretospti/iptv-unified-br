@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-13T13:08:34.301216+00:00",
+  "updated_utc": "2026-12-13T13:10:34.183713+00:00",
   "counts": {
-    "playlist": 450,
+    "playlist": 453,
     "brasil": 435,
-    "portugues": 450,
+    "portugues": 453,
     "esportes": 16,
     "lutas": 3,
     "futebol": 6,
@@ -11,22 +11,24 @@
     "monitorados-respondendo": 17,
     "verificados": 353,
     "brasil-verificados": 341,
-    "filmes-pt": 13,
+    "filmes-pt": 16,
     "series-pt": 1,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 51,
-    "filmes-vod": 13,
+    "filmes": 54,
+    "filmes-vod": 16,
+    "vod-legendado-externo": 3,
     "series": 64,
     "series-vod": 1,
     "infantil": 36,
     "internacional": 0,
     "radios": 0,
+    "legendas_externas": 3,
     "grupos_principais": 5,
     "grupos": {
       "TV ao vivo": 283,
       "Esportes": 16,
-      "Filmes": 51,
+      "Filmes": 54,
       "Séries": 64,
       "Infantil": 36
     },
@@ -210,10 +212,15 @@
       "source": "nexus-licensed-vod",
       "state": "cached_daily",
       "entries": 4689
+    },
+    {
+      "source": "commons-international",
+      "state": "curated",
+      "entries": 3
     }
   ],
   "dedup": {
-    "importadas": 37325,
+    "importadas": 37328,
     "excluidas_por_filtro": 0,
     "duplicadas_removidas": 1475,
     "fora_escopo_previo": 28804,
@@ -221,11 +228,16 @@
     "excluidas_por_escopo_idioma": 6596
   },
   "quality_audit": {
-    "testados_nesta_execucao": 112,
-    "testados_cache": 1013,
-    "responderam": 768,
+    "testados_nesta_execucao": 100,
+    "testados_cache": 1113,
+    "responderam": 868,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
+  },
+  "subtitle_audit": {
+    "consultados_nesta_execucao": 80,
+    "links_confirmados": 3,
+    "itens_consultados": 80
   },
   "upstream_checked_entries": 168,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
