@@ -10,6 +10,8 @@ on:
       - test_build.py
       - legendas_pessoais.py
       - test_legendas_pessoais.py
+      - legendas_servidor.py
+      - test_legendas_servidor.py
       - .github/workflows/update.yml
 permissions:
   contents: write
