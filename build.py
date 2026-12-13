@@ -626,12 +626,20 @@ def commons_catalog():
         for r in parse("#EXTM3U\n"+head+","+item["title"]+"\n"+url+"\n",src):
             r["commons_file"]=file
             r["duration"]=item["duration"]
+            r["intertitles"]=item.get("intertitles",False)
             yield r
 
-def sufficient_track(text,duration):
+def sufficient_track(text,duration,intertitles=False):
     from legendas_pessoais import safe_subtitle
     try: _,end=safe_subtitle(text.encode("utf8"))
     except ValueError: return False
+    if intertitles:
+        # Silent films have long passages without dialogue cards. Require
+        # coverage near the end and throughout the running time.
+        from legendas_pessoais import STAMP
+        starts=[int(m[1])*3600+int(m[2])*60+int(m[3]) for m in STAMP.finditer(text)]
+        return (duration*.90<=end<=duration+10 and len(starts)>=max(4,duration//120)
+                and {int(4*t/duration) for t in starts} >= {0,1,2,3})
     return duration*.65<=end<=duration+10 and text.count("-->")>=max(2,duration//90)
 
 def commons_tracks(rows):
@@ -642,6 +650,9 @@ def commons_tracks(rows):
     except (ValueError,OSError): cache={}
     now=time.time()
     names={"TimedText:"+r["commons_file"]+".pt-br.srt":r for r in rows}
+    for name,r in names.items():
+        if cache.get(name,{}).get("intertitles",False)!=r.get("intertitles",False):
+            cache.pop(name,None)
     due=[t for t in names if now-cache.get(t,{}).get("time",0)>7*86400]
     for start in range(0,len(due),10):
         if start: time.sleep(3)
@@ -653,7 +664,8 @@ def commons_tracks(rows):
                 name=p["title"]
                 if name not in names: continue
                 text=p.get("revisions",[{}])[0].get("slots",{}).get("main",{}).get("content","")
-                cache[name]={"time":now,"ok":sufficient_track(text,names[name]["duration"])}
+                cards=names[name].get("intertitles",False)
+                cache[name]={"time":now,"intertitles":cards,"ok":sufficient_track(text,names[name]["duration"],cards)}
         except (ValueError,OSError,KeyError,IndexError): break
     CACHE.mkdir(exist_ok=True)
     path.write_text(json.dumps(cache),encoding="utf8")

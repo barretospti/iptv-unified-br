@@ -195,6 +195,14 @@ https://example.org/en.m3u8
         self.assertEqual(build.series_name("Taxi Season 1"),"Taxi")
         self.assertEqual(build.series_name("The Lone Ranger TV Show"),"The Lone Ranger")
 
+    def test_silent_film_intertitles(self):
+        track="".join(f"{n}\n00:{minute:02d}:00,000 --> 00:{minute:02d}:02,000\nLetreiro\n\n"
+                      for n,minute in enumerate(range(1,20,2),1))
+        self.assertFalse(build.sufficient_track(track,1200))
+        self.assertTrue(build.sufficient_track(track,1200,True))
+        self.assertFalse(build.sufficient_track(track,2100,True))
+        self.assertFalse(build.sufficient_track(track.replace("00:19:", "00:17:"),1200,True))
+
     def test_curated_commons(self):
         rows=list(build.commons_catalog())
         self.assertEqual(len(rows),len({r["url"] for r in rows}))
