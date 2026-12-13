@@ -69,3 +69,7 @@ Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última mar
 ## Cops (1922)
 
 [Curta de Edward F. Cline e Buster Keaton](https://commons.wikimedia.org/wiki/File:Cops_%28Edward_F._Cline_and_Buster_Keaton%2C_1922%29.webm), edição muda de 18 minutos. [Tradução automática PT-BR](commons-tt0013025.pt-BR.srt) feita com IA a partir da [faixa espanhola dos colaboradores do Commons, revisão 1008635500](https://commons.wikimedia.org/w/index.php?oldid=1008635500), sob CC BY-SA 4.0. Os 18 letreiros foram conferidos com o texto de origem. O primeiro termina quando começa o segundo. A indicação final de fim foi omitida porque começava depois da duração do arquivo. A sincronia integral no aparelho ainda precisa ser testada.
+
+## Steamboat Willie (1928)
+
+[Curta original de 1928 no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Steamboat_Willie_%281928%29_by_Walt_Disney.webm), de Walt Disney e Ub Iwerks, com créditos adicionais na página do arquivo. A [legenda automática PT-BR](commons-tt0019422.pt-BR.srt) foi adaptada com IA da [faixa espanhola dos colaboradores do Commons, revisão 1021313680](https://commons.wikimedia.org/w/index.php?oldid=1021313680). Os 85 tempos originais foram preservados, incluindo as indicações de sons e música. Vale a licença CC BY-SA 4.0 indicada acima para a tradução. Falta testar a sincronia integral no aparelho.

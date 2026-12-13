@@ -383,5 +383,19 @@
     "alternativo": "",
     "servicos": "Netflix",
     "fonte": "https://www.justwatch.com/br/serie/breaking-bad"
+  },
+  {
+    "titulo": "Southland",
+    "ano": 2009,
+    "alternativo": "Southland Cidade do Crime",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/southland-cidade-do-crime"
+  },
+  {
+    "titulo": "City on a Hill",
+    "ano": 2019,
+    "alternativo": "",
+    "servicos": "Sem oferta identificada no Brasil",
+    "fonte": "https://www.justwatch.com/br/serie/city-on-a-hill"
   }
 ]

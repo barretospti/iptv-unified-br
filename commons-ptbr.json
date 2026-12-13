@@ -931,5 +931,16 @@
     "intertitles": true,
     "translation": "commons-tt0013025",
     "automatic_ptbr": true
+  },
+  {
+    "title": "Steamboat Willie (1928)",
+    "file": "Steamboat Willie (1928) by Walt Disney.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Steamboat_Willie_%281928%29_by_Walt_Disney.webm",
+    "author": "Walt Disney / Ub Iwerks / Johnny Cannon / Les Clark / Wilfred Jackson / Bert Lewis",
+    "license": "Public domain (US)",
+    "duration": 461,
+    "intertitles": false,
+    "translation": "commons-tt0019422",
+    "automatic_ptbr": true
   }
 ]
