@@ -97,8 +97,24 @@ https://example.org/sd.m3u8
         self.assertTrue(build.selected_for_brazil(rows[0]))
     def test_commons_curated(self):
         rows=build.commons_rows()
-        self.assertEqual(len(rows),4)
+        self.assertEqual(len(rows),7)
         self.assertTrue(all(build.selected_for_brazil(r) for r in rows))
+
+    def test_runtime_region_and_groups(self):
+        src=("runtime-br","https://example.org/list.m3u","br","live",False,"https://example.org/")
+        data='''#EXTM3U
+#EXTINF:-1 tvg-id="4676" tvg-name="4676",Runtime Ação
+https://example.org/action.m3u8
+#EXTINF:-1 tvg-id="6582",Runtime Series
+https://example.org/series.m3u8
+#EXTINF:-1 tvg-id="3270",Runtime Español
+https://example.org/es.m3u8
+#EXTINF:-1 tvg-id="3485",Runtime
+https://example.org/en.m3u8
+'''
+        rows=[r for r in build.parse(data,src) if build.selected_for_brazil(r)]
+        self.assertEqual([build.group(r) for r in rows],["Filmes","Séries"])
+        self.assertEqual(build.label_key(rows[0]),"runtime acao")
 
 if __name__=="__main__":
     unittest.main()
