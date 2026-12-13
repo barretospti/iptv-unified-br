@@ -59,6 +59,9 @@ https://upload.wikimedia.org/wikipedia/commons/a/a2/Elephants_Dream_%282006%29.w
 #EXTINF:-1 author="F. W. Murnau" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Faust_%281926%29.webm" group-title="Filmes" tvg-type="movie",Fausto (1926) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AFaust+%281926%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/3/33/Faust_%281926%29.webm
+#EXTINF:-1 author="Theodore Willard Case" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Gus_Visser_and_His_Singing_Duck.webm" group-title="Filmes" tvg-type="movie",Gus Visser and His Singing Duck [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AGus+Visser+and+His+Singing+Duck.webm&lang=pt-br&trackformat=srt
+https://upload.wikimedia.org/wikipedia/commons/0/06/Gus_Visser_and_His_Singing_Duck.webm
 #EXTINF:-1 author="J. Stuart Blackton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Humorous_Phases_of_Funny_Faces.ogv" group-title="Filmes" tvg-type="movie",Humorous Phases of Funny Faces [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AHumorous+Phases+of+Funny+Faces.ogv&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/4/4f/Humorous_Phases_of_Funny_Faces.ogv
@@ -89,6 +92,9 @@ https://upload.wikimedia.org/wikipedia/commons/b/b4/Olhar_Contestado_-_desvendan
 #EXTINF:-1 author="Velho Cinema" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Os_Inconfidentes_%281936%29_-_A_Chegada_dos_Restos_Mortais_dos_M%C3%A1rtires_ao_Rio.webm" group-title="Filmes" tvg-type="movie",Os Inconfidentes (1936) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AOs+Inconfidentes+%281936%29+-+A+Chegada+dos+Restos+Mortais+dos+M%C3%A1rtires+ao+Rio.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/9/93/Os_Inconfidentes_%281936%29_-_A_Chegada_dos_Restos_Mortais_dos_M%C3%A1rtires_ao_Rio.webm
+#EXTINF:-1 author="Rachel Huang / Kevin MacLeod" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Rachel_Huang_-_Mira%27s_Journal_%282022%29.webm" group-title="Filmes" tvg-type="movie",Rachel Huang - Mira's Journal (2022) [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ARachel+Huang+-+Mira%27s+Journal+%282022%29.webm&lang=pt-br&trackformat=srt
+https://upload.wikimedia.org/wikipedia/commons/4/40/Rachel_Huang_-_Mira%27s_Journal_%282022%29.webm
 #EXTINF:-1 author="Andy Goralczyk / Blender Foundation" license="https://creativecommons.org/licenses/by/4.0" source-url="https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm" group-title="Filmes" tvg-type="movie",Spring [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASpring+-+Blender+Open+Movie.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm
@@ -104,3 +110,6 @@ https://upload.wikimedia.org/wikipedia/commons/5/55/The_Divorcee_%281930%29.webm
 #EXTINF:-1 author="James Stuart Blackton (1875–1941)" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Enchanted_Drawing.ogv" group-title="Filmes" tvg-type="movie",The Enchanted Drawing [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AThe+Enchanted+Drawing.ogv&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/c/c6/The_Enchanted_Drawing.ogv
+#EXTINF:-1 author="Video Game Story Time / music by Ross Budgen (CC BY 4.0)" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:The_Story_of_Satoshi_Tajiri.webm" group-title="Filmes" tvg-type="movie",The Story of Satoshi Tajiri [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AThe+Story+of+Satoshi+Tajiri.webm&lang=pt-br&trackformat=srt
+https://upload.wikimedia.org/wikipedia/commons/2/26/The_Story_of_Satoshi_Tajiri.webm

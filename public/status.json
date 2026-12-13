@@ -1,33 +1,34 @@
 {
-  "updated_utc": "2026-12-13T14:04:37.362559+00:00",
+  "updated_utc": "2026-12-13T14:10:42.198199+00:00",
   "counts": {
-    "playlist": 498,
+    "playlist": 508,
     "brasil": 435,
-    "portugues": 498,
+    "portugues": 508,
     "esportes": 16,
     "lutas": 3,
     "futebol": 6,
     "cinema": 33,
     "monitorados-respondendo": 17,
-    "verificados": 355,
+    "verificados": 357,
     "brasil-verificados": 341,
-    "filmes-pt": 37,
-    "series-pt": 25,
+    "filmes-pt": 40,
+    "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 37,
+    "filmes": 40,
     "canais-filmes": 38,
-    "filmes-vod": 37,
-    "vod-legendado-externo": 48,
-    "series": 25,
+    "filmes-vod": 40,
+    "vod-legendado-externo": 58,
+    "vod-ptbr-verificados": 4,
+    "series": 32,
     "canais-series": 63,
-    "series-vod": 25,
+    "series-vod": 32,
     "infantil": 36,
     "internacional": 0,
     "radios": 0,
-    "legendas_externas": 48,
+    "legendas_externas": 58,
     "grupos_principais": 7,
-    "vod_total": 62,
+    "vod_total": 72,
     "canais_lineares": 436,
     "grupos": {
       "TV ao vivo": 283,
@@ -35,10 +36,10 @@
       "Canais de filmes": 38,
       "Canais de séries": 63,
       "Infantil": 36,
-      "Filmes": 37,
-      "Séries": 25
+      "Filmes": 40,
+      "Séries": 32
     },
-    "resposta_confirmada_playlist": 355,
+    "resposta_confirmada_playlist": 357,
     "pluto_br": 181,
     "runtime_br": 11,
     "kenan_kel": 1
@@ -227,12 +228,12 @@
     {
       "source": "commons-ptbr",
       "state": "curated",
-      "entries": 51,
-      "tracks": 47
+      "entries": 61,
+      "tracks": 57
     }
   ],
   "dedup": {
-    "importadas": 37379,
+    "importadas": 37389,
     "excluidas_por_filtro": 0,
     "duplicadas_removidas": 1475,
     "fora_escopo_previo": 28804,
@@ -240,16 +241,16 @@
     "excluidas_por_escopo_idioma": 6602
   },
   "quality_audit": {
-    "testados_nesta_execucao": 56,
-    "testados_cache": 2469,
-    "responderam": 2213,
+    "testados_nesta_execucao": 48,
+    "testados_cache": 2517,
+    "responderam": 2260,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
-    "links_confirmados": 48,
-    "itens_consultados": 1040
+    "links_confirmados": 58,
+    "itens_consultados": 1120
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -280,11 +281,11 @@
     },
     "estado": "ok",
     "consultas_nesta_execucao": 80,
-    "requisicoes_http": 118,
+    "requisicoes_http": 133,
     "titulos_elegiveis": 2152,
-    "titulos_com_candidatas": 151,
+    "titulos_com_candidatas": 179,
     "candidatos_distintos_por_tipo": {
-      "movie": 108,
+      "movie": 127,
       "series": 3
     },
     "downloads": 0
@@ -297,15 +298,15 @@
     },
     "novos_confirmados": {
       "movie": 2,
-      "series": 0
+      "series": 2
     },
     "faltam": {
       "movie": 48,
-      "series": 50
+      "series": 48
     },
     "total_disponivel_com_legenda_ptbr": {
       "movie": 2,
-      "series": 0
+      "series": 2
     },
     "novos_titulos": [
       {
@@ -316,6 +317,16 @@
       {
         "titulo": "Aline Dykmans - Sheep Possible (2015)",
         "tipo": "movie",
+        "primeira_data": "2026-12-13"
+      },
+      {
+        "titulo": "Brasil Hoje - Pirassununga (1973)",
+        "tipo": "series",
+        "primeira_data": "2026-12-13"
+      },
+      {
+        "titulo": "CUTE DUDES - 1 - Valentine's Day",
+        "tipo": "series",
         "primeira_data": "2026-12-13"
       }
     ],

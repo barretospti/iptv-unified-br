@@ -6,15 +6,15 @@
   },
   "novos_confirmados": {
     "movie": 2,
-    "series": 0
+    "series": 2
   },
   "faltam": {
     "movie": 48,
-    "series": 50
+    "series": 48
   },
   "total_disponivel_com_legenda_ptbr": {
     "movie": 2,
-    "series": 0
+    "series": 2
   },
   "novos_titulos": [
     {
@@ -25,6 +25,16 @@
     {
       "titulo": "Aline Dykmans - Sheep Possible (2015)",
       "tipo": "movie",
+      "primeira_data": "2026-12-13"
+    },
+    {
+      "titulo": "Brasil Hoje - Pirassununga (1973)",
+      "tipo": "series",
+      "primeira_data": "2026-12-13"
+    },
+    {
+      "titulo": "CUTE DUDES - 1 - Valentine's Day",
+      "tipo": "series",
       "primeira_data": "2026-12-13"
     }
   ],
@@ -37,6 +47,16 @@
     "movie:aline dykmans sheep possible:2015": {
       "titulo": "Aline Dykmans - Sheep Possible (2015)",
       "tipo": "movie",
+      "primeira_data": "2026-12-13"
+    },
+    "series:brasil hoje": {
+      "titulo": "Brasil Hoje - Pirassununga (1973)",
+      "tipo": "series",
+      "primeira_data": "2026-12-13"
+    },
+    "series:cute dudes": {
+      "titulo": "CUTE DUDES - 1 - Valentine's Day",
+      "tipo": "series",
       "primeira_data": "2026-12-13"
     }
   },

@@ -20,6 +20,26 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Aline_Dykmans_-_Sheep_Possible_%282015%29.webm"
   },
   {
+    "titulo": "Brasil Hoje - Pirassununga (1973)",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Brasil_Hoje_n._45_%281973%29_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Pirassununga%2C_S%C3%A3o_Paulo.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ABrasil+Hoje+n.+45+%281973%29+-+Document%C3%A1rio+da+Ag%C3%AAncia+Nacional+sobre+a+cidade+de+Pirassununga%2C+S%C3%A3o+Paulo.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Brasil_Hoje_n._45_%281973%29_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Pirassununga%2C_S%C3%A3o_Paulo.webm.pt-br.srt",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Brasil_Hoje_n._45_%281973%29_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Pirassununga%2C_S%C3%A3o_Paulo.webm"
+  },
+  {
+    "titulo": "CUTE DUDES - 1 - Valentine's Day",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/9/98/CUTE_DUDES_-_1_-_Valentine%27s_Day.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACUTE+DUDES+-+1+-+Valentine%27s+Day.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:CUTE_DUDES_-_1_-_Valentine%27s_Day.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:CUTE_DUDES_-_1_-_Valentine%27s_Day.webm"
+  },
+  {
     "titulo": "096 - SCP Short Film",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/2/2f/096_-_SCP_Short_Film.webm",
@@ -80,16 +100,6 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:BR_319-_Bem-vindo_a_Realidade.webm"
   },
   {
-    "titulo": "Brasil Hoje - Pirassununga (1973)",
-    "tipo": "series",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Brasil_Hoje_n._45_%281973%29_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Pirassununga%2C_S%C3%A3o_Paulo.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ABrasil+Hoje+n.+45+%281973%29+-+Document%C3%A1rio+da+Ag%C3%AAncia+Nacional+sobre+a+cidade+de+Pirassununga%2C+S%C3%A3o+Paulo.webm&lang=pt-br&trackformat=srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Brasil_Hoje_n._45_%281973%29_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Pirassununga%2C_S%C3%A3o_Paulo.webm.pt-br.srt",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Brasil_Hoje_n._45_%281973%29_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Pirassununga%2C_S%C3%A3o_Paulo.webm"
-  },
-  {
     "titulo": "Brasil Hoje - Teresina (1975)",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/8/89/Brasil_Hoje_n._95_%281975%29_-_Reportagem_da_Ag%C3%AAncia_Nacional_sobre_o_turismo_em_Teresina%2C_Piau%C3%AD.webm",
@@ -130,14 +140,14 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Clement_Masson_-_Bye_Bye_Birdy_%282017%29.webm"
   },
   {
-    "titulo": "CUTE DUDES - 1 - Valentine's Day",
+    "titulo": "Complexity Science- 8 Self-Organization",
     "tipo": "series",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/9/98/CUTE_DUDES_-_1_-_Valentine%27s_Day.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACUTE+DUDES+-+1+-+Valentine%27s+Day.webm&lang=pt-br&trackformat=srt",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/1/10/Complexity_Science-_8_Self-Organization.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AComplexity+Science-+8+Self-Organization.webm&lang=pt-br&trackformat=srt",
     "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:CUTE_DUDES_-_1_-_Valentine%27s_Day.webm.pt-br.srt",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Complexity_Science-_8_Self-Organization.webm.pt-br.srt",
     "licenca_video": "https://creativecommons.org/licenses/by/3.0",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:CUTE_DUDES_-_1_-_Valentine%27s_Day.webm"
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Complexity_Science-_8_Self-Organization.webm"
   },
   {
     "titulo": "Cute Dudes - 2 - Don't Eat ME",
@@ -160,6 +170,26 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Elephants_Dream_%282006%29.webm"
   },
   {
+    "titulo": "ESOcast 199 Light- Astronomers Capture First Image of a Black Hole",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/0/08/ESOcast_199_Light-_Astronomers_Capture_First_Image_of_a_Black_Hole.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AESOcast+199+Light-+Astronomers+Capture+First+Image+of+a+Black+Hole.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:ESOcast_199_Light-_Astronomers_Capture_First_Image_of_a_Black_Hole.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/4.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:ESOcast_199_Light-_Astronomers_Capture_First_Image_of_a_Black_Hole.webm"
+  },
+  {
+    "titulo": "Estado da Arte - Lange de Morretes- artista e malacólogo",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/5/57/Estado_da_Arte_-_Lange_de_Morretes-_artista_e_malac%C3%B3logo.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AEstado+da+Arte+-+Lange+de+Morretes-+artista+e+malac%C3%B3logo.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Estado_da_Arte_-_Lange_de_Morretes-_artista_e_malac%C3%B3logo.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Estado_da_Arte_-_Lange_de_Morretes-_artista_e_malac%C3%B3logo.webm"
+  },
+  {
     "titulo": "Fausto (1926)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/3/33/Faust_%281926%29.webm",
@@ -168,6 +198,36 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Faust_%281926%29.webm.pt-br.srt",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Faust_%281926%29.webm"
+  },
+  {
+    "titulo": "Gus Visser and His Singing Duck",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/0/06/Gus_Visser_and_His_Singing_Duck.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AGus+Visser+and+His+Singing+Duck.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Gus_Visser_and_His_Singing_Duck.webm.pt-br.srt",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Gus_Visser_and_His_Singing_Duck.webm"
+  },
+  {
+    "titulo": "Histórias do Brasil - Dois impeachments em apenas dez dias",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Hist%C3%B3rias_do_Brasil_-_Dois_impeachments_em_apenas_dez_dias.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AHist%C3%B3rias+do+Brasil+-+Dois+impeachments+em+apenas+dez+dias.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Hist%C3%B3rias_do_Brasil_-_Dois_impeachments_em_apenas_dez_dias.webm.pt-br.srt",
+    "licenca_video": "Attribution",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Hist%C3%B3rias_do_Brasil_-_Dois_impeachments_em_apenas_dez_dias.webm"
+  },
+  {
+    "titulo": "Histórias do Brasil - Santos Dumont",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Hist%C3%B3rias_do_Brasil_-_Santos_Dumont.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AHist%C3%B3rias+do+Brasil+-+Santos+Dumont.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Hist%C3%B3rias_do_Brasil_-_Santos_Dumont.webm.pt-br.srt",
+    "licenca_video": "Attribution",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Hist%C3%B3rias_do_Brasil_-_Santos_Dumont.webm"
   },
   {
     "titulo": "Humorous Phases of Funny Faces",
@@ -268,6 +328,16 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Lenin_in_October_%28film%29_1937.webm.pt-br.srt",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Lenin_in_October_%28film%29_1937.webm"
+  },
+  {
+    "titulo": "MarinaWeek 2021 - Episódio 1 Oceano Sustentável- perspectivas do Brasil e dos países Nórdicos",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/6/6c/MarinaWeek_2021_-_Epis%C3%B3dio_1_Oceano_Sustent%C3%A1vel-_perspectivas_do_Brasil_e_dos_pa%C3%ADses_N%C3%B3rdicos.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AMarinaWeek+2021+-+Epis%C3%B3dio+1+Oceano+Sustent%C3%A1vel-+perspectivas+do+Brasil+e+dos+pa%C3%ADses+N%C3%B3rdicos.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:MarinaWeek_2021_-_Epis%C3%B3dio_1_Oceano_Sustent%C3%A1vel-_perspectivas_do_Brasil_e_dos_pa%C3%ADses_N%C3%B3rdicos.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:MarinaWeek_2021_-_Epis%C3%B3dio_1_Oceano_Sustent%C3%A1vel-_perspectivas_do_Brasil_e_dos_pa%C3%ADses_N%C3%B3rdicos.webm"
   },
   {
     "titulo": "McLintock! (1963)",
@@ -380,6 +450,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Os_Inconfidentes_%281936%29_-_A_Chegada_dos_Restos_Mortais_dos_M%C3%A1rtires_ao_Rio.webm"
   },
   {
+    "titulo": "Rachel Huang - Mira's Journal (2022)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/4/40/Rachel_Huang_-_Mira%27s_Journal_%282022%29.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ARachel+Huang+-+Mira%27s+Journal+%282022%29.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Rachel_Huang_-_Mira%27s_Journal_%282022%29.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Rachel_Huang_-_Mira%27s_Journal_%282022%29.webm"
+  },
+  {
     "titulo": "Spooky Month - It's Spooky Month",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/3/35/It%27s_spooky_month.webm",
@@ -440,6 +520,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm"
   },
   {
+    "titulo": "Systems Theory- 1 Analysis and Synthesis",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Systems_Theory-_1_Analysis_and_Synthesis.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASystems+Theory-+1+Analysis+and+Synthesis.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Systems_Theory-_1_Analysis_and_Synthesis.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Systems_Theory-_1_Analysis_and_Synthesis.webm"
+  },
+  {
     "titulo": "Tears of Steel (2012)",
     "tipo": "movie",
     "video": "https://commons.wikimedia.org/wiki/Special:FilePath/Tears_of_Steel_in_4k_-_Official_Blender_Foundation_release.webm",
@@ -478,5 +568,15 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:The_Enchanted_Drawing.ogv.pt-br.srt",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Enchanted_Drawing.ogv"
+  },
+  {
+    "titulo": "The Story of Satoshi Tajiri",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/2/26/The_Story_of_Satoshi_Tajiri.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AThe+Story+of+Satoshi+Tajiri.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:The_Story_of_Satoshi_Tajiri.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Story_of_Satoshi_Tajiri.webm"
   }
 ]
