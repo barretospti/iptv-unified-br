@@ -413,7 +413,7 @@ def runtime_br_group(r):
             "6805":"Filmes","6582":"Séries","11709":"TV ao vivo","2968":"Filmes"}
     return groups.get(r["attrs"].get("tvg-id",""))
 
-def simple_group(r):
+def base_group(r):
     if r["kind"]=="movie": return "Filmes"
     if r["kind"]=="series": return "Séries"
     if r["kind"]=="radio": return "Rádios"
@@ -431,6 +431,15 @@ def simple_group(r):
     if c in ("infantil","animacao","kids","children"): return "Infantil"
     if c in ("cinema ao vivo","filmes"): return "Filmes"
     return "TV ao vivo"
+
+MAIN_GROUPS=("TV ao vivo","Esportes","Canais de filmes","Canais de séries","Infantil","Filmes","Séries")
+
+def simple_group(r):
+    g=base_group(r)
+    if r["kind"]=="live":
+        if g=="Filmes": return "Canais de filmes"
+        if g=="Séries": return "Canais de séries"
+    return g
 
 def group(r):
     return simple_group(r)
@@ -904,10 +913,12 @@ def main():
       "series-pt":lambda r:r["kind"]=="series" and (r["pt"] or r["sub"]),
       "vod-pt-confirmado":lambda r:r["kind"] in ("movie","series") and (r["audio_pt_confirmado"] or r["legenda_pt_confirmada"]),
       "vod-idioma-desconhecido":lambda r:False,
-      "filmes":lambda r:simple_group(r)=="Filmes",
+      "filmes":lambda r:r["kind"]=="movie",
+      "canais-filmes":lambda r:simple_group(r)=="Canais de filmes",
       "filmes-vod":lambda r:r["kind"]=="movie",
       "vod-legendado-externo":lambda r:bool(r.get("external_subtitle")),
-      "series":lambda r:simple_group(r)=="Séries",
+      "series":lambda r:r["kind"]=="series",
+      "canais-series":lambda r:simple_group(r)=="Canais de séries",
       "series-vod":lambda r:r["kind"]=="series",
       "infantil":lambda r:simple_group(r)=="Infantil",
       "internacional":lambda r:False,
@@ -920,7 +931,9 @@ def main():
         counts[name]=len(selected)
     counts["legendas_externas"]=len(subtitle_records)
     counts["grupos_principais"]=len(set(simple_group(r) for r in rows))
-    counts["grupos"]={g:sum(simple_group(r)==g for r in rows) for g in ("TV ao vivo","Esportes","Filmes","Séries","Infantil")}
+    counts["vod_total"]=sum(r["kind"] in ("movie","series") for r in rows)
+    counts["canais_lineares"]=sum(r["kind"]=="live" for r in rows)
+    counts["grupos"]={g:sum(simple_group(r)==g for r in rows) for g in MAIN_GROUPS}
     counts["resposta_confirmada_playlist"]=sum(bool(r["responded"]) for r in rows)
     counts["pluto_br"]=sum(r["source"]=="pluto-br" for r in rows)
     counts["runtime_br"]=sum(r["source"]=="runtime-br" for r in rows)
