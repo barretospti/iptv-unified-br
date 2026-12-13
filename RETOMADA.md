@@ -12,6 +12,16 @@ Na busca de legendas, cada lote de 80 consultas comporta 64 filmes e 16 episódi
 
 ## 13/12/2026
 
+### Traduções abertas para a playlist
+
+Às 15h46 de Brasília, a playlist pública passou de 14 para 19 filmes e de 482 para 487 itens. Conferidos os cinco vídeos com seus links de legenda nas URLs públicas de playlist.m3u e filmes-vod.m3u, sem duplicação. Nenhuma série nova. Os cinco filmes ainda não constavam em verificados.m3u. O contador remoto permaneceu em um filme e zero séries, apesar da reprodução local das amostras.
+
+A [primeira publicação](https://github.com/barretospti/iptv-unified-br/actions/runs/49148142550) incluiu O Gabinete do Dr. Caligari (1920), O Corcunda de Notre Dame (1923) e Sintel (2010). A [segunda publicação](https://github.com/barretospti/iptv-unified-br/actions/runs/49148544026) inclui O Fantasma da Ópera (1925) e O Encouraçado Potemkin (1925). O Corcunda usa uma edição de 100 minutos com 184 letreiros, diferente da edição anterior de 109 minutos com só três marcações. Sintel é um curta com áudio. As outras quatro edições não têm faixa de áudio.
+
+Foram testados os segundos iniciais de cada vídeo com FFmpeg e conferidas 629 marcações nas [traduções PT-BR](public/legendas-livres/README.md) contra os tempos de origem do Commons. O corte IMDb foi verificado na base de 13/12/2026. Os 38 testes passaram. Falta conferir a exibição no Nova IPTV e revisar a leitura ao longo de cada filme.
+
+Próximas revisões devem priorizar adições efetivas na playlist pública. Quando faltar PT-BR, verificar se existe uma faixa aberta que permita tradução, conferir a licença e a edição, traduzir, creditar, testar e publicar. Não reutilizar arquivos pessoais. Examinar [A Greve](https://commons.wikimedia.org/wiki/File:Strike_(1925).webm) e [Marrocos](https://commons.wikimedia.org/wiki/File:Morocco_(1930).webm). Ambos têm nota suficiente e marcações em inglês até o final. Conferir com atenção as diferentes durações de Fragmento de um Império e O Fim de São Petersburgo. A faixa inglesa encontrada para A General tinha só uma marcação.
+
 ### Publicação das 15h15 de Brasília
 
 [Aurora (1927)](https://www.imdb.com/title/tt0018455/) entrou na [playlist pública](https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/playlist.m3u) e na lista de filmes, que passou de 13 para 14. Nota 8,1 na base IMDb consultada em 13/12. A [edição do Commons](https://commons.wikimedia.org/wiki/File:Sunrise_-_A_Song_of_Two_Humans_(1927).webm) tem 53 marcações PT-BR até 1h31min45s, distribuídas pelos quatro quartos. O filtro anterior exigia 62 marcações. O teste local decodificou dois segundos de áudio e vídeo. Não houve confirmação no verificador remoto para Aurora, portanto a meta automática continua com um filme e zero séries. Os 37 testes passaram. A [publicação](https://github.com/barretospti/iptv-unified-br/actions/runs/49145374726) foi conferida nas URLs públicas.
