@@ -208,6 +208,20 @@ https://example.org/en.m3u8
             self.assertTrue(row["external_subtitle"]["url"].endswith(row["translation"]+".pt-BR.srt"))
             self.assertIn("#EXTVLCOPT:sub-file="+row["external_subtitle"]["url"],row["extra"])
 
+    def test_automatic_subtitle_label(self):
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        rows=[r for r in build.commons_catalog() if r.get("translation")]
+        with TemporaryDirectory() as folder:
+            build.commons_tracks(rows)
+            path=Path(folder)/"test.m3u"
+            build.write_list(path,rows)
+            titles=[s for s in path.read_text(encoding="utf8").splitlines() if s.startswith("#EXTINF")]
+            self.assertEqual(len(rows),len(titles))
+            self.assertTrue(any(r["automatic_ptbr"] for r in rows))
+            for row,title in zip(rows,titles):
+                self.assertTrue(title.endswith(" [Legenda automática PT-BR]" if row["automatic_ptbr"] else " [Legenda externa PT-BR]"))
+
     def test_silent_film_intertitles(self):
         track="".join(f"{n}\n00:{minute:02d}:00,000 --> 00:{minute:02d}:02,000\nLetreiro\n\n"
                       for n,minute in enumerate(range(1,20,2),1))

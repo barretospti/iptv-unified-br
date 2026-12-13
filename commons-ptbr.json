@@ -568,5 +568,93 @@
     "license": "Public domain",
     "intertitles": true,
     "translation": "potemkin"
+  },
+  {
+    "title": "A Greve (1925)",
+    "file": "Strike (1925).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Strike_%281925%29.webm",
+    "author": "Sergei Eisenstein",
+    "license": "Public domain",
+    "duration": 5276,
+    "intertitles": true,
+    "translation": "commons-tt0015361",
+    "automatic_ptbr": true
+  },
+  {
+    "title": "The Big Combo (1955)",
+    "file": "The Big Combo 1955.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Big_Combo_1955.webm",
+    "author": "Joseph H. Lewis / Philip Yordan",
+    "license": "Public domain",
+    "duration": 5250,
+    "intertitles": false,
+    "translation": "commons-tt0047878",
+    "automatic_ptbr": true
+  },
+  {
+    "title": "The Most Dangerous Game (1932)",
+    "file": "The Most Dangerous Game (1932).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/The_Most_Dangerous_Game_%281932%29.webm",
+    "author": "Irving Pichel and Ernest B. Schoedsack",
+    "license": "Public domain",
+    "duration": 3754,
+    "intertitles": false,
+    "translation": "commons-tt0023238",
+    "automatic_ptbr": true
+  },
+  {
+    "title": "Marrocos (1930)",
+    "file": "Morocco (1930).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Morocco_%281930%29.webm",
+    "author": "Josef von Sternberg",
+    "license": "Public domain",
+    "duration": 5498,
+    "intertitles": false,
+    "translation": "commons-tt0021156",
+    "automatic_ptbr": true
+  },
+  {
+    "title": "O Fim de São Petersburgo (1927)",
+    "file": "Конец Санкт-Петербурга (1927).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/%D0%9A%D0%BE%D0%BD%D0%B5%D1%86_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%281927%29.webm",
+    "author": "Vsevolod Pudovkin / Mikhail Doller",
+    "license": "Public domain",
+    "duration": 4402,
+    "intertitles": true,
+    "translation": "commons-tt0018066",
+    "automatic_ptbr": true
+  },
+  {
+    "title": "Fragmento de um Império (1929)",
+    "file": "Fragment of an Empire (1929) by Fridrikh Ermler.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Fragment_of_an_Empire_%281929%29_by_Fridrikh_Ermler.webm",
+    "author": "Fridrikh Ermler",
+    "license": "Public domain",
+    "duration": 6483,
+    "intertitles": true,
+    "translation": "commons-tt0020232",
+    "automatic_ptbr": true
+  },
+  {
+    "title": "The Little Minister (1921)",
+    "file": "The Little Minister (1921).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/The_Little_Minister_%281921%29.webm",
+    "author": "Penrhyn Stanlaws, Paramount Pictures",
+    "license": "Public domain",
+    "duration": 4103,
+    "intertitles": true,
+    "translation": "commons-tt0012398",
+    "automatic_ptbr": true
+  },
+  {
+    "title": "Jejum de Amor (1940)",
+    "file": "His Girl Friday (1940).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/His_Girl_Friday_%281940%29.webm",
+    "author": "Howard Hawks",
+    "license": "Public domain",
+    "duration": 5518,
+    "intertitles": false,
+    "translation": "commons-tt0032599",
+    "automatic_ptbr": true
   }
 ]
