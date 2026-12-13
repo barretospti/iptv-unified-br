@@ -15,6 +15,14 @@ CACHE = ROOT / ".source-cache"
 EPG = "https://dearbulut.github.io/iptv/epg/guide.xml.gz"
 # name, URL, scope, type, upstream checks, project
 SOURCES = [
+ ("doubo-lutas","https://doubo.tv/m3u/topics/combat-sports.m3u","world","live",False,"https://doubo.tv/en/combat-sports/"),
+ ("doubo-futebol","https://doubo.tv/m3u/topics/football.m3u","world","live",False,"https://doubo.tv/en/football/"),
+ ("doubo-cinema","https://doubo.tv/m3u/topics/movies.m3u","world","live",False,"https://doubo.tv/en/movies/"),
+ ("doubo-esportes","https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/categories/sports.m3u","world","live",False,"https://doubo.tv/en/lists/doubo-sports/"),
+ ("doubo-motor","https://doubo.tv/m3u/topics/motorsport.m3u","world","live",False,"https://doubo.tv/en/motorsport/"),
+ ("doubo-documentarios","https://doubo.tv/m3u/topics/documentaries.m3u","world","live",False,"https://doubo.tv/en/documentaries/"),
+ ("legal-free-live","https://biskyt.github.io/legalFreeIPTVplaylist/live.m3u","world","live",False,"https://github.com/biskyt/legalFreeIPTVplaylist"),
+ ("coldopen","https://iptv.coldopen.dev/channels.m3u","world","live",False,"https://github.com/searlsco/iptv"),
  ("cattv-br","https://raw.githubusercontent.com/SamuelSantos-R/cattv-playlist/main/playlist/br.m3u","br","live",True,"https://github.com/SamuelSantos-R/cattv-playlist"),
  ("nexonic-br","https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/br.m3u","br","live",True,"https://github.com/nexonic-technologies/nexonic-iptv"),
  ("doubo-br","https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/countries/br.m3u","br","live",True,"https://github.com/streamline-iptv/iptv-playlists"),
@@ -57,6 +65,76 @@ CATEGORIES = {
 def norm(s):
     return ''.join(c for c in unicodedata.normalize('NFKD',s.lower()) if not unicodedata.combining(c))
 
+
+# Targets are monitored by name; matching a name never authorizes a paid feed.
+TARGETS = {
+ "Futebol": {
+   "CazéTV":r"caze\s*tv", "GE TV":r"\bge\s*(?:tv|fast)\b",
+   "Canal GOAT":r"\b(?:canal\s*)?goat\b", "SportyNet":r"sporty\s*net",
+   "XSports":r"x\s*sports", "FIFA+":r"fifa\s*(?:\+|plus)",
+   "CBS Sports Golazo":r"cbs.*golazo", "Canal do Inter":r"canal do inter|inter tv",
+   "N Sports":r"\bn\s*sports\b", "Red Bull TV":r"red\s*bull\s*tv",
+   "TNT Sports (eventos)":r"tnt\s*sports.*(?:free|gratis|evento)",
+   "ESPN (eventos)":r"espn.*(?:free|gratis|evento)"
+ },
+ "Lutas": {
+   "SFT Combat":r"sft\s*combat","UFC (gratuito)":r"\bufc\b",
+   "PFL MMA":r"\bpfl\b","Bellator MMA":r"bellator",
+   "Combate Global":r"combate\s*global","Fight Network":r"fight\s*network",
+   "FightBox":r"fight\s*box","FITE 24/7":r"fite\s*24",
+   "GLORY Kickboxing":r"glory.*kickboxing|^glory$",
+   "DAZN Combat":r"dazn\s*combat","Swerve Combat":r"swerve\s*combat",
+   "TNA Wrestling":r"tna.*wrestling","Combate (eventos)":r"combate.*(?:free|gratis|evento)"
+ },
+ "Cinema": {
+   "Adrenalina Freezone":r"adrenalina\s*free\s*zone","Filmelier TV":r"filmelier",
+   "Sony One Cinema":r"sony\s*one\s*cinema","NetMovies":r"net\s*movies",
+   "Runtime Ação":r"runtime.*acao","Runtime Comédia":r"runtime.*comedia",
+   "Cine Pipoca":r"cine\s*pipoca","MovieSphere":r"movie\s*sphere",
+   "MyTime Movie Network":r"my\s*time.*movie","Sato Company":r"sato",
+   "Cine Brasil TV":r"cine\s*brasil","Classique TV":r"classique",
+   "CINDIE TV":r"cindie"
+ }
+}
+# The full subscription channels are not eligible just because a URL is public.
+PAID = re.compile(r"^(?:combate|premiere(?:\s*\d+)?|sportv(?:\s*\d+)?|espn(?:\s*\d+)?|hbo(?:\s*(?:2|plus|family|signature|mundi|xtreme|pop))?|telecine(?:\s*(?:action|premium|touch|fun|pipoca|cult))?|megapix|warner\s*channel|universal\s*tv|discovery\s*channel|national\s*geographic|tnt\s*sports)(?:\s*(?:hd|fhd|sd|4k|1080p|720p))*$",re.I)
+def clean_title(t):
+    return re.sub(r"\s*\([^)]*\)\s*|\s*\[[^]]*\]\s*"," ",norm(t)).strip()
+def target_matches(r):
+    if r["kind"]!="live": return []
+    t=norm(r["title"]+" "+r["attrs"].get("tvg-name",""))
+    return [(g,n) for g,items in TARGETS.items() for n,rx in items.items() if re.search(rx,t,re.I)]
+def probe(r):
+    # Read a small manifest or media prefix only. Never download full video.
+    try:
+        req=urllib.request.Request(r["url"],headers={"User-Agent":"IPTV-Unified-BR/1.0","Range":"bytes=0-8191"})
+        with urllib.request.urlopen(req,timeout=9) as resp:
+            mime=resp.headers.get("Content-Type","").lower()
+            buf=resp.read(8192)
+            if buf.lstrip().startswith(b"#EXTM3U") and (b"#EXT-X-" in buf or b"#EXTINF:" in buf):
+                return "manifesto_hls"
+            if buf and (mime.startswith(("video/","audio/")) or (len(buf)>188 and buf[0]==0x47 and buf[188]==0x47)):
+                return "resposta_midia"
+            return "resposta_nao_confirmada"
+    except Exception as exc:
+        return "indisponivel_no_servidor: "+str(exc)[:120]
+def target_report(rows):
+    matches={}
+    for r in rows:
+        for g,n in target_matches(r): matches.setdefault((g,n),[]).append(r)
+    candidates=[]
+    for items in matches.values(): candidates.extend(items[:3])
+    unique={r["url"]:r for r in candidates}
+    with cf.ThreadPoolExecutor(max_workers=12) as pool:
+        checks=dict(zip(unique,pool.map(probe,unique.values())))
+    report=[]
+    for g,items in TARGETS.items():
+        for n in items:
+            hits=matches.get((g,n),[])
+            report.append({"categoria":g,"canal":n,"encontrados":len(hits),
+              "resultados":[{"titulo":r["title"],"fonte":r["source"],"checagem":checks.get(r["url"],"nao_testado")} for r in hits[:3]]})
+    return report,checks
+
 def fetch(url, limit=24*1024*1024):
     req=urllib.request.Request(url, headers={"User-Agent":"IPTV-Unified-BR/1.0 (public link index)"})
     with urllib.request.urlopen(req,timeout=35) as response:
@@ -92,7 +170,7 @@ def parse(body, source):
             if re.search(r'(?i)(?:[?&](?:username|password|token|auth|key|signature|sig|access_token)=|/(?:live|movie|series)/[^/]+/[^/]+/\d+)',url): continue
             if PLUTO.search(" ".join([url,head,title]+extra)): continue
             if any(re.search(r'(?i)(?:license_key|license_type|drm|authorization|cookie)',x) for x in extra): continue
-            if not title: continue
+            if not title or PAID.fullmatch(clean_title(title)): continue
             group=a.get("group-title","TV geral")
             t=a.get("tvg-type","").lower()
             k=kind
@@ -158,6 +236,14 @@ def merge(rows):
     return sorted(result.values(),key=lambda r:(r["rank"],r["kind"]!="live",norm(r["group"]),norm(r["title"])))
 
 def category(r):
+    tags=target_matches(r)
+    if any(t[0]=="Lutas" for t in tags): return "Esportes - Lutas"
+    if any(t[0]=="Futebol" for t in tags): return "Esportes - Futebol"
+    if any(t[0]=="Cinema" for t in tags): return "Cinema ao vivo"
+    if r["source"]=="doubo-lutas": return "Esportes - Lutas"
+    if r["source"]=="doubo-futebol": return "Esportes - Futebol"
+    if r["source"]=="doubo-cinema": return "Cinema ao vivo"
+    if r["source"]=="doubo-motor": return "Esportes - Automobilismo"
     g=r["group"].split(";")[0].strip()
     return CATEGORIES.get(norm(g),g or "TV geral")
 def group(r):
@@ -188,11 +274,17 @@ def main():
     if not any(r["br"] and r["kind"]=="live" for r in rows):
         raise SystemExit("No Brazilian live channels: preserving previous published playlists")
     OUT.mkdir(exist_ok=True)
+    targets,checks=target_report(rows)
+    (OUT/"canais-monitorados.json").write_text(json.dumps(targets,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     filters={
       "playlist":lambda r:True,
       "brasil":lambda r:r["br"] and r["kind"]=="live",
       "portugues":lambda r:r["br"] or r["pt"] or r["dub"] or r["sub"],
-      "esportes":lambda r:r["kind"]=="live" and norm(category(r))=="esportes",
+      "esportes":lambda r:r["kind"]=="live" and norm(category(r)).startswith("esportes"),
+      "lutas":lambda r:r["kind"]=="live" and category(r)=="Esportes - Lutas",
+      "futebol":lambda r:r["kind"]=="live" and category(r)=="Esportes - Futebol",
+      "cinema":lambda r:r["kind"]=="live" and category(r) in ("Cinema ao vivo","Filmes"),
+      "monitorados-respondendo":lambda r:checks.get(r["url"]) in ("manifesto_hls","resposta_midia"),
       "filmes":lambda r:r["kind"]=="movie",
       "series":lambda r:r["kind"]=="series",
       "infantil":lambda r:r["kind"]=="live" and norm(category(r)) in ("infantil","animacao"),
@@ -207,7 +299,7 @@ def main():
     report={"updated_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
       "counts":counts,"sources":[status for _,status in loaded],
       "upstream_checked_entries":sum(r["checked"] for r in rows),
-      "note":"Upstream checks are not a guarantee of playback in Brazil; no independent per-stream probe yet.",
+      "note":"Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
       "epg":EPG}
     (OUT/"status.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     print(json.dumps(report,ensure_ascii=False,indent=2))
