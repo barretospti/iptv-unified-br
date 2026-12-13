@@ -12,6 +12,12 @@ Na busca de legendas, cada lote de 80 consultas comporta 64 filmes e 16 episódi
 
 ## 13/12/2026
 
+### Publicação das 15h15 de Brasília
+
+[Aurora (1927)](https://www.imdb.com/title/tt0018455/) entrou na [playlist pública](https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/playlist.m3u) e na lista de filmes, que passou de 13 para 14. Nota 8,1 na base IMDb consultada em 13/12. A [edição do Commons](https://commons.wikimedia.org/wiki/File:Sunrise_-_A_Song_of_Two_Humans_(1927).webm) tem 53 marcações PT-BR até 1h31min45s, distribuídas pelos quatro quartos. O filtro anterior exigia 62 marcações. O teste local decodificou dois segundos de áudio e vídeo. Não houve confirmação no verificador remoto para Aurora, portanto a meta automática continua com um filme e zero séries. Os 37 testes passaram. A [publicação](https://github.com/barretospti/iptv-unified-br/actions/runs/49145374726) foi conferida nas URLs públicas.
+
+Também houve reprodução local de amostras de 096, Charada, Fausto, Intolerância, Lábios sem Beijos e McLintock!, que já estavam publicados. A checagem parou no limite HTTP 429. Na próxima rodada, conferir as mídias pendentes e buscar novas edições com PT-BR completo. Não usar as faixas parciais de Cabiria, O Corcunda de Notre Dame e Cosmos Laundromat. Informar primeiro a variação real da playlist pública, separando candidatos e testes locais.
+
 ### Rodada de 14h23 de Brasília
 
 O [GitHub Actions](https://github.com/barretospti/iptv-unified-br/actions/runs/49139722740) publicou 481 itens com 352 respostas positivas. Os 36 testes passaram. A meta do dia registra um filme e nenhuma série do perfil. A correção retirou Brasil Hoje, Cute Dudes e ESOcast da contagem sem alterar sua disponibilidade. Nenhum título novo foi confirmado nesta rodada.
