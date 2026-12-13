@@ -47,6 +47,7 @@ As traduções automáticas deste lote usam a variante brasileira do modelo de H
 
 | Filme | Autoria do filme | Faixa e colaboradores do Commons | Tradução |
 |---|---|---|---|
+| [Detour (1945)](https://commons.wikimedia.org/wiki/File:Detour_%281945%29_by_Edgar_G._Ulmer.webm) | Edgar G. Ulmer | [Espanhol, revisão 1235492038](https://commons.wikimedia.org/w/index.php?oldid=1235492038) | [PT-BR](commons-tt0037638.pt-BR.srt) |
 | [Woman on the Run (1950)](https://commons.wikimedia.org/wiki/File:Woman_On_The_Run_1950.webm) | Norman Foster | [Espanhol, revisão 1147197616](https://commons.wikimedia.org/w/index.php?oldid=1147197616) | [PT-BR](commons-tt0043142.pt-BR.srt) |
 | [A General (1926)](https://commons.wikimedia.org/wiki/File:The_General_%281926%29.webm) | Clyde Bruckman / Buster Keaton | [Italiano, revisão 1196144222](https://commons.wikimedia.org/w/index.php?oldid=1196144222) | [PT-BR](commons-tt0017925.pt-BR.srt) |
 | [He Who Gets Slapped (1924)](https://commons.wikimedia.org/wiki/File:He_Who_Gets_Slapped_1924.webm) | Victor Sjöström | [Espanhol, revisão 1106563651](https://commons.wikimedia.org/w/index.php?oldid=1106563651) | [PT-BR](commons-tt0014972.pt-BR.srt) |
@@ -55,5 +56,9 @@ As traduções automáticas deste lote usam a variante brasileira do modelo de H
 | [Ornamental Hairpin (1941)](https://commons.wikimedia.org/wiki/File:Ornamental_Hairpin_%281941%29_by_Hiroshi_Shimizu.webm) | Hiroshi Shimizu | [Espanhol, revisão 1077969808](https://commons.wikimedia.org/w/index.php?oldid=1077969808) | [PT-BR](commons-tt0427424.pt-BR.srt) |
 | [Órfãs da Tempestade (1921)](https://commons.wikimedia.org/wiki/File:Orphans_of_the_Storm_%281921%29.webm) | D. W. Griffith / Adolphe d'Ennery / Eugène Cormon | [Espanhol, revisão 1138429454](https://commons.wikimedia.org/w/index.php?oldid=1138429454) | [PT-BR](commons-tt0012532.pt-BR.srt) |
 | [A Viúva Alegre (1925)](https://commons.wikimedia.org/wiki/File:The_Merry_Widow_%281925%29.webm) | Erich von Stroheim | [Espanhol, revisão 1077982281](https://commons.wikimedia.org/w/index.php?oldid=1077982281) | [PT-BR](commons-tt0016104.pt-BR.srt) |
+| [Male and Female (1919)](https://commons.wikimedia.org/wiki/File:Male_and_Female_%281919%29.webm) | Cecil B. DeMille | [Espanhol, revisão 1121016932](https://commons.wikimedia.org/w/index.php?oldid=1121016932) | [PT-BR](commons-tt0010418.pt-BR.srt) |
+| [Way Down East (1920)](https://commons.wikimedia.org/wiki/File:Way_Down_East_%28film%2C_1920%29.webm) | D. W. Griffith | [Italiano, revisão 1184964165](https://commons.wikimedia.org/w/index.php?oldid=1184964165) | [PT-BR](commons-tt0011841.pt-BR.srt) |
+
+Em Way Down East, o fim invertido do letreiro 161 foi ajustado para 00:52:13,000 e os segundos de 01:04:03,050 receberam o zero que faltava.
 
 A Viúva Alegre tinha duas cópias idênticas da mesma sequência na origem. Foram mantidas as 260 marcações únicas.

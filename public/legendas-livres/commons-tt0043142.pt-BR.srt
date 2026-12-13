@@ -514,7 +514,7 @@ Não posso, não posso há muito tempo.
 
 117
 00:08:42,063 --> 00:08:44,486
-- Posso ir agora?
+Já posso ir? Vamos, cachorro!
 
 118
 00:08:45,984 --> 00:08:48,533
@@ -1158,7 +1158,8 @@ prejudicar.
 
 263
 00:14:54,894 --> 00:14:57,488
-Por que ele iria me machucar?
+Por que ele me machucaria? Isso tudo já
+passou.
 
 264
 00:14:57,690 --> 00:14:59,780
@@ -1311,7 +1312,7 @@ Oh, ele é meu amigo.
 
 298
 00:16:33,075 --> 00:16:35,177
-E a garota do Johnson?
+E a garota do Johnson? Ela é bonita?
 
 299
 00:16:35,203 --> 00:16:36,150
@@ -1332,7 +1333,7 @@ Oh, corte, corte... já chegou à imprensa.
 
 303
 00:16:42,210 --> 00:16:44,178
-Quem é sua esposa?
+Quem é a esposa dele? Algum escândalo?
 
 304
 00:16:44,295 --> 00:16:46,969
@@ -1676,7 +1677,7 @@ Frank vai precisar se quiser fugir.
 
 381
 00:21:58,734 --> 00:22:00,631
-Só me diga quando e onde.
+Vou trazê-lo comigo. Só diga quando e onde.
 
 382
 00:22:00,653 --> 00:22:02,371
@@ -1812,7 +1813,8 @@ Não precisa me contatar, Sra. Johnson.
 
 412
 00:23:31,390 --> 00:23:33,678
-Olhe em volta, estarei lá.
+- Olhe em volta. Estarei lá.
+- Obrigada, Sr. Legget.
 
 413
 00:23:45,841 --> 00:23:46,842
@@ -1837,7 +1839,7 @@ Acabei de ver o médico do seu marido.
 
 418
 00:23:57,895 --> 00:23:59,943
-- Não está bem?
+Por quê? Não está se sentindo bem?
 
 419
 00:24:01,315 --> 00:24:04,159
@@ -1969,7 +1971,7 @@ quer me assustar.
 
 448
 00:25:06,630 --> 00:25:08,849
-E estou farta de você.
+E estou farta de você. Agora, fora daqui!
 
 449
 00:25:08,966 --> 00:25:12,220
@@ -2396,7 +2398,8 @@ do Sr. Winston!
 
 546
 00:30:43,383 --> 00:30:46,853
-Frank era muito valioso.
+Bem, ainda estamos aqui. Frank era valioso
+demais.
 
 547
 00:30:48,550 --> 00:30:49,550
@@ -2810,7 +2813,8 @@ hábil nisso.
 
 641
 00:35:26,333 --> 00:35:29,507
-Sei que não acredita, mas é.
+Sei que não acredita, mas é verdade. Ele
+está testando você.
 
 642
 00:35:29,628 --> 00:35:32,006
@@ -3283,7 +3287,8 @@ Talvez eu possa publicar no jornal.
 
 749
 00:39:44,382 --> 00:39:46,760
-Sim, lá em cima, no camarim.
+Sim, lá em cima, no camarim. É melhor
+guardar isso.
 
 750
 00:39:46,885 --> 00:39:50,856
@@ -3939,7 +3944,7 @@ Olá!
 
 900
 00:49:41,604 --> 00:49:43,680
-Quem o deixou entrar?
+Você de novo? Quem deixou você entrar?
 
 901
 00:49:43,880 --> 00:49:44,980
@@ -4020,7 +4025,7 @@ Deveria ser mais considerada.
 
 919
 00:50:20,601 --> 00:50:23,024
-- Você entendeu essa carta?
+Entendeu algo da carta? É bem enigmática.
 
 920
 00:50:23,145 --> 00:50:25,648
@@ -5275,7 +5280,7 @@ Não vai servir mais a Suzie agora.
 
 1210
 01:09:44,845 --> 01:09:46,118
--O que aconteceu?
+O que aconteceu? Cadê o Frank?
 
 1211
 01:09:46,140 --> 01:09:48,313
@@ -5305,7 +5310,8 @@ Mas eu odeio essas coisas.
 
 1217
 01:10:15,128 --> 01:10:18,428
-O público, siga em seus assentos.
+Fiquem sentados. A segunda volta custa
+metade do preço!
 
 1218
 01:10:18,548 --> 01:10:20,420
@@ -5401,7 +5407,8 @@ noite.
 
 1239
 01:12:59,000 --> 01:13:01,378
-Tentaram matá-lo uma vez.
+Já tentaram matá-lo uma vez. Vão tentar de
+novo.
 
 1240
 01:13:02,962 --> 01:13:05,556
@@ -5410,7 +5417,8 @@ noite.
 
 1241
 01:13:05,673 --> 01:13:08,347
-Tentaram matá-lo uma vez.
+Já tentaram matá-lo uma vez. Vão tentar de
+novo.
 
 1242
 01:13:08,467 --> 01:13:10,139

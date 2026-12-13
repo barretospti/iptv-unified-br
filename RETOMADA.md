@@ -12,6 +12,14 @@ Na busca de legendas, cada lote de 80 consultas comporta 64 filmes e 16 episódi
 
 ## 13/12/2026
 
+### Busca em outros idiomas a partir das 17h05
+
+Na [primeira publicação concluída](https://github.com/barretospti/iptv-unified-br/actions/runs/49158235757) a playlist passou de 507 para 515 itens e de 39 para 47 filmes. Os links principais só refletiram a atualização após a expiração do cache. Conferidos às 17h21 de Brasília os oito vínculos e os arquivos SRT, com 3.913 marcações novas. A General, He Who Gets Slapped, Barbed Wire, Órfãs da Tempestade e A Viúva Alegre estão em edições mudas sem áudio. Woman on the Run, Wife! Be Like a Rose! e Ornamental Hairpin têm áudio. Todos passaram no teste local dos dois segundos iniciais. A General e A Viúva Alegre também passaram na verificação remota. A busca de 52 séries em 36 arquivos após atualizar as fontes não trouxe novos episódios do perfil.
+
+As novas traduções automáticas são do espanhol e italiano do Commons. Removida uma cópia repetida dos 260 letreiros de A Viúva Alegre. O teste de ordem e duplicação de marcações passou para as faixas automáticas. Conferir os créditos e os comentários das revisões de origem ANTES do envio ao GitHub. A revisão espanhola de Ben-Hur e a inglesa de O Inferno de Dante indicam importação do OpenSubtitles. As traduções chegaram a entrar em 78654e0, mas a geração foi cancelada antes da atualização da playlist e os arquivos foram removidos em 84557cd. Os arquivos permanecem no histórico. Não reutilizar essas faixas. Meet John Doe tem créditos de estúdio na faixa francesa. Steamboat Bill Jr. tem letreiros em espanhol só até o minuto 57 de 70. Avaliar outras edições.
+
+
+
 ### Busca em lote e conferência da publicação
 
 Às 16h27 de Brasília a [terceira publicação](https://github.com/barretospti/iptv-unified-br/actions/runs/49152976243) acrescentou Outubro (1928, mudo) e Sikandar (1941, com áudio) após a pausa indicada pelo servidor. Em Outubro, o último letreiro terminava em zero e foi corrigido. Total da rodada desde bc9475f até 6bbb134 de 19 para 39 filmes, de 487 para 507 itens e 32 episódios sem mudança. Os 20 filmes novos têm IMDb entre 7,0 e 8,0 e 21.518 marcações em legendas automáticas PT-BR. Todos tiveram os dois segundos iniciais decodificados localmente. Os 39 testes passaram. Conferidos nas duas URLs públicas os 20 vínculos únicos e a correspondência dos 20 SRT com os locais. Dois desses filmes em verificados.m3u. O contador remoto do dia permaneceu em quatro filmes e zero séries.

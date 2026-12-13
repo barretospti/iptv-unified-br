@@ -2446,7 +2446,7 @@ Takiko trabalhava no campo."
 
 601
 00:50:21,100 --> 00:50:24,617
-- Tem águas termais.
+Quer tomar um banho? Há águas termais.
 
 602
 00:50:24,750 --> 00:50:26,679
@@ -2976,7 +2976,7 @@ Pai, os táxis não são tão bons.
 
 730
 01:02:05,340 --> 01:02:08,187
-Sou boa em negociar.
+Sei pechinchar. Espere um pouco.
 
 731
 01:02:09,050 --> 01:02:12,185

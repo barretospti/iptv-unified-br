@@ -342,7 +342,8 @@ O Marquês está chegando a Paris.
 
 69
 00:29:36,526 --> 00:29:39,105
-"Os cavalos estão feridos?"
+"Os cavalos estão feridos?" (Um fato
+histórico)
 
 70
 00:29:52,331 --> 00:29:54,789
@@ -673,8 +674,8 @@ Promete lembrá-la a vida toda.
 
 141
 01:09:05,189 --> 01:09:10,986
-Mas vai colocar Henriette no limiar da
-morte.
+Uma porta bate. Esse pequeno gesto mais
+tarde levará Henriette à beira da morte.
 
 142
 01:10:20,669 --> 01:10:23,324
@@ -1030,8 +1031,9 @@ Comitê de Saúde Pública.
 
 220
 01:51:24,589 --> 01:51:33,681
-Por decreto, eles enviam 22 políticos rivais
-para a guilhotina.
+Um decreto manda 22 adversários políticos à
+guilhotina. O Comitê detém todos os poderes
+do governo democrático.
 
 221
 01:51:37,232 --> 01:51:39,152

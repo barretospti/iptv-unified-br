@@ -876,5 +876,38 @@
     "intertitles": true,
     "translation": "commons-tt0016104",
     "automatic_ptbr": true
+  },
+  {
+    "title": "Detour (1945)",
+    "file": "Detour (1945) by Edgar G. Ulmer.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Detour_%281945%29_by_Edgar_G._Ulmer.webm",
+    "author": "Edgar G. Ulmer",
+    "license": "Public domain",
+    "duration": 4079,
+    "intertitles": false,
+    "translation": "commons-tt0037638",
+    "automatic_ptbr": true
+  },
+  {
+    "title": "Male and Female (1919)",
+    "file": "Male and Female (1919).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Male_and_Female_%281919%29.webm",
+    "author": "Cecil B. DeMille",
+    "license": "Public domain",
+    "duration": 6936,
+    "intertitles": true,
+    "translation": "commons-tt0010418",
+    "automatic_ptbr": true
+  },
+  {
+    "title": "Way Down East (1920)",
+    "file": "Way Down East (film, 1920).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Way_Down_East_%28film%2C_1920%29.webm",
+    "author": "D. W. Griffith",
+    "license": "Public domain",
+    "duration": 8878,
+    "intertitles": true,
+    "translation": "commons-tt0011841",
+    "automatic_ptbr": true
   }
 ]
