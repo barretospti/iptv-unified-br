@@ -2,6 +2,12 @@
 
 Índice de links públicos de televisão e vídeo, sem hospedar ou retransmitir vídeo. Escopo: TV brasileira e filmes/séries com indicação de áudio ou legenda em português. Catálogo FAST brasileiro incluído, com publicidade original. Sem garantia de disponibilidade geográfica, publicidade ou continuidade do sinal.
 
+## Seleção de filmes
+
+A playlist e a fila pessoal exigem **IMDb 7,0 ou mais** para filmes sob demanda. O filtro não se aplica a canais de TV e séries. Títulos sem nota ou identificação segura aguardam [revisão](public/revisao-filmes.json) fora das listas de reprodução. O arquivo distingue notas abaixo do corte de casos ainda sem confirmação.
+
+A geração lê os [dados do IMDb](https://developer.imdb.com/non-commercial-datasets/) e cruza os identificadores de [filmes-imdb.json](filmes-imdb.json) com a base de notas. O cache é renovado após 24 horas. Se a atualização falhar, a última base disponível é reutilizada. A seleção pessoal usa o catálogo atualizado quando o servidor recarrega. Arquivos e legendas já salvos no dispositivo são preservados.
+
 ## Listas
 
 A [playlist principal](https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/playlist.m3u) separa sete grupos. TV ao vivo, Esportes, Canais de filmes, Canais de séries e Infantil têm programação linear. Filmes e Séries permitem escolher o vídeo. A edição brasileira do catálogo FAST não comprova individualmente a faixa de áudio.

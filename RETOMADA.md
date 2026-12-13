@@ -4,11 +4,17 @@ Leia primeiro [o progresso automático](public/PROGRESSO.md). Cada publicação 
 
 ## Prioridade atual
 
-A cada três horas, dedicar 80% da curadoria a filmes e 20% a séries. Para filmes, priorizar suspense, ação, crime, ficção científica e clássicos com nota IMDb acima de 7,0. Registrar fonte e data da nota quando disponível. A preferência orienta a curadoria, sem excluir automaticamente títulos com nota inferior ou desconhecida.
+A cada três horas, dedicar 80% da curadoria a filmes e 20% a séries. O corte obrigatório para filmes sob demanda é IMDb **7,0 ou mais**, inclusive na fila pessoal. Priorizar suspense, ação, crime, ficção científica e clássicos. Não aplicar o corte a séries ou canais lineares.
+
+Em cada revisão, conferir [as pendências](public/revisao-filmes.json). Para filmes sem identificação, confirmar o título original, o ano e a edição antes de registrar o identificador em [filmes-imdb.json](filmes-imdb.json). Evitar homônimos. Se um título já mapeado não tiver votos suficientes para uma nota, aguardar a próxima atualização da base. Conferir o resultado da geração e registrar as mudanças.
 
 Na busca de legendas, cada lote de 80 consultas comporta 64 filmes e 16 episódios quando há candidatos suficientes. Se uma fila acabar, usar as vagas restantes na outra. Manter a busca em lote das 50 séries e a meta diária de 50 filmes.
 
 ## 13/12/2026
+
+A [publicação do corte IMDb](https://github.com/barretospti/iptv-unified-br/actions/runs/49121508891) foi conferida com a [base de notas do IMDb](https://developer.imdb.com/non-commercial-datasets/) consultada em 13/12/2026. Dos 40 filmes públicos, 13 permaneceram, nove tinham nota inferior a 7,0 e 18 aguardam nota ou identificação segura. Limite (1931) permaneceu com 7,0. A seleção pessoal foi recomposta com 50 filmes que atingiram o corte. O filtro preserva séries e canais. Os testes locais passaram e os filmes das listas publicadas foram conferidos novamente após a atualização.
+
+Próximo passo: revisar identificações pendentes e buscar novos filmes com nota confirmada e legenda PT-BR. Para a seleção pessoal, não confundir nota com qualidade de reprodução ou sincronia da legenda.
 
 **Busca em lote concluída.** Foram consultadas as 12 referências e mais 38 séries em [SERIES.md](SERIES.md). A seleção tem 47 títulos com assinatura, incluindo um com piloto gratuito, e três sem oferta localizada. Nenhuma temporada gratuita com fonte compatível foi identificada nos 36 arquivos. A revisão a cada três horas verifica o lote inteiro. Próxima etapa: renovar as fontes, executar `python buscar_series.py`, investigar novas ofertas e ampliar a seleção. Não contar o piloto de Bosch, o canal alemão Animal Kingdom nem links de assinatura como séries incorporadas.
 
@@ -25,7 +31,7 @@ Dos 98 links retestados localmente, responderam Blitstv, TV Brasil Oeste, O Quil
 Pendências adicionais incluem testar a playlist no Nova IPTV e procurar novas séries em fontes autorizadas. Conferir o relatório automático para distinguir as adições com resposta de mídia dos arquivos ainda aguardando teste.
 
 1. Download de teste do OpenSubtitles validado no [Actions](https://github.com/barretospti/iptv-unified-br/actions/runs/49116230282). Corrigida a leitura de SRT no Windows.
-2. O aparelho com Nova IPTV não apareceu via USB. Retomar pelo teste de Tears of Steel e depois da playlist pessoal. Verificar começo, meio e fim, acentos e troca de faixa. O servidor pessoal só aceita conexões locais. A chave do GitHub não é uma credencial disponível no aparelho.
+2. O aparelho com Nova IPTV não apareceu via USB. Retomar pelo teste de Charada (1963) e depois da playlist pessoal. Verificar começo, meio e fim, acentos e troca de faixa. O servidor pessoal só aceita conexões locais. A chave do GitHub não é uma credencial disponível no aparelho.
 3. Foram testados localmente 74 endereços com mídia e licença declarada. A seleção pessoal prioriza uma lista editorial de clássicos, correspondência de arquivo, downloads da legenda e qualidade indicada. Downloads indicam popularidade da legenda. A seleção não representa uma nota de crítica. Filmes são separados por título e ano. Cada série entra uma vez na seleção, com os outros episódios na lista completa.
 4. Ampliar a oferta de séries com fontes autorizadas. A base inicial sequer alcança 50 séries identificáveis. Não somar episódios, canais lineares ou resultados de busca à meta. Conferir os dados de cada nova fonte antes de incluí-la.
 5. Revalidar falhas nas rodadas seguintes. Preservar restrições regionais e registrar substituições. Depois de cada mudança, executar `python -m unittest discover`, conferir a publicação e registrar o próximo passo aqui.
