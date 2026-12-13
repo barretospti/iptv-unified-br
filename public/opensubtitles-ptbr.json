@@ -1850,5 +1850,35 @@
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "( 1931) The Criminal Code (1931)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/1931thecriminalcode/(1931)%20The%20Criminal%20Code.mp4",
+    "candidatas": [
+      {
+        "file_id": 1046108,
+        "idioma": "pt-br",
+        "arquivo": "The Criminal Code (Howard Hawks_ 1931).pt.br",
+        "release": "The Criminal Code",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-criminal-code",
+        "downloads": 297,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 6758579,
+        "idioma": "pt-br",
+        "arquivo": "The Criminal Code (1931).x264.DVDRip-RLYEH.por",
+        "release": "The Criminal Code (1931).x264.DVDRip-RLYEH",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-criminal-code-1931-x264-dvdrip-rlyeh",
+        "downloads": 266,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
   }
 ]
