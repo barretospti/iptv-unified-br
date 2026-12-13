@@ -1,0 +1,353 @@
+[
+  {
+    "titulo": "Ozark",
+    "ano": 2017,
+    "alternativo": "",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/ozark"
+  },
+  {
+    "titulo": "Better Call Saul",
+    "ano": 2015,
+    "alternativo": "",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/better-call-saul"
+  },
+  {
+    "titulo": "Snowfall",
+    "ano": 2017,
+    "alternativo": "",
+    "servicos": "Disney+",
+    "fonte": "https://www.justwatch.com/br/serie/snowfall"
+  },
+  {
+    "titulo": "The Sopranos",
+    "ano": 1999,
+    "alternativo": "Os Sopranos",
+    "servicos": "HBO Max",
+    "fonte": "https://www.justwatch.com/br/serie/die-sopranos"
+  },
+  {
+    "titulo": "The Shield",
+    "ano": 2002,
+    "alternativo": "The Shield: Acima da Lei",
+    "servicos": "Sony One via Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/the-shield"
+  },
+  {
+    "titulo": "Your Honor",
+    "ano": 2020,
+    "alternativo": "Sr. Juiz",
+    "servicos": "Paramount+ via Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/sr-juiz"
+  },
+  {
+    "titulo": "Bloodline",
+    "ano": 2015,
+    "alternativo": "",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/bloodline"
+  },
+  {
+    "titulo": "Animal Kingdom",
+    "ano": 2016,
+    "alternativo": "",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/animal-kingdom"
+  },
+  {
+    "titulo": "Power",
+    "ano": 2014,
+    "alternativo": "",
+    "servicos": "Netflix, Lionsgate+ via Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/power"
+  },
+  {
+    "titulo": "The Wire",
+    "ano": 2002,
+    "alternativo": "A Escuta",
+    "servicos": "HBO Max",
+    "fonte": "https://www.justwatch.com/br/serie/a-escuta"
+  },
+  {
+    "titulo": "Sons of Anarchy",
+    "ano": 2008,
+    "alternativo": "Filhos da Anarquia",
+    "servicos": "Disney+",
+    "fonte": "https://www.justwatch.com/br/serie/sons-of-anarchy"
+  },
+  {
+    "titulo": "The Americans",
+    "ano": 2013,
+    "alternativo": "The Americans: Rede de Espionagem",
+    "servicos": "Disney+",
+    "fonte": "https://www.justwatch.com/br/serie/the-americans"
+  },
+  {
+    "titulo": "Fargo",
+    "ano": 2014,
+    "alternativo": "",
+    "servicos": "Netflix, Prime Video, MGM+",
+    "fonte": "https://www.justwatch.com/br/serie/fargo"
+  },
+  {
+    "titulo": "Narcos",
+    "ano": 2015,
+    "alternativo": "",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/narcos"
+  },
+  {
+    "titulo": "Boardwalk Empire",
+    "ano": 2010,
+    "alternativo": "Boardwalk Empire: O Império do Contrabando",
+    "servicos": "HBO Max",
+    "fonte": "https://www.justwatch.com/br/serie/boardwalk-empire"
+  },
+  {
+    "titulo": "Mayor of Kingstown",
+    "ano": 2021,
+    "alternativo": "O Dono de Kingstown",
+    "servicos": "Paramount+, Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/mayor-of-kingstown"
+  },
+  {
+    "titulo": "Banshee",
+    "ano": 2013,
+    "alternativo": "",
+    "servicos": "HBO Max",
+    "fonte": "https://www.justwatch.com/br/serie/banshee"
+  },
+  {
+    "titulo": "Dexter",
+    "ano": 2006,
+    "alternativo": "",
+    "servicos": "Paramount+",
+    "fonte": "https://www.justwatch.com/br/serie/dexter"
+  },
+  {
+    "titulo": "Barry",
+    "ano": 2018,
+    "alternativo": "",
+    "servicos": "HBO Max",
+    "fonte": "https://www.justwatch.com/br/serie/barry"
+  },
+  {
+    "titulo": "The Penguin",
+    "ano": 2024,
+    "alternativo": "Pinguim",
+    "servicos": "HBO Max",
+    "fonte": "https://www.justwatch.com/br/serie/the-penguin"
+  },
+  {
+    "titulo": "True Detective",
+    "ano": 2014,
+    "alternativo": "",
+    "servicos": "HBO Max",
+    "fonte": "https://www.justwatch.com/br/serie/true-detective"
+  },
+  {
+    "titulo": "Mindhunter",
+    "ano": 2017,
+    "alternativo": "Caçador de Mentes",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/cacador-de-mentes"
+  },
+  {
+    "titulo": "Bosch",
+    "ano": 2015,
+    "alternativo": "",
+    "servicos": "Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/bosch",
+    "piloto": "https://www.primevideo.com/-/pt/detail/0P0DV8Z9VVEL112BN1FL17DW9T"
+  },
+  {
+    "titulo": "Mare of Easttown",
+    "ano": 2021,
+    "alternativo": "",
+    "servicos": "HBO Max",
+    "fonte": "https://www.justwatch.com/br/serie/mare-of-easttown"
+  },
+  {
+    "titulo": "The Night Of",
+    "ano": 2016,
+    "alternativo": "A noite de",
+    "servicos": "HBO Max, Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/the-night-of"
+  },
+  {
+    "titulo": "Sharp Objects",
+    "ano": 2018,
+    "alternativo": "Objetos Cortantes",
+    "servicos": "HBO Max",
+    "fonte": "https://www.justwatch.com/br/serie/sharp-objects"
+  },
+  {
+    "titulo": "The Killing",
+    "ano": 2011,
+    "alternativo": "The Killing - Além de um Crime",
+    "servicos": "Disney+",
+    "fonte": "https://www.justwatch.com/br/serie/the-killing-2011"
+  },
+  {
+    "titulo": "The Sinner",
+    "ano": 2017,
+    "alternativo": "",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/the-sinner"
+  },
+  {
+    "titulo": "Hannibal",
+    "ano": 2013,
+    "alternativo": "",
+    "servicos": "Universal+ via Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/hannibal"
+  },
+  {
+    "titulo": "The Outsider",
+    "ano": 2020,
+    "alternativo": "",
+    "servicos": "HBO Max",
+    "fonte": "https://www.justwatch.com/br/serie/the-outsider"
+  },
+  {
+    "titulo": "Justified",
+    "ano": 2010,
+    "alternativo": "Justificado",
+    "servicos": "Disney+, Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/justified"
+  },
+  {
+    "titulo": "Ray Donovan",
+    "ano": 2013,
+    "alternativo": "",
+    "servicos": "Paramount+",
+    "fonte": "https://www.justwatch.com/br/serie/ray-donovan"
+  },
+  {
+    "titulo": "Tulsa King",
+    "ano": 2022,
+    "alternativo": "",
+    "servicos": "Paramount+",
+    "fonte": "https://www.justwatch.com/br/serie/tulsa-king"
+  },
+  {
+    "titulo": "Mayans M.C.",
+    "ano": 2018,
+    "alternativo": "",
+    "servicos": "Disney+",
+    "fonte": "https://www.justwatch.com/br/serie/mayans-m-c"
+  },
+  {
+    "titulo": "Yellowstone",
+    "ano": 2018,
+    "alternativo": "",
+    "servicos": "Paramount+, Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/yellowstone-2018"
+  },
+  {
+    "titulo": "Mr. Robot",
+    "ano": 2015,
+    "alternativo": "Mr. Robot: Sociedade Hacker",
+    "servicos": "Universal+ via Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/mr-robot"
+  },
+  {
+    "titulo": "Prison Break",
+    "ano": 2005,
+    "alternativo": "Prison Break: Fuga da Prisão",
+    "servicos": "Disney+",
+    "fonte": "https://www.justwatch.com/br/serie/prison-break"
+  },
+  {
+    "titulo": "The Blacklist",
+    "ano": 2013,
+    "alternativo": "Lista Negra",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/the-blacklist"
+  },
+  {
+    "titulo": "Person of Interest",
+    "ano": 2011,
+    "alternativo": "Sob Suspeita",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/pessoa-de-interesse"
+  },
+  {
+    "titulo": "The Lincoln Lawyer",
+    "ano": 2022,
+    "alternativo": "O Poder e a Lei",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/the-lincoln-lawyer"
+  },
+  {
+    "titulo": "Reacher",
+    "ano": 2022,
+    "alternativo": "",
+    "servicos": "Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/jack-reacher"
+  },
+  {
+    "titulo": "Tom Clancy’s Jack Ryan",
+    "ano": 2018,
+    "alternativo": "Jack Ryan",
+    "servicos": "Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/tom-clancys-jack-ryan"
+  },
+  {
+    "titulo": "The Night Agent",
+    "ano": 2023,
+    "alternativo": "O Agente da Noite",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/the-night-agent"
+  },
+  {
+    "titulo": "Bosch Legacy",
+    "ano": 2022,
+    "alternativo": "Bosch: O Legado",
+    "servicos": "Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/bosch-legacy"
+  },
+  {
+    "titulo": "The Mentalist",
+    "ano": 2008,
+    "alternativo": "O Mentalista",
+    "servicos": "HBO Max, Netflix, Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/o-mentalista"
+  },
+  {
+    "titulo": "The Rookie",
+    "ano": 2018,
+    "alternativo": "O Novato",
+    "servicos": "Netflix, Prime Video, Universal+",
+    "fonte": "https://www.justwatch.com/br/serie/the-rookie"
+  },
+  {
+    "titulo": "Good Girls",
+    "ano": 2018,
+    "alternativo": "",
+    "servicos": "",
+    "fonte": "https://www.justwatch.com/br/serie/good-girls"
+  },
+  {
+    "titulo": "Bates Motel",
+    "ano": 2013,
+    "alternativo": "Motel Bates",
+    "servicos": "",
+    "fonte": "https://www.justwatch.com/br/serie/bates-motel"
+  },
+  {
+    "titulo": "The Following",
+    "ano": 2013,
+    "alternativo": "Os Seguidores",
+    "servicos": "",
+    "fonte": "https://www.justwatch.com/br/serie/the-following"
+  },
+  {
+    "titulo": "Breaking Bad",
+    "ano": 2008,
+    "alternativo": "",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/breaking-bad"
+  }
+]

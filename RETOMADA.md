@@ -4,6 +4,8 @@ Leia primeiro [o progresso automático](public/PROGRESSO.md). Cada publicação 
 
 ## 13/12/2026
 
+**Busca em lote concluída.** Foram consultadas as 12 referências e mais 38 séries em [SERIES.md](SERIES.md). A seleção tem 47 títulos com assinatura, incluindo um com piloto gratuito, e três sem oferta localizada. Nenhuma temporada gratuita com fonte compatível foi identificada nos 36 arquivos. A busca diária passa a verificar o lote inteiro. Próxima etapa: renovar as fontes, executar `python buscar_series.py`, investigar novas ofertas e ampliar a seleção. Não contar o piloto de Bosch, o canal alemão Animal Kingdom nem links de assinatura como séries incorporadas.
+
 **Prioridade atual do usuário** — [séries americanas de crime, suspense e drama](SERIES.md), com Breaking Bad como referência. Começar por essa curadoria e pela busca de temporadas completas. Não preencher a seleção com aulas, documentários ou clipes. Registrar separadamente os títulos que correspondem ao gosto do usuário.
 
 Na [terceira rodada](https://github.com/barretospti/iptv-unified-br/actions/runs/49119521624), a lista chegou a 508 itens e 357 respostas positivas. A meta geral registrou dois filmes e duas séries, mas nenhuma dessas séries corresponde ao perfil novo. Os itens educacionais dessa rodada foram selecionados antes da mudança de preferência. A lista de crime e drama usa cinco canais dedicados e dois temáticos. A pesquisa em 15 fontes não trouxe alternativas para os 20 canais com HTTP 404. Os acessos das três emissoras priorizadas estão em [streaming-oficial.md](streaming-oficial.md).

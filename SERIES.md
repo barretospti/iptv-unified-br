@@ -2,7 +2,70 @@
 
 Priorizar ficção com tensão crescente, conflitos familiares, escolhas difíceis e consequências que atravessam temporadas. Dar preferência à história em sequência, com episódios completos, temporada identificada e áudio ou legendas em português brasileiro.
 
-## Por onde começar
+## Pesquisa em lote de 13/12/2026
+
+Das 50 séries pesquisadas no Brasil, 47 têm oferta por assinatura e três ficaram sem oferta de streaming identificada. Em [Bosch, o primeiro episódio está anunciado como gratuito no Prime Video](https://www.primevideo.com/-/pt/detail/0P0DV8Z9VVEL112BN1FL17DW9T), sujeito às condições da plataforma. Não localizei temporada completa gratuita dessas séries com mídia autorizada para o IPTV.
+
+Para começar, escolha **Ozark** pelo risco crescente para a família, **Better Call Saul** pela transformação gradual do protagonista ou **Snowfall** pela ascensão de um traficante e pelo preço que ele paga. A ordem abaixo indica afinidade editorial. Breaking Bad aparece ao fim como referência.
+
+Os links nos títulos levam às ofertas do JustWatch Brasil. Cada serviço pode ter apenas parte das temporadas. Catálogos, idiomas e condições de acesso podem mudar. Confirme o episódio e o idioma no aplicativo antes de assinar.
+
+| Série | Ano | Onde procurar no Brasil |
+|---|---:|---|
+| [Ozark](https://www.justwatch.com/br/serie/ozark) | 2017 | Netflix |
+| [Better Call Saul](https://www.justwatch.com/br/serie/better-call-saul) | 2015 | Netflix |
+| [Snowfall](https://www.justwatch.com/br/serie/snowfall) | 2017 | Disney+ |
+| [The Sopranos](https://www.justwatch.com/br/serie/die-sopranos) · Os Sopranos | 1999 | HBO Max |
+| [The Shield](https://www.justwatch.com/br/serie/the-shield) · The Shield: Acima da Lei | 2002 | Sony One via Prime Video |
+| [Your Honor](https://www.justwatch.com/br/serie/sr-juiz) · Sr. Juiz | 2020 | Paramount+ via Prime Video |
+| [Bloodline](https://www.justwatch.com/br/serie/bloodline) | 2015 | Netflix |
+| [Animal Kingdom](https://www.justwatch.com/br/serie/animal-kingdom) | 2016 | Netflix |
+| [Power](https://www.justwatch.com/br/serie/power) | 2014 | Netflix, Lionsgate+ via Prime Video |
+| [The Wire](https://www.justwatch.com/br/serie/a-escuta) · A Escuta | 2002 | HBO Max |
+| [Sons of Anarchy](https://www.justwatch.com/br/serie/sons-of-anarchy) · Filhos da Anarquia | 2008 | Disney+ |
+| [The Americans](https://www.justwatch.com/br/serie/the-americans) · The Americans: Rede de Espionagem | 2013 | Disney+ |
+| [Fargo](https://www.justwatch.com/br/serie/fargo) | 2014 | Netflix, Prime Video, MGM+ |
+| [Narcos](https://www.justwatch.com/br/serie/narcos) | 2015 | Netflix |
+| [Boardwalk Empire](https://www.justwatch.com/br/serie/boardwalk-empire) · Boardwalk Empire: O Império do Contrabando | 2010 | HBO Max |
+| [Mayor of Kingstown](https://www.justwatch.com/br/serie/mayor-of-kingstown) · O Dono de Kingstown | 2021 | Paramount+, Netflix |
+| [Banshee](https://www.justwatch.com/br/serie/banshee) | 2013 | HBO Max |
+| [Dexter](https://www.justwatch.com/br/serie/dexter) | 2006 | Paramount+ |
+| [Barry](https://www.justwatch.com/br/serie/barry) | 2018 | HBO Max |
+| [The Penguin](https://www.justwatch.com/br/serie/the-penguin) · Pinguim | 2024 | HBO Max |
+| [True Detective](https://www.justwatch.com/br/serie/true-detective) | 2014 | HBO Max |
+| [Mindhunter](https://www.justwatch.com/br/serie/cacador-de-mentes) · Caçador de Mentes | 2017 | Netflix |
+| [Bosch](https://www.justwatch.com/br/serie/bosch) | 2015 | Prime Video · [Episódio 1 grátis](https://www.primevideo.com/-/pt/detail/0P0DV8Z9VVEL112BN1FL17DW9T) |
+| [Mare of Easttown](https://www.justwatch.com/br/serie/mare-of-easttown) | 2021 | HBO Max |
+| [The Night Of](https://www.justwatch.com/br/serie/the-night-of) · A noite de | 2016 | HBO Max, Prime Video |
+| [Sharp Objects](https://www.justwatch.com/br/serie/sharp-objects) · Objetos Cortantes | 2018 | HBO Max |
+| [The Killing](https://www.justwatch.com/br/serie/the-killing-2011) · The Killing - Além de um Crime | 2011 | Disney+ |
+| [The Sinner](https://www.justwatch.com/br/serie/the-sinner) | 2017 | Netflix |
+| [Hannibal](https://www.justwatch.com/br/serie/hannibal) | 2013 | Universal+ via Prime Video |
+| [The Outsider](https://www.justwatch.com/br/serie/the-outsider) | 2020 | HBO Max |
+| [Justified](https://www.justwatch.com/br/serie/justified) · Justificado | 2010 | Disney+, Prime Video |
+| [Ray Donovan](https://www.justwatch.com/br/serie/ray-donovan) | 2013 | Paramount+ |
+| [Tulsa King](https://www.justwatch.com/br/serie/tulsa-king) | 2022 | Paramount+ |
+| [Mayans M.C.](https://www.justwatch.com/br/serie/mayans-m-c) | 2018 | Disney+ |
+| [Yellowstone](https://www.justwatch.com/br/serie/yellowstone-2018) | 2018 | Paramount+, Netflix |
+| [Mr. Robot](https://www.justwatch.com/br/serie/mr-robot) · Mr. Robot: Sociedade Hacker | 2015 | Universal+ via Prime Video |
+| [Prison Break](https://www.justwatch.com/br/serie/prison-break) · Prison Break: Fuga da Prisão | 2005 | Disney+ |
+| [The Blacklist](https://www.justwatch.com/br/serie/the-blacklist) · Lista Negra | 2013 | Netflix |
+| [Person of Interest](https://www.justwatch.com/br/serie/pessoa-de-interesse) · Sob Suspeita | 2011 | Netflix |
+| [The Lincoln Lawyer](https://www.justwatch.com/br/serie/the-lincoln-lawyer) · O Poder e a Lei | 2022 | Netflix |
+| [Reacher](https://www.justwatch.com/br/serie/jack-reacher) | 2022 | Prime Video |
+| [Tom Clancy’s Jack Ryan](https://www.justwatch.com/br/serie/tom-clancys-jack-ryan) · Jack Ryan | 2018 | Prime Video |
+| [The Night Agent](https://www.justwatch.com/br/serie/the-night-agent) · O Agente da Noite | 2023 | Netflix |
+| [Bosch Legacy](https://www.justwatch.com/br/serie/bosch-legacy) · Bosch: O Legado | 2022 | Prime Video |
+| [The Mentalist](https://www.justwatch.com/br/serie/o-mentalista) · O Mentalista | 2008 | HBO Max, Netflix, Prime Video |
+| [The Rookie](https://www.justwatch.com/br/serie/the-rookie) · O Novato | 2018 | Netflix, Prime Video, Universal+ |
+| [Good Girls](https://www.justwatch.com/br/serie/good-girls) | 2018 | Sem oferta localizada |
+| [Bates Motel](https://www.justwatch.com/br/serie/bates-motel) · Motel Bates | 2013 | Sem oferta localizada |
+| [The Following](https://www.justwatch.com/br/serie/the-following) · Os Seguidores | 2013 | Sem oferta localizada |
+| [Breaking Bad](https://www.justwatch.com/br/serie/breaking-bad) | 2008 | Netflix |
+
+A busca local percorreu 36 arquivos, incluindo catálogos de origem, playlists e índices de legendas. A única coincidência de nome foi um canal alemão de atividades ao ar livre chamado Animal Kingdom. Ele foi descartado. O catálogo de pesquisa fica em [series-alvo.json](series-alvo.json). Execute `python buscar_series.py` após renovar as fontes locais. O script compara nomes originais e alternativos e deixa a confirmação de cada correspondência para revisão.
+
+## Acesso direto à Netflix
 
 | Série | O que combina com o perfil | Onde assistir por assinatura |
 |---|---|---|
