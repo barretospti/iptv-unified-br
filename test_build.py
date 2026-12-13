@@ -63,5 +63,20 @@ https://example.org/2.mp4
 '''
         self.assertEqual(len(build.merge(list(build.parse(data,src)))),2)
 
+    def test_pluto_br_series_and_scope(self):
+        src=("pluto-br","https://example.org/list.m3u","br","live",False,"https://example.org/")
+        data='''#EXTM3U
+#EXTINF:-1 tvg-id="kenan" group-title="Nickelodeon",Kenan & Kel
+https://example.org/kenan.m3u8
+#EXTINF:-1 tvg-id="pluto-film" group-title="Filmes",Pluto TV Cine
+https://example.org/filme.m3u8
+#EXTINF:-1 group-title="Noticias",CBS News 24/7
+https://example.org/news.m3u8
+'''
+        rows=list(build.parse(data,src))
+        selected=[r for r in rows if build.eligible(r) and build.selected_for_brazil(r)]
+        self.assertEqual([build.group(r) for r in selected],["Séries","Filmes"])
+        self.assertTrue(all(r["kind"]=="live" for r in selected))
+
 if __name__=="__main__":
     unittest.main()
