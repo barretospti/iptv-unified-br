@@ -224,6 +224,9 @@ https://upload.wikimedia.org/wikipedia/commons/b/bc/Spooky_Month_5_-_Tender_Trea
 #EXTINF:-1 author="Andy Goralczyk / Blender Foundation" license="https://creativecommons.org/licenses/by/4.0" source-url="https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm" group-title="Filmes" tvg-type="movie",Spring [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASpring+-+Blender+Open+Movie.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm
+#EXTINF:-1 author="Walt Disney / Ub Iwerks / Johnny Cannon / Les Clark / Wilfred Jackson / Bert Lewis" license="Public domain (US)" source-url="https://commons.wikimedia.org/wiki/File:Steamboat_Willie_%281928%29_by_Walt_Disney.webm" group-title="Filmes" tvg-type="movie",Steamboat Willie (1928) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019422.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/5/5f/Steamboat_Willie_%281928%29_by_Walt_Disney.webm
 #EXTINF:-1 author="Boris Barnet" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Girl_with_a_Hatbox_%281927%29.webm" group-title="Filmes" tvg-type="movie",The Girl with the Hat Box (1927) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017809.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/3/32/The_Girl_with_a_Hatbox_%281927%29.webm

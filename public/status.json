@@ -1,24 +1,24 @@
 {
-  "updated_utc": "2026-12-13T21:16:37.773543+00:00",
+  "updated_utc": "2026-12-13T23:45:03.857541+00:00",
   "counts": {
-    "playlist": 520,
+    "playlist": 521,
     "brasil": 435,
-    "portugues": 520,
+    "portugues": 521,
     "esportes": 16,
     "lutas": 3,
     "futebol": 6,
     "cinema": 33,
     "monitorados-respondendo": 17,
-    "verificados": 361,
-    "brasil-verificados": 344,
-    "filmes-pt": 52,
+    "verificados": 362,
+    "brasil-verificados": 345,
+    "filmes-pt": 53,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 52,
+    "filmes": 53,
     "canais-filmes": 38,
-    "filmes-vod": 52,
-    "vod-legendado-externo": 81,
+    "filmes-vod": 53,
+    "vod-legendado-externo": 82,
     "vod-ptbr-verificados": 13,
     "series": 32,
     "canais-series": 63,
@@ -26,9 +26,9 @@
     "infantil": 36,
     "internacional": 0,
     "radios": 0,
-    "legendas_externas": 81,
+    "legendas_externas": 82,
     "grupos_principais": 7,
-    "vod_total": 84,
+    "vod_total": 85,
     "canais_lineares": 436,
     "grupos": {
       "TV ao vivo": 283,
@@ -36,10 +36,10 @@
       "Canais de filmes": 38,
       "Canais de séries": 63,
       "Infantil": 36,
-      "Filmes": 52,
+      "Filmes": 53,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 361,
+    "resposta_confirmada_playlist": 362,
     "pluto_br": 181,
     "runtime_br": 11,
     "kenan_kel": 1
@@ -88,7 +88,7 @@
     {
       "source": "doubo-esportes",
       "state": "fresh",
-      "entries": 191
+      "entries": 193
     },
     {
       "source": "doubo-motor",
@@ -123,7 +123,7 @@
     {
       "source": "doubo-br",
       "state": "fresh",
-      "entries": 29
+      "entries": 26
     },
     {
       "source": "nexus-br",
@@ -178,7 +178,7 @@
     {
       "source": "nexus-online",
       "state": "fresh",
-      "entries": 7598
+      "entries": 7629
     },
     {
       "source": "free-tv",
@@ -228,30 +228,30 @@
     {
       "source": "commons-ptbr",
       "state": "curated",
-      "entries": 99,
-      "tracks": 96
+      "entries": 100,
+      "tracks": 97
     }
   ],
   "dedup": {
-    "importadas": 37358,
+    "importadas": 37389,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1466,
-    "fora_escopo_previo": 28773,
+    "duplicadas_removidas": 1461,
+    "fora_escopo_previo": 28808,
     "falhas_persistentes": 0,
     "excluidas_por_escopo_idioma": 6572,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 24,
-    "testados_cache": 3016,
-    "responderam": 2637,
+    "testados_nesta_execucao": 137,
+    "testados_cache": 3038,
+    "responderam": 2657,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
-    "links_confirmados": 97,
-    "itens_consultados": 2160
+    "links_confirmados": 98,
+    "itens_consultados": 2240
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -348,7 +348,7 @@
     ],
     "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
   },
-  "upstream_checked_entries": 169,
+  "upstream_checked_entries": 167,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
   "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz",
   "epg_brasil_alternativo": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"
