@@ -86,3 +86,17 @@ A pesquisa automática usa a API REST oficial /subtitles, idioma pt-br, até 80 
 ## Separação entre canais e catálogo sob demanda
 
 A playlist principal mantém o endereço original e passa a utilizar sete grupos: TV ao vivo, Esportes, Canais de filmes, Canais de séries, Infantil, Filmes e Séries. Os dois últimos são exclusivamente VOD. As listas `public/filmes.m3u` e `public/series.m3u` contêm apenas títulos sob demanda; as listas `public/canais-filmes.m3u` e `public/canais-series.m3u` contêm apenas canais lineares. Os aliases `filmes-vod.m3u` e `series-vod.m3u` continuam disponíveis. Candidatos do OpenSubtitles não são tratados como títulos disponíveis antes da validação.
+
+## Download automático pessoal das legendas (PT-BR)
+
+O módulo `legendas_pessoais.py` usa o índice atualizado de candidatos e a API oficial para baixar os SRT no dispositivo do usuário. Antes de baixar, verifica a licença indicada no item do Internet Archive e o arquivo de mídia. A chave é lida da variável de ambiente `OPENSUBTITLES_API_KEY` ou solicitada de forma oculta no terminal. O segredo já cadastrado no GitHub não pode ser extraído pelo programa local: é necessário informar a mesma chave no primeiro uso. Opcionalmente, forneça um token de usuário via variável `OPENSUBTITLES_TOKEN`.
+
+Em um computador com Python 3, baixe o script e execute:
+
+```sh
+python legendas_pessoais.py --watch --daily-limit 100
+```
+
+No Android, pode ser executado em um ambiente Python como Termux (use `python` após instalar Python). A opção --watch atualiza a cada seis horas enquanto o processo estiver aberto. Para uma execução única, retire --watch. O programa guarda o estado e os arquivos em `~/.iptv-br-pessoal/`, cria `playlist-pessoal.m3u` com os grupos Filmes/Séries separados dos canais e respeita o menor limite entre a cota da API e o limite local. Não reinicia a cota da API nem contorna erros de autorização. FFprobe, quando disponível, verifica se o último timestamp não excede a duração do vídeo; sem hash correspondente, a sincronia continua pendente de conferência. VLC é a referência para a diretiva de legenda local; OpenIPTV pode ignorá-la. O programa não altera a playlist pública. Não publique a pasta pessoal, credenciais ou legendas baixadas.
+
+O teste de integração no Actions solicita no máximo uma legenda e valida seu formato em memória; não publica o arquivo. A pesquisa pública continua automática, mas o download pessoal recorrente exige o programa aberto no dispositivo.
