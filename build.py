@@ -676,6 +676,69 @@ def os_matches(params, data):
             results.append({"file_id":file_id,"idioma":"pt-br","arquivo":str(file.get("file_name",""))[:300],"release":str(a.get("release",""))[:300],"pagina":page,"downloads":a.get("download_count",0),"hash_match":bool(a.get("moviehash_match"))})
     return sorted(results,key=lambda x:(not x["hash_match"],-int(x["downloads"] or 0)))[:3]
 
+
+DAILY_TARGET={"movie":50,"series":50}
+
+def vod_title_key(r):
+    if r["kind"] not in DAILY_TARGET: return None
+    q=os_query(r)
+    if q:
+        if r["kind"]=="movie": return "movie:"+os_title_key(q["query"])+":"+str(q["year"])
+        return "series:"+os_title_key(q["query"])
+    if r["kind"]=="series": return None
+    name=os_title_key(r["title"])
+    return "movie:"+name if name else None
+
+def balanced_queue(items, limit=80):
+    # Items are (cache key, query); give each category half the search budget,
+    # and give distinct shows a turn before additional episodes of those shows.
+    films=[x for x in items if x[1]["type"]=="movie"]
+    episodes=[x for x in items if x[1]["type"]=="episode"]
+    distinct=[]; rest=[]; seen=set()
+    for x in episodes:
+        name=os_title_key(x[1]["query"])
+        (rest if name in seen else distinct).append(x)
+        seen.add(name)
+    episodes=distinct+rest
+    n=limit//2
+    selected=films[:n]+episodes[:n]
+    selected+=(films[n:]+episodes[n:])[:max(0,limit-len(selected))]
+    # Interleave categories so an API limit does not starve either one.
+    a=[x for x in selected if x[1]["type"]=="movie"]
+    b=[x for x in selected if x[1]["type"]=="episode"]
+    return [x for i in range(max(len(a),len(b))) for x in (a[i:i+1]+b[i:i+1])]
+
+def daily_growth(rows):
+    # Durable ledger lives with public outputs, not in the evictable Actions cache.
+    # Only actual VOD in the primary playlist with explicit PT-BR subtitle evidence
+    # counts. A continuous TV channel or a search result does not count.
+    path=OUT/"meta-diaria.json"
+    today=(dt.datetime.now(dt.timezone.utc)-dt.timedelta(hours=3)).date().isoformat()
+    try: old=json.loads(path.read_text(encoding="utf8"))
+    except Exception: old={}
+    known=old.get("titulos_registrados",{})
+    current={}
+    for r in rows:
+        k=vod_title_key(r)
+        if not k or not r.get("sub") or not r.get("responded"): continue
+        current.setdefault(k,{"titulo":r["title"],"tipo":r["kind"]})
+    # Initial catalogue is baseline, not a fabricated daily gain.
+    if not old:
+        known={k:dict(v,primeira_data="baseline") for k,v in current.items()}
+    else:
+        for k,v in current.items():
+            if k not in known: known[k]=dict(v,primeira_data=today)
+    new=[v for k,v in known.items() if v["primeira_data"]==today and k in current]
+    counts={kind:sum(v["tipo"]==kind for v in new) for kind in DAILY_TARGET}
+    totals={kind:sum(v["tipo"]==kind for v in current.values()) for kind in DAILY_TARGET}
+    report={"data_brasilia":today,"meta":DAILY_TARGET,"novos_confirmados":counts,
+        "faltam":{k:max(0,DAILY_TARGET[k]-counts[k]) for k in DAILY_TARGET},
+        "total_disponivel_com_legenda_ptbr":totals,
+        "novos_titulos":new,"titulos_registrados":known,
+        "criterio":"VOD na playlist, resposta de midia positiva e evidencia de legenda PT-BR; series distintas, nao episodios. Sincronizacao integral nao garantida."}
+    path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
+    return {k:v for k,v in report.items() if k!="titulos_registrados"}
+
 def opensubtitles_audit(rows):
     key=os.environ.get("OPENSUBTITLES_API_KEY","").strip()
     ua=os.environ.get("OPENSUBTITLES_USER_AGENT","IPTVUnifiedBR v1.0").strip()
@@ -700,7 +763,7 @@ def opensubtitles_audit(rows):
     done=0
     state="aguardando_api_key" if not key else "ok"
     if key:
-        for k,params in list(queue.items())[:80]:
+        for k,params in balanced_queue(list(queue.items()),80):
             try:
                 url=OS_BASE+"/subtitles?"+urlencode(sorted(params.items()))
                 req=urllib.request.Request(url,headers={"Api-Key":key,"User-Agent":ua,"Accept":"application/json"})
@@ -722,7 +785,12 @@ def opensubtitles_audit(rows):
         if hits:
             records.append({"titulo":r["title"],"tipo":r["kind"],"video":r["url"],"candidatas":hits,"estado":"sincronizacao_e_download_pendentes"})
     (OUT/"opensubtitles-ptbr.json").write_text(json.dumps(records,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
-    return {"estado":state,"consultas_nesta_execucao":done,"titulos_elegiveis":len(pool),"titulos_com_candidatas":len(records),"downloads":0}
+    distinct={"movie":set(),"series":set()}
+    for r,params in pool.values():
+        if cache.get(cachekey(params),{}).get("matches"):
+            k=vod_title_key(r)
+            if k: distinct[r["kind"]].add(k)
+    return {"estado":state,"consultas_nesta_execucao":done,"titulos_elegiveis":len(pool),"titulos_com_candidatas":len(records),"candidatos_distintos_por_tipo":{k:len(v) for k,v in distinct.items()},"downloads":0}
 
 def main():
     with cf.ThreadPoolExecutor(max_workers=8) as pool:
@@ -748,6 +816,7 @@ def main():
     rows=[r for r in all_rows if selected_for_brazil(r)]
     dedup["excluidas_por_escopo_idioma"]=len(all_rows)-len(rows)
     subtitle_records=publish_subtitle_index(rows)
+    growth=daily_growth(rows)
     targets,checks=target_report(rows)
     (OUT/"canais-monitorados.json").write_text(json.dumps(targets,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     filters={
@@ -787,7 +856,7 @@ def main():
     counts["runtime_br"]=sum(r["source"]=="runtime-br" for r in rows)
     counts["kenan_kel"]=sum(bool(re.search(r"kenan\s*(?:&|e|and)\s*kel",r["title"],re.I)) for r in rows)
     report={"updated_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
-      "counts":counts,"sources":[status for _,status in loaded],"dedup":dedup,"quality_audit":audit,"subtitle_audit":subtitles,"opensubtitles":os_report,
+      "counts":counts,"sources":[status for _,status in loaded],"dedup":dedup,"quality_audit":audit,"subtitle_audit":subtitles,"opensubtitles":os_report,"meta_diaria":growth,
       "upstream_checked_entries":sum(r["checked"] for r in rows),
       "note":"Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
       "epg":EPG,"epg_brasil_alternativo":EPG_BR}
