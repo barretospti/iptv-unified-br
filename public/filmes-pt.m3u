@@ -43,6 +43,9 @@ https://upload.wikimedia.org/wikipedia/commons/d/d6/Barbed_Wire_%281927%29.webm
 #EXTINF:-1 author="Stanley Donen" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Charade_%281963%29.webm" group-title="Filmes" tvg-type="movie",Charada (1963) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACharade+%281963%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/d/dc/Charade_%281963%29.webm
+#EXTINF:-1 author="Edward F. Cline / Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Cops_%28Edward_F._Cline_and_Buster_Keaton%2C_1922%29.webm" group-title="Filmes" tvg-type="movie",Cops (1922) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0013025.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/2/23/Cops_%28Edward_F._Cline_and_Buster_Keaton%2C_1922%29.webm
 #EXTINF:-1 author="Michael Gordon" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Cyrano_de_Bergerac_%281950%29.webm" group-title="Filmes" tvg-type="movie",Cyrano de Bergerac (1950) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0042367.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/a/a1/Cyrano_de_Bergerac_%281950%29.webm

@@ -957,6 +957,9 @@ https://upload.wikimedia.org/wikipedia/commons/d/dc/Charade_%281963%29.webm
 #EXTINF:-1 author="Complexity Academy" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Complexity_Science-_8_Self-Organization.webm" series-title="Complexity Science" episode-title="Complexity Science- 8 Self-Organization" group-title="Séries" tvg-type="series",Complexity Science- 8 Self-Organization [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AComplexity+Science-+8+Self-Organization.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/1/10/Complexity_Science-_8_Self-Organization.webm
+#EXTINF:-1 author="Edward F. Cline / Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Cops_%28Edward_F._Cline_and_Buster_Keaton%2C_1922%29.webm" group-title="Filmes" tvg-type="movie",Cops (1922) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0013025.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/2/23/Cops_%28Edward_F._Cline_and_Buster_Keaton%2C_1922%29.webm
 #EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm" series-title="Cute Dudes" episode-title="Cute Dudes - 2 - Don't Eat ME" group-title="Séries" tvg-type="series",Cute Dudes - 2 - Don't Eat ME [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACute+Dudes+-+2+-+Don%27t+Eat+ME.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/0/0e/Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm
