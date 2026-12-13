@@ -58,7 +58,10 @@ As traduções automáticas deste lote usam a variante brasileira do modelo de H
 | [A Viúva Alegre (1925)](https://commons.wikimedia.org/wiki/File:The_Merry_Widow_%281925%29.webm) | Erich von Stroheim | [Espanhol, revisão 1077982281](https://commons.wikimedia.org/w/index.php?oldid=1077982281) | [PT-BR](commons-tt0016104.pt-BR.srt) |
 | [Male and Female (1919)](https://commons.wikimedia.org/wiki/File:Male_and_Female_%281919%29.webm) | Cecil B. DeMille | [Espanhol, revisão 1121016932](https://commons.wikimedia.org/w/index.php?oldid=1121016932) | [PT-BR](commons-tt0010418.pt-BR.srt) |
 | [Way Down East (1920)](https://commons.wikimedia.org/wiki/File:Way_Down_East_%28film%2C_1920%29.webm) | D. W. Griffith | [Italiano, revisão 1184964165](https://commons.wikimedia.org/w/index.php?oldid=1184964165) | [PT-BR](commons-tt0011841.pt-BR.srt) |
+| [A Princesa das Ostras (1919)](https://commons.wikimedia.org/wiki/File:Die_Austernprinzessin_%281919%29.webm) | Ernst Lubitsch | [Espanhol, revisão 1259970559](https://commons.wikimedia.org/w/index.php?oldid=1259970559) | [PT-BR](commons-tt0009893.pt-BR.srt) |
 
 Em Way Down East, o fim invertido do letreiro 161 foi ajustado para 00:52:13,000 e os segundos de 01:04:03,050 receberam o zero que faltava.
 
 A Viúva Alegre tinha duas cópias idênticas da mesma sequência na origem. Foram mantidas as 260 marcações únicas.
+
+Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última marcação da fonte contém apenas o rótulo de crédito vazio e foi omitida. A autoria da faixa espanhola pode ser consultada no histórico da revisão vinculada.
