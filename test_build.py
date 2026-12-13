@@ -162,6 +162,19 @@ https://example.org/en.m3u8
         self.assertEqual(build.balanced_queue(movies,80),movies[:80])
         self.assertEqual(len(build.balanced_queue(movies[:2]+episodes,80)),80)
         self.assertEqual(len(build.balanced_queue(movies[:2]+episodes[:1])),3)
+    def test_three_curation_groups(self):
+        films=[("f"+str(i),dict(type="movie",query="Film")) for i in range(80)]
+        shows=[("s"+str(i),dict(type="episode",query="Ozark")) for i in range(80)]
+        minis=[("n"+str(i),dict(type="episode",query="Episode",_parent_title="Objetos Cortantes")) for i in range(80)]
+        minis.append(("n80",dict(type="episode",query="Sisters and Secrets")))
+        selected=build.balanced_queue(minis+shows+films)
+        self.assertEqual([sum(k.startswith(g) for k,_ in selected) for g in "fsn"],[56,16,8])
+        self.assertEqual([k for k,_ in selected if k.startswith("n")][:2],["n0","n80"])
+        self.assertEqual(len(set(k for k,_ in selected)),80)
+        self.assertEqual(len(build.balanced_queue(minis)),80)
+        regular,short=build.curation_targets()
+        self.assertFalse(build.target_aliases(regular).keys() & build.target_aliases(short).keys())
+
     def test_growth_requires_target_and_episode(self):
         targets=build.series_targets()
         for name in ("The Wire","A Escuta"):

@@ -88,6 +88,12 @@ Não é possível selecionar a temporada nesses canais. As opções por assinatu
 
 Em [Sneaky Pete](https://www.primevideo.com/-/pt/detail/0H7IG219C1SMXMM10KCWWB5SRA?tr=br), um golpista assume a identidade de um antigo colega de cela. O Prime Video anuncia o primeiro episódio grátis, sujeito à disponibilidade da conta. Em [Black Bird](https://www.justwatch.com/br/serie/black-bird), um preso tenta obter uma confissão de outro detento. A oferta encontrada exige assinatura. Nenhuma dessas ofertas fornece uma temporada com links diretos autorizados para a playlist.
 
+## Curadoria por formato
+
+A busca reserva 20% do esforço às séries e 10% às mininovelas e minisséries. Seis das 54 produções americanas acima estão marcadas como minisséries em [series-alvo.json](series-alvo.json). Elas entram somente no segundo grupo. Os 70% restantes são para filmes.
+
+A [lista complementar](minisséries-alvo.json) inclui oito [novelinhas do Globoplay](https://gshow.globo.com/globoplay/noticia/alem-de-cinderela-e-o-segredo-do-pobre-milionario-as-novelinhas-que-chegaram-em-dezembro-no-globoplay.ghtml) e um título do [catálogo para licenciamento da Unisun](https://unisunhk.com/). Verificar também novas ofertas do [PineDrama](https://shortdrama.tiktok.com/br/). Uma página de aplicativo ou uma oferta de licença não é um episódio disponível no IPTV. Para publicar, conferir a autorização de reprodução externa, a sequência dos episódios, o idioma e os links diretos.
+
 ## Próxima revisão
 
 1. Verificar fontes oficiais brasileiras para episódios completos de dramas policiais americanos. Conferir o primeiro episódio, a sequência e a disponibilidade regional antes de recomendar uma temporada.

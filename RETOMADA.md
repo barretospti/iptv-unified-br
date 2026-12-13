@@ -4,11 +4,11 @@ Leia primeiro [o progresso automático](public/PROGRESSO.md). Cada publicação 
 
 ## Prioridade atual
 
-A cada três horas, dedicar 80% da curadoria a filmes e 20% a séries. O corte obrigatório para filmes sob demanda é IMDb **7,0 ou mais**, inclusive na fila pessoal. Priorizar suspense, ação, crime, ficção científica e clássicos. Não aplicar o corte a séries ou canais lineares.
+A cada três horas, dedicar 70% da curadoria a filmes, 20% a séries e 10% a mininovelas e minisséries. O corte obrigatório para filmes sob demanda é IMDb **7,0 ou mais**, inclusive na fila pessoal. Priorizar suspense, ação, crime, ficção científica e clássicos. Não aplicar o corte a séries ou canais lineares.
 
 Em cada revisão, conferir [as pendências](public/revisao-filmes.json). Para filmes sem identificação, confirmar o título original, o ano e a edição antes de registrar o identificador em [filmes-imdb.json](filmes-imdb.json). Evitar homônimos. Se um título já mapeado não tiver votos suficientes para uma nota, aguardar a próxima atualização da base. Conferir o resultado da geração e registrar as mudanças.
 
-Na busca de legendas, cada lote de 80 consultas comporta 64 filmes e 16 episódios quando há candidatos suficientes. Se uma fila acabar, usar as vagas restantes na outra. Manter a busca em lote de todas as séries de `series-alvo.json` e a meta diária de 50 filmes.
+Na busca de legendas, cada lote de 80 consultas comporta 56 filmes, 16 episódios de séries e 8 de mininovelas ou minisséries quando há candidatos suficientes. Redistribuir as vagas ociosas. A classificação usa as minisséries marcadas em series-alvo.json e os títulos de minisséries-alvo.json. Consultar os três grupos em cada rodada. Contabilizar a obra episódica uma única vez na meta de séries. Manter a busca em lote de todas as séries de `series-alvo.json` e a meta diária de 50 filmes.
 
 ## 13/12/2026
 
@@ -46,7 +46,7 @@ A [primeira rodada em lote](https://github.com/barretospti/iptv-unified-br/actio
 
 As traduções automáticas do inglês estão identificadas na playlist. [Créditos e revisões](public/legendas-livres/README.md). Conferir a leitura e a sincronização completa no Nova IPTV continua pendente. Não distribuir as faixas de O Estranho, Carnival of Souls, Priest of Darkness e The Million Ryo Pot sem esclarecer os créditos de terceiros. Alexander Nevsky tem diálogos além da duração do vídeo. Ivan, o Terrível tem legendas só até o minuto 25.
 
-A busca de 52 séries em 36 arquivos após a atualização das fontes retornou apenas um canal homônimo de Animal Kingdom. Nenhuma série nova do perfil. Manter 80% do esforço em filmes. A revisão a cada três horas segue ativa para lotes inteiros mesmo após a meta. Após o GitHub Actions e a atualização do checkout, executar `python -X utf8 verificar_publicacao.py` para conferir as duas playlists e as traduções públicas. A conferência de links e legendas é separada da reprodução de vídeo.
+A busca de 52 séries em 36 arquivos após a atualização das fontes retornou apenas um canal homônimo de Animal Kingdom. Nenhuma série nova do perfil. Naquela rodada, 80% do esforço foi dedicado a filmes. A revisão a cada três horas segue ativa para lotes inteiros mesmo após a meta. Após o GitHub Actions e a atualização do checkout, executar `python -X utf8 verificar_publicacao.py` para conferir as duas playlists e as traduções públicas. A conferência de links e legendas é separada da reprodução de vídeo.
 
 
 ### Traduções abertas para a playlist

@@ -65,3 +65,7 @@ Em Way Down East, o fim invertido do letreiro 161 foi ajustado para 00:52:13,000
 A Viúva Alegre tinha duas cópias idênticas da mesma sequência na origem. Foram mantidas as 260 marcações únicas.
 
 Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última marcação da fonte contém apenas o rótulo de crédito vazio e foi omitida. A autoria da faixa espanhola pode ser consultada no histórico da revisão vinculada.
+
+## Cops (1922)
+
+[Curta de Edward F. Cline e Buster Keaton](https://commons.wikimedia.org/wiki/File:Cops_%28Edward_F._Cline_and_Buster_Keaton%2C_1922%29.webm), edição muda de 18 minutos. [Tradução automática PT-BR](commons-tt0013025.pt-BR.srt) feita com IA a partir da [faixa espanhola dos colaboradores do Commons, revisão 1008635500](https://commons.wikimedia.org/w/index.php?oldid=1008635500), sob CC BY-SA 4.0. Os 18 letreiros foram conferidos com o texto de origem. O primeiro termina quando começa o segundo. A indicação final de fim foi omitida porque começava depois da duração do arquivo. A sincronia integral no aparelho ainda precisa ser testada.

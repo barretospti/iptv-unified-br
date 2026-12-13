@@ -137,7 +137,8 @@
     "ano": 2024,
     "alternativo": "Pinguim",
     "servicos": "HBO Max",
-    "fonte": "https://www.justwatch.com/br/serie/the-penguin"
+    "fonte": "https://www.justwatch.com/br/serie/the-penguin",
+    "minisserie": true
   },
   {
     "titulo": "True Detective",
@@ -166,21 +167,24 @@
     "ano": 2021,
     "alternativo": "",
     "servicos": "HBO Max",
-    "fonte": "https://www.justwatch.com/br/serie/mare-of-easttown"
+    "fonte": "https://www.justwatch.com/br/serie/mare-of-easttown",
+    "minisserie": true
   },
   {
     "titulo": "The Night Of",
     "ano": 2016,
     "alternativo": "A noite de",
     "servicos": "HBO Max, Prime Video",
-    "fonte": "https://www.justwatch.com/br/serie/the-night-of"
+    "fonte": "https://www.justwatch.com/br/serie/the-night-of",
+    "minisserie": true
   },
   {
     "titulo": "Sharp Objects",
     "ano": 2018,
     "alternativo": "Objetos Cortantes",
     "servicos": "HBO Max",
-    "fonte": "https://www.justwatch.com/br/serie/sharp-objects"
+    "fonte": "https://www.justwatch.com/br/serie/sharp-objects",
+    "minisserie": true
   },
   {
     "titulo": "The Killing",
@@ -348,7 +352,8 @@
     "ano": 2022,
     "alternativo": "A Cidade é Nossa",
     "servicos": "HBO Max",
-    "fonte": "https://www.justwatch.com/br/serie/we-own-this-city"
+    "fonte": "https://www.justwatch.com/br/serie/we-own-this-city",
+    "minisserie": true
   },
   {
     "titulo": "The Old Man",
@@ -369,7 +374,8 @@
     "ano": 2022,
     "alternativo": "",
     "servicos": "Apple TV",
-    "fonte": "https://www.justwatch.com/br/serie/black-bird"
+    "fonte": "https://www.justwatch.com/br/serie/black-bird",
+    "minisserie": true
   },
   {
     "titulo": "Breaking Bad",

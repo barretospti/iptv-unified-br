@@ -907,30 +907,52 @@ def vod_title_key(r):
     name=os_title_key(r["title"])
     return "movie:"+name if name else None
 
+def curation_targets():
+    root=Path(__file__).parent
+    shows=json.loads((root/"series-alvo.json").read_text(encoding="utf8"))
+    shorts=json.loads((root/"minisséries-alvo.json").read_text(encoding="utf8"))
+    return ([t for t in shows if not t.get("minisserie")],
+            [t for t in shows if t.get("minisserie")]+shorts)
+
+def target_aliases(targets):
+    return {os_title_key(name):os_title_key(t["titulo"])
+            for t in targets for name in (t["titulo"],t.get("alternativo")) if name}
+
 def balanced_queue(items, limit=80):
-    # Give distinct shows a turn before additional episodes of those shows.
-    films=[x for x in items if x[1]["type"]=="movie"]
-    episodes=[x for x in items if x[1]["type"]=="episode"]
-    distinct=[]; rest=[]; seen=set()
-    for x in episodes:
-        name=os_title_key(x[1].get("_parent_title",x[1]["query"]))
-        (rest if name in seen else distinct).append(x)
-        seen.add(name)
-    # Four films per episode, with fallback when a category runs out.
-    movies=iter(films)
-    shows=iter(distinct+rest)
+    # One slot per query. Keep the first episode of each show ahead of repeats.
+    regular,short=curation_targets()
+    mini=target_aliases(short)
+    aliases={**target_aliases(regular),**mini}
+    groups=[[],[],[]]
+    repeats=[[],[],[]]
+    seen=set()
+    for item in items:
+        q=item[1]
+        if q["type"]=="movie":
+            groups[0].append(item)
+        elif q["type"]=="episode":
+            key=os_title_key(q.get("_parent_title",q["query"]))
+            name=aliases.get(key,key)
+            (repeats if name in seen else groups)[2 if key in mini else 1].append(item)
+            seen.add(name)
+    queues=[iter(a+b) for a,b in zip(groups,repeats)]
+    # Unfilled mini slots return to films, preserving 80/20 without minis.
+    cycle=(0,0,0,0,1,0,0,2,0,1)
     selected=[]
     for i in range(limit):
-        primary,backup=(shows,movies) if i%5==4 else (movies,shows)
-        item=next(primary,None) or next(backup,None)
-        if item is None: break
-        selected.append(item)
+        preferred=cycle[i%len(cycle)]
+        for group in (preferred,0,1,2):
+            item=next(queues[group],None)
+            if item is not None:
+                selected.append(item)
+                break
+        else:
+            break
     return selected
 
 def series_targets():
-    targets=json.loads(Path(__file__).with_name("series-alvo.json").read_text(encoding="utf8"))
-    return {"series:"+os_title_key(name):"series:"+os_title_key(t["titulo"])
-            for t in targets for name in (t["titulo"],t.get("alternativo")) if name}
+    regular,short=curation_targets()
+    return {"series:"+key:"series:"+name for key,name in target_aliases(regular+short).items()}
 
 def growth_key(row,targets):
     key=vod_title_key(row)

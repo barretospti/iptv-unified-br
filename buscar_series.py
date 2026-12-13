@@ -16,7 +16,8 @@ def match(title,aliases):
     return any(text==n or re.fullmatch(re.escape(n)+r" (?:19\d\d |20\d\d )?(?:s\d+e\d+|temporada \d+|episodio \d+|\d+x\d+|season \d+|episode \d+|complete series|serie completa|19\d\d|20\d\d|\d+p|hd|sd)(?: .*)?",text) for n in aliases)
 
 def main():
-    targets=json.loads(Path("series-alvo.json").read_text(encoding="utf8"))
+    regular,short=build.curation_targets()
+    targets=regular+short
     aliases=[names(t) for t in targets]
     sources={}
     for file in Path("public").glob("*.m3u"):
@@ -40,7 +41,7 @@ def main():
         for title in titles:
             for i in lookup.get(key(title).partition(" ")[0],()):
                 if match(title,aliases[i]): found.add((targets[i]["titulo"],source,title))
-    print(len(targets),"séries,",len(sources),"arquivos,",len(found),"ocorrências para revisão")
+    print(len(regular),"séries,",len(short),"mininovelas e minisséries,",len(sources),"arquivos,",len(found),"ocorrência(s) para revisão")
     for hit in sorted(found): print(*hit,sep=" | ")
 
 if __name__=="__main__":
