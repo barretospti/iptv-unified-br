@@ -162,6 +162,14 @@ https://example.org/en.m3u8
         self.assertEqual(build.balanced_queue(movies,80),movies[:80])
         self.assertEqual(len(build.balanced_queue(movies[:2]+episodes,80)),80)
         self.assertEqual(len(build.balanced_queue(movies[:2]+episodes[:1])),3)
+    def test_growth_requires_target_and_episode(self):
+        targets=build.series_targets()
+        for name in ("The Wire","A Escuta"):
+            self.assertEqual(build.growth_key(dict(kind="series",title=name+" S01E01"),targets),"series:the wire")
+        for name in ("Brasil Hoje S01E01","ESOcast S01E01","Cute Dudes S01E01","The Wire"):
+            self.assertIsNone(build.growth_key(dict(kind="series",title=name),targets))
+        self.assertEqual(build.growth_key(dict(kind="movie",title="Limite (1931)"),targets),"movie:limite:1931")
+
     def test_daily_title_identity(self):
         a={"kind":"series","title":"Example Show - S01E01 First"}
         b={"kind":"series","title":"Example Show - S02E03 Other"}

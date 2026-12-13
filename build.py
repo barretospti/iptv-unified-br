@@ -894,6 +894,20 @@ def balanced_queue(items, limit=80):
         selected.append(item)
     return selected
 
+def series_targets():
+    targets=json.loads(Path(__file__).with_name("series-alvo.json").read_text(encoding="utf8"))
+    return {"series:"+os_title_key(name):"series:"+os_title_key(t["titulo"])
+            for t in targets for name in (t["titulo"],t.get("alternativo")) if name}
+
+def growth_key(row,targets):
+    key=vod_title_key(row)
+    if row["kind"]!="series": return key
+    # The general playlist includes unrelated shows. Count only curated
+    # series with an identified episode, merging localized names.
+    query=os_query(row)
+    if not query or not query.get("episode_number"): return None
+    return targets.get(key)
+
 def daily_growth(rows):
     # Durable ledger lives with public outputs, not in the evictable Actions cache.
     # Only actual VOD in the primary playlist with explicit PT-BR subtitle evidence
@@ -903,9 +917,10 @@ def daily_growth(rows):
     try: old=json.loads(path.read_text(encoding="utf8"))
     except Exception: old={}
     known=old.get("titulos_registrados",{})
+    targets=series_targets()
     current={}
     for r in rows:
-        k=vod_title_key(r)
+        k=growth_key(r,targets)
         if not k or not r.get("sub") or not r.get("responded"): continue
         current.setdefault(k,{"titulo":r["title"],"tipo":r["kind"]})
     # Initial catalogue is baseline, not a fabricated daily gain.
@@ -921,7 +936,7 @@ def daily_growth(rows):
         "faltam":{k:max(0,DAILY_TARGET[k]-counts[k]) for k in DAILY_TARGET},
         "total_disponivel_com_legenda_ptbr":totals,
         "novos_titulos":new,"titulos_registrados":known,
-        "criterio":"VOD na playlist, resposta de midia positiva e evidencia de legenda PT-BR; series distintas, nao episodios. Sincronizacao integral nao garantida."}
+        "criterio":"VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."}
     path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     return {k:v for k,v in report.items() if k!="titulos_registrados"}
 
