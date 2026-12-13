@@ -51,8 +51,6 @@ https://94fm64aac.jmvstream.com/stream
 https://8567.brasilstream.com.br/stream
 #EXTINF:-1 tvg-id="radio-01c07450-edd8-4533-b86b-6bde8c896343" tvg-logo="https://96fmbauru.com.br/wp-content/uploads/2020/06/logo96.png" tvg-country="BR" radio="true" x-tier="radio" x-codec="MP3 192 kbps" group-title="Rádios | Brasil",96 FM Bauru
 https://streaming.ei3.com.br/radio/8000/mp3?cb=1708358237473
-#EXTINF:-1 tvg-id="radio-4c5238b3-c6ce-48ad-8d6c-85b7cfed20df" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="bauru" x-codec="MP3 192 kbps" group-title="Rádios | Brasil",96 FM Bauru
-https://str.iaradio.com.br/listen/96fmbauru/mp3
 #EXTINF:-1 tvg-id="radio-3533ed9c-d371-4202-91a5-ab77aa600492" tvg-logo="https://www.radios.com.br/aovivo/radio-96-maceio-fm/18335" tvg-country="BR" tvg-language="pt-br" radio="true" x-tier="radio" x-genre="eclética, hits, popular" x-codec="AAC 128 kbps" group-title="Rádios | Brasil",96 FM Maceió
 https://streaming.livespanel.com:20096/radio96fm
 #EXTINF:-1 tvg-id="radio-d0eddde0-9105-4af6-a61b-9679ed8ba96d" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="arrocha, forró, forró e sertanejo" x-codec="MP3 128 kbps" group-title="Rádios | Brasil",97 FM Natal
@@ -225,8 +223,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_RJ_ADP.m3u
 https://sv1.audiostream.com.br/radio/8030/stream
 #EXTINF:-1 tvg-id="radio-52994d67-31ea-448f-b6bc-7eaeb6a3504b" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="news, sports" x-codec="AAC+ 128 kbps" group-title="Rádios | Brasil",CBN São Paulo
 https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
-#EXTINF:-1 tvg-id="radio-c4335568-5976-4275-8f21-b9bae8adae78" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="news, sports" x-codec="AAC+ 128 kbps" group-title="Rádios | Brasil",CBN São Paulo
-https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC_SC
 #EXTINF:-1 tvg-id="radio-c1fb5788-5031-4eeb-bbc9-e08a8e9878df" tvg-logo="https://img.radios.com.br/radio/lg/radio14459_1605727774.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="news, sports" x-codec="AAC 32 kbps" group-title="Rádios | Brasil",CBN Vale
 https://8018.brasilstream.com.br/stream
 #EXTINF:-1 tvg-id="radio-d2df7278-3efd-42e7-a589-1802c211ba78" tvg-logo="https://platform-upload.cdn-brlogic.com/127196/logo/f2baf8831213333fb0209f4991a1442a.jpg" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="ecletica" x-codec="MP3 96 kbps" group-title="Rádios | Brasil",Cena Neural
@@ -363,8 +359,6 @@ https://cp-1.owh.radio.br/listen/owh_s35466/radio-mp3
 https://stream.zeno.fm/440rpe6bseruv
 #EXTINF:-1 tvg-id="radio-214a0d44-c7e6-4fb7-83da-7cb23cbb38de" tvg-logo="https://flashhits.com.br/app/icons/icon-512.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="2000s, 80s, 90s" x-codec="MP3 128 kbps" group-title="Rádios | Brasil",Flash Hits
 https://radio.flashhits.com.br/mp3
-#EXTINF:-1 tvg-id="radio-6ce2b5a2-eebb-40b5-9ad5-1c76c7995128" tvg-logo="https://lashhits.com.br/favicon.ico" tvg-country="BR" tvg-language="brazilian portuguese" radio="true" x-tier="radio" x-genre="80s, 90s eurodance, classic hits pop rock" x-codec="AAC 143 kbps" group-title="Rádios | Brasil",Flash Hits
-https://radio.flashhits.com.br/hls/stream.m3u8
 #EXTINF:-1 tvg-id="radio-b417ab8a-323b-46de-8660-37767244644c" tvg-logo="https://redemasterbrasil.com.br/images123/capa.jpg" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="sertanejo" x-codec="AAC 96 kbps" group-title="Rádios | Brasil",Floresta Virtual
 https://cp-1.owh.radio.br/listen/owh_s35588/radio-mp3
 #EXTINF:-1 tvg-id="radio-4ee36915-3e13-45d2-9b7a-cb6558350c34" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAuOppGJXgt2O89-F2g79LhdFjkIUz2DJzfh7I5LHDDniy8rnEDzicRTc&s=10" tvg-country="BR" tvg-language="português (br)" radio="true" x-tier="radio" x-genre="jazz, mpb, public radio" x-codec="UNKNOWN" group-title="Rádios | Brasil",FM Cultura 107,7
@@ -493,14 +487,10 @@ https://stm19.xcast.com.br:11526/
 http://server01.ouvir.radio.br:8006/stream
 #EXTINF:-1 tvg-id="radio-f0ef5702-7eae-4751-8049-484ff571a4df" tvg-logo="https://jb.fm/static-images/logo-jb.png" tvg-country="BR" radio="true" x-tier="radio" x-codec="AAC+ 40 kbps" group-title="Rádios | Brasil",JB FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac
-#EXTINF:-1 tvg-id="radio-8836a162-be80-4082-81fc-cf0acb3608da" tvg-country="BR" radio="true" x-tier="radio" x-genre="classical" x-codec="AAC+ 48 kbps" group-title="Rádios | Brasil",JB.FM
-http://27343.live.streamtheworld.com:3690/JBFMAAC_SC
 #EXTINF:-1 tvg-id="radio-083618cc-74e9-418c-ab35-00dbc1f478a3" tvg-logo="https://ui-avatars.com/api/?name=Joli+Bossa+%26+Jazz&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="br, brazil, south-america" x-codec="MP3 128 kbps" group-title="Rádios | Brasil",Joli Bossa & Jazz
 https://stream.zeno.fm/4aggrqmbcq3vv
 #EXTINF:-1 tvg-id="radio-0d12be7b-dce0-4a8a-857b-9d20d742bb8c" tvg-logo="https://www.radios.com.br/aovivo/radio-web-jornal-de-penedo/29336" tvg-country="BR" tvg-language="pt-br" radio="true" x-tier="radio" x-genre="eclética" x-codec="OGG" group-title="Rádios | Brasil",Jornal web rádio de Penedo
 https://09.stmip.net:2380/stream
-#EXTINF:-1 tvg-id="radio-66ffbb08-88bd-11e9-ad01-52543be04c81" tvg-logo="https://s.jpimg.com.br/wp-content/themes/jovempan/assets/build/images/favicons/apple-touch-icon.png" tvg-country="BR" radio="true" x-tier="radio" x-codec="AAC+ 64 kbps" group-title="Rádios | Brasil",Jovem Pan (Porto Alegre)
-http://centova6.ciclanohost.com.br:9256/;
 #EXTINF:-1 tvg-id="radio-d27508c7-9b6b-4eba-812a-09a94143f68a" tvg-logo="https://www.radios.com.br/aovivo/radio-jovem-pan-1007-fm/18359" tvg-country="BR" tvg-language="pt-br" radio="true" x-tier="radio" x-genre="jovem, top 40" x-codec="AAC+ 64 kbps" group-title="Rádios | Brasil",Jovem pan 100,7 FM Maceió
 https://directradios.net/proxy/jpmaceio?mp=/stream
 #EXTINF:-1 tvg-id="radio-cfcd4939-2052-45fc-b2a2-54680decef18" tvg-logo="https://www.radios.com.br/aovivo/radio-jovem-pan-1009-fm/13358" tvg-country="BR" tvg-language="pt-br" radio="true" x-tier="radio" x-genre="jovem, pop rock" x-codec="AAC+ 128 kbps" group-title="Rádios | Brasil",Jovem pan 100,9 FM feira de Santana
@@ -647,8 +637,6 @@ https://virtues.live:8184/stream
 https://webradio.amsolution.com.br/radio/8080/mix
 #EXTINF:-1 tvg-id="radio-96487106-0601-11e8-ae97-52543be04c81" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="brazilian pop, rio de janeiro, top 40" x-codec="AAC+ 48 kbps" group-title="Rádios | Brasil",Mix Rio 102.1 Rio de Janeiro, RJ
 http://27443.live.streamtheworld.com/MIXRIOAAC_SC
-#EXTINF:-1 tvg-id="radio-aae68c47-1ae3-4956-b113-989724172694" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="brazilian pop, rio de janeiro, top 40" x-codec="AAC+ 48 kbps" group-title="Rádios | Brasil",Mix Rio 102.1 Rio de Janeiro, RJ
-http://26563.live.streamtheworld.com:3690/MIXRIOAAC_SC
 #EXTINF:-1 tvg-id="radio-72e626b2-aba6-4afa-933f-a6c5a61f16b6" tvg-country="BR" radio="true" x-tier="radio" x-codec="AAC+ 64 kbps" group-title="Rádios | Brasil",MIX São Paulo
 https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac?dist=mix-web-player-radio-ao-vivo&934992.6600449783
 #EXTINF:-1 tvg-id="radio-65b5c1c0-773c-4ffe-ae9c-88c366075be0" tvg-logo="https://mmm.rio.br/icons/mm-radio.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="poesia" x-codec="MP3 128 kbps" group-title="Rádios | Brasil",MMM Rádio
@@ -891,14 +879,10 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALVORADA
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALVORADA.mp3
 #EXTINF:-1 tvg-id="radio-e78f0093-be57-4709-9bff-da876ab4841c" tvg-logo="https://www.google.com/s2/favicons?domain=amnews.com.br&sz=128" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="amazonas, brazil, information" x-codec="AAC+ 64 kbps" group-title="Rádios | Brasil",Rádio AM News
 https://stm17.painelcast.com:7442/stream
-#EXTINF:-1 tvg-id="radio-82d1022c-cfb2-4738-ab11-0543fb6e1fce" tvg-logo="https://radioamc.com.br/shared/amclogo.png" tvg-country="BR" tvg-language="brazilian portuguese" radio="true" x-tier="radio" x-genre="anime, jpop, jrock" x-codec="AAC+ 96 kbps" group-title="Rádios | Brasil",Rádio AMC
-https://radioamc.com.br/stream/amc
 #EXTINF:-1 tvg-id="radio-938c6c51-3ad8-4fcf-a344-d40f932ba2a5" tvg-logo="https://radioamc.com.br/shared/amcpluslogo.png" tvg-country="BR" tvg-language="brazilian portuguese" radio="true" x-tier="radio" x-genre="anime, jpop, jrock" x-codec="AAC+ 96 kbps" group-title="Rádios | Brasil",Rádio AMC+
 https://radioamc.com.br/stream/amcplus
 #EXTINF:-1 tvg-id="radio-606fb1a5-5824-4b34-bfb2-18c2e5ca8625" tvg-country="BR" tvg-language="portugues do brasil" radio="true" x-tier="radio" x-genre="sertanejo raiz" x-codec="AAC+ 64 kbps" group-title="Rádios | Brasil",Radio Amigos do Sertanejo
 https://stm4.voxhd.com.br:7086/
-#EXTINF:-1 tvg-id="radio-5a2a4794-fbbc-4226-90af-39c80dd3c29b" tvg-logo="https://www.wix.com/favicon.ico" tvg-country="BR" tvg-language="português (brasil)" radio="true" x-tier="radio" x-codec="AAC+ 64 kbps" group-title="Rádios | Brasil",Rádio Amigos do Sertanejo
-https://stm10.voxhd.com.br:7846/
 #EXTINF:-1 tvg-id="radio-c34d5589-cc8c-445d-ace0-3a0a26576e0b" tvg-logo="https://www.animu.moe/wp-content/uploads/2021/10/cropped-cropped-cropped-cropped-Logo-nova-com-slogan-1-189x69.webp" tvg-country="BR" tvg-language="brazilian portuguese" radio="true" x-tier="radio" x-genre="anime, anime endings, anime openings" x-codec="MP3 192 kbps" group-title="Rádios | Brasil",Radio Animu [MP3 192Kbps]
 https://stream.animu.moe/192
 #EXTINF:-1 tvg-id="radio-a72e7bd3-72a5-462f-8bcd-edeeb60fb063" tvg-logo="https://animu.moe/favicon.ico" tvg-country="BR" tvg-language="brazilian portuguese" radio="true" x-tier="radio" x-genre="anime, anime openings, japanese anime soundtracks game jpop vgm ost" x-codec="MP3 320 kbps" group-title="Rádios | Brasil",Radio Animu [MP3 320Kbps]
@@ -939,8 +923,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeiran
 https://stm23.xcast.com.br:11284/stream
 #EXTINF:-1 tvg-id="radio-354d8c7e-a490-4b67-bc23-dd719ea54c83" tvg-logo="https://img.radios.com.br/radio/lg/radio10410_1722854885.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="news, soccer" x-codec="AAC+ 64 kbps" group-title="Rádios | Brasil",Rádio Bandeirantes 90.9 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.m3u8?dist=radios.com.br
-#EXTINF:-1 tvg-id="radio-4d9b07cb-51a6-4389-97a3-4de5f8aac911" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="entertainment, news, sports" x-codec="FLV" group-title="Rádios | Brasil",Rádio Bandeirantes 90.9 FM
-https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC
 #EXTINF:-1 tvg-id="radio-9c16f0b1-7764-4264-8d33-68f3566c68ef" tvg-country="BR" tvg-language="português (brasil)" radio="true" x-tier="radio" x-genre="notícias" x-codec="AAC+ 64 kbps" group-title="Rádios | Brasil",Rádio BandNews RJ 90.3 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_RJAAC.aac
 #EXTINF:-1 tvg-id="radio-56363d79-d9d7-40eb-9612-0ff1bcb0346a" tvg-logo="https://img.radios.com.br/radio/lg/radio24477_1579261235.jpg" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="news, sports" x-codec="FLV" group-title="Rádios | Brasil",Rádio BandNews SP 96.9 FM
@@ -989,8 +971,6 @@ http://s01.transmissaodigital.com:7120/stream
 https://stm22.xcast.com.br:8866/
 #EXTINF:-1 tvg-id="radio-b0d6222c-8bf8-4fe9-8666-e4b66f7a9057" tvg-country="BR" tvg-language="brazilian portuguese" radio="true" x-tier="radio" x-genre="sertaneja, sertanejo, sertanejo raiz" x-codec="AAC+ 128 kbps" group-title="Rádios | Brasil",Rádio Café Viola
 https://stm6.xcast.com.br:9328/?1685284162874
-#EXTINF:-1 tvg-id="radio-65631bce-f20e-4cda-a420-eb11bbe3aa5c" tvg-logo="https://www.radiocafeviola.com.br/images/radio-cafe-viola_spv0wft8.png" tvg-country="BR" radio="true" x-tier="radio" x-codec="AAC+ 128 kbps" group-title="Rádios | Brasil",Rádio Café Viola
-https://stm6.xcast.com.br:9328/
 #EXTINF:-1 tvg-id="radio-26ae7032-1659-4cea-ae09-0a30606a276e" tvg-country="BR" tvg-language="brazilian portuguese" radio="true" x-tier="radio" x-genre="pop music" x-codec="MP3 96 kbps" group-title="Rádios | Brasil",Rádio caiçara
 https://cast4.audiostream.com.br:2654/mp3
 #EXTINF:-1 tvg-id="radio-3c835bae-67a2-48d1-adf6-c1d967ad3d31" tvg-logo="https://public-rf-upload.minhawebradio.net/1952/favicon/bb8a3d7a6f6907b67bfd0b31ab9f1ff0.png" tvg-country="BR" radio="true" x-tier="radio" x-genre="gaúcha, nativa, pampa" x-codec="AAC+ 48 kbps" group-title="Rádios | Brasil",Rádio Campeira FM
@@ -1019,8 +999,6 @@ https://centova.svdns.com.br:20111/stream
 https://stm6.xcast.com.br:7866/stream
 #EXTINF:-1 tvg-id="radio-3b58536e-8c1c-4f8a-b944-27dd4400a1a3" tvg-logo="https://dc701.4shared.com/img/zh0QflM_ge/s24/1a20fdcb808/512x512__1_?async&rand=0.8732736673507576" tvg-country="BR" tvg-language="português (brasil)" radio="true" x-tier="radio" x-genre="classic hip hop, neo soul, rnb" x-codec="AAC+ 32 kbps" group-title="Rádios | Brasil",Rádio Charme
 https://stm1.stmsrv.com:8546/
-#EXTINF:-1 tvg-id="radio-e020677b-ad8f-409f-a9d5-2a4592a69faa" tvg-logo="https://app.box.com/s/lup4s98pb04e1nbx7l6uaimd67nmqihq" tvg-country="BR" tvg-language="portugues do brasil" radio="true" x-tier="radio" x-genre="hiphop, rnb, soul" x-codec="AAC+ 32 kbps" group-title="Rádios | Brasil",Rádio Charme
-https://stm6.xcast.com.br:7988/stream
 #EXTINF:-1 tvg-id="radio-9ab23180-17de-11e8-ae97-52543be04c81" tvg-logo="https://radiocidade.fm/favicon.ico" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="brazilian music, contemporary, pop" x-codec="AAC+ 48 kbps" group-title="Rádios | Brasil",Rádio Cidade
 http://playerservices.streamtheworld.com/api/livestream-redirect/RADIOCIDADEAAC.aac
 #EXTINF:-1 tvg-id="radio-70bedac5-8e8b-4a49-9bdf-9a4f75defb49" tvg-logo="https://cp-1.owh.radio.br/static/uploads/owh_s35226/album_art.1790622456.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="popular" x-codec="AAC 96 kbps" group-title="Rádios | Brasil",RÁDIO CIDADE (SATÉLITE)
@@ -1253,8 +1231,6 @@ https://cast.youngtech.radio.br/listen/fundacaoculturaljlle/radio
 https://stream.zeno.fm/3hgez706e3quv?zs
 #EXTINF:-1 tvg-id="radio-faca1ae5-f170-4428-a0e7-b8ab6502f6bf" tvg-logo="https://img.radios.com.br/radio/lg/radio13492_1693568264.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="jornalismo" x-codec="AAC+ 96 kbps" group-title="Rádios | Brasil",Rádio Jornal 91.3 FM
 https://str1.streamhostpg.com.br:8124/stream
-#EXTINF:-1 tvg-id="radio-9c7a386f-8575-4f60-baae-f8c6db926fce" tvg-logo="https://img.radios.com.br/radio/lg/radio13492_1693568264.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="flashback, futebol, jornalismo(all news)" x-codec="AAC+ 96 kbps" group-title="Rádios | Brasil",Rádio Jornal 91.3 FM
-https://str1.streamhostpg.com.br:8124/stream?1771879202034
 #EXTINF:-1 tvg-id="radio-70d46b47-0f0e-4f37-a14a-310e5a06e23b" tvg-logo="https://img.radios.com.br/radio/lg/radio13488_1558098324.jpg" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="jornalismo(all news)" x-codec="UNKNOWN" group-title="Rádios | Brasil",Rádio Jornal de Recife 90.3 FM
 https://player-ne10-radiojornal-app.stream.uol.com.br/live/radiojornalrecifeapp_lsd.m3u8?vhost=player-ne10-radiojornal-app.stream.uol.com.br
 #EXTINF:-1 tvg-id="radio-8e9b5ba4-dcc1-4dad-8ddf-e7cc04c33a00" tvg-logo="https://img.radios.com.br/radio/lg/radio8829_1708517690.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="entertainment, journalism, music" x-codec="AAC 128 kbps" group-title="Rádios | Brasil",Rádio Jovem Pan 100.9 FM
@@ -1651,10 +1627,6 @@ https://radioverbodivino.com.br/radio.mp3
 https://radioverbodivino.com.br/leve.mp3
 #EXTINF:-1 tvg-id="radio-573ce430-2797-477e-b659-401a3a5c5023" tvg-logo="https://img.radios.com.br/radio/lg/radio14216_1768909187.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="debates e entrevistas, jornalismo(all news)" x-codec="UNKNOWN" group-title="Rádios | Brasil",Rádio Verdinha 92.5 FM
 https://jvcs2dtro0.zoeweb.tv/z18-live/stream/chunklist.m3u8
-#EXTINF:-1 tvg-id="radio-c371db98-d7af-46ed-b9d5-e749ac4e3c93" tvg-logo="https://verdinha.verdesmares.com.br/static/verdinha/assets/img/favicon/favicon-196x196.png" tvg-country="BR" tvg-language="português (brasil)" radio="true" x-tier="radio" x-genre="mix" x-codec="MP3 128 kbps" group-title="Rádios | Brasil",Rádio Verdinha 92.5 FM
-https://5a1c76baf08c0.streamlock.net/z18-live/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="radio-1ff111cc-4330-414c-a4d1-31d85a0746eb" tvg-country="BR" radio="true" x-tier="radio" x-codec="UNKNOWN" group-title="Rádios | Brasil",Rádio Videira - FM 102.9
-https://5a2b083e9f360.streamlock.net/trasvideira/trasvideira.stream/chunklist_w1032255440.m3u8
 #EXTINF:-1 tvg-id="radio-7503a23c-9855-41a1-887d-3c1ea10c2607" tvg-country="BR" radio="true" x-tier="radio" x-codec="UNKNOWN" group-title="Rádios | Brasil",Rádio Videira FM 102.9
 https://5a57bda70564a.streamlock.net/videiravideo/videiravideo.sdp/chunklist_w2105992852.m3u8
 #EXTINF:-1 tvg-id="radio-372e4555-def0-4848-bc68-fe567650801b" tvg-country="BR" radio="true" x-tier="radio" x-codec="AAC 133 kbps" group-title="Rádios | Brasil",Rádio Videira FM 88.5

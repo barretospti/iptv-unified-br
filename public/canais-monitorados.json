@@ -26,7 +26,7 @@
   {
     "categoria": "Futebol",
     "canal": "XSports",
-    "encontrados": 5,
+    "encontrados": 4,
     "resultados": [
       {
         "titulo": "Fox Sports News",
@@ -36,7 +36,7 @@
       {
         "titulo": "Fox Sports (1080p)",
         "fonte": "iptv-org-world",
-        "checagem": "indisponivel_no_servidor: <urlopen error [Errno 113] No route to host>"
+        "checagem": "indisponivel_no_servidor: <urlopen error timed out>"
       },
       {
         "titulo": "Fox Sports 1 (1080p)",
@@ -56,12 +56,12 @@
         "checagem": "manifesto_hls"
       },
       {
-        "titulo": "FIFA+ (720p)",
-        "fonte": "nexus-online",
+        "titulo": "FIFA+ (1080p)",
+        "fonte": "doubo-world",
         "checagem": "manifesto_hls"
       },
       {
-        "titulo": "FIFA+ (1080p)",
+        "titulo": "FIFA+ French (720p)",
         "fonte": "doubo-world",
         "checagem": "manifesto_hls"
       }
@@ -163,16 +163,11 @@
   {
     "categoria": "Lutas",
     "canal": "PFL MMA",
-    "encontrados": 2,
+    "encontrados": 1,
     "resultados": [
       {
         "titulo": "PFL MMA (720p)",
         "fonte": "doubo-world",
-        "checagem": "manifesto_hls"
-      },
-      {
-        "titulo": "PFL MMA (720p)",
-        "fonte": "nexus-online",
         "checagem": "manifesto_hls"
       }
     ]
@@ -180,14 +175,8 @@
   {
     "categoria": "Lutas",
     "canal": "Bellator MMA",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "Bellator MMA",
-        "fonte": "nexus-online",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Lutas",
@@ -204,13 +193,8 @@
   {
     "categoria": "Lutas",
     "canal": "Fight Network",
-    "encontrados": 2,
+    "encontrados": 1,
     "resultados": [
-      {
-        "titulo": "Fight Network (1080p)",
-        "fonte": "iptv-org-world",
-        "checagem": "indisponivel_no_servidor: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
-      },
       {
         "titulo": "Fight Network (720p)",
         "fonte": "nexus-online",
@@ -221,7 +205,7 @@
   {
     "categoria": "Lutas",
     "canal": "FightBox",
-    "encontrados": 4,
+    "encontrados": 2,
     "resultados": [
       {
         "titulo": "FightBox (576i)",
@@ -229,14 +213,9 @@
         "checagem": "manifesto_hls"
       },
       {
-        "titulo": "FightBox (720p)",
+        "titulo": "FightBox Rossiya",
         "fonte": "iptv-org-world",
-        "checagem": "indisponivel_no_servidor: HTTP Error 403: Forbidden"
-      },
-      {
-        "titulo": "FightBox HD",
-        "fonte": "iptv-org-world",
-        "checagem": "manifesto_hls"
+        "checagem": "resposta_midia"
       }
     ]
   },
@@ -267,14 +246,8 @@
   {
     "categoria": "Lutas",
     "canal": "DAZN Combat",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "DAZN Combat (684p)",
-        "fonte": "nexus-online",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Lutas",
@@ -291,16 +264,11 @@
   {
     "categoria": "Lutas",
     "canal": "TNA Wrestling",
-    "encontrados": 2,
+    "encontrados": 1,
     "resultados": [
       {
         "titulo": "TNA Wrestling Channel (720p)",
         "fonte": "doubo-world",
-        "checagem": "manifesto_hls"
-      },
-      {
-        "titulo": "TNA Wrestling Channel (720p)",
-        "fonte": "nexus-online",
         "checagem": "manifesto_hls"
       }
     ]
@@ -362,7 +330,7 @@
   {
     "categoria": "Cinema",
     "canal": "MovieSphere",
-    "encontrados": 5,
+    "encontrados": 4,
     "resultados": [
       {
         "titulo": "MovieSphere (1080p)",
@@ -375,8 +343,8 @@
         "checagem": "manifesto_hls"
       },
       {
-        "titulo": "MovieSphere CA",
-        "fonte": "iptv-org-world",
+        "titulo": "MovieSphere",
+        "fonte": "nexonic-world",
         "checagem": "manifesto_hls"
       }
     ]
@@ -384,7 +352,7 @@
   {
     "categoria": "Cinema",
     "canal": "MyTime Movie Network",
-    "encontrados": 6,
+    "encontrados": 5,
     "resultados": [
       {
         "titulo": "MyTime Movie Network",
@@ -406,19 +374,8 @@
   {
     "categoria": "Cinema",
     "canal": "Sato Company",
-    "encontrados": 2,
-    "resultados": [
-      {
-        "titulo": "Tokusato",
-        "fonte": "iptv-org-br",
-        "checagem": "manifesto_hls"
-      },
-      {
-        "titulo": "Tokusato",
-        "fonte": "nexus-online",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Cinema",

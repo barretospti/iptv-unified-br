@@ -1,131 +1,34 @@
 #EXTM3U x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz"
-#EXTINF:-1 tvg-id="Geekdot.br" tvg-chno="709" tvg-name="Geekdot" tvg-logo="https://i.imgur.com/jML1u4O.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Animação",Geekdot (720p)
-https://stream.ichibantv.com:3764/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="Naruto.us@Brazil" tvg-logo="https://i.imgur.com/M8X3Kvc.png" group-title="Brasil | Animação",Naruto Brazil
-https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8
-#EXTINF:-1 tvg-id="NickOnlineBobEsponja.br" tvg-chno="10573" tvg-name="NickOnline Bob Esponja" tvg-logo="https://x1colegal.com/nickonlinebobesponja.png" tvg-country="BR" tvg-language="por" nexus-score="75" group-title="Brasil | Animação",NickOnline Bob Esponja
-https://bob.x1colegal.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="OnePiece.us@BR" tvg-logo="https://i.imgur.com/XsvbAWR.png" group-title="Brasil | Animação",One Piece BR
-https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8
-#EXTINF:-1 tvg-id="Tokusato.us@Brazil" tvg-logo="https://i.imgur.com/tWpjXtl.png" group-title="Brasil | Cinema ao vivo",Tokusato
-https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Brasil | Animação",Cartoon Network Latin America Brazil
-https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="NickOnlineBobEsponja.br@HD" tvg-logo="https://x1colegal.com/nickonlinebobesponja.png" group-title="Brasil | Animação",NickOnline Bob Esponja (720p) [Not 24/7]
-https://bob.x1co.com.br/hls/stream.m3u8
-#EXTINF:-1 tvg-id="NickOnline.br@HD" tvg-logo="https://x1colegal.com/logo.png" group-title="Brasil | Animação",NickOnline HD (720p)
-https://x1colegal.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="Tooncast.us@Brazil" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Brasil | Animação",Tooncast Brazil (720p)
-http://170.83.16.50/TOONCAST/index.m3u8
 #EXTINF:-1 tvg-id="KuriakosKids.pt@SD" tvg-logo="https://i.imgur.com/SRX6EPY.png" group-title="Brasil | Animação",Kuriakos Kids (1080p)
 https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalRural.br" tvg-logo="https://i.imgur.com/w9R9IIX.png" tvg-quality="720p" group-title="Brasil | Aventura",Canal Rural
 http://186.219.52.187/canal_rural/index.m3u8
-#EXTINF:-1 tvg-id="FishTV.br" tvg-logo="https://www.fishtv.com/public/site/images/logos/fishtv.svg" tvg-quality="720p" group-title="Brasil | Aventura",Fish TV
-http://170.83.16.50/FISH_TV/index.m3u8
-#EXTINF:-1 tvg-id="TerraViva.br" tvg-logo="https://i.imgur.com/wnYsE3O.png" tvg-quality="720p" group-title="Brasil | Aventura",Terra Viva
-http://170.83.16.50/TERRA_VIVA/index.m3u8
-#EXTINF:-1 tvg-name="ISTV" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/b/b5/Logotipo_da_ISTV.png" tvg-id="ISTVHD.br" tvg-chno="8" tvg-country="BR" group-title="Brasil | Brazil",ISTV
-https://video08.logicahost.com.br/istvnacional/srt.stream/istvnacional.m3u8
-#EXTINF:-1 tvg-name="RBC" tvg-logo="https://portal.rbc1.com.br/public/portal/img/layout/logorbc.png" tvg-id="RBC.br" tvg-chno="5" tvg-country="BR" group-title="Brasil | Brazil",RBC Ⓨ
-https://www.youtube.com/watch?v=oUdd3CsxYaE
-#EXTINF:-1 tvg-id="LaboralTV.br" tvg-chno="725" tvg-name="Laboral TV" tvg-logo="https://tv.laboralsst.com.br/logo.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Negócios",Laboral TV (360p)
-https://tv.laboralsst.com.br/hls/stream.m3u8
-#EXTINF:-1 tvg-id="RetroCartoon.br" tvg-chno="776" tvg-name="Retro Cartoon" tvg-logo="https://i.imgur.com/hIlEfhl.png" tvg-country="BR" tvg-language="por" nexus-score="1" group-title="Brasil | Clássicos",Retro Cartoon (720p)
-https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8
 #EXTINF:-1 tvg-id="AWTV.br" tvg-logo="https://i.imgur.com/2tdMyef.png" tvg-quality="1080p" http-referrer="https://awtv.com.br" group-title="Brasil | Clássicos",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralBrasil.br" tvg-logo="https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png" tvg-quality="480p" group-title="Brasil | Comédia",Comedy Central Brasil
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
-#EXTINF:-1 tvg-id="FailArmy.us@Brazil" tvg-logo="https://i.imgur.com/VIpQJxL.png" group-title="Brasil | Comédia",FailArmy Brazil
-https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8
-#EXTINF:-1 tvg-id="ForaTedioTV.br" tvg-chno="707" tvg-name="Fora Tedio TV" tvg-logo="https://i.imgur.com/R9ul4T1.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Comédia",Fora Tedio TV (720p)
-#EXTVLCOPT:http-referrer=https://www.foratedio.com
-https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8
-#EXTINF:-1 tvg-id="TVMaticComedy.br" tvg-chno="901" tvg-name="TVMatic Comedy" tvg-logo="https://i.imgur.com/l5PBcKN.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Comédia",TVMatic Comedy (720p)
-http://cdn.tvmatic.net/comedy.m3u8
 #EXTINF:-1 tvg-id="1001Noites.br" tvg-logo="https://i.imgur.com/dWA9y2J.png" tvg-quality="480p" group-title="Brasil | Compras",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
-#EXTINF:-1 tvg-id="TastemadeBrasil.us@Brazil" tvg-logo="https://i.imgur.com/FPy4zF4.png" group-title="Brasil | Culinária",Tastemade Brasil (720p)
-https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8
-#EXTINF:-1 tvg-id="Arte1.br" tvg-logo="https://i.imgur.com/Ivnk7A6.png" tvg-quality="720p" group-title="Brasil | Cultura",Arte 1
-http://170.83.16.50/ARTE_1/index.m3u8
 #EXTINF:-1 tvg-id="BemMaisTV.br" tvg-logo="https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg" tvg-quality="1080p" http-referrer="https://bemmaistv.com.br/" group-title="Brasil | Cultura",Bem Mais TV
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 #EXTINF:-1 tvg-id="TVLifeAmerica.br" tvg-logo="https://i.imgur.com/HZI0ilU.png" tvg-quality="720p" group-title="Brasil | Cultura",TV Life America
 https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
 #EXTINF:-1 tvg-id="TVERS.br" tvg-logo="https://i.imgur.com/MQ6lJpS.png" tvg-quality="1080p" group-title="Brasil | Cultura",TVE RS
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
-#EXTINF:-1 tvg-id="Arte1.br@SD" tvg-logo="https://i.imgur.com/Ivnk7A6.png" group-title="Brasil | Cultura",Arte 1 (720p)
-http://45.177.114.115/ARTE1/index.m3u8
-#EXTINF:-1 tvg-id="FonteTV.br@SD" tvg-name="Fonte TV" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/7q2BmNc.png" x-tier="community" x-status="verified" x-quality="sd" group-title="Brasil | Cultura",Fonte TV
-https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
-#EXTINF:-1 tvg-id="RedeGospel.br@SD" tvg-name="Rede Gospel" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/mttSwgO.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Brasil | Cultura",Rede Gospel
-https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="TVdasArtes.br" tvg-chno="835" tvg-name="TV das Artes" tvg-logo="https://i.imgur.com/fSWaiKt.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Cultura",TV das Artes (360p)
-http://tv02.logicahost.com.br:1935/tvdasartes/tvdasartes/playlist.m3u8
-#EXTINF:-1 tvg-id="History.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" tvg-quality="720p" group-title="Brasil | Documentários",History
-http://170.83.16.50/HISTORY/index.m3u8
-#EXTINF:-1 tvg-id="History.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Brasil | Documentários",History (Brazil) (720p)
-http://45.177.114.114/HISTORY/index.m3u8
-#EXTINF:-1 tvg-id="History2LatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" group-title="Brasil | Documentários",History 2 Latin America Brazil (720p)
-http://45.177.114.114/HISTORY_2/index.m3u8
-#EXTINF:-1 tvg-id="NatureTime.ca@BR" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Brasil | Documentários",NatureTime BR (720p)
-https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8
 #EXTINF:-1 tvg-id="AgroCanal.br" tvg-logo="https://i.imgur.com/5XyopHf.png" tvg-quality="720p" group-title="Brasil | Educação",AgroCanal
 http://186.219.52.187/agro_canal/index.m3u8
 #EXTINF:-1 tvg-id="CanalEducacao.br" tvg-logo="https://i.imgur.com/OOB7nrS.png" tvg-quality="720p" group-title="Brasil | Educação",Canal Educacao
 https://canaleducacao-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-id="CanalFutura.br" tvg-logo="https://i.imgur.com/LgynEBC.png" tvg-quality="720p" group-title="Brasil | Educação",Canal Futura
-http://170.83.16.50/FUTURA/index.m3u8
 #EXTINF:-1 tvg-id="ISTV.br" tvg-logo="https://i.imgur.com/RUKVrOH.png" tvg-quality="720p" group-title="Brasil | Educação",ISTV
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 #EXTINF:-1 tvg-id="RedeMinas.br" tvg-logo="https://i.imgur.com/MtQWAHv.png" tvg-quality="720p" group-title="Brasil | Educação",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalEducacao.br@SD" tvg-logo="https://i.imgur.com/OOB7nrS.png" group-title="Brasil | Educação",Canal Educacao (720p)
-http://45.177.114.115/CANAL_EDUCACAO/index.m3u8
-#EXTINF:-1 tvg-id="CanalSaude.br" tvg-chno="675" tvg-name="Canal Saude" tvg-logo="https://i.imgur.com/ht4tUOc.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | Educação",Canal Saude
-https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
-#EXTINF:-1 tvg-id="Futura.br" tvg-chno="708" tvg-name="Futura" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Canal_Futura.png/960px-Canal_Futura.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Educação",Futura (720p)
-http://170.83.49.66:8083/FUTURAHD/index.m3u8
-#EXTINF:-1 tvg-id="OEncantadordeCaes.us@Brazil" tvg-logo="https://i.imgur.com/sQn6vvh.png" group-title="Brasil | Educação",O Encantador de Caes
-https://jmp2.uk/plu-61099df8cee03b00074b2ecf.m3u8
-#EXTINF:-1 tvg-id="ProntosocorroHistoriasDeEmergencia.us@Brazil" tvg-logo="https://i.imgur.com/0PkyJ3U.png" group-title="Brasil | Educação",Pronto-socorro: Historias De Emergencia
-https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8
-#EXTINF:-1 tvg-id="SantaCeciliaTV.br" tvg-chno="778" tvg-name="Santa Cecilia TV" tvg-logo="https://i.imgur.com/KxYsq1d.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Educação",Santa Cecilia TV (1080p)
-https://5fb29de4928ea.streamlock.net/2063/2063/playlist.m3u8
-#EXTINF:-1 tvg-id="TVMackenzie.br" tvg-chno="860" tvg-name="TV Mackenzie" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/TV_Mackenzie_logo.svg/960px-TV_Mackenzie_logo.svg.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Educação",TV Mackenzie (480p)
-https://player.internetaovivo.com:8443/live_tvmackenzieabr/tvmackenzieabr/playlist.m3u8
-#EXTINF:-1 tvg-id="TVUFG.br" tvg-chno="887" tvg-name="TV UFG" tvg-logo="https://i.imgur.com/Yp3dbJo.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Educação",TV UFG (720p)
-http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8
-#EXTINF:-1 tvg-id="UniTVPortoAlegre.br" tvg-chno="910" tvg-name="UniTV Porto Alegre" tvg-logo="https://i.imgur.com/GmA5uuk.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Educação",UniTV Porto Alegre (480p)
-http://unitvaovivo.ufrgs.br:8080/live.ogg
-#EXTINF:-1 tvg-id="AgroCanal.br@SD" tvg-logo="https://i.imgur.com/5XyopHf.png" group-title="Brasil | Educação",AgroCanal (720p)
-http://170.83.49.66:8083/AGROCANALHD/index.m3u8
+#EXTINF:-1 tvg-id="CanalFutura.br" tvg-chno="669" tvg-name="Canal Futura" tvg-logo="https://i.imgur.com/LgynEBC.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | Educação",Canal Futura (720p)
+http://186.219.52.187/futura/index.m3u8
 #EXTINF:-1 tvg-id="AELatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" group-title="Brasil | Entretenimento",A&E Latin America Brazil (720p)
 http://79.127.238.228:14551
-#EXTINF:-1 tvg-id="Blitstv.br" tvg-chno="656" tvg-name="Blitstv" tvg-logo="https://i.imgur.com/FO4QTRf.jpeg" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Entretenimento",Blitstv
-https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8
-#EXTINF:-1 tvg-id="CaboFrioTV.br" tvg-chno="661" tvg-name="Cabo Frio TV" tvg-logo="https://i.imgur.com/mPi6Wp3.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Entretenimento",Cabo Frio TV (720p)
-https://59f2354c05961.streamlock.net:1443/ararutv/_definst_/ararutv/playlist.m3u8
 #EXTINF:-1 tvg-id="ChromaTV.br@SD" tvg-logo="https://i.imgur.com/SnaIMgj.png" tvg-country="BR" tvg-language="por" group-title="Brasil | Entretenimento",Chroma TV (480p)
 https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
-#EXTINF:-1 tvg-id="DiscoveryWorld.us@Brazil" tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="Brasil | Entretenimento",Discovery World Brazil (720p) [Geo-blocked]
-http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
-#EXTINF:-1 tvg-id="ElementalChannel.br@SD" tvg-logo="https://i.imgur.com/8upyApg.png" group-title="Brasil | Entretenimento",Elemental Channel (1080p)
-https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8
-#EXTINF:-1 tvg-id="LifetimeLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="Brasil | Entretenimento",Lifetime Latin America Brazil (720p)
-http://170.83.16.50/LIFETIME/index.m3u8
-#EXTINF:-1 tvg-id="ShowdoMilhao.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/b/b2/Show_do_Milh%C3%A3o_Logo_2024.webp" tvg-country="BR" tvg-language="por" group-title="Brasil | Entretenimento",Show do Milhao (1080p) [Geo-blocked]
-https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8
-#EXTINF:-1 tvg-id="TVDigitalBirigui.br" tvg-chno="840" tvg-name="TV Digital Birigui" tvg-logo="https://i.imgur.com/B5ZTMzY.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Entretenimento",TV Digital Birigui (640p)
-http://wse01.logicahost.com.br:1935/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8
-#EXTINF:-1 tvg-id="TVEmpire.br" tvg-chno="841" tvg-name="TV Empire" tvg-logo="https://i.imgur.com/tT1NVfV.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Entretenimento",TV Empire (720p)
-https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.m3u8
-#EXTINF:-1 tvg-id="TVVicosa.br@SD" tvg-name="TV Vicosa" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/TZF55f9.png" x-tier="community" x-status="verified" x-quality="sd" group-title="Brasil | Entretenimento",TV Vicosa
-http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="VRTChannel.br" tvg-chno="912" tvg-name="VRT Channel" tvg-logo="https://i.imgur.com/crszh3d.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Entretenimento",VRT Channel (720p)
-https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8
 #EXTINF:-1 tvg-id="ConectaMaisTV.br" tvg-logo="https://i.imgur.com/qHwTWlz.png" tvg-quality="720p" group-title="Brasil | Entretenimento",Conecta Mais TV
 https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8
 #EXTINF:-1 tvg-id="ElementalChannel.br" tvg-logo="https://i.imgur.com/8upyApg.png" group-title="Brasil | Entretenimento",Elemental Channel
@@ -150,28 +53,12 @@ https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
 https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 #EXTINF:-1 tvg-id="UMATV.br" tvg-logo="https://i.imgur.com/m0RVb79.png" group-title="Brasil | Entretenimento",UMA TV
 https://umatv.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="BandSports.br" tvg-logo="https://i.imgur.com/EuPvzJe.png" tvg-quality="720p" group-title="Brasil | Esportes",Band Sports
-http://170.83.16.50/BAND_SPORTS/index.m3u8
-#EXTINF:-1 tvg-id="ThePetCollective.us@Brazil" tvg-logo="https://i.imgur.com/yH7n2dF.png" group-title="Brasil | Family",The Pet Collective Brazil (720p)
-https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8
-#EXTINF:-1 tvg-id="AXN.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-quality="720p" group-title="Brasil | Filmes",AXN
-http://170.83.16.50/AXN/index.m3u8
 #EXTINF:-1 tvg-id="CINDIETV.br" tvg-logo="https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png" tvg-quality="1080p" group-title="Brasil | Cinema ao vivo",CINDIE TV
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 #EXTINF:-1 tvg-id="ClassiqueTV.br" tvg-logo="https://i.imgur.com/rHxcraT.png" tvg-quality="360p" group-title="Brasil | Cinema ao vivo",Classique TV
 https://stmv1.srvif.com/classique/classique/playlist.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetwork.br" tvg-logo="https://i.imgur.com/aiGQtzI.png" tvg-quality="720p" group-title="Brasil | Cinema ao vivo",MyTime Movie Network
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="SonyMovies.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-quality="720p" group-title="Brasil | Filmes",Sony Movies
-http://170.83.16.50/SONY_MOVIES/index.m3u8
-#EXTINF:-1 tvg-id="AlphaChannel.br" tvg-chno="643" tvg-name="Alpha Channel" tvg-logo="https://i.imgur.com/c1QqslA.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",Alpha Channel (720p)
-https://5b01a3d32b65c.streamlock.net:1936/tvalpha/tvalpha/playlist.m3u8
-#EXTINF:-1 tvg-id="Band.br" tvg-chno="651" tvg-name="Band" tvg-logo="https://i.imgur.com/1r5T6Pw.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | TV geral",Band (1080p)
-http://170.84.165.204/BAND_HD/index.m3u8
-#EXTINF:-1 tvg-id="CanalLibras.br" tvg-chno="671" tvg-name="Canal Libras" tvg-logo="https://i.imgur.com/LnWWKzP.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",Canal Libras (720p)
-https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8
-#EXTINF:-1 tvg-id="CanalRicos.br" tvg-chno="673" tvg-name="Canal Ricos" tvg-logo="https://i.imgur.com/hs2YVJ3.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",Canal Ricos (480p)
-https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalSete.br@SD" tvg-logo="https://i.imgur.com/0cq0BPp.png" tvg-country="BR" tvg-language="por" group-title="Brasil | TV geral",Canal Sete (1080p)
 http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalUOL.br@SD" tvg-logo="https://conteudo.imguol.com.br/c/play/logo_canaluol_2024.svg" tvg-country="BR" tvg-language="por" group-title="Brasil | TV geral",Canal UOL (1080p)
@@ -182,76 +69,24 @@ https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8
 https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="Catve2.br@SD" tvg-logo="https://i.imgur.com/qiVfsfB.png" tvg-country="BR" tvg-language="por" group-title="Brasil | TV geral",Catve2 (720p)
 https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8
-#EXTINF:-1 tvg-id="CinturaoVerde.br" tvg-chno="684" tvg-name="Cinturao Verde" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775688612576-u0628igjimf.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | TV geral",Cinturao Verde
-https://play.redecinturaoverde.com.br/playlist.m3u8
 #EXTINF:-1 tvg-id="COMBrasil.br" tvg-chno="687" tvg-name="COM Brasil" tvg-logo="https://i.imgur.com/GrjGwKM.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | TV geral",COM Brasil (1080p)
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
 #EXTINF:-1 tvg-id="ConexaoTV.br@SD" tvg-logo="https://i.imgur.com/CJ9SPsZ.png" tvg-country="BR" tvg-language="por" group-title="Brasil | TV geral",Conexão TV (720p)
 https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="CulturaPara.br" tvg-chno="694" tvg-name="Cultura Para" tvg-logo="https://i.imgur.com/5jPEI5c.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | TV geral",Cultura Para (720p)
-http://170.84.165.204/CANAL_21_HD/index.m3u8
 #EXTINF:-1 tvg-id="FalaLitoral.br@SD" tvg-logo="https://i.imgur.com/NF6PL8O.png" tvg-country="BR" tvg-language="por" group-title="Brasil | TV geral",Fala Litoral (480p)
 https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
-#EXTINF:-1 tvg-id="MBCBrasilTV.br" tvg-chno="729" tvg-name="MBC Brasil TV" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775702325773-d10vtu076za.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | TV geral",MBC Brasil TV
-https://play.mbcbrasil.tv.br/playlist.m3u8
-#EXTINF:-1 tvg-id="MKKWebTV.br" tvg-chno="730" tvg-name="MKK Web TV" tvg-logo="https://i.imgur.com/A8Yhtid.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",MKK Web TV (720p)
-https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8
-#EXTINF:-1 tvg-id="ODiaTV.br@SD" tvg-name="O Dia TV" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/1LUbAVP.png" x-tier="community" x-status="verified" x-quality="sd" group-title="Brasil | TV geral",O Dia TV
-https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
-#EXTINF:-1 tvg-id="RCTVBrasil.br" tvg-chno="747" tvg-name="RCTV Brasil" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1776378749826-jef0fj1ekwq.png" tvg-country="BR" tvg-language="por" nexus-score="59" group-title="Brasil | TV geral",RCTV Brasil
-https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8
-#EXTINF:-1 tvg-id="Record.br" tvg-chno="748" tvg-name="Record" tvg-logo="https://i.imgur.com/sz9gTTr.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | TV geral",Record (1080p)
-http://170.84.165.204/Record_HD/index.m3u8
 #EXTINF:-1 tvg-id="RecordTVInteriorSP.br" tvg-chno="754" tvg-name="RecordTV Interior SP" tvg-logo="https://i.imgur.com/VcHy0fu.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | TV geral",RecordTV Interior SP
 http://200.77.176.130:8000/udp/224.0.0.4:49152
 #EXTINF:-1 tvg-id="RedeTV.br" tvg-chno="772" tvg-name="Rede TV!" tvg-logo="https://yt3.googleusercontent.com/CTFU2P7tW43punwV3olirWyw_I5tKS1YzMe6JfeBmWw09ipCy_6GW2uE9EjX8T63pgLIsiJdBpA=s900-c-k-c0x00ffffff-no-rj" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | TV geral",Rede TV! (1080p)
 http://186.219.52.187/rede_tv/index.m3u8
-#EXTINF:-1 tvg-id="SBTCuiaba.br" tvg-chno="779" tvg-name="SBT Cuiaba" tvg-logo="https://i.imgur.com/EZJWQ3i.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",SBT Cuiaba (818p)
-https://video09.logicahost.com.br/sbtcuiaba/sbtcuiaba/playlist.m3u8
-#EXTINF:-1 tvg-id="SBTInterior.br" tvg-chno="780" tvg-name="SBT Interior" tvg-logo="https://i.imgur.com/IkZfa4j.png" tvg-country="BR" tvg-language="por" nexus-score="42" group-title="Brasil | TV geral",SBT Interior (720p)
-https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
-#EXTINF:-1 tvg-id="SertaoTV.br" tvg-chno="787" tvg-name="Sertao TV" tvg-logo="https://i.imgur.com/b5xOCsC.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",Sertao TV (720p)
-http://wz4.dnip.com.br/sertaotv/sertaotv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TELE6.bo@SD" tvg-logo="https://i.imgur.com/p7tt72X.png" group-title="Brasil | TV geral",TELE 6 (1080p)
 https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8
-#EXTINF:-1 tvg-id="TV3Curitiba.br" tvg-chno="807" tvg-name="TV 3 Curitiba" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1776133208960-o2l2f7f02f.png" tvg-country="BR" tvg-language="por" nexus-score="59" group-title="Brasil | TV geral",TV 3 Curitiba (720p)
-https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8
-#EXTINF:-1 tvg-id="TVArapuan.br@SD" tvg-name="TV Arapuan" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/3395A2h.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Brasil | TV geral",TV Arapuan
-https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBirigui.br" tvg-chno="819" tvg-name="TV Birigui" tvg-logo="https://i.imgur.com/z7VlNLR.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TV Birigui (640p)
-https://59f2354c05961.streamlock.net:1443/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBrasilOeste.br@SD" tvg-name="TV Brasil Oeste" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/noqGfuy.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Brasil | TV geral",TV Brasil Oeste
-https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
-#EXTINF:-1 tvg-id="TVCultura.br@SD" tvg-name="TV Cultura" tvg-country="BR" tvg-language="Portuguese" group-title="Brasil | TV geral",TV Cultura
-https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
-#EXTINF:-1 tvg-id="TVDestak.br" tvg-chno="836" tvg-name="TV Destak" tvg-logo="https://i.imgur.com/YoCVrav.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TV Destak (360p)
-http://tv02.logicahost.com.br:1935/pascoal/pascoal/live.m3u8
-#EXTINF:-1 tvg-id="TVDiarioMacapa.br" tvg-chno="837" tvg-name="TV Diario Macapa" tvg-logo="https://i.imgur.com/yAW2Z5j.jpg" tvg-country="BR" tvg-language="por" nexus-score="1" group-title="Brasil | TV geral",TV Diario Macapa (1080p)
-https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8
-#EXTINF:-1 tvg-id="TVDifusoraLeste.br" tvg-chno="839" tvg-name="TV Difusora Leste" tvg-logo="https://i.imgur.com/hEd25Cr.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TV Difusora Leste (1080p)
-https://stream.amsolution.net.br:8443/live/60d0a8ea6b884/index.m3u8
-#EXTINF:-1 tvg-id="TVEncontrodasAguas.br" tvg-chno="842" tvg-name="TV Encontro das Aguas" tvg-country="BR" tvg-language="por" nexus-score="38" group-title="Brasil | TV geral",TV Encontro das Aguas
-https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8
-#EXTINF:-1 tvg-id="TVFuturo.br" tvg-chno="845" tvg-name="TV Futuro" tvg-logo="https://i.imgur.com/xonrNBf.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TV Futuro (1080p)
-https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8
-#EXTINF:-1 tvg-id="TVGraoPara.br" tvg-chno="852" tvg-name="TV Grao Para" tvg-logo="https://i.imgur.com/1drg0E9.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TV Grao Para (720p)
-https://video01.kshost.com.br:4443/moises3834/moises3834/playlist.m3u8
 #EXTINF:-1 tvg-id="TVLitoralRN.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3e/TV_LITORAL_RN.jpg" tvg-country="BR" tvg-language="por" group-title="Brasil | TV geral",TV Litoral RN (720p)
 https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMaisMarica.br@SD" tvg-logo="https://i.imgur.com/lgCRX7q.png" tvg-country="BR" tvg-language="por" group-title="Brasil | TV geral",TV Mais Maricá (1080p)
 https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
-#EXTINF:-1 tvg-id="TVNatal.br" tvg-chno="866" tvg-name="TV Natal" tvg-logo="https://i.imgur.com/wqQmQml.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TV Natal (1080p)
-http://185.228.163.146:8000/play/a01y/index.m3u8
-#EXTINF:-1 tvg-id="TVParaense.br" tvg-chno="870" tvg-name="TV Paraense" tvg-logo="https://duckduckgo.com/i/e408ea02.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TV Paraense (720p)
-https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u
 #EXTINF:-1 tvg-id="TVPassoFundo.br@SD" tvg-logo="https://i.imgur.com/QFE6TiV.png" tvg-country="BR" tvg-language="por" group-title="Brasil | TV geral",TV Passo Fundo (720p)
 https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="TVSuldeMinas.br@SD" tvg-logo="https://i.imgur.com/hPh8cxK.png" group-title="Brasil | TV geral",TV Sul de Minas (720p)
-https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8
-#EXTINF:-1 tvg-id="TVThathi.br" tvg-chno="886" tvg-name="TV Thathi" tvg-logo="https://i.imgur.com/w9yKTxE.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TV Thathi (720p)
-https://cdn-grupo-10049.ciclano.io:1443/grupo-10049/grupo-10049/playlist.m3u8
-#EXTINF:-1 tvg-id="TVCRio.br" tvg-chno="894" tvg-name="TVC-Rio" tvg-logo="https://i.imgur.com/WDiikWv.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TVC-Rio (1080p)
-https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8
 #EXTINF:-1 tvg-id="TVLatinaSat.br@HD" tvg-logo="https://latinasat.com.br/logo.png" tvg-country="BR" tvg-language="por" group-title="Brasil | TV geral",TVLatinaSat (720p)
 https://www.latinasat.com.br/hls/live/stream/index.m3u8
 #EXTINF:-1 tvg-id="PlusMaisUm.br" tvg-logo="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" tvg-quality="720p" group-title="Brasil | Geral",+MaisUm
@@ -266,8 +101,6 @@ https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal25Jundiai.br" tvg-logo="https://i.imgur.com/7igGMwH.png" tvg-quality="404p" group-title="Brasil | Geral",Canal 25 Jundiai
 https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
-#EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-logo="https://i.imgur.com/pVM5MhS.png" tvg-quality="720p" group-title="Brasil | Geral",Canal do Boi
-http://170.83.16.50/CANAL_DO_BOI/index.m3u8
 #EXTINF:-1 tvg-id="CanalFDR.br" tvg-logo="https://i.imgur.com/7SE4CkE.png" tvg-quality="1080p" group-title="Brasil | Geral",Canal FDR
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 #EXTINF:-1 tvg-id="ConecTVBrasil.br" tvg-logo="https://i.imgur.com/XN6jjMR.png" tvg-quality="720p" group-title="Brasil | Geral",ConecTV Brasil
@@ -306,14 +139,10 @@ https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
 #EXTINF:-1 tvg-id="SBTNacional.br" tvg-logo="https://i.imgur.com/tc1ALuu.png" tvg-quality="1080p" group-title="Brasil | Geral",SBT Nacional
 https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
-#EXTINF:-1 tvg-id="SBTNovaMutum.br" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/d/d0/Logotipo_do_SBT_Nova_Mutum.png" tvg-quality="818p" group-title="Brasil | Geral",SBT Nova Mutum
-https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8
 #EXTINF:-1 tvg-id="SESCTV.br" tvg-logo="https://i.imgur.com/Mu8O6CV.png" tvg-quality="720p" group-title="Brasil | Geral",SESC TV
 http://186.219.52.187/sesc_tv/index.m3u8
 #EXTINF:-1 tvg-id="SICTV.br" tvg-logo="https://i.imgur.com/mHxQyB2.png" tvg-quality="720p" group-title="Brasil | Geral",SIC TV
 https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
-#EXTINF:-1 tvg-id="SonyChannel.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" tvg-quality="720p" group-title="Brasil | Geral",Sony Channel
-http://170.83.16.50/SONY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="SOUTV.br" tvg-logo="https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png" tvg-quality="720p" group-title="Brasil | Geral",SOU TV
 https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVACritica.br" tvg-logo="https://i.imgur.com/j51rBro.png" tvg-quality="1080p" group-title="Brasil | Geral",TV A Critica
@@ -324,16 +153,10 @@ https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAlternativa.br" tvg-logo="https://i.imgur.com/wM9xXhc.png" tvg-quality="410p" group-title="Brasil | Geral",TV Alternativa
 https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBahia.br" tvg-logo="https://i.imgur.com/sJOrvHg.png" tvg-quality="1080i" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36" group-title="Brasil | Geral",TV Bahia
-http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
-#EXTINF:-1 tvg-id="TVBrasil.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png" tvg-quality="720p" group-title="Brasil | Geral",TV Brasil
-http://186.219.52.187/tv_brasil/index.m3u8
 #EXTINF:-1 tvg-id="TVBRICSPortuguese.br" tvg-logo="https://i.imgur.com/vLpm8tN.png" tvg-quality="1080p" group-title="Brasil | Geral",TV BRICS Portuguese
 https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCAJUIWEB.br" group-title="Brasil | Geral",TV CAJUI WEB
 https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8
-#EXTINF:-1 tvg-id="TVCancaoNova.br" tvg-logo="https://i.imgur.com/OaM9hkH.png" tvg-quality="720p" group-title="Brasil | Geral",TV Cancao Nova
-http://170.83.16.50/CANCAO_NOVA/index.m3u8
 #EXTINF:-1 tvg-id="TVCaravelas.br" tvg-logo="https://i.imgur.com/naVyW1Z.png" tvg-quality="1080p" group-title="Brasil | Geral",TV Caravelas
 https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCidadeVerdeCuiaba.br" tvg-logo="https://i.imgur.com/e67h04h.png" http-referrer="https://www.tvcidadeverde.com.br" group-title="Brasil | Geral",TV Cidade Verde Cuiaba
@@ -348,8 +171,6 @@ http://186.219.52.187/gazeta/index.m3u8
 https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
 #EXTINF:-1 tvg-id="TVGuarapari.br" tvg-logo="https://i.imgur.com/eDNzwK0.png" tvg-quality="720p" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36" http-referrer="https://tvguarapari.com/" group-title="Brasil | Geral",TV Guarapari
 https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
-#EXTINF:-1 tvg-id="TVJustica.br" tvg-logo="https://i.imgur.com/rOQKiMO.png" tvg-quality="720p" group-title="Brasil | Geral",TV Justica
-http://170.83.16.50/TV_JUSTICA/index.m3u8
 #EXTINF:-1 tvg-id="TVMarajoara.br" tvg-logo="https://i.imgur.com/9d9vBN7.png" tvg-quality="720p" group-title="Brasil | Geral",TV Marajoara
 https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMetropole.br" tvg-logo="https://i.imgur.com/bJyjLpg.png" tvg-quality="720p" group-title="Brasil | Geral",TV Metropole
@@ -360,8 +181,6 @@ https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
 http://186.219.52.187/ratimbum/index.m3u8
 #EXTINF:-1 tvg-id="TVSaoRaimundo.br" tvg-logo="https://i.imgur.com/f34CQIG.png" tvg-quality="268p" group-title="Brasil | Geral",TV Sao Raimundo
 https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
-#EXTINF:-1 tvg-id="TVSenado.br" tvg-logo="https://i.imgur.com/duy6waL.png" tvg-quality="720p" group-title="Brasil | Geral",TV Senado
-http://170.83.16.50/TV_SENADO/index.m3u8
 #EXTINF:-1 tvg-id="TVShowFortaleza.br" tvg-logo="https://static.wixstatic.com/media/9af6b8_e963e864c8fb40d3954f5c1c8cab1b40~mv2.png" tvg-quality="720p" group-title="Brasil | Geral",TV Show Fortaleza
 https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSulBahia.br" tvg-logo="https://i.imgur.com/qM6nMWm.png" tvg-quality="320p" group-title="Brasil | Geral",TV Sul Bahia
@@ -376,32 +195,141 @@ http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
 https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8
 #EXTINF:-1 tvg-id="TVNBN.br" tvg-logo="https://i.imgur.com/zoHBxn1.png" tvg-quality="720p" group-title="Brasil | Geral",TVNBN
 https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
-#EXTINF:-1 tvg-id="WooHoo.br" tvg-logo="https://i.imgur.com/me622pa.png" tvg-quality="720p" group-title="Brasil | Geral",WooHoo
-http://170.83.16.50/WOOHOO/index.m3u8
 #EXTINF:-1 tvg-id="DumDum.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg" tvg-quality="720p" group-title="Brasil | Infantil",DumDum
 http://186.219.52.187/zoomoo/index.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.br" tvg-logo="https://static.wikia.nocookie.net/nickelodeon/images/7/7e/2023_Nick_3D.png" tvg-quality="480p" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Brasil | Infantil",Nickelodeon
-https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
-#EXTINF:-1 tvg-id="TooncastBrasil.br" tvg-logo="https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058" tvg-quality="480p" group-title="Brasil | Infantil",Tooncast Brasil
-https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalGov.br@SD" tvg-logo="https://i.imgur.com/rHPY0Yv.png" tvg-country="BR" tvg-language="por" group-title="Brasil | Legislative",Canal Gov (720p)
+https://canalgov-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="TVCamara.br" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-quality="1080p" group-title="Brasil | Legislativo",TV Camara
+https://stream3.camara.gov.br/tv1/manifest.m3u8
+#EXTINF:-1 tvg-id="TLCLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Brasil | Lifestyle",TLC Latin America Brazil (720p)
+http://79.127.238.228:14433
+#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Brasil | Música",MCM Top (France) (576p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
+#EXTINF:-1 tvg-id="TraceBrazuca.fr@HD" tvg-logo="https://i.imgur.com/DFBocPu.png" group-title="Brasil | Música",Trace Brazuca HD (1080p)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
+#EXTINF:-1 tvg-id="KpopTVPlay.br" tvg-logo="https://i.imgur.com/Tf0vweF.png" tvg-quality="720p" group-title="Brasil | Música",KpopTV Play
+https://live.kpoptv.top/cdn/index.m3u8
+#EXTINF:-1 tvg-id="LamoreRockShowWebTV.br" tvg-logo="https://www.lamorerockshowwebtv.com.br/wp-content/uploads/2024/11/logo_rockshow.avif" tvg-quality="720p" group-title="Brasil | Música",Lamore Rock Show WebTV
+https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
+#EXTINF:-1 tvg-id="GloboNews.br" tvg-chno="711" tvg-name="GloboNews" tvg-logo="https://i.imgur.com/3yZyaCm.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | Notícias",GloboNews (1080p)
+http://79.127.238.228:14093
+#EXTINF:-1 tvg-id="RecordNews.br@SD" tvg-name="Record News" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/HZDRG0K.png" x-tier="community" x-status="verified" x-quality="720p" group-title="Brasil | Notícias",Record News
+https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
+#EXTINF:-1 tvg-id="TVAFolha.br" tvg-chno="809" tvg-name="TV A Folha" tvg-logo="https://i.imgur.com/I7XGMhj.png" tvg-country="BR" tvg-language="por" nexus-score="67" group-title="Brasil | Notícias",TV A Folha (720p)
+https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
+#EXTINF:-1 tvg-id="TVBrusque.br@SD" tvg-logo="https://i.imgur.com/J2EAZPS.png" tvg-country="BR" tvg-language="por" group-title="Brasil | Notícias",TV Brusque (720p)
+https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
+#EXTINF:-1 tvg-name="RBC" tvg-logo="https://portal.rbc1.com.br/public/portal/img/layout/logorbc.png" tvg-id="RBC.br" tvg-chno="5" tvg-country="BR" group-title="Brasil | Brazil",RBC Ⓨ
+https://www.youtube.com/watch?v=oUdd3CsxYaE
+#EXTINF:-1 tvg-id="LaboralTV.br" tvg-chno="725" tvg-name="Laboral TV" tvg-logo="https://tv.laboralsst.com.br/logo.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Negócios",Laboral TV (360p)
+https://tv.laboralsst.com.br/hls/stream.m3u8
+#EXTINF:-1 tvg-id="RetroCartoon.br" tvg-chno="776" tvg-name="Retro Cartoon" tvg-logo="https://i.imgur.com/hIlEfhl.png" tvg-country="BR" tvg-language="por" nexus-score="1" group-title="Brasil | Clássicos",Retro Cartoon (720p)
+https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8
+#EXTINF:-1 tvg-id="ForaTedioTV.br" tvg-chno="707" tvg-name="Fora Tedio TV" tvg-logo="https://i.imgur.com/R9ul4T1.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Comédia",Fora Tedio TV (720p)
+#EXTVLCOPT:http-referrer=https://www.foratedio.com
+https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8
+#EXTINF:-1 tvg-id="TVMaticComedy.br" tvg-chno="901" tvg-name="TVMatic Comedy" tvg-logo="https://i.imgur.com/l5PBcKN.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Comédia",TVMatic Comedy (720p)
+http://cdn.tvmatic.net/comedy.m3u8
+#EXTINF:-1 tvg-id="Arte1.br@SD" tvg-logo="https://i.imgur.com/Ivnk7A6.png" group-title="Brasil | Cultura",Arte 1 (720p)
+http://45.177.114.115/ARTE1/index.m3u8
+#EXTINF:-1 tvg-id="TVdasArtes.br" tvg-chno="835" tvg-name="TV das Artes" tvg-logo="https://i.imgur.com/fSWaiKt.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Cultura",TV das Artes (360p)
+http://tv02.logicahost.com.br:1935/tvdasartes/tvdasartes/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalSaude.br" tvg-chno="675" tvg-name="Canal Saude" tvg-logo="https://i.imgur.com/ht4tUOc.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | Educação",Canal Saude
+https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
+#EXTINF:-1 tvg-id="Futura.br" tvg-chno="708" tvg-name="Futura" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Canal_Futura.png/960px-Canal_Futura.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Educação",Futura (720p)
+http://170.83.49.66:8083/FUTURAHD/index.m3u8
+#EXTINF:-1 tvg-id="SantaCeciliaTV.br" tvg-chno="778" tvg-name="Santa Cecilia TV" tvg-logo="https://i.imgur.com/KxYsq1d.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Educação",Santa Cecilia TV (1080p)
+https://5fb29de4928ea.streamlock.net/2063/2063/playlist.m3u8
+#EXTINF:-1 tvg-id="TVMackenzie.br" tvg-chno="860" tvg-name="TV Mackenzie" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/TV_Mackenzie_logo.svg/960px-TV_Mackenzie_logo.svg.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Educação",TV Mackenzie (480p)
+https://player.internetaovivo.com:8443/live_tvmackenzieabr/tvmackenzieabr/playlist.m3u8
+#EXTINF:-1 tvg-id="TVUFG.br" tvg-chno="887" tvg-name="TV UFG" tvg-logo="https://i.imgur.com/Yp3dbJo.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Educação",TV UFG (720p)
+http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8
+#EXTINF:-1 tvg-id="UniTVPortoAlegre.br" tvg-chno="910" tvg-name="UniTV Porto Alegre" tvg-logo="https://i.imgur.com/GmA5uuk.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Educação",UniTV Porto Alegre (480p)
+http://unitvaovivo.ufrgs.br:8080/live.ogg
+#EXTINF:-1 tvg-id="Blitstv.br" tvg-chno="656" tvg-name="Blitstv" tvg-logo="https://i.imgur.com/FO4QTRf.jpeg" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Entretenimento",Blitstv
+https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8
+#EXTINF:-1 tvg-id="CaboFrioTV.br" tvg-chno="661" tvg-name="Cabo Frio TV" tvg-logo="https://i.imgur.com/mPi6Wp3.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Entretenimento",Cabo Frio TV (720p)
+https://59f2354c05961.streamlock.net:1443/ararutv/_definst_/ararutv/playlist.m3u8
+#EXTINF:-1 tvg-id="ShowdoMilhao.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/b/b2/Show_do_Milh%C3%A3o_Logo_2024.webp" tvg-country="BR" tvg-language="por" group-title="Brasil | Entretenimento",Show do Milhao (1080p) [Geo-blocked]
+https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8
+#EXTINF:-1 tvg-id="TVDigitalBirigui.br" tvg-chno="840" tvg-name="TV Digital Birigui" tvg-logo="https://i.imgur.com/B5ZTMzY.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Entretenimento",TV Digital Birigui (640p)
+http://wse01.logicahost.com.br:1935/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8
+#EXTINF:-1 tvg-id="TVEmpire.br" tvg-chno="841" tvg-name="TV Empire" tvg-logo="https://i.imgur.com/tT1NVfV.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Entretenimento",TV Empire (720p)
+https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.m3u8
+#EXTINF:-1 tvg-id="TVVicosa.br@SD" tvg-name="TV Vicosa" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/TZF55f9.png" x-tier="community" x-status="verified" x-quality="sd" group-title="Brasil | Entretenimento",TV Vicosa
+http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="VRTChannel.br" tvg-chno="912" tvg-name="VRT Channel" tvg-logo="https://i.imgur.com/crszh3d.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Entretenimento",VRT Channel (720p)
+https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8
+#EXTINF:-1 tvg-id="AlphaChannel.br" tvg-chno="643" tvg-name="Alpha Channel" tvg-logo="https://i.imgur.com/c1QqslA.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",Alpha Channel (720p)
+https://5b01a3d32b65c.streamlock.net:1936/tvalpha/tvalpha/playlist.m3u8
+#EXTINF:-1 tvg-id="Band.br" tvg-chno="651" tvg-name="Band" tvg-logo="https://i.imgur.com/1r5T6Pw.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | TV geral",Band (1080p)
+http://170.84.165.204/BAND_HD/index.m3u8
+#EXTINF:-1 tvg-id="CanalLibras.br" tvg-chno="671" tvg-name="Canal Libras" tvg-logo="https://i.imgur.com/LnWWKzP.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",Canal Libras (720p)
+https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8
+#EXTINF:-1 tvg-id="CanalRicos.br" tvg-chno="673" tvg-name="Canal Ricos" tvg-logo="https://i.imgur.com/hs2YVJ3.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",Canal Ricos (480p)
+https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8
+#EXTINF:-1 tvg-id="CinturaoVerde.br" tvg-chno="684" tvg-name="Cinturao Verde" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775688612576-u0628igjimf.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | TV geral",Cinturao Verde
+https://play.redecinturaoverde.com.br/playlist.m3u8
+#EXTINF:-1 tvg-id="CulturaPara.br" tvg-chno="694" tvg-name="Cultura Para" tvg-logo="https://i.imgur.com/5jPEI5c.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | TV geral",Cultura Para (720p)
+http://170.84.165.204/CANAL_21_HD/index.m3u8
+#EXTINF:-1 tvg-id="MBCBrasilTV.br" tvg-chno="729" tvg-name="MBC Brasil TV" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775702325773-d10vtu076za.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | TV geral",MBC Brasil TV
+https://play.mbcbrasil.tv.br/playlist.m3u8
+#EXTINF:-1 tvg-id="MKKWebTV.br" tvg-chno="730" tvg-name="MKK Web TV" tvg-logo="https://i.imgur.com/A8Yhtid.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",MKK Web TV (720p)
+https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8
+#EXTINF:-1 tvg-id="ODiaTV.br@SD" tvg-name="O Dia TV" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/1LUbAVP.png" x-tier="community" x-status="verified" x-quality="sd" group-title="Brasil | TV geral",O Dia TV
+https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
+#EXTINF:-1 tvg-id="RCTVBrasil.br" tvg-chno="747" tvg-name="RCTV Brasil" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1776378749826-jef0fj1ekwq.png" tvg-country="BR" tvg-language="por" nexus-score="59" group-title="Brasil | TV geral",RCTV Brasil
+https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8
+#EXTINF:-1 tvg-id="Record.br" tvg-chno="748" tvg-name="Record" tvg-logo="https://i.imgur.com/sz9gTTr.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | TV geral",Record (1080p)
+http://170.84.165.204/Record_HD/index.m3u8
+#EXTINF:-1 tvg-id="SBTCuiaba.br" tvg-chno="779" tvg-name="SBT Cuiaba" tvg-logo="https://i.imgur.com/EZJWQ3i.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",SBT Cuiaba (818p)
+https://video09.logicahost.com.br/sbtcuiaba/sbtcuiaba/playlist.m3u8
+#EXTINF:-1 tvg-id="SBTInterior.br" tvg-chno="780" tvg-name="SBT Interior" tvg-logo="https://i.imgur.com/IkZfa4j.png" tvg-country="BR" tvg-language="por" nexus-score="42" group-title="Brasil | TV geral",SBT Interior (720p)
+https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
+#EXTINF:-1 tvg-id="SertaoTV.br" tvg-chno="787" tvg-name="Sertao TV" tvg-logo="https://i.imgur.com/b5xOCsC.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",Sertao TV (720p)
+http://wz4.dnip.com.br/sertaotv/sertaotv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="TV3Curitiba.br" tvg-chno="807" tvg-name="TV 3 Curitiba" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1776133208960-o2l2f7f02f.png" tvg-country="BR" tvg-language="por" nexus-score="59" group-title="Brasil | TV geral",TV 3 Curitiba (720p)
+https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8
+#EXTINF:-1 tvg-id="TVArapuan.br@SD" tvg-name="TV Arapuan" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/3395A2h.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Brasil | TV geral",TV Arapuan
+https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
+#EXTINF:-1 tvg-id="TVBirigui.br" tvg-chno="819" tvg-name="TV Birigui" tvg-logo="https://i.imgur.com/z7VlNLR.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TV Birigui (640p)
+https://59f2354c05961.streamlock.net:1443/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8
+#EXTINF:-1 tvg-id="TVBrasilOeste.br@SD" tvg-name="TV Brasil Oeste" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/noqGfuy.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Brasil | TV geral",TV Brasil Oeste
+https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
+#EXTINF:-1 tvg-id="TVDestak.br" tvg-chno="836" tvg-name="TV Destak" tvg-logo="https://i.imgur.com/YoCVrav.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TV Destak (360p)
+http://tv02.logicahost.com.br:1935/pascoal/pascoal/live.m3u8
+#EXTINF:-1 tvg-id="TVDiarioMacapa.br" tvg-chno="837" tvg-name="TV Diario Macapa" tvg-logo="https://i.imgur.com/yAW2Z5j.jpg" tvg-country="BR" tvg-language="por" nexus-score="1" group-title="Brasil | TV geral",TV Diario Macapa (1080p)
+https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8
+#EXTINF:-1 tvg-id="TVDifusoraLeste.br" tvg-chno="839" tvg-name="TV Difusora Leste" tvg-logo="https://i.imgur.com/hEd25Cr.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TV Difusora Leste (1080p)
+https://stream.amsolution.net.br:8443/live/60d0a8ea6b884/index.m3u8
+#EXTINF:-1 tvg-id="TVEncontrodasAguas.br" tvg-chno="842" tvg-name="TV Encontro das Aguas" tvg-country="BR" tvg-language="por" nexus-score="38" group-title="Brasil | TV geral",TV Encontro das Aguas
+https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8
+#EXTINF:-1 tvg-id="TVFuturo.br" tvg-chno="845" tvg-name="TV Futuro" tvg-logo="https://i.imgur.com/xonrNBf.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TV Futuro (1080p)
+https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8
+#EXTINF:-1 tvg-id="TVGraoPara.br" tvg-chno="852" tvg-name="TV Grao Para" tvg-logo="https://i.imgur.com/1drg0E9.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TV Grao Para (720p)
+https://video01.kshost.com.br:4443/moises3834/moises3834/playlist.m3u8
+#EXTINF:-1 tvg-id="TVNatal.br" tvg-chno="866" tvg-name="TV Natal" tvg-logo="https://i.imgur.com/wqQmQml.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TV Natal (1080p)
+http://185.228.163.146:8000/play/a01y/index.m3u8
+#EXTINF:-1 tvg-id="TVParaense.br" tvg-chno="870" tvg-name="TV Paraense" tvg-logo="https://duckduckgo.com/i/e408ea02.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TV Paraense (720p)
+https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u
+#EXTINF:-1 tvg-id="TVSuldeMinas.br@SD" tvg-logo="https://i.imgur.com/hPh8cxK.png" group-title="Brasil | TV geral",TV Sul de Minas (720p)
+https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8
+#EXTINF:-1 tvg-id="TVThathi.br" tvg-chno="886" tvg-name="TV Thathi" tvg-logo="https://i.imgur.com/w9yKTxE.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TV Thathi (720p)
+https://cdn-grupo-10049.ciclano.io:1443/grupo-10049/grupo-10049/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCRio.br" tvg-chno="894" tvg-name="TVC-Rio" tvg-logo="https://i.imgur.com/WDiikWv.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | TV geral",TVC-Rio (1080p)
+https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8
+#EXTINF:-1 tvg-id="SBTNovaMutum.br" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/d/d0/Logotipo_do_SBT_Nova_Mutum.png" tvg-quality="818p" group-title="Brasil | Geral",SBT Nova Mutum
+https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8
+#EXTINF:-1 tvg-id="TVBahia.br" tvg-logo="https://i.imgur.com/sJOrvHg.png" tvg-quality="1080i" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36" group-title="Brasil | Geral",TV Bahia
+http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
 #EXTINF:-1 tvg-id="BoxKidsTV.br" tvg-chno="659" tvg-name="Box Kids TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Boxkidstv.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Infantil",Box Kids TV (720p)
 http://170.83.49.66:8083/BOXKIDSHD/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Brazil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="Brasil | Infantil",Discovery Kids Latin America Brazil (720p) [Geo-blocked]
-http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
 #EXTINF:-1 tvg-id="Gloob.br" tvg-chno="713" tvg-name="Gloob" tvg-logo="https://i.imgur.com/N1BUULh.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Infantil",Gloob (576p)
 http://45.235.0.78/Gloob/playlist.m3u8
 #EXTINF:-1 tvg-id="GloobWeb.br" tvg-chno="714" tvg-name="Gloob Web" tvg-logo="https://i.ibb.co/wrQZXZ01/C-pia-de-Blue-Modern-Simple-Logo.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Infantil",Gloob Web
 https://vs20.live.opencaster.com/globiosat_73a904af/index.m3u8
-#EXTINF:-1 tvg-id="NickOnline.br" tvg-chno="735" tvg-name="NickOnline" tvg-logo="https://x1colegal.com/logo.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | Infantil",NickOnline (720p)
-https://x1co.com.br/hls/stream.m3u8
-#EXTINF:-1 tvg-id="OReinoInfantil.us@Brazil" tvg-logo="https://i.imgur.com/qoVxc13.png" group-title="Brasil | Infantil",O Reino Infantil
-https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8
 #EXTINF:-1 tvg-id="SBTKids.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/1/19/SBTKids2026.png" tvg-country="BR" tvg-language="por" group-title="Brasil | Infantil",SBT Kids (1080p) [Geo-blocked]
 https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8
-#EXTINF:-1 tvg-id="TurmadaMonica.us@Brazil" tvg-logo="https://i.imgur.com/nrvPPrW.png" group-title="Brasil | Infantil",Turma da Monica (720p)
-https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8
-#EXTINF:-1 tvg-id="CanalGov.br@SD" tvg-logo="https://i.imgur.com/rHPY0Yv.png" tvg-country="BR" tvg-language="por" group-title="Brasil | Legislative",Canal Gov (720p)
-https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="TVAssembleiaCeara.br" tvg-chno="816" tvg-name="TV Assembleia Ceara" tvg-logo="https://i.imgur.com/UPa1tjs.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Legislative",TV Assembleia Ceara (720p)
 https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAssembleiaPiaui.br" tvg-chno="817" tvg-name="TV Assembleia Piaui" tvg-logo="https://i.imgur.com/eMguSjM.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | Legislative",TV Assembleia Piaui
@@ -410,12 +338,6 @@ https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8
 https://stream3.camara.gov.br/tv2/manifest.m3u8
 #EXTINF:-1 tvg-id="TVCamaraSalvador.br" tvg-chno="826" tvg-name="TV Camara Salvador" tvg-logo="https://i.imgur.com/VEXEzSx.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Legislative",TV Camara Salvador (288p)
 https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8
-#EXTINF:-1 tvg-id="TVCamara.br" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-quality="1080p" group-title="Brasil | Legislativo",TV Camara
-https://stream3.camara.gov.br/tv1/manifest.m3u8
-#EXTINF:-1 tvg-id="TLCLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Brasil | Lifestyle",TLC Latin America Brazil (720p)
-http://79.127.238.228:14433
-#EXTINF:-1 tvg-id="AdrenalinaPuraTV.us@Brazil" tvg-logo="https://i.imgur.com/Pvid2iH.png" group-title="Brasil | Filmes",Adrenalina Pura TV Brazil
-https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8
 #EXTINF:-1 tvg-id="AMCLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Brasil | Filmes",AMC Latin America Brazil (720p)
 http://170.83.49.66:8083/AMCHD/index.m3u8
 #EXTINF:-1 tvg-id="GhostTV.br" tvg-chno="710" tvg-name="Ghost TV" tvg-logo="https://i.imgur.com/ZVO8GVI.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Filmes",Ghost TV (712p)
@@ -424,53 +346,28 @@ https://stmv.video.expressolider.com.br/ghostv/ghostv/playlist.m3u8
 http://45.177.114.115/SONY_MOVIES/index.m3u8
 #EXTINF:-1 tvg-id="MCMPop.fr@SD" tvg-logo="https://i.imgur.com/j31lBL7.png" group-title="Brasil | Música",MCM Pop
 http://176.65.153.78:8201/play/a070/index.m3u8
-#EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Brasil | Música",MCM Top (France) (576p)
-http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 #EXTINF:-1 tvg-id="MusicBoxBrazil.br" tvg-chno="731" tvg-name="Music Box Brazil" tvg-logo="https://i.imgur.com/CDPCF2X.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Música",Music Box Brazil (720p)
 http://170.83.49.66:8083/MUSICBOXBRASILHD/index.m3u8
 #EXTINF:-1 tvg-id="TikTokRadioBrasil.br@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f4/TikTok_Radio.svg" group-title="Brasil | Música",TikTok Radio Brasil (1080p)
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529
-#EXTINF:-1 tvg-id="TraceBrazuca.fr@HD" tvg-logo="https://i.imgur.com/DFBocPu.png" group-title="Brasil | Música",Trace Brazuca HD (1080p)
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
-#EXTINF:-1 tvg-id="KpopTVPlay.br" tvg-logo="https://i.imgur.com/Tf0vweF.png" tvg-quality="720p" group-title="Brasil | Música",KpopTV Play
-https://live.kpoptv.top/cdn/index.m3u8
-#EXTINF:-1 tvg-id="LamoreRockShowWebTV.br" tvg-logo="https://www.lamorerockshowwebtv.com.br/wp-content/uploads/2024/11/logo_rockshow.avif" tvg-quality="720p" group-title="Brasil | Música",Lamore Rock Show WebTV
-https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
-#EXTINF:-1 tvg-id="TikTokRadioBrasil.br" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f4/TikTok_Radio.svg" tvg-quality="720p" group-title="Brasil | Música",TikTok Radio Brasil
-https://jmp2.uk/plu-63dac32bda711800088a2ba3.m3u8
 #EXTINF:-1 tvg-id="AgroMais.br" tvg-logo="https://i.imgur.com/sFcOZeo.png" tvg-country="BR" group-title="Brasil | Notícias",Agromais (1080p) [Geo-blocked]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://evpp.mm.uol.com.br/geob_band/agromais/playlist.m3u8
-#EXTINF:-1 tvg-id="AgroMais.br@SD" tvg-logo="https://i.imgur.com/sFcOZeo.png" group-title="Brasil | Notícias",AgroMais (720p)
-http://45.177.114.115/agromais/index.m3u8
-#EXTINF:-1 tvg-id="BandNews.br@SD" tvg-logo="https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg" group-title="Brasil | Notícias",BandNews (1080p)
-https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8
+#EXTINF:-1 tvg-id="BandNews.br" tvg-logo="https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg" tvg-country="BR" group-title="Brasil | Notícias",Bandnews (720p) [Geo-blocked]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
+https://evpp.mm.uol.com.br/geob_band/bandnewstv/playlist.m3u8
 #EXTINF:-1 tvg-id="BR8TV.br" tvg-chno="660" tvg-name="BR8 TV" tvg-logo="https://i.ibb.co/1QZv2q1/Br8-fb-graph.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Notícias",BR8 TV (1080p)
 https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8
 #EXTINF:-1 tvg-id="CNNBrasil.br@SD" tvg-name="CNN Brasil" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Brasil | Notícias",CNN Brasil
 https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
-#EXTINF:-1 tvg-id="GloboNews.br" tvg-chno="711" tvg-name="GloboNews" tvg-logo="https://i.imgur.com/3yZyaCm.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | Notícias",GloboNews (1080p)
-http://79.127.238.228:14093
 #EXTINF:-1 tvg-id="GNT.br" tvg-chno="715" tvg-name="GNT" tvg-logo="https://i.imgur.com/XymcvMy.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Notícias",GNT (1080p)
 http://170.82.202.31/GNT/index.m3u8
-#EXTINF:-1 tvg-id="JovemPanNews.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Jovem_Pan_logo_2018.svg/960px-Jovem_Pan_logo_2018.svg.png" group-title="Brasil | Notícias",Jovem Pan News (720p)
-http://170.83.49.66:8083/JOVEMPANNEWSHD/index.m3u8
-#EXTINF:-1 tvg-id="RecordNews.br@SD" tvg-name="Record News" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/HZDRG0K.png" x-tier="community" x-status="verified" x-quality="720p" group-title="Brasil | Notícias",Record News
-https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
-#EXTINF:-1 tvg-id="TVAFolha.br" tvg-chno="809" tvg-name="TV A Folha" tvg-logo="https://i.imgur.com/I7XGMhj.png" tvg-country="BR" tvg-language="por" nexus-score="67" group-title="Brasil | Notícias",TV A Folha (720p)
-https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBrusque.br@SD" tvg-logo="https://i.imgur.com/J2EAZPS.png" tvg-country="BR" tvg-language="por" group-title="Brasil | Notícias",TV Brusque (720p)
-https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSimCachoeiro.br" tvg-chno="880" tvg-name="TV Sim Cachoeiro" tvg-logo="https://i.imgur.com/t5oUK3C.png" tvg-country="BR" tvg-language="por" nexus-score="2" group-title="Brasil | Notícias",TV Sim Cachoeiro (1080p)
 https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSimSaoMateus.br@SD" tvg-name="TV Sim Sao Mateus" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/t5oUK3C.png" x-tier="community" x-status="verified" x-quality="720p" group-title="Brasil | Notícias",TV Sim Sao Mateus
 https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8
 #EXTINF:-1 tvg-id="AratuOn.br" tvg-logo="https://i.imgur.com/Ht4jCab.png" tvg-quality="1080p" group-title="Brasil | Notícias",Aratu On
 https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
-#EXTINF:-1 tvg-id="BandNews.br" tvg-logo="https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg" tvg-quality="720p" group-title="Brasil | Notícias",BandNews
-http://170.83.16.50/BAND_NEWS/index.m3u8
-#EXTINF:-1 tvg-id="BMCNews.br" tvg-logo="https://i.imgur.com/pOUY2Uz.png" tvg-quality="720p" group-title="Brasil | Notícias",BM&C News
-https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
 #EXTINF:-1 tvg-id="Canal38.br" tvg-logo="https://i.imgur.com/co7TCWC.png" tvg-quality="720p" group-title="Brasil | Notícias",Canal 38
 https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalMetropolitanodeNoticias.br" tvg-logo="https://i.imgur.com/G0x4xqa.png" group-title="Brasil | Notícias",Canal Metropolitano de Noticias
@@ -481,8 +378,6 @@ https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8
 http://186.219.52.187/jp_news/index.m3u8
 #EXTINF:-1 tvg-id="PlenaTV.br" tvg-logo="https://i.imgur.com/lH4RT7b.png" tvg-quality="720p" group-title="Brasil | Notícias",Plena TV
 https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
-#EXTINF:-1 tvg-id="RecordNews.br" tvg-logo="https://i.imgur.com/HZDRG0K.png" tvg-quality="720p" group-title="Brasil | Notícias",Record News
-http://170.83.16.50/RECORD_NEWS/index.m3u8
 #EXTINF:-1 tvg-id="SBTNews.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/SBT_News_2025.svg" tvg-quality="720p" group-title="Brasil | Notícias",SBT News
 https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 #EXTINF:-1 tvg-id="STZTV.br" tvg-logo="https://i.imgur.com/SeF2I7q.png" tvg-quality="1080p" group-title="Brasil | Notícias",STZ TV
@@ -499,8 +394,6 @@ https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8
 #EXTINF:-1 tvg-id="CanaldoCriador.br" tvg-chno="665" tvg-name="Canal do Criador" tvg-logo="https://i.imgur.com/k29So6X.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Outdoor",Canal do Criador (1080p)
 https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalRural.br@SD" tvg-logo="https://i.imgur.com/w9R9IIX.png" group-title="Brasil | Outdoor",Canal Rural (720p)
-http://170.83.49.66:8083/CANALRURALHD/index.m3u8
 #EXTINF:-1 tvg-id="TerraViva.br@SD" tvg-logo="https://i.imgur.com/wnYsE3O.png" tvg-country="BR" tvg-language="por" group-title="Brasil | Outdoor",Terra Viva (720p)
 https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="TVUFOP.br" tvg-logo="https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png" tvg-quality="1080p" group-title="Brasil | Público",TV UFOP
@@ -529,8 +422,6 @@ http://186.219.52.187/seculo21/index.m3u8
 https://acesso.ecast.site:3648/live/ritlive.m3u8
 #EXTINF:-1 tvg-id="TVAparecida.br" tvg-logo="https://i.imgur.com/kxrja0X.png" tvg-quality="1080p" group-title="Brasil | Religioso",TV Aparecida
 https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
-#EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-logo="https://i.imgur.com/IrYR7Kp.png" tvg-quality="720p" group-title="Brasil | Religioso",TV Evangelizar
-http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
 #EXTINF:-1 tvg-id="TVMaanaim.br" tvg-logo="https://i.imgur.com/PZhdHvf.png" tvg-quality="720p" group-title="Brasil | Religioso",TV Maanaim
 https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
 #EXTINF:-1 tvg-id="TVPadreCicero.br" tvg-logo="https://i.imgur.com/Y7b29VG.png" tvg-quality="720p" group-title="Brasil | Religioso",TV Padre Cicero
@@ -547,16 +438,10 @@ https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportugue
 https://stream.live.novotempo.com/tv/smil:tvnuevotiempo.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RedeVida.br" tvg-chno="774" tvg-name="Rede Vida" tvg-logo="https://i.imgur.com/mP1qfp2.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | Religiosos",Rede Vida (720p)
 http://46.151.196.223:14244
-#EXTINF:-1 tvg-id="TVAparecida.br@SD" tvg-logo="https://i.imgur.com/kxrja0X.png" group-title="Brasil | Religiosos",TV Aparecida (720p)
-http://45.177.114.115/TV_APARECIDA_HD/index.m3u8
 #EXTINF:-1 tvg-id="TVGideoes.br" tvg-chno="848" tvg-name="TV Gideoes" tvg-logo="https://i.imgur.com/dDomKND.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Religiosos",TV Gideoes (1080p)
 https://streaming01.zas.media/gideoes/programacao/playlist.m3u8
 #EXTINF:-1 tvg-id="TVManaBrasil.pt@SD" tvg-logo="https://i.imgur.com/AFb712e.png" group-title="Brasil | Religiosos",TV Mana Brasil (1080p)
 https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="DiffrentStrokesArnold.us@Brazil" tvg-logo="https://i.imgur.com/jkmouY3.png" group-title="Brasil | Séries",Diff'rent Strokes Arnold
-https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8
-#EXTINF:-1 tvg-id="MasterChef.us@Brazil" tvg-logo="https://i.imgur.com/lOuySbz.png" group-title="Brasil | Séries",MasterChef
-https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8
 #EXTINF:-1 tvg-id="TVSeries.br" tvg-logo="https://i.imgur.com/Ff5mj0o.png" tvg-quality="480p" group-title="Brasil | Séries",TV Series
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-id="BandSports.br@SD" tvg-logo="https://i.imgur.com/EuPvzJe.png" group-title="Brasil | Esportes",Band Sports (1080p)
@@ -571,22 +456,19 @@ https://ogc-nsprt-tcl-roku-syndication.otteravision.com/ogc/nsprt/nsprt.m3u8
 http://cdn.tvmatic.net/fight.m3u8
 #EXTINF:-1 tvg-id="TravelBoxBrazil.br" tvg-chno="806" tvg-name="Travel Box Brazil" tvg-logo="https://i.imgur.com/3tBJERH.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Viagens",Travel Box Brazil (720p)
 http://170.83.49.66:8083/TRAVELBOXHD/index.m3u8
+#EXTINF:-1 tvg-id="Geekdot.br" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Geekdot.br.png" group-title="Brasil | TV",Geekdot
+https://stream.ichibansys.com:3764/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="TVBrasilInternacional.br" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVBrasilInternacional.br.png" group-title="Brasil | TV",TV Brasil Internacional
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
+#EXTVLCOPT:http-origin=https://tvbrasilinternacional.ebc.com.br
+#EXTVLCOPT:http-referrer=https://tvbrasilinternacional.ebc.com.br/
+https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="GloboplayNovelas.br" tvg-chno="712" tvg-name="Globoplay Novelas" tvg-logo="https://i.ibb.co/m5TBCDL2/Globoplay-Novelas-1.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="Brasil | Undefined",Globoplay Novelas (1080p)
 http://79.127.238.228:14455/VIVA.ts
-#EXTINF:-1 tvg-id="GloboplayNovelas.br@SD" tvg-logo="https://i.ibb.co/m5TBCDL2/Globoplay-Novelas-1.png" group-title="Brasil | Undefined",Globoplay Novelas (1080p)
-http://79.127.238.228:14455
-#EXTINF:-1 tvg-id="PlayTV.br@SD" tvg-logo="https://i.imgur.com/Ikrj3lk.png" group-title="Brasil | Undefined",Play TV (Brazil) (720p)
-http://45.177.114.115/PLAY_TV/index.m3u8
-#EXTINF:-1 tvg-id="RedeCNTRiodeJaneiro.br@SD" tvg-logo="https://i.imgur.com/jcasAmw.png" group-title="Brasil | Undefined",Rede CNT Rio de Janeiro (720p)
-http://170.83.49.66:8083/REDECNTHD/index.m3u8
 #EXTINF:-1 tvg-id="RedeRC.br" tvg-chno="769" tvg-name="Rede RC" tvg-logo="https://i.imgur.com/y9dqo3f.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Undefined",Rede RC (720p)
 http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8
-#EXTINF:-1 tvg-id="SBTNacional.br@SD" tvg-logo="https://i.imgur.com/tc1ALuu.png" group-title="Brasil | Undefined",SBT Nacional (1080p)
-https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
 #EXTINF:-1 tvg-id="SBTRondonopolis.br" tvg-chno="785" tvg-name="SBT Rondonopolis" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/d/d5/Logotipo_do_SBT_Rondon%C3%B3polis.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Undefined",SBT Rondonopolis (720p)
 https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8
-#EXTINF:-1 tvg-id="SESCTV.br@SD" tvg-logo="https://i.imgur.com/Mu8O6CV.png" group-title="Brasil | Undefined",SESC TV (1080p)
-https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" group-title="Brasil | Undefined",Studio Universal Latin America Brazil (720p)
 http://187.102.210.46/universo/index.m3u8
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Brasil | Undefined",TNT Latin America Brazil (720p) [Geo-blocked]
@@ -613,8 +495,6 @@ https://srv1.paineldevideo.com/liberdaderadioetv/liberdaderadioetv/playlist.m3u8
 https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TVProfissao.br" tvg-chno="874" tvg-name="TV Profissao" tvg-logo="https://i.imgur.com/c33suOT.png" tvg-country="BR" tvg-language="por" nexus-score="59" group-title="Brasil | Undefined",TV Profissao
 https://stmv.webtvninjas.com.br/tvprofissao/tvprofissao/playlist.m3u8
-#EXTINF:-1 tvg-id="TVRaTimBum.br@SD" tvg-logo="https://i.imgur.com/JIQwz0w.png" group-title="Brasil | Undefined",TV Ra Tim Bum (720p)
-http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8
 #EXTINF:-1 tvg-id="TVSolComunidade.br" tvg-chno="882" tvg-name="TV Sol Comunidade" tvg-logo="https://i.imgur.com/5cGnb4r.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Undefined",TV Sol Comunidade (480p)
 http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMaticCrafts.br" tvg-chno="902" tvg-name="TVMatic Crafts" tvg-logo="https://i.imgur.com/l5PBcKN.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Brasil | Undefined",TVMatic Crafts (720p)
@@ -627,9 +507,6 @@ http://cdn.tvmatic.net/funny.m3u8
 http://cdn.tvmatic.net/tiktok.m3u8
 #EXTINF:-1 tvg-id="TVParanaTurismo.br" tvg-logo="https://i.imgur.com/I6pKoBd.png" tvg-quality="720p" group-title="Brasil | Viagem",TV Parana Turismo
 http://200.189.113.201/hls/tve.m3u8
-#EXTINF:7028 tvg-type="movie" tvg-id="commons.Limite_M_rio_Peixoto_1931" tvg-name="Limite (Mário Peixoto 1931) (1931)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Limite_%28M%C3%A1rio_Peixoto%2C_1931%29.webm/500px-Limite_%28M%C3%A1rio_Peixoto%2C_1931%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo" tvg-country="BR" tmdb-id="8353" imdb-id="tt0022080" year="1931" http-user-agent="freeplaylist/0.1 (+https://github.com/biskyt/legalFreeIPTVplaylist)" group-title="Filmes | Brasil",Limite (Mário Peixoto – 1931) (1931)
-#EXTVLCOPT:http-user-agent=freeplaylist/0.1 (+https://github.com/biskyt/legalFreeIPTVplaylist)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7f/Limite_%28M%C3%A1rio_Peixoto%2C_1931%29.webm/Limite_%28M%C3%A1rio_Peixoto%2C_1931%29.webm.480p.vp9.webm
 #EXTINF:-1 tvg-id="radio-f509ca0d-b4fd-44fa-bf88-5a20ddbc7e2d" tvg-logo="https://www.012news.com.br/wp-content/uploads/2022/07/novo-logo1.png" tvg-country="BR" radio="true" x-tier="radio" x-codec="MP3 128 kbps" group-title="Rádios | Brasil",012 Rock News
 http://9881.brasilstream.com.br/stream
 #EXTINF:-1 tvg-id="radio-c0b62fd6-d390-4c63-870c-58e1b9fe608d" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fjmhost.com.br&size=128" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="br, brazil, south-america" x-codec="AAC+ 96 kbps" group-title="Rádios | Brasil",100.7 FM Comercial
@@ -682,8 +559,6 @@ https://94fm64aac.jmvstream.com/stream
 https://8567.brasilstream.com.br/stream
 #EXTINF:-1 tvg-id="radio-01c07450-edd8-4533-b86b-6bde8c896343" tvg-logo="https://96fmbauru.com.br/wp-content/uploads/2020/06/logo96.png" tvg-country="BR" radio="true" x-tier="radio" x-codec="MP3 192 kbps" group-title="Rádios | Brasil",96 FM Bauru
 https://streaming.ei3.com.br/radio/8000/mp3?cb=1708358237473
-#EXTINF:-1 tvg-id="radio-4c5238b3-c6ce-48ad-8d6c-85b7cfed20df" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="bauru" x-codec="MP3 192 kbps" group-title="Rádios | Brasil",96 FM Bauru
-https://str.iaradio.com.br/listen/96fmbauru/mp3
 #EXTINF:-1 tvg-id="radio-3533ed9c-d371-4202-91a5-ab77aa600492" tvg-logo="https://www.radios.com.br/aovivo/radio-96-maceio-fm/18335" tvg-country="BR" tvg-language="pt-br" radio="true" x-tier="radio" x-genre="eclética, hits, popular" x-codec="AAC 128 kbps" group-title="Rádios | Brasil",96 FM Maceió
 https://streaming.livespanel.com:20096/radio96fm
 #EXTINF:-1 tvg-id="radio-d0eddde0-9105-4af6-a61b-9679ed8ba96d" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="arrocha, forró, forró e sertanejo" x-codec="MP3 128 kbps" group-title="Rádios | Brasil",97 FM Natal
@@ -856,8 +731,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_RJ_ADP.m3u
 https://sv1.audiostream.com.br/radio/8030/stream
 #EXTINF:-1 tvg-id="radio-52994d67-31ea-448f-b6bc-7eaeb6a3504b" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="news, sports" x-codec="AAC+ 128 kbps" group-title="Rádios | Brasil",CBN São Paulo
 https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
-#EXTINF:-1 tvg-id="radio-c4335568-5976-4275-8f21-b9bae8adae78" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="news, sports" x-codec="AAC+ 128 kbps" group-title="Rádios | Brasil",CBN São Paulo
-https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC_SC
 #EXTINF:-1 tvg-id="radio-c1fb5788-5031-4eeb-bbc9-e08a8e9878df" tvg-logo="https://img.radios.com.br/radio/lg/radio14459_1605727774.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="news, sports" x-codec="AAC 32 kbps" group-title="Rádios | Brasil",CBN Vale
 https://8018.brasilstream.com.br/stream
 #EXTINF:-1 tvg-id="radio-d2df7278-3efd-42e7-a589-1802c211ba78" tvg-logo="https://platform-upload.cdn-brlogic.com/127196/logo/f2baf8831213333fb0209f4991a1442a.jpg" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="ecletica" x-codec="MP3 96 kbps" group-title="Rádios | Brasil",Cena Neural
@@ -994,8 +867,6 @@ https://cp-1.owh.radio.br/listen/owh_s35466/radio-mp3
 https://stream.zeno.fm/440rpe6bseruv
 #EXTINF:-1 tvg-id="radio-214a0d44-c7e6-4fb7-83da-7cb23cbb38de" tvg-logo="https://flashhits.com.br/app/icons/icon-512.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="2000s, 80s, 90s" x-codec="MP3 128 kbps" group-title="Rádios | Brasil",Flash Hits
 https://radio.flashhits.com.br/mp3
-#EXTINF:-1 tvg-id="radio-6ce2b5a2-eebb-40b5-9ad5-1c76c7995128" tvg-logo="https://lashhits.com.br/favicon.ico" tvg-country="BR" tvg-language="brazilian portuguese" radio="true" x-tier="radio" x-genre="80s, 90s eurodance, classic hits pop rock" x-codec="AAC 143 kbps" group-title="Rádios | Brasil",Flash Hits
-https://radio.flashhits.com.br/hls/stream.m3u8
 #EXTINF:-1 tvg-id="radio-b417ab8a-323b-46de-8660-37767244644c" tvg-logo="https://redemasterbrasil.com.br/images123/capa.jpg" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="sertanejo" x-codec="AAC 96 kbps" group-title="Rádios | Brasil",Floresta Virtual
 https://cp-1.owh.radio.br/listen/owh_s35588/radio-mp3
 #EXTINF:-1 tvg-id="radio-4ee36915-3e13-45d2-9b7a-cb6558350c34" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAuOppGJXgt2O89-F2g79LhdFjkIUz2DJzfh7I5LHDDniy8rnEDzicRTc&s=10" tvg-country="BR" tvg-language="português (br)" radio="true" x-tier="radio" x-genre="jazz, mpb, public radio" x-codec="UNKNOWN" group-title="Rádios | Brasil",FM Cultura 107,7
@@ -1124,14 +995,10 @@ https://stm19.xcast.com.br:11526/
 http://server01.ouvir.radio.br:8006/stream
 #EXTINF:-1 tvg-id="radio-f0ef5702-7eae-4751-8049-484ff571a4df" tvg-logo="https://jb.fm/static-images/logo-jb.png" tvg-country="BR" radio="true" x-tier="radio" x-codec="AAC+ 40 kbps" group-title="Rádios | Brasil",JB FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac
-#EXTINF:-1 tvg-id="radio-8836a162-be80-4082-81fc-cf0acb3608da" tvg-country="BR" radio="true" x-tier="radio" x-genre="classical" x-codec="AAC+ 48 kbps" group-title="Rádios | Brasil",JB.FM
-http://27343.live.streamtheworld.com:3690/JBFMAAC_SC
 #EXTINF:-1 tvg-id="radio-083618cc-74e9-418c-ab35-00dbc1f478a3" tvg-logo="https://ui-avatars.com/api/?name=Joli+Bossa+%26+Jazz&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="br, brazil, south-america" x-codec="MP3 128 kbps" group-title="Rádios | Brasil",Joli Bossa & Jazz
 https://stream.zeno.fm/4aggrqmbcq3vv
 #EXTINF:-1 tvg-id="radio-0d12be7b-dce0-4a8a-857b-9d20d742bb8c" tvg-logo="https://www.radios.com.br/aovivo/radio-web-jornal-de-penedo/29336" tvg-country="BR" tvg-language="pt-br" radio="true" x-tier="radio" x-genre="eclética" x-codec="OGG" group-title="Rádios | Brasil",Jornal web rádio de Penedo
 https://09.stmip.net:2380/stream
-#EXTINF:-1 tvg-id="radio-66ffbb08-88bd-11e9-ad01-52543be04c81" tvg-logo="https://s.jpimg.com.br/wp-content/themes/jovempan/assets/build/images/favicons/apple-touch-icon.png" tvg-country="BR" radio="true" x-tier="radio" x-codec="AAC+ 64 kbps" group-title="Rádios | Brasil",Jovem Pan (Porto Alegre)
-http://centova6.ciclanohost.com.br:9256/;
 #EXTINF:-1 tvg-id="radio-d27508c7-9b6b-4eba-812a-09a94143f68a" tvg-logo="https://www.radios.com.br/aovivo/radio-jovem-pan-1007-fm/18359" tvg-country="BR" tvg-language="pt-br" radio="true" x-tier="radio" x-genre="jovem, top 40" x-codec="AAC+ 64 kbps" group-title="Rádios | Brasil",Jovem pan 100,7 FM Maceió
 https://directradios.net/proxy/jpmaceio?mp=/stream
 #EXTINF:-1 tvg-id="radio-cfcd4939-2052-45fc-b2a2-54680decef18" tvg-logo="https://www.radios.com.br/aovivo/radio-jovem-pan-1009-fm/13358" tvg-country="BR" tvg-language="pt-br" radio="true" x-tier="radio" x-genre="jovem, pop rock" x-codec="AAC+ 128 kbps" group-title="Rádios | Brasil",Jovem pan 100,9 FM feira de Santana
@@ -1278,8 +1145,6 @@ https://virtues.live:8184/stream
 https://webradio.amsolution.com.br/radio/8080/mix
 #EXTINF:-1 tvg-id="radio-96487106-0601-11e8-ae97-52543be04c81" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="brazilian pop, rio de janeiro, top 40" x-codec="AAC+ 48 kbps" group-title="Rádios | Brasil",Mix Rio 102.1 Rio de Janeiro, RJ
 http://27443.live.streamtheworld.com/MIXRIOAAC_SC
-#EXTINF:-1 tvg-id="radio-aae68c47-1ae3-4956-b113-989724172694" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="brazilian pop, rio de janeiro, top 40" x-codec="AAC+ 48 kbps" group-title="Rádios | Brasil",Mix Rio 102.1 Rio de Janeiro, RJ
-http://26563.live.streamtheworld.com:3690/MIXRIOAAC_SC
 #EXTINF:-1 tvg-id="radio-72e626b2-aba6-4afa-933f-a6c5a61f16b6" tvg-country="BR" radio="true" x-tier="radio" x-codec="AAC+ 64 kbps" group-title="Rádios | Brasil",MIX São Paulo
 https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac?dist=mix-web-player-radio-ao-vivo&934992.6600449783
 #EXTINF:-1 tvg-id="radio-65b5c1c0-773c-4ffe-ae9c-88c366075be0" tvg-logo="https://mmm.rio.br/icons/mm-radio.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="poesia" x-codec="MP3 128 kbps" group-title="Rádios | Brasil",MMM Rádio
@@ -1522,14 +1387,10 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALVORADA
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALVORADA.mp3
 #EXTINF:-1 tvg-id="radio-e78f0093-be57-4709-9bff-da876ab4841c" tvg-logo="https://www.google.com/s2/favicons?domain=amnews.com.br&sz=128" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="amazonas, brazil, information" x-codec="AAC+ 64 kbps" group-title="Rádios | Brasil",Rádio AM News
 https://stm17.painelcast.com:7442/stream
-#EXTINF:-1 tvg-id="radio-82d1022c-cfb2-4738-ab11-0543fb6e1fce" tvg-logo="https://radioamc.com.br/shared/amclogo.png" tvg-country="BR" tvg-language="brazilian portuguese" radio="true" x-tier="radio" x-genre="anime, jpop, jrock" x-codec="AAC+ 96 kbps" group-title="Rádios | Brasil",Rádio AMC
-https://radioamc.com.br/stream/amc
 #EXTINF:-1 tvg-id="radio-938c6c51-3ad8-4fcf-a344-d40f932ba2a5" tvg-logo="https://radioamc.com.br/shared/amcpluslogo.png" tvg-country="BR" tvg-language="brazilian portuguese" radio="true" x-tier="radio" x-genre="anime, jpop, jrock" x-codec="AAC+ 96 kbps" group-title="Rádios | Brasil",Rádio AMC+
 https://radioamc.com.br/stream/amcplus
 #EXTINF:-1 tvg-id="radio-606fb1a5-5824-4b34-bfb2-18c2e5ca8625" tvg-country="BR" tvg-language="portugues do brasil" radio="true" x-tier="radio" x-genre="sertanejo raiz" x-codec="AAC+ 64 kbps" group-title="Rádios | Brasil",Radio Amigos do Sertanejo
 https://stm4.voxhd.com.br:7086/
-#EXTINF:-1 tvg-id="radio-5a2a4794-fbbc-4226-90af-39c80dd3c29b" tvg-logo="https://www.wix.com/favicon.ico" tvg-country="BR" tvg-language="português (brasil)" radio="true" x-tier="radio" x-codec="AAC+ 64 kbps" group-title="Rádios | Brasil",Rádio Amigos do Sertanejo
-https://stm10.voxhd.com.br:7846/
 #EXTINF:-1 tvg-id="radio-c34d5589-cc8c-445d-ace0-3a0a26576e0b" tvg-logo="https://www.animu.moe/wp-content/uploads/2021/10/cropped-cropped-cropped-cropped-Logo-nova-com-slogan-1-189x69.webp" tvg-country="BR" tvg-language="brazilian portuguese" radio="true" x-tier="radio" x-genre="anime, anime endings, anime openings" x-codec="MP3 192 kbps" group-title="Rádios | Brasil",Radio Animu [MP3 192Kbps]
 https://stream.animu.moe/192
 #EXTINF:-1 tvg-id="radio-a72e7bd3-72a5-462f-8bcd-edeeb60fb063" tvg-logo="https://animu.moe/favicon.ico" tvg-country="BR" tvg-language="brazilian portuguese" radio="true" x-tier="radio" x-genre="anime, anime openings, japanese anime soundtracks game jpop vgm ost" x-codec="MP3 320 kbps" group-title="Rádios | Brasil",Radio Animu [MP3 320Kbps]
@@ -1570,8 +1431,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeiran
 https://stm23.xcast.com.br:11284/stream
 #EXTINF:-1 tvg-id="radio-354d8c7e-a490-4b67-bc23-dd719ea54c83" tvg-logo="https://img.radios.com.br/radio/lg/radio10410_1722854885.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="news, soccer" x-codec="AAC+ 64 kbps" group-title="Rádios | Brasil",Rádio Bandeirantes 90.9 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.m3u8?dist=radios.com.br
-#EXTINF:-1 tvg-id="radio-4d9b07cb-51a6-4389-97a3-4de5f8aac911" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="entertainment, news, sports" x-codec="FLV" group-title="Rádios | Brasil",Rádio Bandeirantes 90.9 FM
-https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC
 #EXTINF:-1 tvg-id="radio-9c16f0b1-7764-4264-8d33-68f3566c68ef" tvg-country="BR" tvg-language="português (brasil)" radio="true" x-tier="radio" x-genre="notícias" x-codec="AAC+ 64 kbps" group-title="Rádios | Brasil",Rádio BandNews RJ 90.3 FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_RJAAC.aac
 #EXTINF:-1 tvg-id="radio-56363d79-d9d7-40eb-9612-0ff1bcb0346a" tvg-logo="https://img.radios.com.br/radio/lg/radio24477_1579261235.jpg" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="news, sports" x-codec="FLV" group-title="Rádios | Brasil",Rádio BandNews SP 96.9 FM
@@ -1620,8 +1479,6 @@ http://s01.transmissaodigital.com:7120/stream
 https://stm22.xcast.com.br:8866/
 #EXTINF:-1 tvg-id="radio-b0d6222c-8bf8-4fe9-8666-e4b66f7a9057" tvg-country="BR" tvg-language="brazilian portuguese" radio="true" x-tier="radio" x-genre="sertaneja, sertanejo, sertanejo raiz" x-codec="AAC+ 128 kbps" group-title="Rádios | Brasil",Rádio Café Viola
 https://stm6.xcast.com.br:9328/?1685284162874
-#EXTINF:-1 tvg-id="radio-65631bce-f20e-4cda-a420-eb11bbe3aa5c" tvg-logo="https://www.radiocafeviola.com.br/images/radio-cafe-viola_spv0wft8.png" tvg-country="BR" radio="true" x-tier="radio" x-codec="AAC+ 128 kbps" group-title="Rádios | Brasil",Rádio Café Viola
-https://stm6.xcast.com.br:9328/
 #EXTINF:-1 tvg-id="radio-26ae7032-1659-4cea-ae09-0a30606a276e" tvg-country="BR" tvg-language="brazilian portuguese" radio="true" x-tier="radio" x-genre="pop music" x-codec="MP3 96 kbps" group-title="Rádios | Brasil",Rádio caiçara
 https://cast4.audiostream.com.br:2654/mp3
 #EXTINF:-1 tvg-id="radio-3c835bae-67a2-48d1-adf6-c1d967ad3d31" tvg-logo="https://public-rf-upload.minhawebradio.net/1952/favicon/bb8a3d7a6f6907b67bfd0b31ab9f1ff0.png" tvg-country="BR" radio="true" x-tier="radio" x-genre="gaúcha, nativa, pampa" x-codec="AAC+ 48 kbps" group-title="Rádios | Brasil",Rádio Campeira FM
@@ -1650,8 +1507,6 @@ https://centova.svdns.com.br:20111/stream
 https://stm6.xcast.com.br:7866/stream
 #EXTINF:-1 tvg-id="radio-3b58536e-8c1c-4f8a-b944-27dd4400a1a3" tvg-logo="https://dc701.4shared.com/img/zh0QflM_ge/s24/1a20fdcb808/512x512__1_?async&rand=0.8732736673507576" tvg-country="BR" tvg-language="português (brasil)" radio="true" x-tier="radio" x-genre="classic hip hop, neo soul, rnb" x-codec="AAC+ 32 kbps" group-title="Rádios | Brasil",Rádio Charme
 https://stm1.stmsrv.com:8546/
-#EXTINF:-1 tvg-id="radio-e020677b-ad8f-409f-a9d5-2a4592a69faa" tvg-logo="https://app.box.com/s/lup4s98pb04e1nbx7l6uaimd67nmqihq" tvg-country="BR" tvg-language="portugues do brasil" radio="true" x-tier="radio" x-genre="hiphop, rnb, soul" x-codec="AAC+ 32 kbps" group-title="Rádios | Brasil",Rádio Charme
-https://stm6.xcast.com.br:7988/stream
 #EXTINF:-1 tvg-id="radio-9ab23180-17de-11e8-ae97-52543be04c81" tvg-logo="https://radiocidade.fm/favicon.ico" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="brazilian music, contemporary, pop" x-codec="AAC+ 48 kbps" group-title="Rádios | Brasil",Rádio Cidade
 http://playerservices.streamtheworld.com/api/livestream-redirect/RADIOCIDADEAAC.aac
 #EXTINF:-1 tvg-id="radio-70bedac5-8e8b-4a49-9bdf-9a4f75defb49" tvg-logo="https://cp-1.owh.radio.br/static/uploads/owh_s35226/album_art.1790622456.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="popular" x-codec="AAC 96 kbps" group-title="Rádios | Brasil",RÁDIO CIDADE (SATÉLITE)
@@ -1884,8 +1739,6 @@ https://cast.youngtech.radio.br/listen/fundacaoculturaljlle/radio
 https://stream.zeno.fm/3hgez706e3quv?zs
 #EXTINF:-1 tvg-id="radio-faca1ae5-f170-4428-a0e7-b8ab6502f6bf" tvg-logo="https://img.radios.com.br/radio/lg/radio13492_1693568264.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="jornalismo" x-codec="AAC+ 96 kbps" group-title="Rádios | Brasil",Rádio Jornal 91.3 FM
 https://str1.streamhostpg.com.br:8124/stream
-#EXTINF:-1 tvg-id="radio-9c7a386f-8575-4f60-baae-f8c6db926fce" tvg-logo="https://img.radios.com.br/radio/lg/radio13492_1693568264.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="flashback, futebol, jornalismo(all news)" x-codec="AAC+ 96 kbps" group-title="Rádios | Brasil",Rádio Jornal 91.3 FM
-https://str1.streamhostpg.com.br:8124/stream?1771879202034
 #EXTINF:-1 tvg-id="radio-70d46b47-0f0e-4f37-a14a-310e5a06e23b" tvg-logo="https://img.radios.com.br/radio/lg/radio13488_1558098324.jpg" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="jornalismo(all news)" x-codec="UNKNOWN" group-title="Rádios | Brasil",Rádio Jornal de Recife 90.3 FM
 https://player-ne10-radiojornal-app.stream.uol.com.br/live/radiojornalrecifeapp_lsd.m3u8?vhost=player-ne10-radiojornal-app.stream.uol.com.br
 #EXTINF:-1 tvg-id="radio-8e9b5ba4-dcc1-4dad-8ddf-e7cc04c33a00" tvg-logo="https://img.radios.com.br/radio/lg/radio8829_1708517690.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="entertainment, journalism, music" x-codec="AAC 128 kbps" group-title="Rádios | Brasil",Rádio Jovem Pan 100.9 FM
@@ -2282,10 +2135,6 @@ https://radioverbodivino.com.br/radio.mp3
 https://radioverbodivino.com.br/leve.mp3
 #EXTINF:-1 tvg-id="radio-573ce430-2797-477e-b659-401a3a5c5023" tvg-logo="https://img.radios.com.br/radio/lg/radio14216_1768909187.png" tvg-country="BR" tvg-language="portuguese" radio="true" x-tier="radio" x-genre="debates e entrevistas, jornalismo(all news)" x-codec="UNKNOWN" group-title="Rádios | Brasil",Rádio Verdinha 92.5 FM
 https://jvcs2dtro0.zoeweb.tv/z18-live/stream/chunklist.m3u8
-#EXTINF:-1 tvg-id="radio-c371db98-d7af-46ed-b9d5-e749ac4e3c93" tvg-logo="https://verdinha.verdesmares.com.br/static/verdinha/assets/img/favicon/favicon-196x196.png" tvg-country="BR" tvg-language="português (brasil)" radio="true" x-tier="radio" x-genre="mix" x-codec="MP3 128 kbps" group-title="Rádios | Brasil",Rádio Verdinha 92.5 FM
-https://5a1c76baf08c0.streamlock.net/z18-live/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="radio-1ff111cc-4330-414c-a4d1-31d85a0746eb" tvg-country="BR" radio="true" x-tier="radio" x-codec="UNKNOWN" group-title="Rádios | Brasil",Rádio Videira - FM 102.9
-https://5a2b083e9f360.streamlock.net/trasvideira/trasvideira.stream/chunklist_w1032255440.m3u8
 #EXTINF:-1 tvg-id="radio-7503a23c-9855-41a1-887d-3c1ea10c2607" tvg-country="BR" radio="true" x-tier="radio" x-codec="UNKNOWN" group-title="Rádios | Brasil",Rádio Videira FM 102.9
 https://5a57bda70564a.streamlock.net/videiravideo/videiravideo.sdp/chunklist_w2105992852.m3u8
 #EXTINF:-1 tvg-id="radio-372e4555-def0-4848-bc68-fe567650801b" tvg-country="BR" radio="true" x-tier="radio" x-codec="AAC 133 kbps" group-title="Rádios | Brasil",Rádio Videira FM 88.5
@@ -2490,18 +2339,33 @@ https://stream.webradiobr.insidesign.com.br/listen/webradiobr/radio.mp3
 https://cast4.audiostream.com.br:2659/mp3
 #EXTINF:-1 tvg-id="radio-db9901ae-88a7-452a-a528-1f378dd817bf" tvg-logo="https://cdn.onlineradiobox.com/img/l/2/95782.v7.png" tvg-country="BR" tvg-language="brazilian portuguese" radio="true" x-tier="radio" x-genre="chr, contemporary hits radio, dance" x-codec="AAC 128 kbps" group-title="Rádios | Brasil",Z-top
 https://stream.zeno.fm/gzf0stmb2d0uv
+#EXTINF:-1 tvg-id="1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-name="Cinejornal: Getúlio Vargas em Rio Grande (1953)" tvg-logo="https://archive.org/services/img/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",Cinejornal: Getúlio Vargas em Rio Grande (1953)
+#EXTGRP:Filmes | Arquivos Históricos & Cinejornais
+https://archive.org/download/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs/Movie3_512kb.mp4
+#EXTINF:-1 tvg-id="1956-PosseDeJuscelinoKubitschek" tvg-name="Cinejornal: Posse de Juscelino Kubitschek (1956)" tvg-logo="https://archive.org/services/img/1956-PosseDeJuscelinoKubitschek" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",Cinejornal: Posse de Juscelino Kubitschek (1956)
+#EXTGRP:Filmes | Arquivos Históricos & Cinejornais
+https://archive.org/download/1956-PosseDeJuscelinoKubitschek/movie_512kb.mp4
+#EXTINF:-1 tvg-id="reportagens-bi-62" tvg-name="Final da Copa de 1962 (Chile): Pós-Jogo Histórico (1962)" tvg-logo="https://archive.org/services/img/reportagens-bi-62" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",Final da Copa de 1962 (Chile): Pós-Jogo Histórico (1962)
+#EXTGRP:Filmes | Arquivos Históricos & Cinejornais
+https://archive.org/download/reportagens-bi-62/reportagens%20bi%2062.mp4
+#EXTINF:-1 tvg-id="BrasilianasHumbertoMauro19451964" tvg-name="Brasilianas (1945)" tvg-logo="https://archive.org/services/img/BrasilianasHumbertoMauro19451964" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",Brasilianas (1945)
+#EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
+https://archive.org/download/BrasilianasHumbertoMauro19451964/Brasilianas%20%28Humberto%20Mauro%2C%201945-1964%29.mp4
+#EXTINF:-1 tvg-id="GangaBrutaHumbertoMauro1933Drama" tvg-name="Ganga Bruta (1933)" tvg-logo="https://archive.org/services/img/GangaBrutaHumbertoMauro1933Drama" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",Ganga Bruta (1933)
+#EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
+https://archive.org/download/GangaBrutaHumbertoMauro1933Drama/Ganga%20Bruta%20%28Humberto%20Mauro%2C%201933%2C%20Drama%29.mp4
+#EXTINF:-1 tvg-id="LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-name="Limite (1931)" tvg-logo="https://archive.org/services/img/LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-language="pt/silent" group-title="Filmes | Português" tvg-type="movie",Limite (1931)
+#EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
+https://archive.org/download/LimiteMrioPeixoto1931RioDeJaneiroDrama/Limite%20%28M%C3%A1rio%20Peixoto%2C%201931%2C%20Rio%20de%20Janeiro%2C%20Drama%29.mp4
+#EXTINF:-1 tvg-id="ODescobrimentoDoBrasilHumbertoMauro1937" tvg-name="O Descobrimento do Brasil (1937)" tvg-logo="https://archive.org/services/img/ODescobrimentoDoBrasilHumbertoMauro1937" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",O Descobrimento do Brasil (1937)
+#EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
+https://archive.org/download/ODescobrimentoDoBrasilHumbertoMauro1937/O%20Descobrimento%20do%20Brasil%20%28Humberto%20Mauro%2C%201937%29.mp4
 #EXTINF:-1 tvg-id="KKTV.ao@SD" tvg-name="KK TV" tvg-country="AO" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/jWOB0oU.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Português | Angola",KK TV
 https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MuzangalaTV.ao@SD" tvg-name="Muzangala TV" tvg-country="AO" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/fBeaJoS.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Português | Angola",Muzangala TV
 https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8
 #EXTINF:-1 tvg-id="TVZimbo.ao@SD" tvg-name="TV Zimbo" tvg-country="AO" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/SFD8CBh.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Português | Angola",TV Zimbo
 https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-chno="8813" tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="US" tvg-language="eng;spa;por" nexus-score="100" group-title="Português | Animação",Cartoon Network (1080p)
-https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us" tvg-chno="8814" tvg-name="Cartoon Network Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="US" tvg-language="por;spa" nexus-score="100" group-title="Português | Animação",Cartoon Network Latin America (1080p)
-http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkWesternEurope.uk" tvg-chno="10607" tvg-name="Cartoon Network Western Europe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="UK" tvg-language="eng;nld;nor;por;swe" nexus-score="100" group-title="Português | Animação",Cartoon Network Western Europe (576p)
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F327818589842dbaee1327c
 #EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us" tvg-chno="8815" tvg-name="Cartoonito Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" tvg-country="US" tvg-language="spa;por" nexus-score="100" group-title="Português | Animação",Cartoonito Latin America (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8
@@ -2513,14 +2377,6 @@ http://190.14.10.19:16000/play/a02d/index.m3u8
 http://138.121.15.230:9002/DREAMWORKS/index.m3u8
 #EXTINF:-1 tvg-id="Naruto.us" tvg-chno="9479" tvg-name="Naruto" tvg-logo="https://i.imgur.com/M8X3Kvc.png" tvg-country="US" tvg-language="por;deu;eng" nexus-score="100" group-title="Português | Animação",Naruto (1080p)
 https://d21vn5eki5qsdi.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="Tokusato.us" tvg-chno="10038" tvg-name="Tokusato" tvg-logo="https://i.imgur.com/tWpjXtl.png" tvg-country="US" tvg-language="por" nexus-score="100" group-title="Português | Cinema ao vivo",Tokusato
-https://jmp2.uk/plu-5ff608e60e2996000768c366.m3u8
-#EXTINF:-1 tvg-id="Tooncast.us" tvg-chno="10041" tvg-name="Tooncast" tvg-logo="https://i.imgur.com/3yXRbQy.png" tvg-country="US" tvg-language="por;spa;eng" nexus-score="100" group-title="Português | Animação",Tooncast (1080p)
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
-#EXTINF:-1 tvg-id="CartoonNetwork.us@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Português | Animação",Cartoon Network (United States) West (1080p) [Geo-blocked]
-http://212.5.144.156:8080/cartoon/index.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkWesternEurope.uk@Portugal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Português | Animação",Cartoon Network Western Europe Portugal (1080p)
-https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2672740913728a31b548ec
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Português | Animação",Disney Channel Latin America Mexico (720p)
 http://45.166.93.156:9999/play/a0f3/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@PanregionalHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Português | Animação",Disney Channel Latin America Panregional HD (1080p)
@@ -2529,27 +2385,19 @@ http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8
 https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at@BR" tvg-name="Red Bull TV (BR)" tvg-country="AT" tvg-language="Portuguese" tvg-logo="https://i.postimg.cc/8c78JM28/image.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Português | Esportes - Futebol",Red Bull TV (BR)
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us" tvg-chno="9008" tvg-name="Discovery Turbo Latin America" tvg-logo="https://i.imgur.com/1pQPxu3.png" tvg-country="US" tvg-language="por;spa" nexus-score="100" group-title="Português | Automobilismo",Discovery Turbo Latin America (1080p)
-http://38.134.250.110:8000/play/a01y/index.m3u8
 #EXTINF:-1 tvg-id="EbS.be@SD" tvg-name="EbS" tvg-country="BE" tvg-language="English;French;German;Italian;Spanish;Greek;Portuguese;Dutch;Danish;Finnish;Swedish;Czech;Estonian;Latvian;Lithuanian;Hungarian;Maltese;Polish;Slovak;Slovenian;Bulgarian;Romanian;Irish;Croatian;Ukrainian" tvg-logo="https://i.imgur.com/DIIRPNN.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Português | Belgium",EbS
 https://streams.prd.commavservices.eu/live/ebs/index.m3u8
-#EXTINF:-1 tvg-id="EbSPlus.be@SD" tvg-name="EbS+" tvg-country="BE" tvg-language="English;French;German;Italian;Spanish;Greek;Portuguese;Dutch;Danish;Finnish;Swedish;Czech;Estonian;Latvian;Lithuanian;Hungarian;Maltese;Polish;Slovak;Slovenian;Bulgarian;Romanian;Irish;Croatian;Macedonian;Serbian;Albanian;Bosnian" tvg-logo="https://i.imgur.com/7V012zQ.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Português | Belgium",EbS+
-https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
 #EXTINF:-1 tvg-id="MNTV.mz@SD" tvg-logo="https://mntv.co.mz/wp-content/uploads/2025/11/Prancheta-4_1-1.png" group-title="Português | Negócios",MNTV
 https://www.khuwemultimedia.com/hls/mntv/mntv.m3u8
 #EXTINF:-1 tvg-id="TVCidade.cv@SD" tvg-name="TV Cidade" tvg-country="CV" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/gmSu21X.jpg" x-tier="community" x-status="verified" x-quality="sd" group-title="Português | Cape Verde",TV Cidade
 https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us" tvg-chno="8923" tvg-name="Comedy Central Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" tvg-country="US" tvg-language="por;spa" nexus-score="100" group-title="Português | Comédia",Comedy Central Latin America (1080p)
 https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8
-#EXTINF:-1 tvg-id="FailArmy.us" tvg-chno="9077" tvg-name="FailArmy" tvg-logo="https://i.imgur.com/VIpQJxL.png" tvg-country="US" tvg-language="por;fra;deu;ita;eng;spa" nexus-score="100" group-title="Português | Comédia",FailArmy (720p)
-https://jmp2.uk/plu-5f1abf5fafb5ee0007d4d0ca.m3u8
 #EXTINF:-1 tvg-id="StarComedy.pt@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Star_Comedy_2024.svg/960px-Star_Comedy_2024.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Português | Comédia",Star Comedy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://znty.dyndns.org:5010/hls/foxcomedy.m3u8
 #EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us" tvg-chno="9106" tvg-name="Food Network Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" tvg-country="US" tvg-language="por;spa" nexus-score="100" group-title="Português | Culinária",Food Network Latin America (1080p)
 http://168.196.127.137:6001/play/a09v/index.m3u8
-#EXTINF:-1 tvg-id="History2LatinAmerica.us" tvg-chno="9210" tvg-name="History 2 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" tvg-country="US" tvg-language="por;spa" nexus-score="100" group-title="Português | Documentários",History 2 Latin America (1080p)
-http://181.225.190.242:8000/play/a023
 #EXTINF:-1 tvg-id="NatureTime.ca" tvg-chno="1001" tvg-name="NatureTime" tvg-logo="https://naturetimetv.com/wp-content/uploads/2023/05/NatureTime_white_Primary.png" tvg-country="CA" tvg-language="eng;por;spa;fra" nexus-score="100" group-title="Português | Documentários",NatureTime (1080p)
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="TelevisaoAcademica.mz" tvg-chno="10674" tvg-name="Televisao Academica" tvg-logo="https://i.imgur.com/YmxGoPW.png" tvg-country="MZ" tvg-language="por" nexus-score="100" group-title="Português | Educação",Televisao Academica (720p)
@@ -2560,8 +2408,6 @@ http://138.121.15.230:9002/A&E/index.m3u8
 http://185.227.34.179:8080/axn-white/index.m3u8
 #EXTINF:-1 tvg-id="AXNWhite.us@Portugal" tvg-logo="https://i.imgur.com/47IKxmt.png" group-title="Português | Entretenimento",AXN White (United States) Portugal (576p)
 http://188.115.15.121:8000/play/a01u
-#EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us" tvg-chno="9001" tvg-name="Discovery Channel Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-country="US" tvg-language="por;spa;eng" nexus-score="100" group-title="Português | Entretenimento",Discovery Channel Latin America (1080p)
-https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
 #EXTINF:-1 tvg-id="ELatinAmerica.us" tvg-chno="9041" tvg-name="E! Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" tvg-country="US" tvg-language="spa;por" nexus-score="100" group-title="Português | Entretenimento",E! Latin America (1080p)
 http://38.134.250.110:8000/play/a00x/index.m3u8
 #EXTINF:-1 tvg-id="FXLatinAmerica.us" tvg-chno="9129" tvg-name="FX Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" tvg-country="US" tvg-language="por;spa" nexus-score="100" group-title="Português | Entretenimento",FX Latin America (1080p)
@@ -2595,9 +2441,6 @@ https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RTP2.pt@HD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtp2_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="Português | TV geral",RTP 2 (720p) [Not 24/7]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="RTPAcores.pt@SD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpacores_2026.png" tvg-country="PT" tvg-language="por" group-title="Português | TV geral",RTP Açores (504p) [Not 24/7]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
-https://streaming-live.rtp.pt/liverepeater/smil:rtpacores.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RTPAcores.pt@HD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpacores_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="Português | TV geral",RTP Acores (720p) [Not 24/7]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8
@@ -2622,8 +2465,6 @@ https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_356
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-id="TVI.pt" tvg-chno="6556" tvg-name="TVI" tvg-logo="https://i.imgur.com/H9AZgJq.png" tvg-country="PT" tvg-language="por" nexus-score="100" group-title="Português | TV geral",TVI (720p)
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
-#EXTINF:-1 tvg-id="TVMInternacional.mz@SD" tvg-logo="https://i.imgur.com/fRV6p50.png" group-title="Português | TV geral",TVM Internacional (480p) [Not 24/7]
-http://online.tvm.co.mz:1935/live/smil:Channel2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="VPlusTVI.pt" tvg-chno="6559" tvg-name="V+ TVI" tvg-logo="https://i.imgur.com/HHHCHCT.png" tvg-country="PT" tvg-language="por" nexus-score="100" group-title="Português | TV geral",V+ TVI (720p)
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
 #EXTINF:-1 tvg-id="wedotvAmor.ch@INT" tvg-logo="https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png" tvg-country="CH" tvg-language="eng;spa;por" group-title="Português | TV geral",wedotv Amor (1080p)
@@ -2640,10 +2481,6 @@ http://151.80.18.177:86/Disney_Channel_HD/index.m3u8
 http://212.5.144.156:8080/jimjam/index.m3u8
 #EXTINF:-1 tvg-id="NickJrLatinAmerica.us" tvg-chno="9532" tvg-name="Nick Jr. Latin America" tvg-logo="https://i.imgur.com/KT4tdQs.png" tvg-country="US" tvg-language="spa;por;eng" nexus-score="100" group-title="Português | Infantil",Nick Jr. Latin America (1080p)
 https://cdnbarinas.tvzamora.com/nickjr/index.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.pt" tvg-chno="10605" tvg-name="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" tvg-country="PT" tvg-language="por" nexus-score="100" group-title="Português | Infantil",Nickelodeon
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F398241518529a84217dd1f
-#EXTINF:-1 tvg-id="Nickelodeon.pt@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="Português | Infantil",Nickelodeon (Portugal) (1080p)
-https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/398241518529a84217dd1f
 #EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx" tvg-chno="5548" tvg-name="Discovery Home & Health Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png" tvg-country="MX" tvg-language="por;spa" nexus-score="90" group-title="Português | Lifestyle",Discovery Home & Health Latin America (1080p)
 https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
 #EXTINF:-1 tvg-id="HGTVLatinAmerica.us" tvg-chno="9203" tvg-name="HGTV Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" tvg-country="US" tvg-language="por;spa" nexus-score="100" group-title="Português | Lifestyle",HGTV Latin America (1080p)
@@ -2656,8 +2493,6 @@ http://znty.dyndns.org:5010/hls/foxcrime.m3u8
 http://znty.dyndns.org:5010/hls/foxlife.m3u8
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-chno="10028" tvg-name="TLC Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" tvg-country="US" tvg-language="por;spa" nexus-score="100" group-title="Português | Lifestyle",TLC Latin America (1080p)
 https://cdnbarinas.tvzamora.com/tlc/index.m3u8
-#EXTINF:-1 tvg-id="AdrenalinaPuraTV.us" tvg-chno="8625" tvg-name="Adrenalina Pura TV" tvg-logo="https://i.imgur.com/Pvid2iH.png" tvg-country="US" tvg-language="por;spa" nexus-score="100" group-title="Português | Filmes",Adrenalina Pura TV (720p)
-https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8
 #EXTINF:-1 tvg-id="AMCEurope.uk" tvg-chno="8349" tvg-name="AMC Europe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" tvg-country="UK" tvg-language="bul;eng;pol;por;spa;ukr" nexus-score="100" group-title="Português | Filmes",AMC Europe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/amc_hun/index.m3u8
@@ -2665,8 +2500,6 @@ http://88.212.7.14/live/amc_hun/index.m3u8
 http://138.121.15.230:9002/AMC/index.m3u8
 #EXTINF:-1 tvg-id="AXN.pt" tvg-chno="6504" tvg-name="AXN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="PT" tvg-language="por" nexus-score="75" group-title="Português | Filmes",AXN
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F538838100d0590731cf6d
-#EXTINF:-1 tvg-id="AXN.pt@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="Português | Filmes",AXN (Portugal) (1080p)
-http://188.115.15.121:8000/play/a02z
 #EXTINF:-1 tvg-id="AXNMovies.pt" tvg-chno="6505" tvg-name="AXN Movies" tvg-logo="https://i.imgur.com/tJQckal.png" tvg-country="PT" tvg-language="por" nexus-score="100" group-title="Português | Filmes",AXN Movies (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://50.7.120.34:8080/AXN_BLACK/index.m3u8
@@ -2683,8 +2516,6 @@ http://znty.dyndns.org:5010/hls/foxm.m3u8
 https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8
 #EXTINF:-1 tvg-id="TVManaMocambique.mz@SD" tvg-name="TV Mana Mocambique" tvg-country="MZ" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/R5YrV5s.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Português | Mozambique",TV Mana Mocambique
 https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVManaMocambique.mz" tvg-name="TV Mana Mocambique" tvg-country="MZ" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/R5YrV5s.png" x-tier="community" x-status="verified" x-quality="sd" group-title="Português | Mozambique",TV Mana Mocambique
-https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/manifest.mpd
 #EXTINF:-1 tvg-id="TVM.mz@SD" tvg-name="TVM" tvg-country="MZ" tvg-language="Portuguese" group-title="Português | Mozambique",TVM
 https://stream.tvm.co.mz/hls/tvm/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMInternacional.mz" tvg-name="TVM Internacional" tvg-country="MZ" tvg-language="Portuguese" group-title="Português | Mozambique",TVM Internacional
@@ -2695,32 +2526,19 @@ https://tv2.fastcast4u.com:3310/live/famatvlive.m3u8
 https://streaming.onnethn.com/HTV/playlist.m3u8
 #EXTINF:-1 tvg-id="KuriakosMusic.pt" tvg-chno="6512" tvg-name="Kuriakos Music" tvg-logo="https://i.imgur.com/Zl40NYi.jpg" tvg-country="PT" tvg-language="por" nexus-score="100" group-title="Português | Música",Kuriakos Music (1080p)
 http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="MTVClassic.us" tvg-chno="9454" tvg-name="MTV Classic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/MTV_Classic_US.svg/960px-MTV_Classic_US.svg.png" tvg-country="US" tvg-language="por;eng;fra;spa" nexus-score="100" group-title="Português | Música",MTV Classic (720p)
-https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8
 #EXTINF:-1 tvg-id="NPCRadioeTV.pt" tvg-chno="6520" tvg-name="NPC Radio e TV" tvg-logo="https://i.imgur.com/mw1lYWE.png" tvg-country="PT" tvg-language="por" nexus-score="100" group-title="Português | Música",NPC Radio e TV (720p)
 https://stmv5.samcast.com.br/nasciparacantartv/nasciparacantartv/playlist.m3u8
-#EXTINF:-1 tvg-id="TraceBrazuca.fr@SD" tvg-logo="https://i.imgur.com/DFBocPu.png" tvg-country="FR" tvg-language="por" group-title="Português | Música",TRACE Brazuca (1080p)
-https://amg01131-tracetv-amg01131c4-stirr-us-4390.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TraceToca.fr" tvg-chno="3059" tvg-name="Trace Toca" tvg-logo="https://i.imgur.com/6SpWnBR.png" tvg-country="FR" tvg-language="por" nexus-score="100" group-title="Português | Música",Trace Toca (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://trace.plus
 https://channels.trace.plus/Traceprod/TOCA_hd/index.m3u8
-#EXTINF:-1 tvg-id="TraceUrban.fr@HD" tvg-logo="https://i.imgur.com/DLIbUMx.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Português | Música",Trace Urban HD (1080p)
-#EXTVLCOPT:http-referrer=https://trace.plus
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8
 #EXTINF:-1 tvg-id="CNNPortugal.pt" tvg-chno="6506" tvg-name="CNN Portugal" tvg-logo="https://i.imgur.com/bc6tYVZ.png" tvg-country="PT" tvg-language="por" nexus-score="100" group-title="Português | Notícias",CNN Portugal (720p)
 https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
-#EXTINF:-1 tvg-id="EuronewsPortuguese.fr" tvg-chno="2940" tvg-name="Euronews Portuguese" tvg-logo="https://provider-static.plex.tv/epg/cms/production/73b5e777-8a44-4def-8e33-be43f7f8177c/Logo_Euronews_stacked_white_on_portuguese_1500x1000rdxWHITE.png" tvg-country="FR" tvg-language="por" nexus-score="100" group-title="Português | Notícias",Euronews Portuguese (720p)
-https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
 #EXTINF:-1 tvg-id="EuronewsPortuguese.fr@SD" tvg-logo="https://i.imgur.com/8t9mdg9.png" tvg-country="FR" tvg-language="por" group-title="Português | Notícias",Euronews Portuguese (720p)
 https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="RTPNoticias.pt@SD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png" tvg-country="PT" tvg-language="por" group-title="Português | Notícias",RTP Noticias (504p) [Not 24/7]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://streaming-live.rtp.pt/livetvhlsDVR/rtpndvr.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="RTPNoticias.pt@HD" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0" group-title="Português | Notícias",RTP Noticias (720p) [Not 24/7]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
-https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SICNoticias.pt" tvg-chno="6536" tvg-name="SIC Noticias" tvg-logo="https://i.imgur.com/Gi6Q26M.png" tvg-country="PT" tvg-language="por" nexus-score="50" group-title="Português | Notícias",SIC Noticias (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0
 #EXTVLCOPT:http-referrer=https://sicnoticias.pt/
@@ -2733,14 +2551,8 @@ https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8
 https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
 #EXTINF:-1 tvg-id="KuriakosCine.pt@SD" tvg-name="Kuriakos Cine" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/CZViCwB.jpg" x-tier="community" x-status="verified" x-quality="1080p" group-title="Português | Portugal",Kuriakos Cine
 https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="KuriakosCine.pt" tvg-name="Kuriakos Cine" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/CZViCwB.jpg" x-tier="community" x-status="verified" x-quality="sd" group-title="Português | Portugal",Kuriakos Cine
-https://w2.manasat.com/kcine/kcine.smil/manifest.mpd
-#EXTINF:-1 tvg-id="KuriakosKids.pt" tvg-name="Kuriakos Kids" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/SRX6EPY.png" x-tier="community" x-status="verified" x-quality="sd" group-title="Português | Portugal",Kuriakos Kids
-https://w2.manasat.com/kkids/kkids.smil/manifest.mpd
 #EXTINF:-1 tvg-id="KuriakosTV.pt@SD" tvg-name="Kuriakos TV" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/xdAW0D5.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Português | Portugal",Kuriakos TV
 https://w1.manasat.com/ktv/smil:ktv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="KuriakosTV.pt" tvg-name="Kuriakos TV" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/xdAW0D5.png" x-tier="community" x-status="verified" x-quality="sd" group-title="Português | Portugal",Kuriakos TV
-https://w1.manasat.com/ktv/ktv.smil/manifest.mpd
 #EXTINF:-1 tvg-id="ManaIgrejaOnline.pt@SD" tvg-name="Mana Igreja Online" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/0IUvfcJ.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Português | Portugal",Mana Igreja Online
 https://w1.manasat.com/igrejaonline/smil:igrejaonline.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ONFM.pt@SD" tvg-name="ON FM" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://onfmwordpressfiles.ams3.digitaloceanspaces.com/wp-content/uploads/2023/03/17130121/logo-on-fm.png" x-tier="community" x-status="verified" x-quality="720p" group-title="Português | Portugal",ON FM
@@ -2751,14 +2563,8 @@ https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f
 https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMana1.pt@SD" tvg-name="TV Mana 1" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/6jNqpTP.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Português | Portugal",TV Mana 1
 https://w1.manasat.com/tvmana-1/smil:tvmana-1.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVMana1.pt" tvg-name="TV Mana 1" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/6jNqpTP.png" x-tier="community" x-status="verified" x-quality="sd" group-title="Português | Portugal",TV Mana 1
-https://w1.manasat.com/tvmana-1/smil:tvmana-1.smil/manifest.mpd
 #EXTINF:-1 tvg-id="TVMana2.pt@SD" tvg-name="TV Mana 2" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/VYNjVov.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Português | Portugal",TV Mana 2
 https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVMana2.pt" tvg-name="TV Mana 2" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/VYNjVov.png" x-tier="community" x-status="verified" x-quality="sd" group-title="Português | Portugal",TV Mana 2
-https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/manifest.mpd
-#EXTINF:-1 tvg-id="TVManaBrasil.pt" tvg-name="TV Mana Brasil" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/AFb712e.png" x-tier="community" x-status="verified" x-quality="sd" group-title="Português | Portugal",TV Mana Brasil
-https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/manifest.mpd
 #EXTINF:-1 tvg-id="WayTV.pt@SD" tvg-name="Way TV" tvg-country="PT" tvg-language="Portuguese" tvg-logo="https://i.ibb.co/gdpvKpS/cropped-Asset-1.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Português | Portugal",Way TV
 https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8
 #EXTINF:-1 tvg-id="AngelTV.in" tvg-chno="3786" tvg-name="Angel TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Angel-TV-hd-transparent.png" tvg-country="IN" tvg-language="eng;tam;zho;heb;ind;nep;por;rus;spa" nexus-score="100" group-title="Português | Religiosos",Angel TV (1080p)
@@ -2781,12 +2587,8 @@ https://w1.manasat.com/tvmana-english/smil:tvmana-english.smil/playlist.m3u8
 https://w1.manasat.com/tvmana-espanol/smil:tvmana-espanol.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVManaRusskiy.pt@SD" tvg-logo="https://i.imgur.com/fACHqmY.png" group-title="Português | Religiosos",TV Mana Russkiy (1080p)
 https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="DiscoveryScienceLatinAmerica.us" tvg-chno="9005" tvg-name="Discovery Science Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" tvg-country="US" tvg-language="por;spa" nexus-score="91" group-title="Português | Ciência",Discovery Science Latin America (1080p)
-https://cdnbarinas.tvzamora.com/dscience/index.m3u8
 #EXTINF:-1 tvg-id="AMCSeriesLatinAmerica.us" tvg-chno="8661" tvg-name="AMC Series Latin America" tvg-logo="https://amc-series.s3.amazonaws.com/menu/hbfen1Gom0_k1cyqi7rw4-amc-series-train-w.png" tvg-country="US" tvg-language="por;spa" nexus-score="100" group-title="Português | Séries",AMC Series Latin America (1080p)
 https://cdnbarinas.tvzamora.com/amcseries/index.m3u8
-#EXTINF:-1 tvg-id="MasterChef.us" tvg-chno="9383" tvg-name="MasterChef" tvg-logo="https://i.imgur.com/lOuySbz.png" tvg-country="US" tvg-language="por" nexus-score="100" group-title="Português | Séries",MasterChef
-https://jmp2.uk/plu-5e3ddbd27091820009f86dd9.m3u8
 #EXTINF:-1 tvg-id="TNTNovelas.us" tvg-chno="10035" tvg-name="TNT Novelas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png" tvg-country="US" tvg-language="por;spa" nexus-score="100" group-title="Português | Séries",TNT Novelas (1080p)
 http://181.78.79.131:8000/play/a0na
 #EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us" tvg-chno="10036" tvg-name="TNT Series Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" tvg-country="US" tvg-language="por;eng;spa" nexus-score="95" group-title="Português | Séries",TNT Series Latin America (1080p)
@@ -2806,8 +2608,6 @@ http://185.228.163.146:8000/play/a03z/index.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurosport2.fr@Portugal" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Português | Esportes",Eurosport 2 Portugal
 http://185.228.163.146:8000/play/a048/index.m3u8
-#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-chno="8432" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-country="UK" tvg-language="eng;fra;deu;spa;ita;por" nexus-score="100" group-title="Português | Esportes - Futebol",FIFA+ (720p)
-https://jmp2.uk/plu-660bfc4424e1d000085b5f93.m3u8
 #EXTINF:-1 tvg-id="SportTVPlus.pt@SD" tvg-logo="https://i.imgur.com/R5FZEW6.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Português | Esportes",Sport TV+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://znty.dyndns.org:5010/hls/sportv+.m3u8
@@ -2838,8 +2638,6 @@ https://cdnbarinas.tvzamora.com/space/index.m3u8
 http://15.204.246.24:8080/StudioUniversalHD/index.m3u8
 #EXTINF:-1 tvg-id="TCMLatinAmerica.us" tvg-chno="9959" tvg-name="TCM Latin America" tvg-logo="https://i.imgur.com/QpDkrmT.png" tvg-country="US" tvg-language="por;spa" nexus-score="100" group-title="Português | Undefined",TCM Latin America (1080p)
 http://181.78.14.26:4000/play/a04d/index.m3u8
-#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us" tvg-chno="10107" tvg-name="Universal TV Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png" tvg-country="US" tvg-language="por;spa" nexus-score="100" group-title="Português | Undefined",Universal TV Latin America (1080p)
-http://15.204.246.24:8080/UniversalHD/index.m3u8
 #EXTINF:-1 tvg-id="USANetworkLatinAmerica.us" tvg-chno="10112" tvg-name="USA Network Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" tvg-country="US" tvg-language="por;spa" nexus-score="100" group-title="Português | Undefined",USA Network Latin America (1080p)
 http://138.121.15.230:9002/USA/index.m3u8
 #EXTINF:-1 tvg-id="SBNTVGlobal.us@SD" tvg-name="SBN TV Global" tvg-country="US" tvg-language="English;Portuguese;Spanish" tvg-logo="https://i.imgur.com/NJu6oYB.png" x-tier="community" x-status="verified" x-quality="720p" group-title="Português | United States",SBN TV Global
@@ -2848,26 +2646,3 @@ https://watch.sardius.media/channels/Ea867F3e1F56B06/site_8D363D13Eb/live.m3u8
 https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-id="TNT.us@West" tvg-name="TNT (West)" tvg-country="US" tvg-language="English;Spanish;Portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" x-tier="community" x-status="verified" x-quality="720p" group-title="Português | United States",TNT (West)
 https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-name="Tooncast" tvg-country="US" tvg-language="Spanish;English;Portuguese" tvg-logo="https://i.imgur.com/3yXRbQy.png" x-tier="community" x-status="verified" x-quality="720p" group-title="Português | United States",Tooncast
-https://streaming.onnethn.com/TOONCAST/playlist.m3u8
-#EXTINF:-1 tvg-id="1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-name="Cinejornal: Getúlio Vargas em Rio Grande (1953)" tvg-logo="https://archive.org/services/img/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",Cinejornal: Getúlio Vargas em Rio Grande (1953)
-#EXTGRP:Filmes | Arquivos Históricos & Cinejornais
-https://archive.org/download/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs/Movie3_512kb.mp4
-#EXTINF:-1 tvg-id="1956-PosseDeJuscelinoKubitschek" tvg-name="Cinejornal: Posse de Juscelino Kubitschek (1956)" tvg-logo="https://archive.org/services/img/1956-PosseDeJuscelinoKubitschek" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",Cinejornal: Posse de Juscelino Kubitschek (1956)
-#EXTGRP:Filmes | Arquivos Históricos & Cinejornais
-https://archive.org/download/1956-PosseDeJuscelinoKubitschek/movie_512kb.mp4
-#EXTINF:-1 tvg-id="reportagens-bi-62" tvg-name="Final da Copa de 1962 (Chile): Pós-Jogo Histórico (1962)" tvg-logo="https://archive.org/services/img/reportagens-bi-62" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",Final da Copa de 1962 (Chile): Pós-Jogo Histórico (1962)
-#EXTGRP:Filmes | Arquivos Históricos & Cinejornais
-https://archive.org/download/reportagens-bi-62/reportagens%20bi%2062.mp4
-#EXTINF:-1 tvg-id="BrasilianasHumbertoMauro19451964" tvg-name="Brasilianas (1945)" tvg-logo="https://archive.org/services/img/BrasilianasHumbertoMauro19451964" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",Brasilianas (1945)
-#EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
-https://archive.org/download/BrasilianasHumbertoMauro19451964/Brasilianas%20%28Humberto%20Mauro%2C%201945-1964%29.mp4
-#EXTINF:-1 tvg-id="GangaBrutaHumbertoMauro1933Drama" tvg-name="Ganga Bruta (1933)" tvg-logo="https://archive.org/services/img/GangaBrutaHumbertoMauro1933Drama" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",Ganga Bruta (1933)
-#EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
-https://archive.org/download/GangaBrutaHumbertoMauro1933Drama/Ganga%20Bruta%20%28Humberto%20Mauro%2C%201933%2C%20Drama%29.mp4
-#EXTINF:-1 tvg-id="LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-name="Limite (1931)" tvg-logo="https://archive.org/services/img/LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-language="pt/silent" group-title="Filmes | Português" tvg-type="movie",Limite (1931)
-#EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
-https://archive.org/download/LimiteMrioPeixoto1931RioDeJaneiroDrama/Limite%20%28M%C3%A1rio%20Peixoto%2C%201931%2C%20Rio%20de%20Janeiro%2C%20Drama%29.mp4
-#EXTINF:-1 tvg-id="ODescobrimentoDoBrasilHumbertoMauro1937" tvg-name="O Descobrimento do Brasil (1937)" tvg-logo="https://archive.org/services/img/ODescobrimentoDoBrasilHumbertoMauro1937" tvg-language="pt" group-title="Filmes | Português" tvg-type="movie",O Descobrimento do Brasil (1937)
-#EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
-https://archive.org/download/ODescobrimentoDoBrasilHumbertoMauro1937/O%20Descobrimento%20do%20Brasil%20%28Humberto%20Mauro%2C%201937%29.mp4

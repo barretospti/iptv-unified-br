@@ -1,21 +1,42 @@
 {
-  "updated_utc": "2026-12-13T12:53:44.193009+00:00",
+  "updated_utc": "2026-12-13T13:00:44.807078+00:00",
   "counts": {
-    "playlist": 27463,
-    "brasil": 313,
-    "portugues": 1413,
-    "esportes": 462,
-    "lutas": 17,
-    "futebol": 27,
-    "cinema": 453,
-    "monitorados-respondendo": 35,
-    "filmes": 9010,
-    "series": 5067,
-    "infantil": 406,
-    "internacional": 26050,
-    "radios": 930
+    "playlist": 13079,
+    "brasil": 251,
+    "portugues": 1301,
+    "esportes": 401,
+    "lutas": 10,
+    "futebol": 26,
+    "cinema": 374,
+    "monitorados-respondendo": 29,
+    "verificados": 158,
+    "brasil-verificados": 111,
+    "filmes-pt": 7,
+    "series-pt": 0,
+    "vod-pt-confirmado": 0,
+    "vod-idioma-desconhecido": 1041,
+    "filmes": 1021,
+    "series": 27,
+    "infantil": 298,
+    "internacional": 11777,
+    "radios": 916
   },
   "sources": [
+    {
+      "source": "m3upt",
+      "state": "fresh",
+      "entries": 439
+    },
+    {
+      "source": "freecasthub",
+      "state": "fresh",
+      "entries": 107
+    },
+    {
+      "source": "public-classic-series",
+      "state": "fresh",
+      "entries": 26
+    },
     {
       "source": "doubo-lutas",
       "state": "fresh",
@@ -29,7 +50,7 @@
     {
       "source": "doubo-cinema",
       "state": "fresh",
-      "entries": 134
+      "entries": 133
     },
     {
       "source": "doubo-esportes",
@@ -44,7 +65,7 @@
     {
       "source": "doubo-documentarios",
       "state": "fresh",
-      "entries": 102
+      "entries": 92
     },
     {
       "source": "legal-free-live",
@@ -59,12 +80,12 @@
     {
       "source": "cattv-br",
       "state": "fresh",
-      "entries": 160
+      "entries": 136
     },
     {
       "source": "nexonic-br",
       "state": "fresh",
-      "entries": 88
+      "entries": 87
     },
     {
       "source": "doubo-br",
@@ -74,12 +95,12 @@
     {
       "source": "nexus-br",
       "state": "fresh",
-      "entries": 250
+      "entries": 227
     },
     {
       "source": "iptv-org-br",
       "state": "fresh",
-      "entries": 278
+      "entries": 240
     },
     {
       "source": "iptv-com-br",
@@ -89,52 +110,52 @@
     {
       "source": "iptv-org-por",
       "state": "fresh",
-      "entries": 364
+      "entries": 322
     },
     {
       "source": "nexonic-por",
       "state": "fresh",
-      "entries": 130
+      "entries": 127
     },
     {
       "source": "iptv-org-pt",
       "state": "fresh",
-      "entries": 70
+      "entries": 67
     },
     {
       "source": "public-br",
       "state": "fresh",
-      "entries": 10
+      "entries": 7
     },
     {
       "source": "public-pt-catalog",
       "state": "fresh",
-      "entries": 154
+      "entries": 151
     },
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4362
+      "entries": 4336
     },
     {
       "source": "doubo-world",
       "state": "fresh",
-      "entries": 4007
+      "entries": 3994
     },
     {
       "source": "nexus-online",
       "state": "fresh",
-      "entries": 7857
+      "entries": 7598
     },
     {
       "source": "free-tv",
       "state": "fresh",
-      "entries": 2037
+      "entries": 2019
     },
     {
       "source": "iptv-org-world",
       "state": "fresh",
-      "entries": 10385
+      "entries": 10054
     },
     {
       "source": "legal-free-movies",
@@ -152,32 +173,24 @@
       "entries": 1
     },
     {
-      "source": "nexonic-movies",
-      "state": "fresh",
-      "entries": 6175
-    },
-    {
-      "source": "nexonic-series",
-      "state": "fresh",
-      "entries": 1063
-    },
-    {
-      "source": "nexus-movies",
-      "state": "fresh",
-      "entries": 2667
-    },
-    {
-      "source": "nexus-series",
-      "state": "fresh",
-      "entries": 4002
-    },
-    {
       "source": "nexonic-radio-br",
       "state": "fresh",
       "entries": 932
     }
   ],
-  "upstream_checked_entries": 9126,
+  "dedup": {
+    "importadas": 32420,
+    "excluidas_por_filtro": 0,
+    "duplicadas_removidas": 19341
+  },
+  "quality_audit": {
+    "testados_nesta_execucao": 240,
+    "testados_cache": 240,
+    "responderam": 132,
+    "vod_audio_pt_confirmado": 0,
+    "vod_legenda_pt_confirmada": 0
+  },
+  "upstream_checked_entries": 8205,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
   "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz"
 }
