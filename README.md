@@ -1,8 +1,10 @@
 # IPTV Unified BR
 
-Índice de links públicos de televisão e vídeo, sem hospedar ou retransmitir vídeo. Prioridade: Brasil, áudio português, legendas PT identificadas e outros idiomas. Sem garantia de disponibilidade geográfica, publicidade ou continuidade do sinal.
+Índice de links públicos de televisão e vídeo, sem hospedar ou retransmitir vídeo. Escopo: TV brasileira e filmes/séries com indicação de áudio ou legenda em português. Catálogo FAST brasileiro incluído, com publicidade original. Sem garantia de disponibilidade geográfica, publicidade ou continuidade do sinal.
 
 ## Listas
+
+A playlist principal usa cinco grupos: TV ao vivo, Esportes, Filmes, Séries e Infantil. Os grupos Filmes e Séries podem conter canais lineares (inclusive Kenan & Kel na Pluto TV Brasil) e VOD; canais lineares não permitem escolher episódios. As listas filmes-vod.m3u e series-vod.m3u contêm somente itens sob demanda. A edição brasileira do catálogo FAST não comprova individualmente a faixa de áudio. 
 
 Após a primeira execução bem-sucedida do workflow, os arquivos ficam em `public/` na branch main. Use a URL raw de `public/playlist.m3u` no OpenIPTV.
 
@@ -18,7 +20,7 @@ Atualização programada de seis em seis horas e por acionamento manual em Actio
 
 ## Fontes e critérios
 
-Fontes estão identificadas no código build.py. A lista busca transmissões oferecidas gratuitamente pelos titulares e projetos que declaram esse critério. Não inclui credenciais, DRM, sinais pagos deliberadamente ou canais identificados como Pluto TV. Algumas transmissões gratuitas têm comerciais próprios. A identificação de áudio/legendas depende dos metadados fornecidos. Se um titular solicitar retirada, abra uma issue indicando o canal e o endereço.
+Fontes estão identificadas no código build.py. A lista busca transmissões oferecidas gratuitamente pelos titulares e projetos que declaram esse critério. Não inclui credenciais, DRM ou sinais pagos deliberadamente. Pluto TV Brasil foi reincorporada por solicitação do usuário; outras regiões da Pluto permanecem excluídas. Algumas transmissões gratuitas têm comerciais próprios. A identificação de áudio/legendas depende dos metadados fornecidos. Se um titular solicitar retirada, abra uma issue indicando o canal e o endereço.
 
 Referências para os canais prioritários:
 - [Futebol — Doubo](https://doubo.tv/en/football/)
