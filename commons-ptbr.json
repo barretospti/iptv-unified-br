@@ -518,5 +518,35 @@
     "author": "Video Game Story Time / music by Ross Budgen (CC BY 4.0)",
     "license": "https://creativecommons.org/licenses/by/3.0",
     "duration": 498
+  },
+  {
+    "title": "O Gabinete do Dr. Caligari (1920)",
+    "file": "The Cabinet of Dr. Caligari (1920).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/The_Cabinet_of_Dr._Caligari_%281920%29.webm",
+    "duration": 4527,
+    "author": "Robert Wiene",
+    "license": "Public domain",
+    "intertitles": true,
+    "translation": "caligari"
+  },
+  {
+    "title": "O Corcunda de Notre Dame (1923)",
+    "file": "The Hunchback of Notre Dame (Wallace Worsley, 1923).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/The_Hunchback_of_Notre_Dame_%28Wallace_Worsley%2C_1923%29.webm",
+    "duration": 6014,
+    "author": "Wallace Worsley",
+    "license": "Public domain",
+    "intertitles": true,
+    "translation": "notre-dame"
+  },
+  {
+    "title": "Sintel (2010)",
+    "file": "Sintel movie 4K.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Sintel_movie_4K.webm",
+    "duration": 888,
+    "author": "Durian Open Movie Team / Blender Foundation",
+    "license": "https://creativecommons.org/licenses/by/3.0/",
+    "intertitles": false,
+    "translation": "sintel"
   }
 ]

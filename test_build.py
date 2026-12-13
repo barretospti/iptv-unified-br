@@ -195,6 +195,19 @@ https://example.org/en.m3u8
         self.assertEqual(build.series_name("Taxi Season 1"),"Taxi")
         self.assertEqual(build.series_name("The Lone Ranger TV Show"),"The Lone Ranger")
 
+    def test_open_translations(self):
+        rows=[r for r in build.commons_catalog() if r.get("translation")]
+        self.assertTrue({"sintel","notre-dame","caligari"}<={r["translation"] for r in rows})
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        from unittest.mock import patch
+        with TemporaryDirectory() as folder,patch.object(build,"CACHE",Path(folder)):
+            self.assertEqual(build.commons_tracks(rows),len(rows))
+        for row in rows:
+            self.assertTrue(build.selected_for_brazil(row))
+            self.assertTrue(row["external_subtitle"]["url"].endswith(row["translation"]+".pt-BR.srt"))
+            self.assertIn("#EXTVLCOPT:sub-file="+row["external_subtitle"]["url"],row["extra"])
+
     def test_silent_film_intertitles(self):
         track="".join(f"{n}\n00:{minute:02d}:00,000 --> 00:{minute:02d}:02,000\nLetreiro\n\n"
                       for n,minute in enumerate(range(1,20,2),1))

@@ -627,6 +627,8 @@ def commons_catalog():
             r["commons_file"]=file
             r["duration"]=item["duration"]
             r["intertitles"]=item.get("intertitles",False)
+            if item.get("translation"):
+                r["translation"]=item["translation"]
             yield r
 
 def sufficient_track(text,duration,intertitles=False):
@@ -649,7 +651,7 @@ def commons_tracks(rows):
     try: cache=json.loads(path.read_text(encoding="utf8"))
     except (ValueError,OSError): cache={}
     now=time.time()
-    names={"TimedText:"+r["commons_file"]+".pt-br.srt":r for r in rows}
+    names={"TimedText:"+r["commons_file"]+".pt-br.srt":r for r in rows if not r.get("translation")}
     for name,r in names.items():
         if cache.get(name,{}).get("intertitles",False)!=r.get("intertitles",False):
             cache.pop(name,None)
@@ -670,6 +672,20 @@ def commons_tracks(rows):
     CACHE.mkdir(exist_ok=True)
     path.write_text(json.dumps(cache),encoding="utf8")
     count=0
+    for r in rows:
+        if not r.get("translation"): continue
+        name=r["translation"]
+        if not re.fullmatch(r"[a-z0-9-]+",name): raise ValueError("Nome de tradução inválido")
+        relative="legendas-livres/"+name+".pt-BR.srt"
+        text=(Path(__file__).parent/"public"/relative).read_text(encoding="utf8")
+        if not sufficient_track(text,r["duration"],r["intertitles"]):
+            raise ValueError("Tradução incompleta: "+name)
+        url="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/"+relative
+        r["external_subtitle"]={"language":"pt-br","url":url,"source":"https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres"}
+        r["sub"]=True
+        r["rank"]=2
+        r["extra"].append("#EXTVLCOPT:sub-file="+url)
+        count+=1
     for title,r in names.items():
         d=cache.get(title,{})
         if not d.get("ok") or now-d["time"]>14*86400: continue

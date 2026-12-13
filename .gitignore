@@ -3,6 +3,7 @@ __pycache__/
 .env
 .iptv-br-pessoal/
 *.srt
+!public/legendas-livres/*.pt-BR.srt
 *.vtt
 estado.json
 playlist-pessoal.m3u
