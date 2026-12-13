@@ -121,3 +121,5 @@ https://jmp2.uk/plu-6adb6eaf42f9ce5973b8945f.m3u8
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 channel-id="66b3af48d2d50d00083d6936" tvg-id="66b3af48d2d50d00083d6936" tvg-chno="134" tvg-name="Z Nation" tvg-logo="https://images.pluto.tv/channels/66b3af48d2d50d00083d6936/colorLogoPNG_1785430432127.png" group-title="Séries",Z Nation
 https://jmp2.uk/plu-66b3af48d2d50d00083d6936.m3u8
+#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:O_Pinhal.webm" author="Humberto Mauro / INCE" license="Public domain (Brazil)" group-title="Séries" tvg-type="series",Brasilianas: O Pinhal
+https://commons.wikimedia.org/wiki/Special:FilePath/O_Pinhal.webm

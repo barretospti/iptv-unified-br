@@ -275,6 +275,8 @@ https://isaocorp.cloudecast.com/playtv/index.m3u8
 http://200.194.238.229:8383/live/primer/playlist.m3u8
 #EXTINF:-1 tvg-id="RBATV.br" tvg-logo="https://i.imgur.com/ZWFxlU1.png" tvg-quality="720p" group-title="TV ao vivo",RBATV
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
+#EXTINF:-1 tvg-id="Record.br" tvg-logo="https://i.imgur.com/sz9gTTr.png" group-title="TV ao vivo",Record
+https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 #EXTINF:-1 tvg-id="RedeBrasil.br" tvg-logo="https://i.imgur.com/TXJKwzZ.png" tvg-quality="1080p" group-title="TV ao vivo",Rede Brasil
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="RedeCNTRiodeJaneiro.br" tvg-logo="https://i.imgur.com/jcasAmw.png" tvg-quality="720p" group-title="TV ao vivo",Rede CNT Rio de Janeiro
@@ -664,6 +666,10 @@ https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8
 http://79.127.238.228:14173
 #EXTINF:-1 tvg-id="TVParanaTurismo.br" tvg-logo="https://i.imgur.com/I6pKoBd.png" tvg-quality="720p" group-title="TV ao vivo",TV Parana Turismo
 http://200.189.113.201/hls/tve.m3u8
+#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:O_Pinhal.webm" author="Humberto Mauro / INCE" license="Public domain (Brazil)" group-title="Séries" tvg-type="series",Brasilianas: O Pinhal
+https://commons.wikimedia.org/wiki/Special:FilePath/O_Pinhal.webm
+#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:Lisetta_%28Luiz_Paulino_dos_Santos%2C_Alc%C3%A2ntara_Machado%29.webm" author="Luiz Paulino dos Santos / Cinemateca Brasileira" license="Public domain (Brazil)" group-title="Filmes" tvg-type="movie",Lisetta
+https://commons.wikimedia.org/wiki/Special:FilePath/Lisetta_%28Luiz_Paulino_dos_Santos%2C_Alc%C3%A2ntara_Machado%29.webm
 #EXTINF:-1 tvg-id="1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-name="Cinejornal: Getúlio Vargas em Rio Grande (1953)" tvg-logo="https://archive.org/services/img/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-language="pt" group-title="Filmes" tvg-type="movie",Cinejornal: Getúlio Vargas em Rio Grande (1953)
 #EXTGRP:Filmes | Arquivos Históricos & Cinejornais
 https://archive.org/download/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs/Movie3_512kb.mp4

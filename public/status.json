@@ -1,28 +1,36 @@
 {
-  "updated_utc": "2026-12-13T13:03:53.436809+00:00",
+  "updated_utc": "2026-12-13T13:06:41.004694+00:00",
   "counts": {
-    "playlist": 433,
+    "playlist": 437,
     "brasil": 425,
-    "portugues": 433,
+    "portugues": 437,
     "esportes": 16,
     "lutas": 3,
     "futebol": 6,
     "cinema": 31,
     "monitorados-respondendo": 14,
-    "verificados": 339,
-    "brasil-verificados": 331,
-    "filmes-pt": 7,
-    "series-pt": 0,
+    "verificados": 342,
+    "brasil-verificados": 332,
+    "filmes-pt": 10,
+    "series-pt": 1,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 38,
-    "filmes-vod": 7,
-    "series": 61,
-    "series-vod": 0,
+    "filmes": 41,
+    "filmes-vod": 10,
+    "series": 62,
+    "series-vod": 1,
     "infantil": 35,
     "internacional": 0,
     "radios": 0,
     "grupos_principais": 5,
+    "grupos": {
+      "TV ao vivo": 283,
+      "Esportes": 16,
+      "Filmes": 41,
+      "Séries": 62,
+      "Infantil": 35
+    },
+    "resposta_confirmada_playlist": 342,
     "pluto_br": 182,
     "kenan_kel": 1
   },
@@ -186,22 +194,35 @@
       "source": "nexonic-radio-br",
       "state": "fresh",
       "entries": 932
+    },
+    {
+      "source": "commons-br",
+      "state": "curated",
+      "entries": 4
+    },
+    {
+      "source": "nexus-licensed-vod",
+      "state": "fresh",
+      "entries": 4689
     }
   ],
   "dedup": {
-    "importadas": 32607,
+    "importadas": 37300,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 19344,
-    "excluidas_por_escopo_idioma": 12830
+    "duplicadas_removidas": 1473,
+    "fora_escopo_previo": 28794,
+    "falhas_persistentes": 0,
+    "excluidas_por_escopo_idioma": 6596
   },
   "quality_audit": {
-    "testados_nesta_execucao": 62,
-    "testados_cache": 671,
-    "responderam": 454,
+    "testados_nesta_execucao": 135,
+    "testados_cache": 801,
+    "responderam": 1541,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
-  "upstream_checked_entries": 169,
+  "upstream_checked_entries": 168,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
-  "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz"
+  "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz",
+  "epg_brasil_alternativo": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"
 }

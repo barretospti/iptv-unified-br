@@ -1,4 +1,6 @@
 #EXTM3U x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz"
+#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:Lisetta_%28Luiz_Paulino_dos_Santos%2C_Alc%C3%A2ntara_Machado%29.webm" author="Luiz Paulino dos Santos / Cinemateca Brasileira" license="Public domain (Brazil)" group-title="Filmes" tvg-type="movie",Lisetta
+https://commons.wikimedia.org/wiki/Special:FilePath/Lisetta_%28Luiz_Paulino_dos_Santos%2C_Alc%C3%A2ntara_Machado%29.webm
 #EXTINF:-1 tvg-id="1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-name="Cinejornal: Getúlio Vargas em Rio Grande (1953)" tvg-logo="https://archive.org/services/img/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-language="pt" group-title="Filmes" tvg-type="movie",Cinejornal: Getúlio Vargas em Rio Grande (1953)
 #EXTGRP:Filmes | Arquivos Históricos & Cinejornais
 https://archive.org/download/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs/Movie3_512kb.mp4
@@ -20,3 +22,7 @@ https://archive.org/download/LimiteMrioPeixoto1931RioDeJaneiroDrama/Limite%20%28
 #EXTINF:-1 tvg-id="ODescobrimentoDoBrasilHumbertoMauro1937" tvg-name="O Descobrimento do Brasil (1937)" tvg-logo="https://archive.org/services/img/ODescobrimentoDoBrasilHumbertoMauro1937" tvg-language="pt" group-title="Filmes" tvg-type="movie",O Descobrimento do Brasil (1937)
 #EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
 https://archive.org/download/ODescobrimentoDoBrasilHumbertoMauro1937/O%20Descobrimento%20do%20Brasil%20%28Humberto%20Mauro%2C%201937%29.mp4
+#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:O_Quilombo_%C3%A9_o_Meu_Lugar_-_os_impactos_da_minera%C3%A7%C3%A3o_em_Oriximin%C3%A1.webm" author="Amazônia Real" license="https://creativecommons.org/licenses/by/3.0/" group-title="Filmes" tvg-type="movie",O Quilombo é o Meu Lugar (2018)
+https://commons.wikimedia.org/wiki/Special:FilePath/O_Quilombo_%C3%A9_o_Meu_Lugar_-_os_impactos_da_minera%C3%A7%C3%A3o_em_Oriximin%C3%A1.webm
+#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:Quilombo_Gurup%C3%A1_na_sombra_do_arrozal.webm" author="Amazônia Real" license="https://creativecommons.org/licenses/by/3.0/" group-title="Filmes" tvg-type="movie",Quilombo Gurupá na sombra do arrozal (2020)
+https://commons.wikimedia.org/wiki/Special:FilePath/Quilombo_Gurup%C3%A1_na_sombra_do_arrozal.webm

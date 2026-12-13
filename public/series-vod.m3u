@@ -1,1 +1,3 @@
 #EXTM3U x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz"
+#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:O_Pinhal.webm" author="Humberto Mauro / INCE" license="Public domain (Brazil)" group-title="Séries" tvg-type="series",Brasilianas: O Pinhal
+https://commons.wikimedia.org/wiki/Special:FilePath/O_Pinhal.webm

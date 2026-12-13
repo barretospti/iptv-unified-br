@@ -275,6 +275,8 @@ https://isaocorp.cloudecast.com/playtv/index.m3u8
 http://200.194.238.229:8383/live/primer/playlist.m3u8
 #EXTINF:-1 tvg-id="RBATV.br" tvg-logo="https://i.imgur.com/ZWFxlU1.png" tvg-quality="720p" group-title="TV ao vivo",RBATV
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
+#EXTINF:-1 tvg-id="Record.br" tvg-logo="https://i.imgur.com/sz9gTTr.png" group-title="TV ao vivo",Record
+https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 #EXTINF:-1 tvg-id="RedeBrasil.br" tvg-logo="https://i.imgur.com/TXJKwzZ.png" tvg-quality="1080p" group-title="TV ao vivo",Rede Brasil
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="RedeCNTRiodeJaneiro.br" tvg-logo="https://i.imgur.com/jcasAmw.png" tvg-quality="720p" group-title="TV ao vivo",Rede CNT Rio de Janeiro
@@ -725,8 +727,6 @@ https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8
 https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
 #EXTINF:-1 tvg-id="RCTVBrasil.br" tvg-chno="747" tvg-name="RCTV Brasil" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1776378749826-jef0fj1ekwq.png" tvg-country="BR" tvg-language="por" nexus-score="59" group-title="TV ao vivo",RCTV Brasil
 https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8
-#EXTINF:-1 tvg-id="Record.br" tvg-chno="748" tvg-name="Record" tvg-logo="https://i.imgur.com/sz9gTTr.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="TV ao vivo",Record (1080p)
-http://170.84.165.204/Record_HD/index.m3u8
 #EXTINF:-1 tvg-id="SBTCuiaba.br" tvg-chno="779" tvg-name="SBT Cuiaba" tvg-logo="https://i.imgur.com/EZJWQ3i.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="TV ao vivo",SBT Cuiaba (818p)
 https://video09.logicahost.com.br/sbtcuiaba/sbtcuiaba/playlist.m3u8
 #EXTINF:-1 tvg-id="SBTInterior.br" tvg-chno="780" tvg-name="SBT Interior" tvg-logo="https://i.imgur.com/IkZfa4j.png" tvg-country="BR" tvg-language="por" nexus-score="42" group-title="TV ao vivo",SBT Interior (720p)
@@ -855,6 +855,10 @@ http://cdn.tvmatic.net/facebook.m3u8
 http://cdn.tvmatic.net/funny.m3u8
 #EXTINF:-1 tvg-id="TVMaticTikTok.br" tvg-chno="906" tvg-name="TVMatic TikTok" tvg-logo="https://i.imgur.com/l5PBcKN.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="TV ao vivo",TVMatic TikTok (720p)
 http://cdn.tvmatic.net/tiktok.m3u8
+#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:O_Pinhal.webm" author="Humberto Mauro / INCE" license="Public domain (Brazil)" group-title="Séries" tvg-type="series",Brasilianas: O Pinhal
+https://commons.wikimedia.org/wiki/Special:FilePath/O_Pinhal.webm
+#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:Lisetta_%28Luiz_Paulino_dos_Santos%2C_Alc%C3%A2ntara_Machado%29.webm" author="Luiz Paulino dos Santos / Cinemateca Brasileira" license="Public domain (Brazil)" group-title="Filmes" tvg-type="movie",Lisetta
+https://commons.wikimedia.org/wiki/Special:FilePath/Lisetta_%28Luiz_Paulino_dos_Santos%2C_Alc%C3%A2ntara_Machado%29.webm
 #EXTINF:-1 tvg-id="1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-name="Cinejornal: Getúlio Vargas em Rio Grande (1953)" tvg-logo="https://archive.org/services/img/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-language="pt" group-title="Filmes" tvg-type="movie",Cinejornal: Getúlio Vargas em Rio Grande (1953)
 #EXTGRP:Filmes | Arquivos Históricos & Cinejornais
 https://archive.org/download/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs/Movie3_512kb.mp4
@@ -876,5 +880,9 @@ https://archive.org/download/LimiteMrioPeixoto1931RioDeJaneiroDrama/Limite%20%28
 #EXTINF:-1 tvg-id="ODescobrimentoDoBrasilHumbertoMauro1937" tvg-name="O Descobrimento do Brasil (1937)" tvg-logo="https://archive.org/services/img/ODescobrimentoDoBrasilHumbertoMauro1937" tvg-language="pt" group-title="Filmes" tvg-type="movie",O Descobrimento do Brasil (1937)
 #EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
 https://archive.org/download/ODescobrimentoDoBrasilHumbertoMauro1937/O%20Descobrimento%20do%20Brasil%20%28Humberto%20Mauro%2C%201937%29.mp4
+#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:O_Quilombo_%C3%A9_o_Meu_Lugar_-_os_impactos_da_minera%C3%A7%C3%A3o_em_Oriximin%C3%A1.webm" author="Amazônia Real" license="https://creativecommons.org/licenses/by/3.0/" group-title="Filmes" tvg-type="movie",O Quilombo é o Meu Lugar (2018)
+https://commons.wikimedia.org/wiki/Special:FilePath/O_Quilombo_%C3%A9_o_Meu_Lugar_-_os_impactos_da_minera%C3%A7%C3%A3o_em_Oriximin%C3%A1.webm
+#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:Quilombo_Gurup%C3%A1_na_sombra_do_arrozal.webm" author="Amazônia Real" license="https://creativecommons.org/licenses/by/3.0/" group-title="Filmes" tvg-type="movie",Quilombo Gurupá na sombra do arrozal (2020)
+https://commons.wikimedia.org/wiki/Special:FilePath/Quilombo_Gurup%C3%A1_na_sombra_do_arrozal.webm
 #EXTINF:-1 tvg-id="RedBullTV.at@BR" tvg-name="Red Bull TV (BR)" tvg-country="AT" tvg-language="Portuguese" tvg-logo="https://i.postimg.cc/8c78JM28/image.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Esportes",Red Bull TV (BR)
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
