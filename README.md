@@ -41,10 +41,16 @@ O catálogo Samsung confirma opções gratuitas, mas não é uma URL M3U indepen
 - A seleção de canais agora ocorre depois dos testes de resposta: versões que responderam têm preferência sobre URLs alternativas indisponíveis. A verificação de TV brasileira usa lotes de até 420 URLs por execução, com cache de 24 horas; VOD, até 100 por execução, com cache de 14 dias.
 - Links com pelo menos três falhas ao longo de dois dias são temporariamente omitidos e continuam elegíveis para novos testes. Erros indicativos de restrições geográficas não provocam essa exclusão.
 - A API VOD do IPTV Nexus é consultada diariamente, limitada a arquivos diretos do Internet Archive com licença Creative Commons ou indicação de domínio público e com filtro de português antes da publicação. A disponibilidade da API depende da fonte.
-- Quatro obras brasileiras foram cadastradas com atribuição e referência de licença no Wikimedia Commons. Os créditos são preservados nas entradas M3U.
+- Sete obras ou coletâneas brasileiras foram cadastradas com atribuição e referência de licença no Wikimedia Commons. Os créditos são preservados nas entradas M3U.
 - EPG alternativo brasileiro: https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml (a correspondência depende dos IDs dos canais).
 - Libreflix, Tela Brasil, Spcine Play, Mercado Play, Samsung TV Plus, Runtime, NetMovies e Plex são fontes potenciais de conteúdo gratuito, mas a existência de um catálogo gratuito não equivale à existência de uma playlist M3U compatível. Não são importados catálogos protegidos nem páginas HTML como se fossem mídia direta.
 - O arquivo status.json informa os resultados por categoria e o número de entradas efetivamente testadas. Testes HTTP e FFprobe não garantem reprodução integral nem disponibilidade regional.
+
+## Ampliação do catálogo BR
+
+A fonte Runtime BR é importada por uma lista explícita de IDs de canais brasileiros (até 12 candidatos por atualização). Os sinais em inglês e espanhol não entram. Runtime Ação, Crime, Romance, Comédia, CinEspanto e Família ficam no grupo Filmes; Tratamento de Choque e Runtime Series no grupo Séries; Toon Goggles em português no Infantil. A reprodução é verificada pelo mesmo processo das demais fontes.
+
+Foram acrescentados Fantasma por Acaso (1946), Os Bandeirantes (1940) e a coletânea Brasilianas (1945–1964), com referência de autoria e licença na origem. A coletânea é uma única entrada, não uma lista de episódios.
 
 ## Execução local
 ```sh
