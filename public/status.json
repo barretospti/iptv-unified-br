@@ -1,33 +1,33 @@
 {
-  "updated_utc": "2026-12-13T14:00:06.967840+00:00",
+  "updated_utc": "2026-12-13T14:04:37.362559+00:00",
   "counts": {
-    "playlist": 451,
+    "playlist": 498,
     "brasil": 435,
-    "portugues": 451,
+    "portugues": 498,
     "esportes": 16,
     "lutas": 3,
     "futebol": 6,
     "cinema": 33,
     "monitorados-respondendo": 17,
-    "verificados": 353,
+    "verificados": 355,
     "brasil-verificados": 341,
-    "filmes-pt": 14,
-    "series-pt": 1,
+    "filmes-pt": 37,
+    "series-pt": 25,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 14,
+    "filmes": 37,
     "canais-filmes": 38,
-    "filmes-vod": 14,
-    "vod-legendado-externo": 1,
-    "series": 1,
+    "filmes-vod": 37,
+    "vod-legendado-externo": 48,
+    "series": 25,
     "canais-series": 63,
-    "series-vod": 1,
+    "series-vod": 25,
     "infantil": 36,
     "internacional": 0,
     "radios": 0,
-    "legendas_externas": 1,
+    "legendas_externas": 48,
     "grupos_principais": 7,
-    "vod_total": 15,
+    "vod_total": 62,
     "canais_lineares": 436,
     "grupos": {
       "TV ao vivo": 283,
@@ -35,10 +35,10 @@
       "Canais de filmes": 38,
       "Canais de séries": 63,
       "Infantil": 36,
-      "Filmes": 14,
-      "Séries": 1
+      "Filmes": 37,
+      "Séries": 25
     },
-    "resposta_confirmada_playlist": 353,
+    "resposta_confirmada_playlist": 355,
     "pluto_br": 181,
     "runtime_br": 11,
     "kenan_kel": 1
@@ -223,32 +223,38 @@
       "source": "commons-international",
       "state": "curated",
       "entries": 3
+    },
+    {
+      "source": "commons-ptbr",
+      "state": "curated",
+      "entries": 51,
+      "tracks": 47
     }
   ],
   "dedup": {
-    "importadas": 37328,
+    "importadas": 37379,
     "excluidas_por_filtro": 0,
     "duplicadas_removidas": 1475,
     "fora_escopo_previo": 28804,
     "falhas_persistentes": 0,
-    "excluidas_por_escopo_idioma": 6598
+    "excluidas_por_escopo_idioma": 6602
   },
   "quality_audit": {
-    "testados_nesta_execucao": 100,
-    "testados_cache": 2413,
-    "responderam": 2158,
+    "testados_nesta_execucao": 56,
+    "testados_cache": 2469,
+    "responderam": 2213,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
-    "links_confirmados": 1,
-    "itens_consultados": 960
+    "links_confirmados": 48,
+    "itens_consultados": 1040
   },
   "opensubtitles": {
     "prioridades_pessoais": {
       "movie": 50,
-      "series": 0
+      "series": 3
     },
     "diagnostico_series": {
       "episodios_na_fonte": 3563,
@@ -274,11 +280,11 @@
     },
     "estado": "ok",
     "consultas_nesta_execucao": 80,
-    "requisicoes_http": 121,
+    "requisicoes_http": 118,
     "titulos_elegiveis": 2152,
-    "titulos_com_candidatas": 125,
+    "titulos_com_candidatas": 151,
     "candidatos_distintos_por_tipo": {
-      "movie": 97,
+      "movie": 108,
       "series": 3
     },
     "downloads": 0
@@ -290,18 +296,29 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 0,
+      "movie": 2,
       "series": 0
     },
     "faltam": {
-      "movie": 50,
+      "movie": 48,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 0,
+      "movie": 2,
       "series": 0
     },
-    "novos_titulos": [],
+    "novos_titulos": [
+      {
+        "titulo": "A Noite dos Mortos-Vivos (1968)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-13"
+      },
+      {
+        "titulo": "Aline Dykmans - Sheep Possible (2015)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-13"
+      }
+    ],
     "criterio": "VOD na playlist, resposta de midia positiva e evidencia de legenda PT-BR; series distintas, nao episodios. Sincronizacao integral nao garantida."
   },
   "upstream_checked_entries": 168,

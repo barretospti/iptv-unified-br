@@ -1,8 +1,8 @@
 [
   {
-    "titulo": "Night of the Living Dead (1968) - restored",
+    "titulo": "Night Of The Living Dead ( 1968) English FULL HD (1968)",
     "tipo": "movie",
-    "video": "https://archive.org/download/NightOfTheLivingDead1968-Restored/Notld1968Restoration-desktop.mp4",
+    "video": "https://archive.org/download/night-of-the-living-dead-1968-english/Night%20of%20the%20Living%20Dead%20(1968)%20English.mp4",
     "candidatas": [
       {
         "file_id": 4437713,
@@ -551,6 +551,36 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Bonanza public domain episodes - Episódio 2 - Bonanza s01e20",
+    "tipo": "series",
+    "video": "https://archive.org/download/Bonanza_pd/Bonanza%20s01e20.mp4",
+    "candidatas": [
+      {
+        "file_id": 1837685,
+        "idioma": "pt-br",
+        "arquivo": "Bonanza The Fear Merchants S01-E20(Os Comerciantes Receosos)",
+        "release": "Bonanza The Fear Merchants",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bonanza-the-fear-merchants",
+        "downloads": 819,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 20
+      },
+      {
+        "file_id": 8331690,
+        "idioma": "pt-br",
+        "arquivo": "S01E20 - The Fear Merchants",
+        "release": "S01E20.The Fear Merchants",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/s01e20-the-fear-merchants",
+        "downloads": 322,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 20
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "The Peanuts Movie (2015) (2015)",
     "tipo": "movie",
     "video": "https://archive.org/download/the-peanuts-movie-2015_202202/The%20Peanuts%20Movie%20(2015).ia.mp4",
@@ -688,6 +718,47 @@
         "hash_match": false,
         "temporada": null,
         "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Cosmos: A Personal Voyage [1980] - Episódio 1 - S01E01 - The Shores of the Cosmic Ocean",
+    "tipo": "series",
+    "video": "https://archive.org/download/cosmos_202209/S01E01%20-%20The%20Shores%20of%20the%20Cosmic%20Ocean.mp4",
+    "candidatas": [
+      {
+        "file_id": 2090703,
+        "idioma": "pt-br",
+        "arquivo": "Carl Sagans Cosmos 1x01 - The Shores of the Cosmic Ocean",
+        "release": "Carl Sagan's Cosmos 1x01 - The Shores of the Cosmic Ocean",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/carl-sagan-s-cosmos-1x01-the-shores-of-the-cosmic-ocean",
+        "downloads": 6594,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 1
+      },
+      {
+        "file_id": 2090184,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos - 1x01",
+        "release": "Cosmos - 1x01",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1x01",
+        "downloads": 2550,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 1
+      },
+      {
+        "file_id": 2090506,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos E01 - The Shores of the Cosmic Ocean - by Miauwrits",
+        "release": "Cosmos E01 - The Shores of the Cosmic Ocean - by Miauwrits",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-e01-the-shores-of-the-cosmic-ocean-by-miauwrits",
+        "downloads": 2259,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 1
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
@@ -911,6 +982,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "In Cold Blood (1967)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/in.-cold.-blood.-1967_202510/In.Cold.Blood.1967.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 641428,
+        "idioma": "pt-br",
+        "arquivo": "In Cold Blood",
+        "release": "In Cold Blood",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3629593-in-cold-blood",
+        "downloads": 2269,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 642557,
+        "idioma": "pt-br",
+        "arquivo": "In.Cold.Blood.1967.1080p.BluRay.x264-[YTS.AG]",
+        "release": "In.Cold.Blood.1967.1080p.BluRay.x264-[YTS.AG]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/in-cold-blood-1967-1080p-bluray-x264-yts-ag",
+        "downloads": 1766,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 641438,
+        "idioma": "pt-br",
+        "arquivo": "In.Cold.Blood[1967]DvDrip[Eng]",
+        "release": "In.Cold.Blood[1967]DvDrip[Eng]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3667887-in-cold-blood-1967-dvdrip-eng",
+        "downloads": 1053,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Horror Express (1972) (1972)",
     "tipo": "movie",
     "video": "https://archive.org/download/HorrorExpress1972/HorrorExpress.mp4",
@@ -944,6 +1056,47 @@
         "release": "Pánico en el Transiberiano - Eugenio Martín, Arnaud d'Usseau] (1972 BRC 1080p Dual Áudio Leg) - 6.5+",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/panico-en-el-transiberiano",
         "downloads": 380,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Killers (1946) (1946)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the-killers-1946_202511/The%20Killers%20(1946)/mp4/The%20Killers%20-%201946.mp4",
+    "candidatas": [
+      {
+        "file_id": 3575421,
+        "idioma": "pt-br",
+        "arquivo": "The.Killers.1946.1080p.BluRay.x264.YIFY",
+        "release": "The.Killers.1946.1080p.BluRay.x264.YIFY",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-killers-1946-1080p-bluray-x264-yify",
+        "downloads": 1855,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3574624,
+        "idioma": "pt-br",
+        "arquivo": "The Killers 1946 Dvdrip Xvid Fragment",
+        "release": "The.Killers.1946.DVDRip.XviD.FRAGMENT",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-killers-1946-dvdrip-xvid-fragment",
+        "downloads": 1688,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3575519,
+        "idioma": "pt-br",
+        "arquivo": "The.Killers.1946.720p.BluRay.x264.YIFY-por",
+        "release": "The.Killers.1946.720p.BluRay.x264.YIFY",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5913743-the-killers-1946-720p-bluray-x264-yify",
+        "downloads": 1408,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -1026,6 +1179,47 @@
         "release": "Shadow of a Doubt (Hitchcock, 1943)",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/shadow-of-a-doubt-hitchcock-1943",
         "downloads": 1042,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Scarlet Street (1945) (1945)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/scarlet-street-1945_202511/Scarlet%20Street%20(1945)/mp4/Scarlet%20Street%20-%201945.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 7340804,
+        "idioma": "pt-br",
+        "arquivo": "Scarlet Street 1945 (KINO Remastered edition) br",
+        "release": "Scarlet Street 1945 (KINO Remastered edition)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/scarlet-street-1945-kino-remastered-edition",
+        "downloads": 1510,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 302790,
+        "idioma": "pt-br",
+        "arquivo": "Fritz Lang - Almas Perversas (Scarlet Street) (1945)",
+        "release": "ripada do dvd",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3136746-ripada-do-dvd",
+        "downloads": 1244,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 303655,
+        "idioma": "pt-br",
+        "arquivo": "Scarlet Street 1945 1080p BluRay x264 AAC - Ozlem",
+        "release": "Scarlet Street 1945 1080p BluRay x264 AAC - Ozlem",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6603128-scarlet-street-1945-1080p-bluray-x264-aac-ozlem",
+        "downloads": 961,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -1250,6 +1444,88 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "The Hitch Hiker (1953) (1953)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the-hitch-hiker-1953_202510/The%20Hitch-Hiker%20(1953)/The%20Hitch-Hiker%20-%201953.mp4",
+    "candidatas": [
+      {
+        "file_id": 3448005,
+        "idioma": "pt-br",
+        "arquivo": "The.Hitch-Hiker.1953.720p.Bluray.DTS.x264-GCJM",
+        "release": "The.Hitch-Hiker.1953.720p.Bluray.DTS.x264-GCJM",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5984623-the-hitch-hiker-1953-720p-bluray-dts-x264-gcjm",
+        "downloads": 1011,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3447718,
+        "idioma": "pt-br",
+        "arquivo": "Ida.Lupino.The.Hitch-Hiker.1953.DVDrip.XviD.AC3.MKO.PT-BR",
+        "release": "Ida.Lupino.The.Hitch-Hiker.1953.DVDrip.XviD.AC3.MKO",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/ida-lupino-the-hitch-hiker-1953-dvdrip-xvid-ac3-mko",
+        "downloads": 957,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 7054323,
+        "idioma": "pt-br",
+        "arquivo": "The.Hitch-Hiker.1953.REPACK.REMASTERED.1080p.BluRay.x264-USURY",
+        "release": "The.Hitch-Hiker.1953.REPACK.REMASTERED.1080p.BluRay.x264-USURY",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-hitch-hiker-1953-repack-remastered-1080p-bluray-x264-usury",
+        "downloads": 363,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Victim (1961) (1961)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/victim-1961_202506/Victim%20(1961).mp4",
+    "candidatas": [
+      {
+        "file_id": 3691689,
+        "idioma": "pt-br",
+        "arquivo": "Victim.1961.720p.BluRay.x264",
+        "release": "Victim.1961.720p.BluRay.x264.YIFY",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5852950-victim-1961-720p-bluray-x264-yify",
+        "downloads": 1009,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3691563,
+        "idioma": "pt-br",
+        "arquivo": "MEU PASSADO ME CONDENA_Victim.1961",
+        "release": "Victim",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/4189189-victim",
+        "downloads": 723,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3691647,
+        "idioma": "pt-br",
+        "arquivo": "Victim.1961.720p.WEB-DL",
+        "release": "Victim.1961.720p.WEB-DL.H264-HULU",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/victim-1961-720p-web-dl-h264-hulu",
+        "downloads": 275,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "The Fallen Idol (1948) (1948)",
     "tipo": "movie",
     "video": "https://archive.org/download/the.fallen.idol.1948/The%20Fallen%20Idol%20(1948)/mp4/the.fallen.idol.1948.ia.mp4",
@@ -1358,6 +1634,88 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "The Red House (1947) (1947)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-red.-house.-1947/The%20Red%20House%20(1947)/The.Red.House.1947.mp4",
+    "candidatas": [
+      {
+        "file_id": 440676,
+        "idioma": "pt-br",
+        "arquivo": "The Red House (La Casa Roja_ Delmer Daves_ 1947)",
+        "release": "The Red House (1947)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-red-house-1947",
+        "downloads": 804,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4786473,
+        "idioma": "pt-br",
+        "arquivo": "The.Red.House.1947.720p.BluRay.x264-.YTS.AM",
+        "release": "The Red House (1947) [BluRay] [720p] [YTS.AM]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-red-house-1947-bluray-720p-yts-am",
+        "downloads": 549,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 440706,
+        "idioma": "pt-br",
+        "arquivo": "The_Red_House",
+        "release": "The_Red_House",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the_red_house",
+        "downloads": 405,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Scarlet Claw (1944) (1944)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-scarlet.-claw.-1944/The%20Scarlet%20Claw%20(1944)/The.Scarlet.Claw.1944.mp4",
+    "candidatas": [
+      {
+        "file_id": 4556908,
+        "idioma": "pt-br",
+        "arquivo": "The.Scarlet.Claw.1944.1080p.BluRay.x264-[YTS.AG]",
+        "release": "The.Scarlet.Claw.1944.1080p.BluRay.x264-[YTS.AG]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-scarlet-claw-1944-1080p-bluray-x264-yts-ag",
+        "downloads": 696,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4556777,
+        "idioma": "pt-br",
+        "arquivo": "Sherlock Holmes - The Scarlet Claw (1944) DVDRip (SiRiUs sHaRe)",
+        "release": "Sherlock Holmes - The Scarlet Claw (1944) DVDRip (SiRiUs sHaRe)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/sherlock-holmes-the-scarlet-claw-1944-dvdrip-sirius-share",
+        "downloads": 552,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4556862,
+        "idioma": "pt-br",
+        "arquivo": "The Scarlet Claw (1944)",
+        "release": "The.Scarlet.Claw.1944",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-scarlet-claw-1944",
+        "downloads": 285,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Impact (1949)",
     "tipo": "movie",
     "video": "https://archive.org/download/Impact_1949/Impact.mp4",
@@ -1391,6 +1749,36 @@
         "release": "Impact (1949)",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/13715332-impact-1949",
         "downloads": 15,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Road House (1948) (1948)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/road-house-1948/Road%20House%20(1948).mp4",
+    "candidatas": [
+      {
+        "file_id": 4263011,
+        "idioma": "pt-br",
+        "arquivo": "Road House [Richard Widmark] (1948) DVDRip Oldies",
+        "release": "Road House [Richard Widmark] (1948) DVDRip Oldies",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/road-house-richard-widmark-1948-dvdrip-oldies",
+        "downloads": 607,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4262950,
+        "idioma": "pt-br",
+        "arquivo": "Road House.1948.DVDRip.XviD.ptbr",
+        "release": "Road House.1948.DVDRip.XviD.ptbr",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/road-house-1948-dvdrip-xvid-ptbr",
+        "downloads": 536,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -1457,17 +1845,39 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
-    "titulo": "The Great Flamarion (1945)",
+    "titulo": "Night Has a Thousand Eyes (1948) (1948)",
     "tipo": "movie",
-    "video": "https://archive.org/download/Great_Flamarion_1945/Great_Flamarion.mp4",
+    "video": "https://archive.org/download/night.-has.-a.-thousand.-eyes.-1948/Night%20Has%20A%20Thousand%20Eyes%20(1948)/mp4/Night.Has.A.Thousand.Eyes.1948.mp4",
     "candidatas": [
       {
-        "file_id": 677392,
+        "file_id": 4255523,
         "idioma": "pt-br",
-        "arquivo": "The Great Flamarion_ Anthony Mann_ 1945 - pt.br",
-        "release": "el gran flamarion (the great flamarion) dvdrip dual spanish english",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/el-gran-flamarion-the-great-flamarion-dvdrip-dual-spanish-english",
-        "downloads": 568,
+        "arquivo": "The night has a thousand eyes (1948). pt br subtitle",
+        "release": "THE NIGHT HAS A THOUSAND EYES",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-night-has-a-thousand-eyes",
+        "downloads": 578,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4255563,
+        "idioma": "pt-br",
+        "arquivo": "The night has a thousand eyes (1948). ptbr subtitles",
+        "release": "Night Has a Thousand Eyes (1948) John Farrow - Edward G. Robinson, Gail Russell, John Lund. SPANISH",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/night-has-a-thousand-eyes-1948-john-farrow-edward-g-robinson-gail-russell-john-lund-spanish",
+        "downloads": 455,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 7584653,
+        "idioma": "pt-br",
+        "arquivo": "John Farrow - Night Has a Thousand Eyes 1948",
+        "release": "Night.Has.A.Thousand.Eyes.1948.1080p.BluRay.x265-RARBG",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/night-has-a-thousand-eyes-1948-1080p-bluray-x265-rarbg",
+        "downloads": 219,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -1476,221 +1886,20 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
-    "titulo": "Jesse James' Women (1954)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/JesseJamesWoman/JesseJamesWoman.mp4",
+    "titulo": "Tower Prep - Complete Series - Episódio 1 - Part 1",
+    "tipo": "series",
+    "video": "https://archive.org/download/tower-prep-complete/Tower_Prep_S01E01_New_Kid.mp4",
     "candidatas": [
       {
-        "file_id": 958262,
+        "file_id": 3391613,
         "idioma": "pt-br",
-        "arquivo": "As Mulheres de Jesse James (Jesse James Women) 1954",
-        "release": "Jesse James Women",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/jesse-james-women",
-        "downloads": 543,
+        "arquivo": "Tower.Prep.S01E01.Pilot.HDTV.XviD-2HD",
+        "release": "Tower.Prep.S01E01.Pilot.HDTV.XviD-2HD",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/tower-prep-s01e01-pilot-hdtv-xvid-2hd",
+        "downloads": 541,
         "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "The Shanghai Gesture (1941)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/the-shanghai-gesture/The%20Shanghai%20Gesture.mp4",
-    "candidatas": [
-      {
-        "file_id": 4395680,
-        "idioma": "pt-br",
-        "arquivo": "Shanga_Gesture_JB",
-        "release": "The Shanghai Gesture",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/4415167-the-shanghai-gesture",
-        "downloads": 543,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 4395746,
-        "idioma": "pt-br",
-        "arquivo": "Josef.von.Sternberg.The.Shanghai.Gesture.[1941]",
-        "release": "Josef.von.Sternberg.The.Shanghai.Gesture.[1941]",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/josef-von-sternberg-the-shanghai-gesture-1941",
-        "downloads": 268,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 7385234,
-        "idioma": "pt-br",
-        "arquivo": "The Shanghai Gesture (Josef von Sternberg_ 1941).Pt.BR",
-        "release": "The Shanghai Gesture (Josef von Sternberg, 1941)",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-shanghai-gesture-josef-von-sternberg-1941",
-        "downloads": 156,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "Big House, U. S. A. ( 1955) (1955)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/bighouseu.s.a.1955_201909/Big%20House%2C%20U.S.A.%20(1955).mp4",
-    "candidatas": [
-      {
-        "file_id": 965786,
-        "idioma": "pt-br",
-        "arquivo": "Big.House.U.S.A..1955.1080p.Bluray.DTS.x264-GCJM",
-        "release": "Big.House.U.S.A..1955.1080p.Bluray.DTS.x264-GCJM",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/big-house-u-s-a-1955-1080p-bluray-dts-x264-gcjm",
-        "downloads": 489,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "The Brain That Wouldn't Die (1962)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/TheBrainThatWouldntDie_165/TheBrainThatWouldNotDie1962.mp4",
-    "candidatas": [
-      {
-        "file_id": 3649601,
-        "idioma": "pt-br",
-        "arquivo": "The.Brain.That.Wouldnt.Die.1962.1080p.BluRay.x264-[YTS.AG]",
-        "release": "The.Brain.That.Wouldn't.Die.1962.1080p.BluRay.x264-[YTS.AG]",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6934522-the-brain-that-wouldn-t-die-1962-1080p-bluray-x264-yts-ag",
-        "downloads": 481,
-        "hash_match": false
-      },
-      {
-        "file_id": 3649415,
-        "idioma": "pt-br",
-        "arquivo": "[Classic Sci-Fi ] The Brain that wouldnt Die (1962)",
-        "release": "[Classic Sci-Fi ] The Brain that wouldn't Die (1962)",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/classic-sci-fi-the-brain-that-wouldn-t-die-1962",
-        "downloads": 427,
-        "hash_match": false
-      },
-      {
-        "file_id": 3649504,
-        "idioma": "pt-br",
-        "arquivo": "The.Brain.That.Wouldnt.Die.1962.1080p.BluRay.x264-[YTS.AG]",
-        "release": "The.Brain.That.Wouldn't.Die.1962.1080p.BluRay.x264-[YTS.AG]",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-brain-that-wouldn-t-die-1962-1080p-bluray-x264-yts-ag",
-        "downloads": 320,
-        "hash_match": false
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "Esther and the King (1960)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/PublicdomainGalateaFilmandTitanusEstherandtheKing/Esther_and_the_King.mp4",
-    "candidatas": [
-      {
-        "file_id": 21825,
-        "idioma": "pt-br",
-        "arquivo": "Esther.and.the.King-1960-DVDRip.XviD.720x544-www.construindoaarca.com",
-        "release": "Esther.and.the.King-1960-DVDRip.XviD.720x544 SubRip",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/esther-and-the-king-1960-dvdrip-xvid-720x544-subrip",
-        "downloads": 445,
-        "hash_match": false
-      },
-      {
-        "file_id": 6651156,
-        "idioma": "pt-br",
-        "arquivo": "Esther and the King (1960) WEB-DL Oldies Dual-Audio",
-        "release": "Esther and the King (1960) WEB-DL Oldies Dual-Audio",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/esther-and-the-king-1960-web-dl-oldies-dual-audio",
-        "downloads": 194,
-        "hash_match": false
-      },
-      {
-        "file_id": 6651140,
-        "idioma": "pt-br",
-        "arquivo": "Esther.and.the.King.1960.DVDRip.x264-HANDJOB",
-        "release": "Esther.and.the.King.1960.DVDRip.x264-HANDJOB",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/esther-and-the-king-1960-dvdrip-x264-handjob",
-        "downloads": 180,
-        "hash_match": false
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "The Sheik (1921)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/TheSheik/TheSheik.mp4",
-    "candidatas": [
-      {
-        "file_id": 3283672,
-        "idioma": "pt-br",
-        "arquivo": "TheSheik_1921",
-        "release": "The Sheik",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3686423-the-sheik",
-        "downloads": 445,
-        "hash_match": false
-      },
-      {
-        "file_id": 3283712,
-        "idioma": "pt-br",
-        "arquivo": "The Sheik - 1921",
-        "release": "The.sheik.1921",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-sheik-1921",
-        "downloads": 265,
-        "hash_match": false
-      },
-      {
-        "file_id": 3283719,
-        "idioma": "pt-br",
-        "arquivo": "The Sheik (George Melford_ 1921)",
-        "release": "The Sheik (George Melford, 1921)",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-sheik-george-melford-1921",
-        "downloads": 205,
-        "hash_match": false
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "Invisible Ghost (1941)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/InvisibleGhost1941/Invisible-Ghost.mp4",
-    "candidatas": [
-      {
-        "file_id": 659676,
-        "idioma": "pt-br",
-        "arquivo": "O Fantasma Invisivel (Invisible Ghost)",
-        "release": "Invisible Ghost",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/invisible-ghost",
-        "downloads": 437,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "Quicksand (1950)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/Quicksand_clear/Quicksand.mp4",
-    "candidatas": [
-      {
-        "file_id": 1449893,
-        "idioma": "pt-br",
-        "arquivo": "Quicksand (1950) - 0042869",
-        "release": "Quicksand",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5686034-quicksand",
-        "downloads": 431,
-        "hash_match": false
+        "temporada": 1,
+        "episodio": 1
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"

@@ -855,6 +855,36 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Bonanza public domain episodes - Episódio 14 - Bonanza s01e32",
+    "tipo": "series",
+    "video": "https://archive.org/download/Bonanza_pd/Bonanza%20s01e32.mp4",
+    "candidatas": [
+      {
+        "file_id": 1846058,
+        "idioma": "pt-br",
+        "arquivo": "bonanza.132.dvdrip.xvid-osiris",
+        "release": "bonanza",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/4694924-bonanza",
+        "downloads": 702,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 32
+      },
+      {
+        "file_id": 8331703,
+        "idioma": "pt-br",
+        "arquivo": "S01E32 - Death at Dawn",
+        "release": "S01E32.Death at Dawn",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/s01e32-death-at-dawn",
+        "downloads": 324,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 32
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Bonanza public domain episodes - Episódio 1 - Bonanza s01e19",
     "tipo": "series",
     "video": "https://archive.org/download/Bonanza_pd/Bonanza%20s01e19.mp4",
@@ -891,6 +921,77 @@
         "hash_match": false,
         "temporada": 1,
         "episodio": 19
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Bonanza public domain episodes - Episódio 15 - Bonanza s02e02",
+    "tipo": "series",
+    "video": "https://archive.org/download/Bonanza_pd/BonanzaS02e02.mp4",
+    "candidatas": [
+      {
+        "file_id": 1839782,
+        "idioma": "pt-br",
+        "arquivo": "Bonanza - S2e02 - The Mission",
+        "release": "Bonanza - S2e02 - The Mission",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bonanza-s2e02-the-mission",
+        "downloads": 657,
+        "hash_match": false,
+        "temporada": 2,
+        "episodio": 2
+      },
+      {
+        "file_id": 8360645,
+        "idioma": "pt-br",
+        "arquivo": "S02E02 - The Mission",
+        "release": "Bonanza.S02E02.The Mission",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bonanza-s02e02-the-mission-pt-br",
+        "downloads": 69,
+        "hash_match": false,
+        "temporada": 2,
+        "episodio": 2
+      },
+      {
+        "file_id": 12940519,
+        "idioma": "pt-br",
+        "arquivo": "S02E02 - The Mission",
+        "release": "S02E02 - The Mission",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/s02e02-the-mission",
+        "downloads": 7,
+        "hash_match": false,
+        "temporada": 2,
+        "episodio": 2
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Bonanza public domain episodes - Episódio 13 - Bonanza s01e31",
+    "tipo": "series",
+    "video": "https://archive.org/download/Bonanza_pd/Bonanza%20s01e31.mp4",
+    "candidatas": [
+      {
+        "file_id": 1848996,
+        "idioma": "pt-br",
+        "arquivo": "bonanza.131.dvdrip.xvid-osiris",
+        "release": "bonanza s1e31",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bonanza-s1e31",
+        "downloads": 640,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 31
+      },
+      {
+        "file_id": 8331702,
+        "idioma": "pt-br",
+        "arquivo": "S01E31 - Dark Star",
+        "release": "S01E31.Dark Star",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/s01e31-dark-star",
+        "downloads": 306,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 31
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
@@ -997,6 +1098,36 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Bonanza public domain episodes - Episódio 12 - Bonanza s01e30",
+    "tipo": "series",
+    "video": "https://archive.org/download/Bonanza_pd/Bonanza%20s01e30.mp4",
+    "candidatas": [
+      {
+        "file_id": 1839820,
+        "idioma": "pt-br",
+        "arquivo": "bonanza.130.dvdrip.xvid-osiris-por",
+        "release": "bonanza.130.dvdrip.xvid-osiris",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bonanza-130-dvdrip-xvid-osiris",
+        "downloads": 461,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 30
+      },
+      {
+        "file_id": 8331701,
+        "idioma": "pt-br",
+        "arquivo": "S01E30 - Feet of Clay",
+        "release": "S01E30.Feet of Clay",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/s01e30-feet-of-clay",
+        "downloads": 284,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 30
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Bonanza public domain episodes - Episódio 5 - Bonanza s01e23",
     "tipo": "series",
     "video": "https://archive.org/download/Bonanza_pd/Bonanza%20s01e23.mp4",
@@ -1087,6 +1218,25 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Bonanza public domain episodes - Episódio 19 - Bonanza s02e06",
+    "tipo": "series",
+    "video": "https://archive.org/download/Bonanza_pd/BonanzaS02e06.mp4",
+    "candidatas": [
+      {
+        "file_id": 8121330,
+        "idioma": "pt-br",
+        "arquivo": "S02E06 - Denver McKee",
+        "release": "Bonanza.S02E06.Denver McKee",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bonanza-s02e06-denver-mckee-pt-br",
+        "downloads": 363,
+        "hash_match": false,
+        "temporada": 2,
+        "episodio": 6
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Bonanza public domain episodes - Episódio 8 - Bonanza s01e26",
     "tipo": "series",
     "video": "https://archive.org/download/Bonanza_pd/Bonanza%20s01e26.mp4",
@@ -1117,6 +1267,82 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Bonanza public domain episodes - Episódio 18 - Bonanza s02e05",
+    "tipo": "series",
+    "video": "https://archive.org/download/Bonanza_pd/BonanzaS02e05.mp4",
+    "candidatas": [
+      {
+        "file_id": 8121324,
+        "idioma": "pt-br",
+        "arquivo": "S02E05 - The Hopefuls",
+        "release": "Bonanza.S02E05.The Hopefuls",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bonanza-s02e05-the-hopefuls-pt-br",
+        "downloads": 334,
+        "hash_match": false,
+        "temporada": 2,
+        "episodio": 5
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Bonanza public domain episodes - Episódio 16 - Bonanza s02e03",
+    "tipo": "series",
+    "video": "https://archive.org/download/Bonanza_pd/BonanzaS02e03.mp4",
+    "candidatas": [
+      {
+        "file_id": 8146427,
+        "idioma": "pt-br",
+        "arquivo": "S02E03 - Badge Without Honor",
+        "release": "S02E03.Badge Without Honor",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/s02e03-badge-without-honor",
+        "downloads": 329,
+        "hash_match": false,
+        "temporada": 2,
+        "episodio": 3
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Bonanza public domain episodes - Episódio 17 - Bonanza s02e04",
+    "tipo": "series",
+    "video": "https://archive.org/download/Bonanza_pd/BonanzaS02e04.mp4",
+    "candidatas": [
+      {
+        "file_id": 8121326,
+        "idioma": "pt-br",
+        "arquivo": "S02E04 - The Mill",
+        "release": "Bonanza.S02E04.The Mill",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bonanza-s02e04-the-mill-pt-br",
+        "downloads": 325,
+        "hash_match": false,
+        "temporada": 2,
+        "episodio": 4
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Bonanza public domain episodes - Episódio 23 - Bonanza s02e10",
+    "tipo": "series",
+    "video": "https://archive.org/download/Bonanza_pd/BonanzaS02e10.mp4",
+    "candidatas": [
+      {
+        "file_id": 8121375,
+        "idioma": "pt-br",
+        "arquivo": "S02E10 - The Last Viking",
+        "release": "Bonanza.S02E10.The Last Viking",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bonanza-s02e10-the-last-viking-pt-br",
+        "downloads": 321,
+        "hash_match": false,
+        "temporada": 2,
+        "episodio": 10
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Bonanza public domain episodes - Episódio 11 - Bonanza s01e29",
     "tipo": "series",
     "video": "https://archive.org/download/Bonanza_pd/Bonanza%20s01e29.mp4",
@@ -1131,6 +1357,93 @@
         "hash_match": false,
         "temporada": 1,
         "episodio": 29
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Bonanza public domain episodes - Episódio 24 - Bonanza s02e11",
+    "tipo": "series",
+    "video": "https://archive.org/download/Bonanza_pd/BonanzaS02e11.mp4",
+    "candidatas": [
+      {
+        "file_id": 8121376,
+        "idioma": "pt-br",
+        "arquivo": "S02E11 - The Trail Gang",
+        "release": "Bonanza.S02E11.The Trail Gang",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bonanza-s02e11-the-trail-gang-pt-br",
+        "downloads": 300,
+        "hash_match": false,
+        "temporada": 2,
+        "episodio": 11
+      },
+      {
+        "file_id": 1850080,
+        "idioma": "pt-br",
+        "arquivo": "Bonanza - S02e11 - The Trail Gang",
+        "release": "Bonanza - S02e11 - The Trail Gang",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bonanza-s02e11-the-trail-gang",
+        "downloads": 252,
+        "hash_match": false,
+        "temporada": 2,
+        "episodio": 11
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Bonanza public domain episodes - Episódio 20 - Bonanza s02e07",
+    "tipo": "series",
+    "video": "https://archive.org/download/Bonanza_pd/BonanzaS02e07.mp4",
+    "candidatas": [
+      {
+        "file_id": 8143333,
+        "idioma": "pt-br",
+        "arquivo": "S02E07 - Day of Reckoning",
+        "release": "Bonanza.S02E07.Day of Reckoning",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bonanza-s02e07-day-of-reckoning-pt-br",
+        "downloads": 290,
+        "hash_match": false,
+        "temporada": 2,
+        "episodio": 7
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Bonanza public domain episodes - Episódio 22 - Bonanza s02e09",
+    "tipo": "series",
+    "video": "https://archive.org/download/Bonanza_pd/BonanzaS02e09.mp4",
+    "candidatas": [
+      {
+        "file_id": 8309970,
+        "idioma": "pt-br",
+        "arquivo": "S02E09 - Breed of Violence",
+        "release": "Bonanza.S02E09.Breed of Violence",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bonanza-s02e09-breed-of-violence-pt-br",
+        "downloads": 282,
+        "hash_match": false,
+        "temporada": 2,
+        "episodio": 9
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Bonanza public domain episodes - Episódio 21 - Bonanza s02e08",
+    "tipo": "series",
+    "video": "https://archive.org/download/Bonanza_pd/BonanzaS02e08.mp4",
+    "candidatas": [
+      {
+        "file_id": 8309971,
+        "idioma": "pt-br",
+        "arquivo": "S02E08 - The Abduction",
+        "release": "Bonanza.S02E08.The Abduction",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bonanza-s02e08-the-abduction-pt-br",
+        "downloads": 279,
+        "hash_match": false,
+        "temporada": 2,
+        "episodio": 8
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
@@ -1437,6 +1750,47 @@
         "hash_match": false,
         "temporada": null,
         "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Cosmos: A Personal Voyage [1980] - Episódio 2 - S01E02 - One Voice in the Cosmic Fugue",
+    "tipo": "series",
+    "video": "https://archive.org/download/cosmos_202209/S01E02%20-%20One%20Voice%20in%20the%20Cosmic%20Fugue.mp4",
+    "candidatas": [
+      {
+        "file_id": 2084788,
+        "idioma": "pt-br",
+        "arquivo": "Carl Sagans Cosmos 1x02 - One Voice in the Cosmic Fugue",
+        "release": "Carl Sagan's Cosmos 1x02 - One Voice in the Cosmic Fugue",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/carl-sagan-s-cosmos-1x02-one-voice-in-the-cosmic-fugue",
+        "downloads": 4754,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 2
+      },
+      {
+        "file_id": 2084487,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos - 1x02",
+        "release": "Cosmos - 1x02",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1x02",
+        "downloads": 1629,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 2
+      },
+      {
+        "file_id": 7699145,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos (1980) - S01E02 - One Voice in the Cosmic Fugue (1080p x265 Silence)",
+        "release": "Cosmos (1980) - S01E02 - One Voice in the Cosmic Fugue (1080p x265 Silence)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1980-s01e02-one-voice-in-the-cosmic-fugue-1080p-x265-silence",
+        "downloads": 639,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 2
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
@@ -1947,6 +2301,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Scarlet Street (1945) (1945)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/scarlet-street-1945_202511/Scarlet%20Street%20(1945)/mp4/Scarlet%20Street%20-%201945.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 7340804,
+        "idioma": "pt-br",
+        "arquivo": "Scarlet Street 1945 (KINO Remastered edition) br",
+        "release": "Scarlet Street 1945 (KINO Remastered edition)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/scarlet-street-1945-kino-remastered-edition",
+        "downloads": 1510,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 302790,
+        "idioma": "pt-br",
+        "arquivo": "Fritz Lang - Almas Perversas (Scarlet Street) (1945)",
+        "release": "ripada do dvd",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3136746-ripada-do-dvd",
+        "downloads": 1244,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 303655,
+        "idioma": "pt-br",
+        "arquivo": "Scarlet Street 1945 1080p BluRay x264 AAC - Ozlem",
+        "release": "Scarlet Street 1945 1080p BluRay x264 AAC - Ozlem",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6603128-scarlet-street-1945-1080p-bluray-x264-aac-ozlem",
+        "downloads": 961,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Killer's Kiss (1955) (1955)",
     "tipo": "movie",
     "video": "https://archive.org/download/killerskiss1955_201908/Killer's%20Kiss%20(1955).mp4",
@@ -2163,6 +2558,88 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "The Hitch Hiker (1953) (1953)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the-hitch-hiker-1953_202510/The%20Hitch-Hiker%20(1953)/The%20Hitch-Hiker%20-%201953.mp4",
+    "candidatas": [
+      {
+        "file_id": 3448005,
+        "idioma": "pt-br",
+        "arquivo": "The.Hitch-Hiker.1953.720p.Bluray.DTS.x264-GCJM",
+        "release": "The.Hitch-Hiker.1953.720p.Bluray.DTS.x264-GCJM",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5984623-the-hitch-hiker-1953-720p-bluray-dts-x264-gcjm",
+        "downloads": 1011,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3447718,
+        "idioma": "pt-br",
+        "arquivo": "Ida.Lupino.The.Hitch-Hiker.1953.DVDrip.XviD.AC3.MKO.PT-BR",
+        "release": "Ida.Lupino.The.Hitch-Hiker.1953.DVDrip.XviD.AC3.MKO",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/ida-lupino-the-hitch-hiker-1953-dvdrip-xvid-ac3-mko",
+        "downloads": 957,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 7054323,
+        "idioma": "pt-br",
+        "arquivo": "The.Hitch-Hiker.1953.REPACK.REMASTERED.1080p.BluRay.x264-USURY",
+        "release": "The.Hitch-Hiker.1953.REPACK.REMASTERED.1080p.BluRay.x264-USURY",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-hitch-hiker-1953-repack-remastered-1080p-bluray-x264-usury",
+        "downloads": 363,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Victim (1961) (1961)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/victim-1961_202506/Victim%20(1961).mp4",
+    "candidatas": [
+      {
+        "file_id": 3691689,
+        "idioma": "pt-br",
+        "arquivo": "Victim.1961.720p.BluRay.x264",
+        "release": "Victim.1961.720p.BluRay.x264.YIFY",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5852950-victim-1961-720p-bluray-x264-yify",
+        "downloads": 1009,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3691563,
+        "idioma": "pt-br",
+        "arquivo": "MEU PASSADO ME CONDENA_Victim.1961",
+        "release": "Victim",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/4189189-victim",
+        "downloads": 723,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3691647,
+        "idioma": "pt-br",
+        "arquivo": "Victim.1961.720p.WEB-DL",
+        "release": "Victim.1961.720p.WEB-DL.H264-HULU",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/victim-1961-720p-web-dl-h264-hulu",
+        "downloads": 275,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "The Fallen Idol (1948) (1948)",
     "tipo": "movie",
     "video": "https://archive.org/download/the.fallen.idol.1948/The%20Fallen%20Idol%20(1948)/mp4/the.fallen.idol.1948.ia.mp4",
@@ -2271,6 +2748,88 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "The Red House (1947) (1947)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-red.-house.-1947/The%20Red%20House%20(1947)/The.Red.House.1947.mp4",
+    "candidatas": [
+      {
+        "file_id": 440676,
+        "idioma": "pt-br",
+        "arquivo": "The Red House (La Casa Roja_ Delmer Daves_ 1947)",
+        "release": "The Red House (1947)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-red-house-1947",
+        "downloads": 804,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4786473,
+        "idioma": "pt-br",
+        "arquivo": "The.Red.House.1947.720p.BluRay.x264-.YTS.AM",
+        "release": "The Red House (1947) [BluRay] [720p] [YTS.AM]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-red-house-1947-bluray-720p-yts-am",
+        "downloads": 549,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 440706,
+        "idioma": "pt-br",
+        "arquivo": "The_Red_House",
+        "release": "The_Red_House",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the_red_house",
+        "downloads": 405,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Scarlet Claw (1944) (1944)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-scarlet.-claw.-1944/The%20Scarlet%20Claw%20(1944)/The.Scarlet.Claw.1944.mp4",
+    "candidatas": [
+      {
+        "file_id": 4556908,
+        "idioma": "pt-br",
+        "arquivo": "The.Scarlet.Claw.1944.1080p.BluRay.x264-[YTS.AG]",
+        "release": "The.Scarlet.Claw.1944.1080p.BluRay.x264-[YTS.AG]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-scarlet-claw-1944-1080p-bluray-x264-yts-ag",
+        "downloads": 696,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4556777,
+        "idioma": "pt-br",
+        "arquivo": "Sherlock Holmes - The Scarlet Claw (1944) DVDRip (SiRiUs sHaRe)",
+        "release": "Sherlock Holmes - The Scarlet Claw (1944) DVDRip (SiRiUs sHaRe)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/sherlock-holmes-the-scarlet-claw-1944-dvdrip-sirius-share",
+        "downloads": 552,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4556862,
+        "idioma": "pt-br",
+        "arquivo": "The Scarlet Claw (1944)",
+        "release": "The.Scarlet.Claw.1944",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-scarlet-claw-1944",
+        "downloads": 285,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Impact (1949)",
     "tipo": "movie",
     "video": "https://archive.org/download/Impact_1949/Impact.mp4",
@@ -2353,6 +2912,36 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Road House (1948) (1948)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/road-house-1948/Road%20House%20(1948).mp4",
+    "candidatas": [
+      {
+        "file_id": 4263011,
+        "idioma": "pt-br",
+        "arquivo": "Road House [Richard Widmark] (1948) DVDRip Oldies",
+        "release": "Road House [Richard Widmark] (1948) DVDRip Oldies",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/road-house-richard-widmark-1948-dvdrip-oldies",
+        "downloads": 607,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4262950,
+        "idioma": "pt-br",
+        "arquivo": "Road House.1948.DVDRip.XviD.ptbr",
+        "release": "Road House.1948.DVDRip.XviD.ptbr",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/road-house-1948-dvdrip-xvid-ptbr",
+        "downloads": 536,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "The Young Land (1959)",
     "tipo": "movie",
     "video": "https://archive.org/download/YoungLand/YoungLand.mp4",
@@ -2403,6 +2992,47 @@
         "release": "Storm_in_a_Teacup_(1937)_mp4_1h26m12s",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/storm_in_a_teacup_-1937-_mp4_1h26m12s",
         "downloads": 33,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Night Has a Thousand Eyes (1948) (1948)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/night.-has.-a.-thousand.-eyes.-1948/Night%20Has%20A%20Thousand%20Eyes%20(1948)/mp4/Night.Has.A.Thousand.Eyes.1948.mp4",
+    "candidatas": [
+      {
+        "file_id": 4255523,
+        "idioma": "pt-br",
+        "arquivo": "The night has a thousand eyes (1948). pt br subtitle",
+        "release": "THE NIGHT HAS A THOUSAND EYES",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-night-has-a-thousand-eyes",
+        "downloads": 578,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4255563,
+        "idioma": "pt-br",
+        "arquivo": "The night has a thousand eyes (1948). ptbr subtitles",
+        "release": "Night Has a Thousand Eyes (1948) John Farrow - Edward G. Robinson, Gail Russell, John Lund. SPANISH",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/night-has-a-thousand-eyes-1948-john-farrow-edward-g-robinson-gail-russell-john-lund-spanish",
+        "downloads": 455,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 7584653,
+        "idioma": "pt-br",
+        "arquivo": "John Farrow - Night Has a Thousand Eyes 1948",
+        "release": "Night.Has.A.Thousand.Eyes.1948.1080p.BluRay.x265-RARBG",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/night-has-a-thousand-eyes-1948-1080p-bluray-x265-rarbg",
+        "downloads": 219,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -2509,6 +3139,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "House of Strangers (1949) (1949)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/house-of-strangers-1949_202511/House%20of%20Strangers%20(1949)/House%20of%20Strangers%20-%201949.mp4",
+    "candidatas": [
+      {
+        "file_id": 3546194,
+        "idioma": "pt-br",
+        "arquivo": "House of Strangers (1949)",
+        "release": "House of Strangers",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3654387-house-of-strangers",
+        "downloads": 535,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4771710,
+        "idioma": "pt-br",
+        "arquivo": "House.Of.Strangers.1949.720p.BluRay.x264-.YTS.AG",
+        "release": "House Of Strangers (1949) [YTS.AG]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/house-of-strangers-1949-yts-ag",
+        "downloads": 506,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3546161,
+        "idioma": "pt-br",
+        "arquivo": "House.of.Strangers.1949.FOX.FiLM.NOiR.DVDRip.XviD.AC3-C00LdUdE",
+        "release": "House.of.Strangers.1949.FOX.FiLM.NOiR.DVDRip.XviD.AC3-C00LdUdE",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/house-of-strangers-1949-fox-film-noir-dvdrip-xvid-ac3-c00ldude",
+        "downloads": 503,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Big House, U. S. A. ( 1955) (1955)",
     "tipo": "movie",
     "video": "https://archive.org/download/bighouseu.s.a.1955_201909/Big%20House%2C%20U.S.A.%20(1955).mp4",
@@ -2593,6 +3264,25 @@
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-brain-that-wouldn-t-die-1962-1080p-bluray-x264-yts-ag",
         "downloads": 320,
         "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Amazing Mr. X (1948) (1948)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-amazing.-mr..-x.-1948/The%20Amazing%20Mr.%20X%20(1948)/mp4/The.Amazing.Mr..X.1948.mp4",
+    "candidatas": [
+      {
+        "file_id": 7283718,
+        "idioma": "pt-br",
+        "arquivo": "The Amazing Mr X (1948) - 0040829",
+        "release": "The Amazing Mr X (1948)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-amazing-mr-x-1948",
+        "downloads": 458,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
@@ -2864,6 +3554,25 @@
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/as-you-like-it-1936-colorized-movie_shakespeare",
         "downloads": 7,
         "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Tower Prep - Complete Series - Episódio 2 - Part 2",
+    "tipo": "series",
+    "video": "https://archive.org/download/tower-prep-complete/Tower_Prep_S01E02_Monitored.mp4",
+    "candidatas": [
+      {
+        "file_id": 3389505,
+        "idioma": "pt-br",
+        "arquivo": "tower.prep.s01e02.hdtv.xvid-2hd",
+        "release": "tower.prep.s01e02.hdtv.xvid-2hd",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3983860-tower-prep-s01e02-hdtv-xvid-2hd",
+        "downloads": 359,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 2
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
@@ -3366,6 +4075,36 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Hold Back Tomorrow (1955) (1955)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/hold-back-tomorrow-1955/Hold%20Back%20Tomorrow%20(1955).mp4",
+    "candidatas": [
+      {
+        "file_id": 6722665,
+        "idioma": "pt-br",
+        "arquivo": "Hold.Back.Tomorrow.1955",
+        "release": "Hold.Back.Tomorrow.1955. XVID",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/hold-back-tomorrow-1955-br-betopessanha",
+        "downloads": 125,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 8490919,
+        "idioma": "pt-br",
+        "arquivo": "Hold.Back.Tomorrow.1955.1080p.BluRay.x264",
+        "release": "Hold.Back.Tomorrow.1955.1080p.BluRay.x264.AAC-LAMA",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/hold-back-tomorrow-1955-1080p-bluray-x264-aac-lama",
+        "downloads": 66,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Johnny O' Clock (1947)",
     "tipo": "movie",
     "video": "https://archive.org/download/JohnnyOClock1947_780/JohnnyOclock1947.mp4",
@@ -3622,6 +4361,25 @@
         "release": "Tourneur, Maurice-1920-The County Fair.pt.br",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/tourneur-maurice-1920-the-county-fair-pt-br",
         "downloads": 45,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Thirteenth Hour (1947) (1947)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.thirteenth.hour.1947/The%20Thirteenth%20Hour%20(1947)/mp4/the.thirteenth.hour.1947.mp4",
+    "candidatas": [
+      {
+        "file_id": 12065780,
+        "idioma": "pt-br",
+        "arquivo": "The Thirteenth hour 1947 YouTube",
+        "release": "The Thirteenth hour 1947 YouTube",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-thirteenth-hour-1947-youtube",
+        "downloads": 40,
         "hash_match": false,
         "temporada": null,
         "episodio": null
