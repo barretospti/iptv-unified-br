@@ -10,6 +10,8 @@ import os
 import re
 import unicodedata
 import urllib.request
+import urllib.error
+import time
 from pathlib import Path
 from urllib.parse import urlsplit, urljoin, quote, unquote, urlencode
 
@@ -195,7 +197,7 @@ def parse(body, source):
             br=scope=="br" or bool(re.search(r'(?i)(?:^|[,; ])BR(?:$|[,; ])',country)) or bool(re.search(r'\.br(?:@|$)',a.get("tvg-id",""),re.I))
             pt=scope=="pt" or bool(PT.search(langs)) or (br and k in ("live","radio"))
             dub=bool(re.search(r'(?i)\bdublado\b|\bdublagem\b',title))
-            sub=bool(PT.search(subs)) or bool(re.search(r'(?i)legendad[oa]s?\s*(?:em\s*)?(?:pt[- ]?br|portugu[eê]s)',title))
+            sub=bool(PTBR.search(subs)) or bool(re.search(r'(?i)legendad[oa]s?\s*(?:em\s*)?(?:pt[- ]?br|portugu[eê]s brasileiro)',title))
             rank=0 if br else 1 if PTBR.search(langs) or dub else 2 if sub else 3 if pt else 4
             quality=0
             for q,num in (("2160",2160),("4k",2160),("1080",1080),("720",720),("480",480)):
@@ -257,7 +259,7 @@ def media_evidence(r):
     audio=" ".join(a.get(k,"") for k in ("audio-language","audio-lang","tvg-language","language"))
     subs=" ".join(a.get(k,"") for k in ("subtitle-language","subtitle-lang","subtitles"))
     dub=bool(re.search(r"\bdublad[oa]s?\b|\bdublagem\b",norm(r["title"])))
-    sub=bool(PT.search(subs)) or r["sub"]
+    sub=bool(PTBR.search(subs)) or bool(re.search(r"\blegendad[oa]s?\s*(?:em\s*)?(?:pt[-_ ]?br|portugues brasileiro)\b",norm(r["title"])))
     native_brazilian = r["source"]=="public-pt-catalog" and "patrimonio do cinema brasileiro" in norm(r["group"])
     return bool(PT.search(audio)) or dub or native_brazilian, sub
 
@@ -311,7 +313,7 @@ def quality_audit(rows):
         r["checked_response"]=bool(d)
         r["persistent_failure"]=d.get("failures",0)>=3 and now-d.get("first_failure",now)>=2*86400 and not re.search(r"403|451|geo|restricted",d.get("response",""),re.I)
         r["audio_pt_confirmado"]=any(PT.fullmatch(x or "") for x in d.get("audio",[]))
-        r["legenda_pt_confirmada"]=any(PT.fullmatch(x or "") for x in d.get("legendas",[]))
+        r["legenda_pt_confirmada"]=any(PTBR.fullmatch(x or "") for x in d.get("legendas",[]))
         a,b=media_evidence(r)
         if r["kind"] in ("movie","series"):
             r["pt"]=a or r["audio_pt_confirmado"]
@@ -581,13 +583,14 @@ def archive_subtitle_candidates(media, metadata):
         match=re.fullmatch(re.escape(stem)+r"[._ -](pt[-_]?br|pt[-_]?pt|por[-_]?br|por|pt|portuguese|portugues)\.(srt|vtt)",name,re.I)
         if not match: continue
         lang=match.group(1).lower().replace("_","-")
-        lang="pt-br" if lang in ("ptbr","pt-br","por-br","porbr") else "pt"
+        if lang not in ("ptbr","pt-br","por-br","porbr"): continue
+        lang="pt-br"
         matches.append({"url":"https://archive.org/download/"+quote(item,safe="")+"/"+quote(name,safe="/"),"language":lang,"source":"https://archive.org/details/"+quote(item,safe="")})
     return sorted(matches,key=lambda x:x["language"]!="pt-br")
 
 def subtitle_audit(rows):
     CACHE.mkdir(exist_ok=True)
-    path=CACHE/"subtitle-links-v1.json"
+    path=CACHE/"subtitle-links-ptbr-v2.json"
     try: cache=json.loads(path.read_text(encoding="utf8"))
     except Exception: cache={}
     now=dt.datetime.now(dt.timezone.utc).timestamp()
@@ -600,7 +603,7 @@ def subtitle_audit(rows):
     def inspect(r):
         found=[]
         try:
-            if r.get("subtitle_candidate"): found=[r["subtitle_candidate"]]
+            if r.get("subtitle_candidate"): found=[r["subtitle_candidate"]] if r["subtitle_candidate"]["language"].lower()=="pt-br" else []
             else:
                 item=unquote(urlsplit(r["url"]).path).split("/",3)[2]
                 data=json.loads(fetch("https://archive.org/metadata/"+quote(item,safe=""),limit=4*1024*1024))
@@ -617,13 +620,13 @@ def subtitle_audit(rows):
     path.write_text(json.dumps(cache,ensure_ascii=False),encoding="utf8")
     for r in rows:
         track=cache.get(key(r),{}).get("track")
-        if track:
+        if track and track.get("language","").lower()=="pt-br":
             r["external_subtitle"]=track
             r["sub"]=True
             if not r["pt"]: r["rank"]=2
             r["extra"]=[x for x in r["extra"] if not x.lower().startswith("#extvlcopt:sub-file=")]
             r["extra"].append("#EXTVLCOPT:sub-file="+track["url"])
-    return {"consultados_nesta_execucao":len(candidates),"links_confirmados":sum(bool(v.get("track")) for v in cache.values()),"itens_consultados":len(cache)}
+    return {"consultados_nesta_execucao":len(candidates),"links_confirmados":sum(v.get("track",{}).get("language","").lower()=="pt-br" for v in cache.values()),"itens_consultados":len(cache)}
 
 def publish_subtitle_index(rows):
     records=[]
@@ -632,6 +635,94 @@ def publish_subtitle_index(rows):
         if t: records.append({"titulo":r["title"],"tipo":r["kind"],"video":r["url"],"legenda":t["url"],"idioma":t["language"],"fonte_legenda":t["source"],"licenca_video":r["attrs"].get("license",""),"fonte_video":r["attrs"].get("source-url","")})
     (OUT/"legendas.json").write_text(json.dumps(records,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     return records
+
+
+OS_BASE="https://api.opensubtitles.com/api/v1"
+def os_query(r):
+    title=r["title"].strip()
+    if r["kind"]=="movie":
+        m=re.fullmatch(r"(.+?)\s*\((18\d{2}|19\d{2}|20\d{2})\)\s*",title)
+        if not m: return None
+        return {"query":m[1],"year":int(m[2]),"type":"movie","languages":"pt-br"}
+    if r["kind"]=="series":
+        m=re.search(r"^(.*?)\s*[-–]?\s*S(\d{1,2})E(\d{1,3})\b",title,re.I)
+        if not m or not m[1].strip(" -"): return None
+        return {"query":m[1].strip(" -"),"season_number":int(m[2]),"episode_number":int(m[3]),"type":"episode","languages":"pt-br"}
+    return None
+
+def os_title_key(t):
+    return re.sub(r"[^a-z0-9]+"," ",norm(str(t or ""))).strip()
+
+def os_matches(params, data):
+    results=[]
+    for row in data.get("data",[]):
+        a=row.get("attributes",{})
+        f=a.get("feature_details",{})
+        if a.get("language","").lower()!="pt-br" or a.get("foreign_parts_only"): continue
+        if a.get("ai_translated") or a.get("machine_translated"): continue
+        if params["type"]=="movie":
+            if str(f.get("feature_type","")).lower()!="movie": continue
+            if os_title_key(f.get("title"))!=os_title_key(params["query"]) and os_title_key(f.get("movie_name"))!=os_title_key(params["query"]): continue
+            if str(f.get("year"))!=str(params["year"]): continue
+        else:
+            if str(f.get("feature_type","")).lower()!="episode": continue
+            if os_title_key(f.get("parent_title"))!=os_title_key(params["query"]): continue
+            if str(f.get("season_number"))!=str(params["season_number"]) or str(f.get("episode_number"))!=str(params["episode_number"]): continue
+        for file in a.get("files",[])[:1]:
+            file_id=file.get("file_id")
+            if not isinstance(file_id,int) or file_id<=0: continue
+            page=a.get("url","")
+            if not isinstance(page,str) or urlsplit(page).hostname not in ("www.opensubtitles.com","opensubtitles.com") or urlsplit(page).scheme!="https": page=""
+            results.append({"file_id":file_id,"idioma":"pt-br","arquivo":str(file.get("file_name",""))[:300],"release":str(a.get("release",""))[:300],"pagina":page,"downloads":a.get("download_count",0),"hash_match":bool(a.get("moviehash_match"))})
+    return sorted(results,key=lambda x:(not x["hash_match"],-int(x["downloads"] or 0)))[:3]
+
+def opensubtitles_audit(rows):
+    key=os.environ.get("OPENSUBTITLES_API_KEY","").strip()
+    ua=os.environ.get("OPENSUBTITLES_USER_AGENT","IPTVUnifiedBR v1.0").strip()
+    CACHE.mkdir(exist_ok=True)
+    path=CACHE/"opensubtitles-search-v1.json"
+    try: cache=json.loads(path.read_text(encoding="utf8"))
+    except Exception: cache={}
+    now=dt.datetime.now(dt.timezone.utc).timestamp()
+    pool={}
+    for r in rows:
+        # Search only the reviewed, licensed VOD candidates. A search hit does not
+        # establish sync with the exact video or permission to republish a subtitle.
+        if r["kind"] not in ("movie","series") or r["source"] not in ("nexus-licensed-vod","commons-international","commons-br"): continue
+        if r["pt"] or r["sub"] or r.get("persistent_failure"): continue
+        params=os_query(r)
+        if params: pool[r["url"]]=(r,params)
+    def cachekey(params): return json.dumps(params,sort_keys=True,ensure_ascii=False)
+    queue={}
+    for _,params in pool.values():
+        k=cachekey(params)
+        if now-cache.get(k,{}).get("time",0)>=30*86400: queue[k]=params
+    done=0
+    state="aguardando_api_key" if not key else "ok"
+    if key:
+        for k,params in list(queue.items())[:80]:
+            try:
+                url=OS_BASE+"/subtitles?"+urlencode(sorted(params.items()))
+                req=urllib.request.Request(url,headers={"Api-Key":key,"User-Agent":ua,"Accept":"application/json"})
+                with urllib.request.urlopen(req,timeout=8) as res:
+                    data=json.loads(res.read(2*1024*1024))
+                cache[k]={"time":now,"matches":os_matches(params,data)}
+                done+=1
+                time.sleep(0.25)
+            except urllib.error.HTTPError as e:
+                state="http_"+str(e.code)
+                if e.code in (401,403,406,429): break
+            except Exception:
+                state="erro_de_conexao"
+                break
+        path.write_text(json.dumps(cache,ensure_ascii=False),encoding="utf8")
+    records=[]
+    for r,params in pool.values():
+        hits=cache.get(cachekey(params),{}).get("matches",[])
+        if hits:
+            records.append({"titulo":r["title"],"tipo":r["kind"],"video":r["url"],"candidatas":hits,"estado":"sincronizacao_e_download_pendentes"})
+    (OUT/"opensubtitles-ptbr.json").write_text(json.dumps(records,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
+    return {"estado":state,"consultas_nesta_execucao":done,"titulos_elegiveis":len(pool),"titulos_com_candidatas":len(records),"downloads":0}
 
 def main():
     with cf.ThreadPoolExecutor(max_workers=8) as pool:
@@ -651,6 +742,7 @@ def main():
     if not any(r["br"] and r["kind"]=="live" for r in rows):
         raise SystemExit("No Brazilian live channels: preserving previous published playlists")
     OUT.mkdir(exist_ok=True)
+    os_report=opensubtitles_audit(candidates)
     rows.sort(key=lambda r:(r["rank"],not r["responded"],r["kind"]!="live",norm(r["group"]),norm(r["title"])))
     all_rows=rows
     rows=[r for r in all_rows if selected_for_brazil(r)]
@@ -695,7 +787,7 @@ def main():
     counts["runtime_br"]=sum(r["source"]=="runtime-br" for r in rows)
     counts["kenan_kel"]=sum(bool(re.search(r"kenan\s*(?:&|e|and)\s*kel",r["title"],re.I)) for r in rows)
     report={"updated_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
-      "counts":counts,"sources":[status for _,status in loaded],"dedup":dedup,"quality_audit":audit,"subtitle_audit":subtitles,
+      "counts":counts,"sources":[status for _,status in loaded],"dedup":dedup,"quality_audit":audit,"subtitle_audit":subtitles,"opensubtitles":os_report,
       "upstream_checked_entries":sum(r["checked"] for r in rows),
       "note":"Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
       "epg":EPG,"epg_brasil_alternativo":EPG_BR}
