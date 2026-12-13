@@ -241,14 +241,26 @@
   {
     "categoria": "Cinema",
     "canal": "Runtime Ação",
-    "encontrados": 0,
-    "resultados": []
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "Runtime Ação",
+        "fonte": "runtime-br",
+        "checagem": "manifesto_hls"
+      }
+    ]
   },
   {
     "categoria": "Cinema",
     "canal": "Runtime Comédia",
-    "encontrados": 0,
-    "resultados": []
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "Runtime Comédia",
+        "fonte": "runtime-br",
+        "checagem": "manifesto_hls"
+      }
+    ]
   },
   {
     "categoria": "Cinema",
@@ -259,11 +271,16 @@
   {
     "categoria": "Cinema",
     "canal": "MovieSphere",
-    "encontrados": 1,
+    "encontrados": 2,
     "resultados": [
       {
         "titulo": "MovieSphere by Lionsgate",
         "fonte": "pluto-br",
+        "checagem": "manifesto_hls"
+      },
+      {
+        "titulo": "Moviesphere Brazil",
+        "fonte": "runtime-br",
         "checagem": "manifesto_hls"
       }
     ]

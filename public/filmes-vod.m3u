@@ -1,4 +1,8 @@
 #EXTM3U x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz"
+#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:AS_Brasilianas_de_Humberto_Mauro%2C_1945_-1964.webm" author="Humberto Mauro / INCE" license="Public domain (Brazil)" group-title="Filmes" tvg-type="movie",Brasilianas (1945–1964) - coletânea
+https://commons.wikimedia.org/wiki/Special:FilePath/AS_Brasilianas_de_Humberto_Mauro%2C_1945_-1964.webm
+#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:Fantasma_Por_Acaso_%28Filme_Completo%29.webm" author="Moacyr Fenelon / Observatório da Cultura" license="Public domain (Brazil)" group-title="Filmes" tvg-type="movie",Fantasma por Acaso (1946)
+https://commons.wikimedia.org/wiki/Special:FilePath/Fantasma_Por_Acaso_%28Filme_Completo%29.webm
 #EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:Lisetta_%28Luiz_Paulino_dos_Santos%2C_Alc%C3%A2ntara_Machado%29.webm" author="Luiz Paulino dos Santos / Cinemateca Brasileira" license="Public domain (Brazil)" group-title="Filmes" tvg-type="movie",Lisetta
 https://commons.wikimedia.org/wiki/Special:FilePath/Lisetta_%28Luiz_Paulino_dos_Santos%2C_Alc%C3%A2ntara_Machado%29.webm
 #EXTINF:-1 tvg-id="1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-name="Cinejornal: Getúlio Vargas em Rio Grande (1953)" tvg-logo="https://archive.org/services/img/1953-GetulioVargasVisitaACidadeDeRioGrande-Rs" tvg-language="pt" group-title="Filmes" tvg-type="movie",Cinejornal: Getúlio Vargas em Rio Grande (1953)
@@ -24,5 +28,7 @@ https://archive.org/download/LimiteMrioPeixoto1931RioDeJaneiroDrama/Limite%20%28
 https://archive.org/download/ODescobrimentoDoBrasilHumbertoMauro1937/O%20Descobrimento%20do%20Brasil%20%28Humberto%20Mauro%2C%201937%29.mp4
 #EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:O_Quilombo_%C3%A9_o_Meu_Lugar_-_os_impactos_da_minera%C3%A7%C3%A3o_em_Oriximin%C3%A1.webm" author="Amazônia Real" license="https://creativecommons.org/licenses/by/3.0/" group-title="Filmes" tvg-type="movie",O Quilombo é o Meu Lugar (2018)
 https://commons.wikimedia.org/wiki/Special:FilePath/O_Quilombo_%C3%A9_o_Meu_Lugar_-_os_impactos_da_minera%C3%A7%C3%A3o_em_Oriximin%C3%A1.webm
+#EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:Os_Bandeirantes_%281940%29_-_FILME_COMPLETO.webm" author="Humberto Mauro / Historia do Cinema Brasileiro" license="https://creativecommons.org/licenses/by/3.0/" group-title="Filmes" tvg-type="movie",Os Bandeirantes (1940)
+https://commons.wikimedia.org/wiki/Special:FilePath/Os_Bandeirantes_%281940%29_-_FILME_COMPLETO.webm
 #EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:Quilombo_Gurup%C3%A1_na_sombra_do_arrozal.webm" author="Amazônia Real" license="https://creativecommons.org/licenses/by/3.0/" group-title="Filmes" tvg-type="movie",Quilombo Gurupá na sombra do arrozal (2020)
 https://commons.wikimedia.org/wiki/Special:FilePath/Quilombo_Gurup%C3%A1_na_sombra_do_arrozal.webm
