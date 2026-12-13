@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-13T13:11:16.143139+00:00",
+  "updated_utc": "2026-12-13T13:13:05.842785+00:00",
   "counts": {
-    "playlist": 453,
+    "playlist": 451,
     "brasil": 435,
-    "portugues": 453,
+    "portugues": 451,
     "esportes": 16,
     "lutas": 3,
     "futebol": 6,
@@ -11,24 +11,24 @@
     "monitorados-respondendo": 17,
     "verificados": 353,
     "brasil-verificados": 341,
-    "filmes-pt": 16,
+    "filmes-pt": 14,
     "series-pt": 1,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 54,
-    "filmes-vod": 16,
-    "vod-legendado-externo": 3,
+    "filmes": 52,
+    "filmes-vod": 14,
+    "vod-legendado-externo": 1,
     "series": 64,
     "series-vod": 1,
     "infantil": 36,
     "internacional": 0,
     "radios": 0,
-    "legendas_externas": 3,
+    "legendas_externas": 1,
     "grupos_principais": 5,
     "grupos": {
       "TV ao vivo": 283,
       "Esportes": 16,
-      "Filmes": 54,
+      "Filmes": 52,
       "Séries": 64,
       "Infantil": 36
     },
@@ -225,19 +225,26 @@
     "duplicadas_removidas": 1475,
     "fora_escopo_previo": 28804,
     "falhas_persistentes": 0,
-    "excluidas_por_escopo_idioma": 6596
+    "excluidas_por_escopo_idioma": 6598
   },
   "quality_audit": {
     "testados_nesta_execucao": 100,
-    "testados_cache": 1213,
-    "responderam": 968,
+    "testados_cache": 1313,
+    "responderam": 1068,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
-    "links_confirmados": 3,
-    "itens_consultados": 160
+    "links_confirmados": 1,
+    "itens_consultados": 80
+  },
+  "opensubtitles": {
+    "estado": "aguardando_api_key",
+    "consultas_nesta_execucao": 0,
+    "titulos_elegiveis": 1024,
+    "titulos_com_candidatas": 0,
+    "downloads": 0
   },
   "upstream_checked_entries": 168,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",

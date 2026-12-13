@@ -1,25 +1,5 @@
 [
   {
-    "titulo": "Elephants Dream (2006)",
-    "tipo": "movie",
-    "video": "https://commons.wikimedia.org/wiki/Special:FilePath/Elephants_Dream_1024.avi.to63.5w720vbr1760soft-targetabr112.ogv",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AElephants+Dream+1024.avi.to63.5w720vbr1760soft-targetabr112.ogv&lang=pt&trackformat=srt",
-    "idioma": "pt",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Elephants_Dream_1024.avi.to63.5w720vbr1760soft-targetabr112.ogv.pt.srt",
-    "licenca_video": "https://creativecommons.org/licenses/by/2.5/",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Elephants_Dream_1024.avi.to63.5w720vbr1760soft-targetabr112.ogv"
-  },
-  {
-    "titulo": "Sintel (2010)",
-    "tipo": "movie",
-    "video": "https://commons.wikimedia.org/wiki/Special:FilePath/Sintel_movie_-_Blender_Fondation.ogv",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASintel+movie+-+Blender+Fondation.ogv&lang=pt&trackformat=srt",
-    "idioma": "pt",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Sintel_movie_-_Blender_Fondation.ogv.pt.srt",
-    "licenca_video": "https://creativecommons.org/licenses/by/3.0/",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Sintel_movie_-_Blender_Fondation.ogv"
-  },
-  {
     "titulo": "Tears of Steel (2012)",
     "tipo": "movie",
     "video": "https://commons.wikimedia.org/wiki/Special:FilePath/Tears_of_Steel_in_4k_-_Official_Blender_Foundation_release.webm",

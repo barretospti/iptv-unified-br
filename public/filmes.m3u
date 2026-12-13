@@ -108,12 +108,6 @@ https://commons.wikimedia.org/wiki/Special:FilePath/O_Quilombo_%C3%A9_o_Meu_Luga
 https://commons.wikimedia.org/wiki/Special:FilePath/Os_Bandeirantes_%281940%29_-_FILME_COMPLETO.webm
 #EXTINF:-1 audio-language="pt-BR" tvg-country="BR" source-url="https://commons.wikimedia.org/wiki/File:Quilombo_Gurup%C3%A1_na_sombra_do_arrozal.webm" author="Amazônia Real" license="https://creativecommons.org/licenses/by/3.0/" group-title="Filmes" tvg-type="movie",Quilombo Gurupá na sombra do arrozal (2020)
 https://commons.wikimedia.org/wiki/Special:FilePath/Quilombo_Gurup%C3%A1_na_sombra_do_arrozal.webm
-#EXTINF:-1 author="Blender Foundation" license="https://creativecommons.org/licenses/by/2.5/" source-url="https://commons.wikimedia.org/wiki/File:Elephants_Dream_1024.avi.to63.5w720vbr1760soft-targetabr112.ogv" group-title="Filmes" tvg-type="movie",Elephants Dream (2006) [Legenda externa PT]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AElephants+Dream+1024.avi.to63.5w720vbr1760soft-targetabr112.ogv&lang=pt&trackformat=srt
-https://commons.wikimedia.org/wiki/Special:FilePath/Elephants_Dream_1024.avi.to63.5w720vbr1760soft-targetabr112.ogv
-#EXTINF:-1 author="Blender Foundation" license="https://creativecommons.org/licenses/by/3.0/" source-url="https://commons.wikimedia.org/wiki/File:Sintel_movie_-_Blender_Fondation.ogv" group-title="Filmes" tvg-type="movie",Sintel (2010) [Legenda externa PT]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASintel+movie+-+Blender+Fondation.ogv&lang=pt&trackformat=srt
-https://commons.wikimedia.org/wiki/Special:FilePath/Sintel_movie_-_Blender_Fondation.ogv
 #EXTINF:-1 author="Blender Foundation" license="https://creativecommons.org/licenses/by/3.0/" source-url="https://commons.wikimedia.org/wiki/File:Tears_of_Steel_in_4k_-_Official_Blender_Foundation_release.webm" group-title="Filmes" tvg-type="movie",Tears of Steel (2012) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ATears+of+Steel+in+4k+-+Official+Blender+Foundation+release.webm&lang=pt-br&trackformat=srt
 https://commons.wikimedia.org/wiki/Special:FilePath/Tears_of_Steel_in_4k_-_Official_Blender_Foundation_release.webm
