@@ -4,7 +4,13 @@ Leia primeiro [o progresso automático](public/PROGRESSO.md). Cada publicação 
 
 ## 13/12/2026
 
-Último ponto de trabalho na [segunda rodada](https://github.com/barretospti/iptv-unified-br/actions/runs/49118866780), às 11h04 de Brasília. A playlist passou de 451 para 498 itens. Das 51 edições avaliadas, 47 passaram na triagem das faixas PT-BR, com 23 filmes e 24 episódios de oito séries. Apenas dois filmes atingiram também o critério de resposta de mídia. Faltavam 48 filmes e 50 séries na meta. A verificação de mídia continua em rodadas, com pausa no limite HTTP 429. Os 34 testes passaram. A fila pessoal chegou a 50 filmes e três séries. A [primeira rodada](https://github.com/barretospti/iptv-unified-br/actions/runs/49118401191) já tinha 50 filmes.
+**Prioridade atual do usuário** — [séries americanas de crime, suspense e drama](SERIES.md), com Breaking Bad como referência. Começar por essa curadoria e pela busca de temporadas completas. Não preencher a seleção com aulas, documentários ou clipes. Registrar separadamente os títulos que correspondem ao gosto do usuário.
+
+Na [terceira rodada](https://github.com/barretospti/iptv-unified-br/actions/runs/49119521624), a lista chegou a 508 itens e 357 respostas positivas. A meta geral registrou dois filmes e duas séries, mas nenhuma dessas séries corresponde ao perfil novo. Os itens educacionais dessa rodada foram selecionados antes da mudança de preferência. A lista de crime e drama usa cinco canais dedicados e dois temáticos. A pesquisa em 15 fontes não trouxe alternativas para os 20 canais com HTTP 404. Os acessos das três emissoras priorizadas estão em [streaming-oficial.md](streaming-oficial.md).
+
+O [teste local de áudio e vídeo](TESTE-SELECAO.md) confirmou amostras de 50 dos 53 arquivos da seleção pessoal da segunda rodada. A sincronia ainda exige teste.
+
+Na [segunda rodada](https://github.com/barretospti/iptv-unified-br/actions/runs/49118866780), às 11h04 de Brasília. A playlist passou de 451 para 498 itens. Das 51 edições avaliadas, 47 passaram na triagem das faixas PT-BR, com 23 filmes e 24 episódios de oito séries. Apenas dois filmes atingiram também o critério de resposta de mídia. Faltavam 48 filmes e 50 séries na meta. A verificação de mídia continua em rodadas, com pausa no limite HTTP 429. Os 34 testes passaram. A fila pessoal chegou a 50 filmes e três séries. A [primeira rodada](https://github.com/barretospti/iptv-unified-br/actions/runs/49118401191) já tinha 50 filmes.
 
 Dos 98 links retestados localmente, responderam Blitstv, TV Brasil Oeste, O Quilombo é o Meu Lugar e Os Bandeirantes. Houve 20 respostas HTTP 404. Conferir primeiro as páginas oficiais da TV UFG, TV Viçosa e TV Paraense. Não remover canais por falha temporária.
 
