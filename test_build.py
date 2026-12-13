@@ -78,5 +78,27 @@ https://example.org/news.m3u8
         self.assertEqual([build.group(r) for r in selected],["Séries","Filmes"])
         self.assertTrue(all(r["kind"]=="live" for r in selected))
 
+    def test_prefers_responding_alternative(self):
+        data='''#EXTM3U
+#EXTINF:-1 tvg-id="Canal.br" group-title="Sports",Canal HD
+https://example.org/hd.m3u8
+#EXTINF:-1 tvg-id="Canal.br" group-title="Sports",Canal SD
+https://example.org/sd.m3u8
+'''
+        rows=list(build.parse(data,SRC))
+        rows[0].update(quality=1080,responded=False,checked_response=True)
+        rows[1].update(quality=480,responded=True,checked_response=True)
+        self.assertEqual(build.merge(rows)[0]["url"],"https://example.org/sd.m3u8")
+    def test_licensed_vod_discovery(self):
+        lic={"url":"https://creativecommons.org/licenses/by/4.0/"}
+        data={"movies":[{"id":"ok","title":"Filme","language":"por","license":lic,"url":"https://archive.org/download/ok/a.mp4"},{"id":"no","title":"Sem licença","url":"https://archive.org/download/no/b.mp4"},{"id":"other","title":"Fora da fonte","license":lic,"url":"https://example.org/c.mp4"}]}
+        rows=build.nexus_vod_rows(data)
+        self.assertEqual(len(rows),1)
+        self.assertTrue(build.selected_for_brazil(rows[0]))
+    def test_commons_curated(self):
+        rows=build.commons_rows()
+        self.assertEqual(len(rows),4)
+        self.assertTrue(all(build.selected_for_brazil(r) for r in rows))
+
 if __name__=="__main__":
     unittest.main()
