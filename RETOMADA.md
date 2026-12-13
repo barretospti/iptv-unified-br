@@ -12,6 +12,16 @@ Na busca de legendas, cada lote de 80 consultas comporta 56 filmes, 16 episódio
 
 ## 13/12/2026
 
+### Curadoria 70/20/10
+
+A revisão automática segue ativa a cada três horas, com 70% do esforço para filmes, 20% para séries e 10% para mininovelas e minisséries. Na fila de 80 buscas de legenda, a divisão passa a 56, 16 e 8 quando as três filas têm material. Sem candidatos em um grupo, as consultas passam aos demais. Os percentuais orientam o trabalho, sem garantia de igual proporção de publicações.
+
+A [geração do GitHub](https://github.com/barretospti/iptv-unified-br/actions/runs/49164689992) foi de 519 para 520 itens e de 51 para 52 filmes. Entrou [Cops (1922)](https://www.imdb.com/title/tt0013025/), curta de 18 minutos, IMDb 7,5 na base consultada em 13/12. A edição é muda e sem áudio. Conferidos os créditos e o histórico da faixa espanhola e traduzidos os 18 letreiros para PT-BR. O vídeo passou no teste local de dois segundos. Ainda falta testar a sincronia completa no Nova IPTV. O curta não entrou em verificados.m3u e o indicador diário ficou em sete filmes e zero séries. As 140 exclusões da fila de candidatos ficaram abaixo de 7,0.
+
+Às 18h23 de Brasília, as listas públicas de filmes e geral confirmaram o novo título com vínculo único. As 38 traduções publicadas coincidiram com as cópias locais. Sem novos episódios. O cruzamento de 48 séries e 15 mininovelas ou minisséries com 36 arquivos só encontrou o canal homônimo de Animal Kingdom. Os 15 incluem seis minisséries já monitoradas, oito novelinhas do Globoplay e um título da Unisun. Os 41 testes passaram. Na próxima revisão, buscar novas edições de filmes policiais, revisar as fontes de séries e pesquisar catálogos de dramas curtos com reprodução externa autorizada e PT-BR. Manter o aplicativo e o licenciamento separados das mídias disponíveis na playlist.
+
+
+
 ### Revisão de 17h38 de Brasília
 
 A [publicação](https://github.com/barretospti/iptv-unified-br/actions/runs/49160425755) acrescentou A Princesa das Ostras (1919, IMDb 7,2), de Ernst Lubitsch. A playlist foi de 518 para 519 itens e de 50 para 51 filmes. As séries ficaram em 32 episódios, sem nova série. Conferidos os dois links públicos, a lista de séries e as 37 traduções locais. A edição é muda, sem áudio, com 185 letreiros automáticos PT-BR traduzidos do espanhol. Foram revisados trechos da tradução e testados os dois segundos iniciais localmente. Falta verificar a sessão completa e a exibição no Nova IPTV. O título ainda não consta em verificados.m3u. Contador diário remoto de sete filmes e zero séries.
