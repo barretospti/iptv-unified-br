@@ -1790,5 +1790,65 @@
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "In Cold Blood (1967)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/in.-cold.-blood.-1967_202510/In.Cold.Blood.1967.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 641428,
+        "idioma": "pt-br",
+        "arquivo": "In Cold Blood",
+        "release": "In Cold Blood",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3629593-in-cold-blood",
+        "downloads": 2269,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 642557,
+        "idioma": "pt-br",
+        "arquivo": "In.Cold.Blood.1967.1080p.BluRay.x264-[YTS.AG]",
+        "release": "In.Cold.Blood.1967.1080p.BluRay.x264-[YTS.AG]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/in-cold-blood-1967-1080p-bluray-x264-yts-ag",
+        "downloads": 1766,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 641438,
+        "idioma": "pt-br",
+        "arquivo": "In.Cold.Blood[1967]DvDrip[Eng]",
+        "release": "In.Cold.Blood[1967]DvDrip[Eng]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3667887-in-cold-blood-1967-dvdrip-eng",
+        "downloads": 1053,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Shock (1946)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/Shock_MPEG2/Shock.mp4",
+    "candidatas": [
+      {
+        "file_id": 7490689,
+        "idioma": "pt-br",
+        "arquivo": "Pt.BR.Shock (1946).PARENTE",
+        "release": "Shock (1946)_PARENTE",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/shock-1946-_parente",
+        "downloads": 141,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
   }
 ]
