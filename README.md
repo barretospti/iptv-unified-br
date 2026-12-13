@@ -85,7 +85,7 @@ A pesquisa automática usa a API REST oficial /subtitles, idioma pt-br, até 80 
 ## Meta diária de expansão
 
 - Objetivo: 50 filmes novos e 50 séries distintas novas por dia, com legenda PT-BR e mídia disponível. A meta é aspiracional e depende de títulos licenciados e legendas utilizáveis.
-- A pesquisa distribui até 80 consultas por execução entre filmes e séries, priorizando séries distintas. A automação roda quatro vezes ao dia.
+- A pesquisa distribui até 80 consultas por execução entre filmes e séries na proporção de 4 para 1, aproveitando as vagas ociosas da outra categoria. A meta de séries considera títulos de `series-alvo.json` com episódio numerado e agrupa os nomes alternativos de uma mesma série. A automação roda quatro vezes ao dia.
 - O relatório `public/meta-diaria.json` separa inclusões efetivas das sugestões da API e não conta canais lineares, duplicatas ou episódios adicionais da mesma série. O primeiro relatório estabelece a base histórica.
 - `public/opensubtitles-ptbr.json` lista candidatos para validação e download pessoal, sem republicação de legendas protegidas ou de URLs temporárias.
 

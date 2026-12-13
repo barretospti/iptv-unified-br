@@ -8,9 +8,19 @@ A cada três horas, dedicar 80% da curadoria a filmes e 20% a séries. O corte o
 
 Em cada revisão, conferir [as pendências](public/revisao-filmes.json). Para filmes sem identificação, confirmar o título original, o ano e a edição antes de registrar o identificador em [filmes-imdb.json](filmes-imdb.json). Evitar homônimos. Se um título já mapeado não tiver votos suficientes para uma nota, aguardar a próxima atualização da base. Conferir o resultado da geração e registrar as mudanças.
 
-Na busca de legendas, cada lote de 80 consultas comporta 64 filmes e 16 episódios quando há candidatos suficientes. Se uma fila acabar, usar as vagas restantes na outra. Manter a busca em lote das 50 séries e a meta diária de 50 filmes.
+Na busca de legendas, cada lote de 80 consultas comporta 64 filmes e 16 episódios quando há candidatos suficientes. Se uma fila acabar, usar as vagas restantes na outra. Manter a busca em lote de todas as séries de `series-alvo.json` e a meta diária de 50 filmes.
 
 ## 13/12/2026
+
+### Rodada de 14h23 de Brasília
+
+O [GitHub Actions](https://github.com/barretospti/iptv-unified-br/actions/runs/49139722740) publicou 481 itens com 352 respostas positivas. Os 36 testes passaram. A meta do dia registra um filme e nenhuma série do perfil. A correção retirou Brasil Hoje, Cute Dudes e ESOcast da contagem sem alterar sua disponibilidade. Nenhum título novo foi confirmado nesta rodada.
+
+Foram comparados 22 títulos e edições com os [dados de títulos e notas do IMDb](https://developer.imdb.com/non-commercial-datasets/) e os metadados do Internet Archive em 13/12/2026. Quatro passaram pelo corte entre os candidatos. Kuroneko e The Collector produziram áudio e vídeo em amostras de dois segundos. The Collector teve um aviso de capítulos. The Hourglass Sanatorium excedeu o tempo de teste local. Os três entraram na seleção pessoal. The Penalty produziu vídeo sem faixa de áudio e está somente entre os candidatos. A sincronia e a permissão de cada edição precisam ser verificadas antes de promover esses filmes à lista pública. O corte foi reconferido nos 13 filmes da playlist e nos 50 da seleção pessoal.
+
+As 52 séries foram cruzadas com 36 arquivos, com uma fonte de automobilismo em cache. Animal Kingdom continua sendo um homônimo alemão. We Own This City e The Old Man foram incluídas em [SERIES.md](SERIES.md) como opções pagas. A [fonte oficial de Sintel](https://durian.blender.org/download/) indica apenas português genérico. Não foi usada como evidência de PT-BR.
+
+Próxima rodada: conferir a edição de The Hourglass Sanatorium, revisar novos identificadores e buscar fontes com licença e sincronização verificáveis. Manter Dracula (1931) pendente até distinguir as duas edições por arquivo.
 
 A [publicação do corte IMDb](https://github.com/barretospti/iptv-unified-br/actions/runs/49121508891) foi conferida com a [base de notas do IMDb](https://developer.imdb.com/non-commercial-datasets/) consultada em 13/12/2026. Dos 40 filmes públicos, 13 permaneceram, nove tinham nota inferior a 7,0 e 18 aguardam nota ou identificação segura. Limite (1931) permaneceu com 7,0. A seleção pessoal foi recomposta com 50 filmes que atingiram o corte. O filtro preserva séries e canais. Os testes locais passaram e os filmes das listas publicadas foram conferidos novamente após a atualização.
 
