@@ -1,1 +1,547 @@
-[]
+[
+  {
+    "titulo": "As You Like It (1936)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/AsYouLikeIt1936/AsYouLikeIt.mp4",
+    "candidatas": [
+      {
+        "file_id": 3571221,
+        "idioma": "pt-br",
+        "arquivo": "As You Like It (1936)",
+        "release": "As You Like It",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/4418695-as-you-like-it",
+        "downloads": 374,
+        "hash_match": false
+      },
+      {
+        "file_id": 12481365,
+        "idioma": "pt-br",
+        "arquivo": "As You Like It (1936) Colorized Movie_Shakespeare",
+        "release": "As You Like It (1936) Colorized Movie_Shakespeare",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/as-you-like-it-1936-colorized-movie_shakespeare",
+        "downloads": 7,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Quicksand (1950)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/Quicksand_clear/Quicksand.mp4",
+    "candidatas": [
+      {
+        "file_id": 1449893,
+        "idioma": "pt-br",
+        "arquivo": "Quicksand (1950) - 0042869",
+        "release": "Quicksand",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5686034-quicksand",
+        "downloads": 431,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Behind Green Lights (1946)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/BehindGreenLights_high_Q_mp4/Behind_Green_Lights.mp4",
+    "candidatas": [
+      {
+        "file_id": 4749251,
+        "idioma": "pt-br",
+        "arquivo": "Behind Green Lights (1946)",
+        "release": "Behind Green Lights (1946) [Film Noir] [Drama] [Mystery]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/behind-green-lights-1946-film-noir-drama-mystery",
+        "downloads": 260,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "It Seemed Like a Good Idea at the Time (1975)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/ItSeemedLikeaGoodIdeaattheTimeMPEG2/ItSeemedLikeaGoodIdeaattheTime1976MillCreekRip.mp4",
+    "candidatas": [
+      {
+        "file_id": 39169,
+        "idioma": "pt-br",
+        "arquivo": "6x07 Hercules TLJ - A Wicked Good Time DVDRip",
+        "release": "6x07 Hercules TLJ - A Wicked Good Time DVDRip",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6587391-6x07-hercules-tlj-a-wicked-good-time-dvdrip",
+        "downloads": 57,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Carnival of Souls (1962)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/CarnivalOfSouls1962/Carnival_of_Souls.mp4",
+    "candidatas": [
+      {
+        "file_id": 689924,
+        "idioma": "pt-br",
+        "arquivo": "Carnival of Souls - PT-BR",
+        "release": "O.Parque.Macabro.(Carnival.of.Souls).1962.Herk.Harvey",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3409784-traducao-distanasia",
+        "downloads": 3094,
+        "hash_match": false
+      },
+      {
+        "file_id": 7668120,
+        "idioma": "pt-br",
+        "arquivo": "Carnival of Souls (1962) Criterion (1080p BluRay x265 10bit Tigole)",
+        "release": "Carnival of Souls (1962) Criterion (1080p BluRay x265 10bit Tigole)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/carnival-of-souls-1962-criterion-1080p-bluray-x265-10bit-tigole",
+        "downloads": 709,
+        "hash_match": false
+      },
+      {
+        "file_id": 6676838,
+        "idioma": "pt-br",
+        "arquivo": "Carnival.Of.Souls.1962.720p.BluRay.x264-[YTS.AG]",
+        "release": "Carnival.Of.Souls.1962.720p.BluRay.x264-[YTS.AG]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/carnival-of-souls-1962-720p-bluray-x264-yts-ag-pt-br",
+        "downloads": 582,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Terror By Night (1946)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/TerrorByNight1946/TerrorByNight.mp4",
+    "candidatas": [
+      {
+        "file_id": 701702,
+        "idioma": "pt-br",
+        "arquivo": "Terror by Night 1946.PT_Br",
+        "release": "S.H.Noite.Tenebrosa.DVDRip.Xvid.CaRlm42.color",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/s-h-noite-tenebrosa-dvdrip-xvid-carlm42-color",
+        "downloads": 1104,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Dressed To Kill (1946)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/DressedToKill1946/DressedToKill.mp4",
+    "candidatas": [
+      {
+        "file_id": 3958023,
+        "idioma": "pt-br",
+        "arquivo": "Sherlock Holmes - Dressed to Kill",
+        "release": "Sherlock Holmes - Dressed To Kill - Bluray",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/sherlock-holmes-dressed-to-kill-bluray",
+        "downloads": 1337,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Indiscreet (1931)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/Indiscreet/Indiscreet.mp4",
+    "candidatas": [
+      {
+        "file_id": 4951479,
+        "idioma": "pt-br",
+        "arquivo": "Indiscreet (1931) Public Movies",
+        "release": "Indiscreet (1931) Public Movies",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/indiscreet-1931-public-movies",
+        "downloads": 130,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "House on Haunted Hill (1959)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/HouseOnHauntedHill1959/House-On-Haunted-Hill.mp4",
+    "candidatas": [
+      {
+        "file_id": 726026,
+        "idioma": "pt-br",
+        "arquivo": "House.on.Haunted.Hill.1959.1080p.BluRay.x264.YIFY",
+        "release": "House.on.Haunted.Hill.1959.1080p.BluRay.x264.YIFY",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6626014-house-on-haunted-hill-1959-1080p-bluray-x264-yify",
+        "downloads": 2475,
+        "hash_match": false
+      },
+      {
+        "file_id": 725011,
+        "idioma": "pt-br",
+        "arquivo": "Vincent Price - The House On Haunted Hill (1959) DVDRip (SiRiUs sHaRe)",
+        "release": "Vincent Price - The House On Haunted Hill (1959) DVDRip (SiRiUs sHaRe)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/vincent-price-the-house-on-haunted-hill-1959-dvdrip-sirius-share",
+        "downloads": 2052,
+        "hash_match": false
+      },
+      {
+        "file_id": 725746,
+        "idioma": "pt-br",
+        "arquivo": "House.on.Haunted.Hill.1959.1080p.BluRay.x264.YIFY",
+        "release": "House.on.Haunted.Hill.1959.1080p.BluRay.x264.YIFY",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/house-on-haunted-hill-1959-1080p-bluray-x264-yify",
+        "downloads": 1410,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Santa and the Three Bears (1970)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/SantaandtheThreeBears/SantaandtheThreeBears.mp4",
+    "candidatas": [
+      {
+        "file_id": 7129047,
+        "idioma": "pt-br",
+        "arquivo": "Santa And The Three Bears _1970_",
+        "release": "Santa and the Three Bears – 1970 – 576P – DDP 2 0 – WEB-DL – AMZN – uVSthem",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/santa-and-the-three-bears-1970-576p-ddp-2-0-web-dl-amzn-uvsthem",
+        "downloads": 32,
+        "hash_match": false
+      },
+      {
+        "file_id": 7129048,
+        "idioma": "pt-br",
+        "arquivo": "Santa And The Three Bears _1970_",
+        "release": "Santa and the Three Bears – 1970 – 576P – DDP 2 0 – WEB-DL – AMZN – uVSthem",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/santa-and-the-three-bears-1970-576p-ddp-2-0-web-dl-amzn-uvsthem-pt-br",
+        "downloads": 28,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Young Land (1959)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/YoungLand/YoungLand.mp4",
+    "candidatas": [
+      {
+        "file_id": 7287953,
+        "idioma": "pt-br",
+        "arquivo": "The Young Land (1959)",
+        "release": "The Young Land (1959).DVDRip",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-young-land-1959-dvdrip",
+        "downloads": 602,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Esther and the King (1960)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/PublicdomainGalateaFilmandTitanusEstherandtheKing/Esther_and_the_King.mp4",
+    "candidatas": [
+      {
+        "file_id": 21825,
+        "idioma": "pt-br",
+        "arquivo": "Esther.and.the.King-1960-DVDRip.XviD.720x544-www.construindoaarca.com",
+        "release": "Esther.and.the.King-1960-DVDRip.XviD.720x544 SubRip",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/esther-and-the-king-1960-dvdrip-xvid-720x544-subrip",
+        "downloads": 445,
+        "hash_match": false
+      },
+      {
+        "file_id": 6651156,
+        "idioma": "pt-br",
+        "arquivo": "Esther and the King (1960) WEB-DL Oldies Dual-Audio",
+        "release": "Esther and the King (1960) WEB-DL Oldies Dual-Audio",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/esther-and-the-king-1960-web-dl-oldies-dual-audio",
+        "downloads": 194,
+        "hash_match": false
+      },
+      {
+        "file_id": 6651140,
+        "idioma": "pt-br",
+        "arquivo": "Esther.and.the.King.1960.DVDRip.x264-HANDJOB",
+        "release": "Esther.and.the.King.1960.DVDRip.x264-HANDJOB",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/esther-and-the-king-1960-dvdrip-x264-handjob",
+        "downloads": 180,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Scarlet Clue (1945)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/The_Scarlet_Clue/The_Scarlet_Clue.mp4",
+    "candidatas": [
+      {
+        "file_id": 3705901,
+        "idioma": "pt-br",
+        "arquivo": "Charlie Chan The Scarlet Clue (1945)",
+        "release": "Charlie Chan The Scarlet Clue (1945)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/charlie-chan-the-scarlet-clue-1945",
+        "downloads": 376,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Woman In Green (1945)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/TheWomanInGreen1945/TheWomanInGreen.mp4",
+    "candidatas": [
+      {
+        "file_id": 643288,
+        "idioma": "pt-br",
+        "arquivo": "woman_in_green",
+        "release": "woman_in_green",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6560169-woman_in_green",
+        "downloads": 827,
+        "hash_match": false
+      },
+      {
+        "file_id": 643278,
+        "idioma": "pt-br",
+        "arquivo": "Sherlock Holmes - The Woman in Green",
+        "release": "Sherlock Holmes - The Woman in Green - Bluray",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/sherlock-holmes-the-woman-in-green-bluray",
+        "downloads": 786,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Sheik (1921)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/TheSheik/TheSheik.mp4",
+    "candidatas": [
+      {
+        "file_id": 3283672,
+        "idioma": "pt-br",
+        "arquivo": "TheSheik_1921",
+        "release": "The Sheik",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3686423-the-sheik",
+        "downloads": 445,
+        "hash_match": false
+      },
+      {
+        "file_id": 3283712,
+        "idioma": "pt-br",
+        "arquivo": "The Sheik - 1921",
+        "release": "The.sheik.1921",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-sheik-1921",
+        "downloads": 265,
+        "hash_match": false
+      },
+      {
+        "file_id": 3283719,
+        "idioma": "pt-br",
+        "arquivo": "The Sheik (George Melford_ 1921)",
+        "release": "The Sheik (George Melford, 1921)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-sheik-george-melford-1921",
+        "downloads": 205,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Zeitgeist: Addendum (2008)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/Zeitgeist.Addendum/Zeitgeist.Addendum.mp4",
+    "candidatas": [
+      {
+        "file_id": 4291646,
+        "idioma": "pt-br",
+        "arquivo": "Zeitgeist.Addendum.DVDRip.XviD",
+        "release": "Zeitgeist II – Addendum (2008)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/zeitgeist-ii-addendum-2008",
+        "downloads": 3233,
+        "hash_match": false
+      },
+      {
+        "file_id": 4291317,
+        "idioma": "pt-br",
+        "arquivo": "Zeitgeist.Addendum.DVDRip.XviD",
+        "release": "Zeitgeist:Addendum",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3414301-zeitgeist-addendum",
+        "downloads": 2833,
+        "hash_match": false
+      },
+      {
+        "file_id": 4292149,
+        "idioma": "pt-br",
+        "arquivo": "Zeitgeist.Addendum.DVDRip.XviD",
+        "release": "Zeitgeist: Addendum",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3642123-zeitgeist-addendum",
+        "downloads": 2497,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Big Combo (1955)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/The_Big_Combo_1955/Big_Combo_1955.mp4",
+    "candidatas": [
+      {
+        "file_id": 685441,
+        "idioma": "pt-br",
+        "arquivo": "Imperio.do.Crime.The.Big.Combo.1955.Joseph.H.Lewis.DVDRip.Makingoff.Org",
+        "release": "The Big Combo",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3472710-the-big-combo",
+        "downloads": 1202,
+        "hash_match": false
+      },
+      {
+        "file_id": 685763,
+        "idioma": "pt-br",
+        "arquivo": "The.Big.Combo.1955.720p.BluRay.x264-SADPANDA",
+        "release": "The.Big.Combo.1955.720p.BluRay.x264-SADPANDA",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6342774-the-big-combo-1955-720p-bluray-x264-sadpanda",
+        "downloads": 944,
+        "hash_match": false
+      },
+      {
+        "file_id": 685411,
+        "idioma": "pt-br",
+        "arquivo": "The Big Combo (Joseph Lewis_ 1955) Dvdrip Xvid Por Nitteztalker BR",
+        "release": "The Big Combo (Joseph Lewis, 1955) Dvdrip Xvid",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-big-combo-joseph-lewis-1955-dvdrip-xvid",
+        "downloads": 823,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "VAMPYR (1932)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/Vampyr1932/NVEExport.mp4",
+    "candidatas": [
+      {
+        "file_id": 7335057,
+        "idioma": "pt-br",
+        "arquivo": "Vampyr.1932.PROPER.DVDRip.XviD-SChiZO",
+        "release": "Vampyr.1932.PROPER.DVDRip.XviD-SChiZO",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/vampyr-1932-proper-dvdrip-xvid-schizo",
+        "downloads": 2632,
+        "hash_match": false
+      },
+      {
+        "file_id": 289063,
+        "idioma": "pt-br",
+        "arquivo": "Vampyr.1932.720p.WEB-DL.AAC.2.0.H.264-GABE",
+        "release": "Vampyr.1932.720p.WEB-DL.H264-GABE [PublicHD]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/vampyr-1932-720p-web-dl-h264-gabe-publichd",
+        "downloads": 1217,
+        "hash_match": false
+      },
+      {
+        "file_id": 10205836,
+        "idioma": "pt-br",
+        "arquivo": "Vampyr.1932.1080p.BluRay.x264.AAC-[YTS.MX]",
+        "release": "Vampyr.1932.1080p.BluRay.x264.AAC-[YTS.MX]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/vampyr-1932-1080p-bluray-x264-aac-yts-mx",
+        "downloads": 513,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Street Scene (1931)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/StreetScene1931/StreetScene1931VidorDvdgrand-rip.mp4",
+    "candidatas": [
+      {
+        "file_id": 12514632,
+        "idioma": "pt-br",
+        "arquivo": "Street.Scene.1931.1080p.BluRay.FLAC.2.0.x264-Uld",
+        "release": "Street.Scene.1931.1080p.BluRay.FLAC.2.0.x264-Uld",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/street-scene-1931-1080p-bluray-flac-2-0-x264-uld",
+        "downloads": 7,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "A Romance of the Redwoods (1917)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/ARomanceOfTheRedwoods/ARomanceOfTheRedwoods_512kb.mp4",
+    "candidatas": [
+      {
+        "file_id": 1066153,
+        "idioma": "pt-br",
+        "arquivo": "A romance of the redwoods",
+        "release": "A romance of the redwoods",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/a-romance-of-the-redwoods",
+        "downloads": 107,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Black Raven (1943)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/Black_Raven_movie/Black_Raven.mp4",
+    "candidatas": [
+      {
+        "file_id": 12824104,
+        "idioma": "pt-br",
+        "arquivo": "The Black Raven 1943 YouTube.pt",
+        "release": "The Black Raven 1943 YouTube",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-black-raven-1943-youtube",
+        "downloads": 9,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Big Combo (1955)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/Big_Combo_1955/Big_Combo_1955.mp4",
+    "candidatas": [
+      {
+        "file_id": 685441,
+        "idioma": "pt-br",
+        "arquivo": "Imperio.do.Crime.The.Big.Combo.1955.Joseph.H.Lewis.DVDRip.Makingoff.Org",
+        "release": "The Big Combo",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3472710-the-big-combo",
+        "downloads": 1202,
+        "hash_match": false
+      },
+      {
+        "file_id": 685763,
+        "idioma": "pt-br",
+        "arquivo": "The.Big.Combo.1955.720p.BluRay.x264-SADPANDA",
+        "release": "The.Big.Combo.1955.720p.BluRay.x264-SADPANDA",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6342774-the-big-combo-1955-720p-bluray-x264-sadpanda",
+        "downloads": 944,
+        "hash_match": false
+      },
+      {
+        "file_id": 685411,
+        "idioma": "pt-br",
+        "arquivo": "The Big Combo (Joseph Lewis_ 1955) Dvdrip Xvid Por Nitteztalker BR",
+        "release": "The Big Combo (Joseph Lewis, 1955) Dvdrip Xvid",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-big-combo-joseph-lewis-1955-dvdrip-xvid",
+        "downloads": 823,
+        "hash_match": false
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  }
+]
