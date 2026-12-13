@@ -697,12 +697,18 @@ https://commons.wikimedia.org/wiki/Special:FilePath/Fantasma_Por_Acaso_%28Filme_
 #EXTINF:-1 tvg-id="LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-name="Limite (1931)" tvg-logo="https://archive.org/services/img/LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-language="pt/silent" group-title="Filmes" tvg-type="movie",Limite (1931)
 #EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
 https://archive.org/download/LimiteMrioPeixoto1931RioDeJaneiroDrama/Limite%20%28M%C3%A1rio%20Peixoto%2C%201931%2C%20Rio%20de%20Janeiro%2C%20Drama%29.mp4
+#EXTINF:-1 author="Clyde Bruckman / Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_General_%281926%29.webm" group-title="Filmes" tvg-type="movie",A General (1926) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017925.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/e/ee/The_General_%281926%29.webm
 #EXTINF:-1 author="Raoul Walsh" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Big_Trail_%281930%29.webm" group-title="Filmes" tvg-type="movie",A Grande Jornada (1930) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0020691.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/0/09/The_Big_Trail_%281930%29.webm
 #EXTINF:-1 author="George A. Romero" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Night_of_the_Living_Dead_%281968%29.webm" group-title="Filmes" tvg-type="movie",A Noite dos Mortos-Vivos (1968) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ANight+of+the+Living+Dead+%281968%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/2/24/Night_of_the_Living_Dead_%281968%29.webm
+#EXTINF:-1 author="Erich von Stroheim" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Merry_Widow_%281925%29.webm" group-title="Filmes" tvg-type="movie",A Viúva Alegre (1925) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0016104.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Merry_Widow_%281925%29.webm
 #EXTINF:-1 author="F. W. Murnau / Carl Mayer" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm" group-title="Filmes" tvg-type="movie",Aurora (1927) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASunrise+-+A+Song+of+Two+Humans+%281927%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/1/11/Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm

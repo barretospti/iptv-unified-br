@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "A General (1926)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/e/ee/The_General_%281926%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017925.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_General_%281926%29.webm"
+  },
+  {
     "titulo": "A Grande Jornada (1930)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/0/09/The_Big_Trail_%281930%29.webm",
@@ -18,6 +28,16 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Night_of_the_Living_Dead_%281968%29.webm.pt-br.srt",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Night_of_the_Living_Dead_%281968%29.webm"
+  },
+  {
+    "titulo": "A Viúva Alegre (1925)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Merry_Widow_%281925%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0016104.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Merry_Widow_%281925%29.webm"
   },
   {
     "titulo": "Aurora (1927)",
@@ -128,6 +148,16 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Bahen%2C_1941.webm"
+  },
+  {
+    "titulo": "Barbed Wire (1927)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Barbed_Wire_%281927%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017662.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Barbed_Wire_%281927%29.webm"
   },
   {
     "titulo": "Bike trip from Italy to Slovenia - Episode 11, Maribor and Ptuj",
@@ -258,6 +288,16 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Fragment_of_an_Empire_%281929%29_by_Fridrikh_Ermler.webm"
+  },
+  {
+    "titulo": "He Who Gets Slapped (1924)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/b/be/He_Who_Gets_Slapped_1924.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0014972.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:He_Who_Gets_Slapped_1924.webm"
   },
   {
     "titulo": "Histórias do Brasil - Dois impeachments em apenas dez dias",
@@ -550,6 +590,26 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Oi%2C_Tudo_bem-_EP_02.webm"
   },
   {
+    "titulo": "Órfãs da Tempestade (1921)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Orphans_of_the_Storm_%281921%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012532.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Orphans_of_the_Storm_%281921%29.webm"
+  },
+  {
+    "titulo": "Ornamental Hairpin (1941)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ornamental_Hairpin_%281941%29_by_Hiroshi_Shimizu.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0427424.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Ornamental_Hairpin_%281941%29_by_Hiroshi_Shimizu.webm"
+  },
+  {
     "titulo": "Outubro (1928)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/b/b0/1927._%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C_%28%D0%AD%D0%B9%D0%B7%D0%B5%D0%BD%D1%88%D1%82%D0%B5%D0%B9%D0%BD%29.webm",
@@ -678,5 +738,25 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Most_Dangerous_Game_%281932%29.webm"
+  },
+  {
+    "titulo": "Wife! Be Like a Rose! (1935)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/7/70/Tsuma_Yo_Bara_No_Yo_Ni_-_Wife%21_Be_Like_a_Rose%21_%281935%29_by_Mikio_Naruse.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0027138.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Tsuma_Yo_Bara_No_Yo_Ni_-_Wife%21_Be_Like_a_Rose%21_%281935%29_by_Mikio_Naruse.webm"
+  },
+  {
+    "titulo": "Woman on the Run (1950)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Woman_On_The_Run_1950.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0043142.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Woman_On_The_Run_1950.webm"
   }
 ]

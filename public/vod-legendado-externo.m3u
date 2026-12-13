@@ -1,10 +1,16 @@
 #EXTM3U x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz"
+#EXTINF:-1 author="Clyde Bruckman / Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_General_%281926%29.webm" group-title="Filmes" tvg-type="movie",A General (1926) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017925.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/e/ee/The_General_%281926%29.webm
 #EXTINF:-1 author="Raoul Walsh" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Big_Trail_%281930%29.webm" group-title="Filmes" tvg-type="movie",A Grande Jornada (1930) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0020691.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/0/09/The_Big_Trail_%281930%29.webm
 #EXTINF:-1 author="George A. Romero" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Night_of_the_Living_Dead_%281968%29.webm" group-title="Filmes" tvg-type="movie",A Noite dos Mortos-Vivos (1968) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ANight+of+the+Living+Dead+%281968%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/2/24/Night_of_the_Living_Dead_%281968%29.webm
+#EXTINF:-1 author="Erich von Stroheim" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Merry_Widow_%281925%29.webm" group-title="Filmes" tvg-type="movie",A Viúva Alegre (1925) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0016104.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Merry_Widow_%281925%29.webm
 #EXTINF:-1 author="F. W. Murnau / Carl Mayer" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm" group-title="Filmes" tvg-type="movie",Aurora (1927) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASunrise+-+A+Song+of+Two+Humans+%281927%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/1/11/Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm
@@ -38,6 +44,9 @@ https://upload.wikimedia.org/wikipedia/commons/c/c9/Strike_%281925%29.webm
 #EXTINF:-1 author="Mehboob Khan" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Bahen%2C_1941.webm" group-title="Filmes" tvg-type="movie",Bahen (1941) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0139047.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/1/10/Bahen%2C_1941.webm
+#EXTINF:-1 author="Rowland V. Lee / Paramount Pictures" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Barbed_Wire_%281927%29.webm" group-title="Filmes" tvg-type="movie",Barbed Wire (1927) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017662.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/d/d6/Barbed_Wire_%281927%29.webm
 #EXTINF:-1 author="Monday Feelings" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Bike_trip_from_Italy_to_Slovenia_-_Episode_11%2C_Maribor_and_Ptuj.webm" series-title="Bike trip from Italy to Slovenia" episode-title="Bike trip from Italy to Slovenia - Episode 11, Maribor and Ptuj" group-title="Séries" tvg-type="series",Bike trip from Italy to Slovenia - Episode 11, Maribor and Ptuj [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ABike+trip+from+Italy+to+Slovenia+-+Episode+11%2C+Maribor+and+Ptuj.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/4/45/Bike_trip_from_Italy_to_Slovenia_-_Episode_11%2C_Maribor_and_Ptuj.webm
@@ -77,6 +86,9 @@ https://upload.wikimedia.org/wikipedia/commons/3/33/Faust_%281926%29.webm
 #EXTINF:-1 author="Fridrikh Ermler" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Fragment_of_an_Empire_%281929%29_by_Fridrikh_Ermler.webm" group-title="Filmes" tvg-type="movie",Fragmento de um Império (1929) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0020232.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/1/13/Fragment_of_an_Empire_%281929%29_by_Fridrikh_Ermler.webm
+#EXTINF:-1 author="Victor Sjöström" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:He_Who_Gets_Slapped_1924.webm" group-title="Filmes" tvg-type="movie",He Who Gets Slapped (1924) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0014972.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/b/be/He_Who_Gets_Slapped_1924.webm
 #EXTINF:-1 author="TV Senado" license="Attribution" source-url="https://commons.wikimedia.org/wiki/File:Hist%C3%B3rias_do_Brasil_-_Dois_impeachments_em_apenas_dez_dias.webm" series-title="Histórias do Brasil" episode-title="Histórias do Brasil - Dois impeachments em apenas dez dias" group-title="Séries" tvg-type="series",Histórias do Brasil - Dois impeachments em apenas dez dias [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AHist%C3%B3rias+do+Brasil+-+Dois+impeachments+em+apenas+dez+dias.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/c/c6/Hist%C3%B3rias_do_Brasil_-_Dois_impeachments_em_apenas_dez_dias.webm
@@ -164,6 +176,12 @@ https://upload.wikimedia.org/wikipedia/commons/f/f9/Oi%2C_Tudo_Bem-_EP_01.webm
 #EXTINF:-1 author="Rafa Baronesi" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Oi%2C_Tudo_bem-_EP_02.webm" series-title="Oi, Tudo Bem?" episode-title="Oi, Tudo bem- EP 02" group-title="Séries" tvg-type="series",Oi, Tudo bem- EP 02 [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AOi%2C+Tudo+bem-+EP+02.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/f/fb/Oi%2C_Tudo_bem-_EP_02.webm
+#EXTINF:-1 author="D. W. Griffith / Adolphe d'Ennery / Eugène Cormon" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Orphans_of_the_Storm_%281921%29.webm" group-title="Filmes" tvg-type="movie",Órfãs da Tempestade (1921) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012532.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/d/d3/Orphans_of_the_Storm_%281921%29.webm
+#EXTINF:-1 author="Hiroshi Shimizu" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Ornamental_Hairpin_%281941%29_by_Hiroshi_Shimizu.webm" group-title="Filmes" tvg-type="movie",Ornamental Hairpin (1941) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0427424.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/a/a2/Ornamental_Hairpin_%281941%29_by_Hiroshi_Shimizu.webm
 #EXTINF:-1 author="Grigori Aleksandrov / Sergei Eisenstein" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:1927._%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C_%28%D0%AD%D0%B9%D0%B7%D0%B5%D0%BD%D1%88%D1%82%D0%B5%D0%B9%D0%BD%29.webm" group-title="Filmes" tvg-type="movie",Outubro (1928) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018217.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/b/b0/1927._%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C_%28%D0%AD%D0%B9%D0%B7%D0%B5%D0%BD%D1%88%D1%82%D0%B5%D0%B9%D0%BD%29.webm
@@ -203,3 +221,9 @@ https://upload.wikimedia.org/wikipedia/commons/6/69/The_Little_Minister_%281921%
 #EXTINF:-1 author="Irving Pichel and Ernest B. Schoedsack" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Most_Dangerous_Game_%281932%29.webm" group-title="Filmes" tvg-type="movie",The Most Dangerous Game (1932) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0023238.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/c/c8/The_Most_Dangerous_Game_%281932%29.webm
+#EXTINF:-1 author="Mikio Naruse" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Tsuma_Yo_Bara_No_Yo_Ni_-_Wife%21_Be_Like_a_Rose%21_%281935%29_by_Mikio_Naruse.webm" group-title="Filmes" tvg-type="movie",Wife! Be Like a Rose! (1935) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0027138.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/7/70/Tsuma_Yo_Bara_No_Yo_Ni_-_Wife%21_Be_Like_a_Rose%21_%281935%29_by_Mikio_Naruse.webm
+#EXTINF:-1 author="Norman Foster" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Woman_On_The_Run_1950.webm" group-title="Filmes" tvg-type="movie",Woman on the Run (1950) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0043142.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/e/e7/Woman_On_The_Run_1950.webm
