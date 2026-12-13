@@ -43,14 +43,17 @@ Em Outubro (1928), o último letreiro terminava em zero na fonte. O fim foi ajus
 
 ## Outras faixas do Commons
 
-As traduções automáticas deste lote usam a variante brasileira dos modelos de Helsinki-NLP [OPUS-MT itc-itc](https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-itc-itc) para espanhol e italiano e [OPUS-MT en-pt](https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-en-pt) para inglês, ambos sob CC BY 4.0. Valem os mesmos créditos, a licença CC BY-SA 4.0 das traduções e a ressalva sobre a revisão integral.
+As traduções automáticas deste lote usam a variante brasileira do modelo de Helsinki-NLP [OPUS-MT itc-itc](https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-itc-itc) para espanhol e italiano, disponível sob CC BY 4.0. Valem os mesmos créditos, a licença CC BY-SA 4.0 das traduções e a ressalva sobre a revisão integral.
 
 | Filme | Autoria do filme | Faixa e colaboradores do Commons | Tradução |
 |---|---|---|---|
 | [Woman on the Run (1950)](https://commons.wikimedia.org/wiki/File:Woman_On_The_Run_1950.webm) | Norman Foster | [Espanhol, revisão 1147197616](https://commons.wikimedia.org/w/index.php?oldid=1147197616) | [PT-BR](commons-tt0043142.pt-BR.srt) |
 | [A General (1926)](https://commons.wikimedia.org/wiki/File:The_General_%281926%29.webm) | Clyde Bruckman / Buster Keaton | [Italiano, revisão 1196144222](https://commons.wikimedia.org/w/index.php?oldid=1196144222) | [PT-BR](commons-tt0017925.pt-BR.srt) |
 | [He Who Gets Slapped (1924)](https://commons.wikimedia.org/wiki/File:He_Who_Gets_Slapped_1924.webm) | Victor Sjöström | [Espanhol, revisão 1106563651](https://commons.wikimedia.org/w/index.php?oldid=1106563651) | [PT-BR](commons-tt0014972.pt-BR.srt) |
-| [Ben-Hur (1925)](https://commons.wikimedia.org/wiki/File:Ben-Hur-_A_Tale_of_the_Christ_%281925%29.webm) | Fred Niblo | [Espanhol, revisão 1191092580](https://commons.wikimedia.org/w/index.php?oldid=1191092580) | [PT-BR](commons-tt0016641.pt-BR.srt) |
-| [O Inferno de Dante (1911)](https://commons.wikimedia.org/wiki/File:L%27Inferno_%281911%29.webm) | Giuseppe de Liguoro / Adolfo Padovan / Francesco Bertolini | [Inglês, revisão 1189915144](https://commons.wikimedia.org/w/index.php?oldid=1189915144) | [PT-BR](commons-tt0002130.pt-BR.srt) |
 | [Barbed Wire (1927)](https://commons.wikimedia.org/wiki/File:Barbed_Wire_%281927%29.webm) | Rowland V. Lee / Paramount Pictures | [Espanhol, revisão 1083965309](https://commons.wikimedia.org/w/index.php?oldid=1083965309) | [PT-BR](commons-tt0017662.pt-BR.srt) |
 | [Wife! Be Like a Rose! (1935)](https://commons.wikimedia.org/wiki/File:Tsuma_Yo_Bara_No_Yo_Ni_-_Wife%21_Be_Like_a_Rose%21_%281935%29_by_Mikio_Naruse.webm) | Mikio Naruse | [Espanhol, revisão 1080121564](https://commons.wikimedia.org/w/index.php?oldid=1080121564) | [PT-BR](commons-tt0027138.pt-BR.srt) |
+| [Ornamental Hairpin (1941)](https://commons.wikimedia.org/wiki/File:Ornamental_Hairpin_%281941%29_by_Hiroshi_Shimizu.webm) | Hiroshi Shimizu | [Espanhol, revisão 1077969808](https://commons.wikimedia.org/w/index.php?oldid=1077969808) | [PT-BR](commons-tt0427424.pt-BR.srt) |
+| [Órfãs da Tempestade (1921)](https://commons.wikimedia.org/wiki/File:Orphans_of_the_Storm_%281921%29.webm) | D. W. Griffith / Adolphe d'Ennery / Eugène Cormon | [Espanhol, revisão 1138429454](https://commons.wikimedia.org/w/index.php?oldid=1138429454) | [PT-BR](commons-tt0012532.pt-BR.srt) |
+| [A Viúva Alegre (1925)](https://commons.wikimedia.org/wiki/File:The_Merry_Widow_%281925%29.webm) | Erich von Stroheim | [Espanhol, revisão 1077982281](https://commons.wikimedia.org/w/index.php?oldid=1077982281) | [PT-BR](commons-tt0016104.pt-BR.srt) |
+
+A Viúva Alegre tinha duas cópias idênticas da mesma sequência na origem. Foram mantidas as 260 marcações únicas.

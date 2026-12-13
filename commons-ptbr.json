@@ -823,17 +823,6 @@
     "automatic_ptbr": true
   },
   {
-    "title": "Ben-Hur (1925)",
-    "file": "Ben-Hur- A Tale of the Christ (1925).webm",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Ben-Hur-_A_Tale_of_the_Christ_%281925%29.webm",
-    "author": "Fred Niblo",
-    "license": "Public domain",
-    "duration": 8472,
-    "intertitles": true,
-    "translation": "commons-tt0016641",
-    "automatic_ptbr": true
-  },
-  {
     "title": "Barbed Wire (1927)",
     "file": "Barbed Wire (1927).webm",
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Barbed_Wire_%281927%29.webm",
@@ -856,14 +845,36 @@
     "automatic_ptbr": true
   },
   {
-    "title": "O Inferno de Dante (1911)",
-    "file": "L'Inferno (1911).webm",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/L%27Inferno_%281911%29.webm",
-    "author": "Giuseppe de Liguoro / Adolfo Padovan / Francesco Bertolini",
+    "title": "Ornamental Hairpin (1941)",
+    "file": "Ornamental Hairpin (1941) by Hiroshi Shimizu.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ornamental_Hairpin_%281941%29_by_Hiroshi_Shimizu.webm",
+    "author": "Hiroshi Shimizu",
     "license": "Public domain",
-    "duration": 3908,
+    "duration": 4244,
+    "intertitles": false,
+    "translation": "commons-tt0427424",
+    "automatic_ptbr": true
+  },
+  {
+    "title": "Órfãs da Tempestade (1921)",
+    "file": "Orphans of the Storm (1921).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Orphans_of_the_Storm_%281921%29.webm",
+    "author": "D. W. Griffith / Adolphe d'Ennery / Eugène Cormon",
+    "license": "Public domain",
+    "duration": 8997,
     "intertitles": true,
-    "translation": "commons-tt0002130",
+    "translation": "commons-tt0012532",
+    "automatic_ptbr": true
+  },
+  {
+    "title": "A Viúva Alegre (1925)",
+    "file": "The Merry Widow (1925).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Merry_Widow_%281925%29.webm",
+    "author": "Erich von Stroheim",
+    "license": "Public domain",
+    "duration": 8235,
+    "intertitles": true,
+    "translation": "commons-tt0016104",
     "automatic_ptbr": true
   }
 ]
