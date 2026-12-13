@@ -1,0 +1,401 @@
+1
+00:00:01,100 --> 00:00:03,100
+Joseph M. Schenck apresenta
+
+2
+00:00:03,150 --> 00:00:07,000
+BUSTER KEATON em "A GENERAL"
+
+3
+00:00:07,000 --> 00:00:09,000
+Uma produção da United Artists
+
+4
+00:00:10,900 --> 00:00:15,050
+Escrito e dirigido por Buster Keaton e Clyde
+Bruckman
+
+5
+00:00:16,000 --> 00:00:21,000
+Adaptação: Al Boasberg e Charles Smith
+Fotografia: Dev Jennings e Bert Haines
+
+6
+00:00:21,050 --> 00:00:26,500
+Direção técnica — Fred Gabourie
+Iluminação — Denver Harmon
+
+7
+00:00:28,000 --> 00:00:31,000
+ELENCO
+Annabelle Lee — Marion Mack
+
+8
+00:00:31,001 --> 00:00:34,000
+Capitão Anderson — Glen Cavender
+General Thatcher — Jim Farley
+
+9
+00:00:34,001 --> 00:00:37,000
+General sulista — Frederick Vroom
+Pai de Annabelle — Charles Smith
+
+10
+00:00:37,001 --> 00:00:40,000
+Irmão de Annabelle — Frank Barnes
+Generais da União — Joe Keaton,
+Mike Donlin e Tom Nawn
+
+11
+00:00:40,001 --> 00:00:43,200
+Johnnie Gray... Buster Keaton.
+
+12
+00:00:44,600 --> 00:00:49,000
+Copyright Joseph M. Schenck
+
+13
+00:00:51,000 --> 00:00:59,980
+Na primavera de 1861, o expresso da Western
+& Atlantic segue para Marietta, na Geórgia.
+
+14
+00:01:57,000 --> 00:01:59,500
+Havia dois amores na vida dele.
+
+15
+00:01:59,600 --> 00:02:02,000
+Sua locomotiva,
+
+16
+00:02:02,100 --> 00:02:04,000
+E...
+
+17
+00:04:12,890 --> 00:04:14,000
+"Atacaram Fort Sumter."
+
+18
+00:04:18,000 --> 00:04:19,100
+"Então estamos em guerra."
+
+19
+00:04:21,857 --> 00:04:25,100
+"Sim, pai. Serei o primeiro a me alistar."
+
+20
+00:04:52,000 --> 00:04:54,150
+"Você não vai se alistar?"
+
+21
+00:05:32,600 --> 00:05:36,000
+Escritório de recrutamento
+
+22
+00:05:49,880 --> 00:05:51,000
+"Seu nome?"
+
+23
+00:05:52,990 --> 00:05:54,100
+"Johnnie Gray".
+
+24
+00:05:57,650 --> 00:05:59,000
+"Profissão?"
+
+25
+00:06:00,950 --> 00:06:04,100
+"Maquinista da North & Atlantic Railroad."
+
+26
+00:06:20,000 --> 00:06:24,100
+"Não o recrute. Ele vale mais para o Sul
+como maquinista."
+
+27
+00:06:31,250 --> 00:06:33,100
+"Não posso alistar você."
+
+28
+00:07:41,990 --> 00:07:43,100
+"William Brown".
+
+29
+00:07:45,890 --> 00:07:47,100
+"Profissão?"
+
+30
+00:07:49,900 --> 00:07:51,100
+"Barman."
+
+31
+00:08:43,500 --> 00:08:46,000
+"Se perderem a guerra, não culpem a mim."
+
+32
+00:09:31,000 --> 00:09:32,900
+"Johnnie se alistou?"
+
+33
+00:09:37,000 --> 00:09:39,050
+"Ele nem sequer está na fila."
+
+34
+00:09:47,000 --> 00:09:48,100
+"É uma vergonha para o Sul."
+
+35
+00:10:13,000 --> 00:10:15,000
+"Por que não se alistou?"
+
+36
+00:10:18,500 --> 00:10:19,800
+"Eles não me queriam."
+
+37
+00:10:25,750 --> 00:10:30,600
+"Por favor, não minta, não quero que fale
+comigo até que esteja de uniforme."
+
+38
+00:10:58,980 --> 00:11:06,000
+Um ano depois, num acampamento unionista, ao
+norte de Chattanooga.
+
+39
+00:11:13,800 --> 00:11:17,100
+General Thatcher e o chefe de seus espiões,
+Capitão Anderson.
+
+40
+00:11:21,800 --> 00:11:31,000
+"Conheço cada palmo da ferrovia entre
+Marietta e Chattanooga. Com dez homens de
+confiança, não vou falhar."
+
+41
+00:11:37,000 --> 00:11:46,000
+"Vamos entrar no sul como civis do estado
+neutro de Kentucky que querem se juntar à
+causa sulista."
+
+42
+00:11:50,900 --> 00:11:58,000
+"Em Big Shanty, vamos roubar o trem enquanto
+a tripulação e os passageiros estão
+jantando,
+
+43
+00:11:58,001 --> 00:12:06,000
+e, no caminho para o norte, vamos queimar
+cada ponte para cortar os suprimentos
+
+44
+00:12:06,001 --> 00:12:09,200
+ao inimigo que está agora à sua frente."
+
+45
+00:12:18,500 --> 00:12:26,200
+"Então, no dia em que roubarem o trem, eu
+enviarei a vanguarda do General Parker."
+
+46
+00:12:43,700 --> 00:12:49,500
+"Quando eu chegar, vou te dizer como é grave
+a ferida do papai."
+
+47
+00:13:23,050 --> 00:13:25,050
+"Big Shanty, 20 minutos para o jantar."
+
+48
+00:17:08,080 --> 00:17:13,000
+"Três homens roubaram a minha locomotiva, a
+General. Acho que são desertores."
+
+49
+00:19:04,650 --> 00:19:06,100
+"Por que não parar e lutar?"
+
+50
+00:19:10,900 --> 00:19:14,010
+"Temo que estejamos em grande desvantagem
+numérica."
+
+51
+00:28:09,100 --> 00:28:13,900
+O exército sulista em Chattanooga recebe
+ordens para se retirar.
+
+52
+00:29:18,000 --> 00:29:21,000
+O exército nortista do general Parker avança
+vitorioso.
+
+53
+00:30:53,600 --> 00:30:56,010
+"Há um homem só naquela locomotiva."
+
+54
+00:31:44,850 --> 00:31:51,000
+Em território inimigo, perdido, desanimado,
+com frio e morrendo de fome.
+
+55
+00:33:06,000 --> 00:33:11,000
+"Amanhã às nove, nossos trens de
+abastecimento se reunirão
+
+56
+00:33:11,001 --> 00:33:16,400
+e se juntarão ao exército do General Parker
+na ponte do Rio Rock."
+
+57
+00:33:19,850 --> 00:33:24,250
+"Com esse apoio, o exército avançará para um
+
+58
+00:33:24,251 --> 00:33:29,000
+ataque surpresa ao flanco esquerdo do
+inimigo."
+
+59
+00:33:33,050 --> 00:33:36,900
+"Depois que trens e tropas cruzarem a ponte,
+
+60
+00:33:36,901 --> 00:33:40,050
+nada mais nos impedirá."
+
+61
+00:34:21,900 --> 00:34:27,000
+"Esta garota estava no vagão quando roubamos
+o trem,
+
+62
+00:34:27,001 --> 00:34:31,150
+então achei melhor mantê-la aqui."
+
+63
+00:39:38,980 --> 00:39:44,000
+"É melhor ficarmos aqui até o amanhecer,
+para ver onde estamos."
+
+64
+00:39:50,000 --> 00:39:56,700
+"Você tem sido muito corajoso em arriscar
+sua vida, entrando em terra inimiga,
+
+65
+00:39:56,701 --> 00:39:59,050
+só para me salvar."
+
+66
+00:40:19,980 --> 00:40:25,990
+Depois de uma noite de descanso agradável,
+tranquila e revigorante...
+
+67
+00:41:35,750 --> 00:41:39,500
+"De alguma forma, temos que voltar às nossas
+linhas,
+
+68
+00:41:39,501 --> 00:41:43,150
+e avisá-las do ataque iminente."
+
+69
+00:44:54,910 --> 00:44:59,250
+"Eu vou pegar aquele espião antes que ele
+chegue às linhas do sul.
+
+70
+00:44:59,251 --> 00:45:03,500
+Sigam-me como planejado com os trens de
+abastecimento."
+
+71
+00:47:42,850 --> 00:47:45,000
+"Precisamos de mais lenha."
+
+72
+00:57:54,650 --> 00:57:57,000
+A ponte do Rock River.
+
+73
+00:58:18,750 --> 00:58:23,080
+A Divisão Norte se aproxima da ponte para se
+encontrar com os trens de abastecimento.
+
+74
+01:05:04,850 --> 01:05:09,400
+"A ponte não está queimada o suficiente para
+detê-los, e meus homens vão atravessar o
+rio."
+
+75
+01:10:14,550 --> 01:10:20,000
+Heróis do dia.
+
+76
+01:12:44,000 --> 01:12:46,000
+"Este é o seu uniforme?"
+
+77
+01:12:52,960 --> 01:12:55,000
+"Eu tive que usar para cruzar as linhas."
+
+78
+01:12:57,700 --> 01:12:58,600
+"Tire isso!"
+
+79
+01:14:01,000 --> 01:14:02,150
+"Alistem o tenente."
+
+80
+01:14:10,050 --> 01:14:11,150
+"Profissão?"
+
+81
+01:14:14,100 --> 01:14:15,200
+"Soldado".
+
+82
+01:15:16,300 --> 01:15:18,300
+ELENCO
+Annabelle Lee — Marion Mack
+
+83
+01:15:18,301 --> 01:15:20,300
+Capitão Anderson — Glen Cavender
+General Thatcher — Jim Farley
+
+84
+01:15:20,301 --> 01:15:22,500
+General sulista — Frederick Vroom
+Pai de Annabelle — Charles Smith
+
+85
+01:15:22,501 --> 01:15:26,000
+Irmão de Annabelle — Frank Barnes
+Generais da União — Joe Keaton,
+Mike Donlin e Tom Nawn
+
+86
+01:15:26,000 --> 01:15:28,000
+Johnnie Gray... Buster Keaton.
+
+87
+01:15:29,200 --> 01:15:36,500
+A GENERAL
+
+88
+01:15:38,000 --> 01:15:45,000
+Partitura original para piano WILLIAM P.
+PERRY
+
+89
+01:15:46,000 --> 01:15:50,990
+Apresentado por Paul Killiam, FILM CLASSIC

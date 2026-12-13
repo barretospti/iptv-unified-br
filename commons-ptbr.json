@@ -788,5 +788,82 @@
     "intertitles": true,
     "translation": "commons-tt0017809",
     "automatic_ptbr": true
+  },
+  {
+    "title": "Woman on the Run (1950)",
+    "file": "Woman On The Run 1950.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Woman_On_The_Run_1950.webm",
+    "author": "Norman Foster",
+    "license": "Public domain",
+    "duration": 4713,
+    "intertitles": false,
+    "translation": "commons-tt0043142",
+    "automatic_ptbr": true
+  },
+  {
+    "title": "A General (1926)",
+    "file": "The General (1926).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/The_General_%281926%29.webm",
+    "author": "Clyde Bruckman / Buster Keaton",
+    "license": "Public domain",
+    "duration": 4552,
+    "intertitles": true,
+    "translation": "commons-tt0017925",
+    "automatic_ptbr": true
+  },
+  {
+    "title": "He Who Gets Slapped (1924)",
+    "file": "He Who Gets Slapped 1924.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/He_Who_Gets_Slapped_1924.webm",
+    "author": "Victor Sjöström",
+    "license": "Public domain",
+    "duration": 4304,
+    "intertitles": true,
+    "translation": "commons-tt0014972",
+    "automatic_ptbr": true
+  },
+  {
+    "title": "Ben-Hur (1925)",
+    "file": "Ben-Hur- A Tale of the Christ (1925).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Ben-Hur-_A_Tale_of_the_Christ_%281925%29.webm",
+    "author": "Fred Niblo",
+    "license": "Public domain",
+    "duration": 8472,
+    "intertitles": true,
+    "translation": "commons-tt0016641",
+    "automatic_ptbr": true
+  },
+  {
+    "title": "Barbed Wire (1927)",
+    "file": "Barbed Wire (1927).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Barbed_Wire_%281927%29.webm",
+    "author": "Rowland V. Lee / Paramount Pictures",
+    "license": "Public domain",
+    "duration": 4734,
+    "intertitles": true,
+    "translation": "commons-tt0017662",
+    "automatic_ptbr": true
+  },
+  {
+    "title": "Wife! Be Like a Rose! (1935)",
+    "file": "Tsuma Yo Bara No Yo Ni - Wife! Be Like a Rose! (1935) by Mikio Naruse.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Tsuma_Yo_Bara_No_Yo_Ni_-_Wife%21_Be_Like_a_Rose%21_%281935%29_by_Mikio_Naruse.webm",
+    "author": "Mikio Naruse",
+    "license": "Public domain",
+    "duration": 4433,
+    "intertitles": false,
+    "translation": "commons-tt0027138",
+    "automatic_ptbr": true
+  },
+  {
+    "title": "O Inferno de Dante (1911)",
+    "file": "L'Inferno (1911).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/L%27Inferno_%281911%29.webm",
+    "author": "Giuseppe de Liguoro / Adolfo Padovan / Francesco Bertolini",
+    "license": "Public domain",
+    "duration": 3908,
+    "intertitles": true,
+    "translation": "commons-tt0002130",
+    "automatic_ptbr": true
   }
 ]

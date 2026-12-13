@@ -208,6 +208,18 @@ https://example.org/en.m3u8
             self.assertTrue(row["external_subtitle"]["url"].endswith(row["translation"]+".pt-BR.srt"))
             self.assertIn("#EXTVLCOPT:sub-file="+row["external_subtitle"]["url"],row["extra"])
 
+    def test_automatic_subtitle_timeline(self):
+        from pathlib import Path
+        from legendas_pessoais import STAMP
+        folder=Path(__file__).parent/"public"/"legendas-livres"
+        for row in build.commons_catalog():
+            if not row.get("automatic_ptbr"): continue
+            with self.subTest(title=row["title"]):
+                track=(folder/(row["translation"]+".pt-BR.srt")).read_text(encoding="utf8")
+                starts=[tuple(map(int,m.groups()[:4])) for m in STAMP.finditer(track)]
+                self.assertEqual(len(starts),track.count("-->"))
+                self.assertEqual(starts,sorted(set(starts)))
+
     def test_automatic_subtitle_label(self):
         from tempfile import TemporaryDirectory
         from pathlib import Path
