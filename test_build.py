@@ -172,6 +172,18 @@ https://example.org/en.m3u8
         self.assertEqual(build.series_name("Taxi Season 1"),"Taxi")
         self.assertEqual(build.series_name("The Lone Ranger TV Show"),"The Lone Ranger")
 
+    def test_curated_commons(self):
+        rows=list(build.commons_catalog())
+        self.assertEqual(len(rows),len({r["url"] for r in rows}))
+        self.assertTrue(all(r["attrs"]["license"] and r["attrs"]["author"] for r in rows))
+        self.assertTrue(all(not build.selected_for_brazil(r) for r in rows))
+        series=[r for r in rows if r["kind"]=="series"]
+        self.assertEqual(len({build.vod_title_key(r) for r in series}),8)
+        srt="1\n00:00:01,000 --> 00:00:02,000\nOlá\n\n2\n00:01:00,000 --> 00:01:10,000\nFim\n"
+        self.assertTrue(build.sufficient_track(srt,80))
+        self.assertFalse(build.sufficient_track(srt,6000))
+        self.assertFalse(build.sufficient_track(srt,20))
+
     def test_shortlist(self):
         rows=[]
         sources={}

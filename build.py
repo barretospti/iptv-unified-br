@@ -294,7 +294,7 @@ def quality_audit(rows):
     vod=list({r["url"]:r for r in vod}.values())
     candidates=sorted((r for r in live if not fresh(r)),key=lambda r:cache.get(key(r),{}).get("time",0))[:420]
     def priority(r):
-        return (not (r.get("subtitle_candidate") or any(media_evidence(r))),
+        return (not (r.get("subtitle_candidate") or r.get("external_subtitle") or any(media_evidence(r))),
                 cache.get(key(r),{}).get("time",0), editorial_rank(os_query(r)))
     candidates += sorted((r for r in vod if not fresh(r)),key=priority)[:100]
     def inspect(r):
@@ -305,8 +305,24 @@ def quality_audit(rows):
         if ok and r["kind"] in ("movie","series"):
             data.update(language_probe(r))
         return key(r),data
+    # Serialize Commons requests. Stop immediately on rate limiting and rotate
+    # untested files ahead of retries on the next scheduled run.
+    commons=[r for r in candidates if r["source"].startswith("commons-")]
+    candidates=[r for r in candidates if not r["source"].startswith("commons-")]
     with cf.ThreadPoolExecutor(max_workers=16) as pool:
         cache.update(pool.map(inspect,candidates))
+    first=set()
+    def commons_priority(r):
+        title=vod_title_key(r)
+        repeat=title in first
+        first.add(title)
+        return (cache.get(key(r),{}).get("time",0),repeat,not r.get("external_subtitle"))
+    for r in sorted(commons,key=commons_priority)[:30]:
+        status=probe(r)
+        candidates.append(r)
+        cache[key(r)]={"time":now,"response":status}
+        if "429" in status: break
+        time.sleep(3)
     active={key(r) for r in rows}
     cache={k:v for k,v in cache.items() if k in active}
     path.write_text(json.dumps(cache,ensure_ascii=False),encoding="utf8")
@@ -322,7 +338,7 @@ def quality_audit(rows):
         a,b=media_evidence(r)
         if r["kind"] in ("movie","series"):
             r["pt"]=a or r["audio_pt_confirmado"]
-            r["sub"]=b or r["legenda_pt_confirmada"]
+            r["sub"]=b or r["legenda_pt_confirmada"] or bool(r.get("external_subtitle"))
             r["rank"]=1 if r["pt"] else 2 if r["sub"] else 4
         report["responderam"]+=int(r["responded"])
         report["vod_audio_pt_confirmado"]+=int(r["kind"] in ("movie","series") and r["audio_pt_confirmado"])
@@ -585,6 +601,66 @@ def international_commons_rows():
             out.append(r)
     return out
 
+def commons_catalog():
+    records=json.loads(Path(__file__).with_name("commons-ptbr.json").read_text(encoding="utf8"))
+    for item in records:
+        file=item["file"]
+        url=item["url"]
+        if not url.startswith("https://upload.wikimedia.org/wikipedia/commons/") or unquote(url.rsplit("/",1)[-1]).replace("_"," ")!=file:
+            raise ValueError("Arquivo do Commons divergente: "+file)
+        page="https://commons.wikimedia.org/wiki/File:"+quote(file.replace(" ","_"),safe="")
+        show=item.get("show","")
+        kind="series" if show else "movie"
+        attrs={"author":item["author"],"license":item["license"],"source-url":page}
+        if show: attrs.update({"series-title":show,"episode-title":item["title"]})
+        head="#EXTINF:-1"+"".join(f' {k}="{safe_attr(v)}"' for k,v in attrs.items())
+        src=("commons-ptbr",page,"world",kind,False,page)
+        for r in parse("#EXTM3U\n"+head+","+item["title"]+"\n"+url+"\n",src):
+            r["commons_file"]=file
+            r["duration"]=item["duration"]
+            yield r
+
+def sufficient_track(text,duration):
+    from legendas_pessoais import safe_subtitle
+    try: _,end=safe_subtitle(text.encode("utf8"))
+    except ValueError: return False
+    return duration*.65<=end<=duration+10 and text.count("-->")>=max(2,duration//90)
+
+def commons_tracks(rows):
+    # Read the public TimedText revisions in batches. Store only validation
+    # results, never subtitle text. Failed lookups are retried next run.
+    path=CACHE/"commons-tracks-v1.json"
+    try: cache=json.loads(path.read_text(encoding="utf8"))
+    except (ValueError,OSError): cache={}
+    now=time.time()
+    names={"TimedText:"+r["commons_file"]+".pt-br.srt":r for r in rows}
+    due=[t for t in names if now-cache.get(t,{}).get("time",0)>7*86400]
+    for start in range(0,len(due),10):
+        if start: time.sleep(3)
+        query={"action":"query","prop":"revisions","rvprop":"content","rvslots":"main",
+               "titles":"|".join(due[start:start+10]),"format":"json","formatversion":2}
+        try:
+            data=json.loads(fetch("https://commons.wikimedia.org/w/api.php?"+urlencode(query)))
+            for p in data["query"]["pages"]:
+                name=p["title"]
+                if name not in names: continue
+                text=p.get("revisions",[{}])[0].get("slots",{}).get("main",{}).get("content","")
+                cache[name]={"time":now,"ok":sufficient_track(text,names[name]["duration"])}
+        except (ValueError,OSError,KeyError,IndexError): break
+    CACHE.mkdir(exist_ok=True)
+    path.write_text(json.dumps(cache),encoding="utf8")
+    count=0
+    for title,r in names.items():
+        d=cache.get(title,{})
+        if not d.get("ok") or now-d["time"]>14*86400: continue
+        url=timedtext_url(r["commons_file"],"pt-br")
+        r["external_subtitle"]={"language":"pt-br","url":url,"source":"https://commons.wikimedia.org/wiki/"+quote(title.replace(" ","_"),safe=":")}
+        r["sub"]=True
+        r["rank"]=2
+        r["extra"].append("#EXTVLCOPT:sub-file="+url)
+        count+=1
+    return count
+
 def archive_subtitle_candidates(media, metadata):
     # Match the exact filename stem, including episode number and edition.
     # Never use a subtitle just because its title resembles the film.
@@ -780,6 +856,8 @@ DAILY_TARGET={"movie":50,"series":50}
 
 def vod_title_key(r):
     if r["kind"] not in DAILY_TARGET: return None
+    if r.get("commons_file") and r["kind"]=="series":
+        return "series:"+os_title_key(r["attrs"]["series-title"])
     q=os_query(r)
     if q:
         if r["kind"]=="movie": return "movie:"+os_title_key(q["query"])+":"+str(q["year"])
@@ -973,11 +1051,15 @@ def main():
     loaded.append(discover_vod())
     international=international_commons_rows()
     loaded.append((international,{"source":"commons-international","state":"curated","entries":len(international)}))
+    curated=list(commons_catalog())
+    tracks=commons_tracks(curated)
+    loaded.append((curated,{"source":"commons-ptbr","state":"curated","entries":len(curated),"tracks":tracks}))
     imported=[r for batch,_ in loaded for r in batch]
     allowed=[r for r in imported if eligible(r)]
     candidates=[r for r in allowed if r["kind"] in ("movie","series") or brazilian_live(r)]
     audit=quality_audit(candidates)
     subtitles=subtitle_audit(candidates)
+    subtitles["links_confirmados"]+=tracks
     rows=merge([r for r in candidates if not r.get("persistent_failure")])
     dedup={"importadas":len(imported),"excluidas_por_filtro":len(imported)-len(allowed),"duplicadas_removidas":len([r for r in candidates if not r.get("persistent_failure")])-len(rows),"fora_escopo_previo":len(allowed)-len(candidates),"falhas_persistentes":sum(bool(r.get("persistent_failure")) for r in candidates)}
     if not any(r["br"] and r["kind"]=="live" for r in rows):
