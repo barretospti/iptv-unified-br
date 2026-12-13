@@ -116,5 +116,20 @@ https://example.org/en.m3u8
         self.assertEqual([build.group(r) for r in rows],["Filmes","Séries"])
         self.assertEqual(build.label_key(rows[0]),"runtime acao")
 
+    def test_external_subtitle_match(self):
+        meta={"files":[{"name":"Episode.S01E01.pt-br.srt"},{"name":"Episode.S01E01.pt.vtt"},{"name":"Episode.S01E02.pt-br.srt"},{"name":"Episode.S01E01.es.srt"}]}
+        tracks=build.archive_subtitle_candidates("https://archive.org/download/show/Episode.S01E01.mp4",meta)
+        self.assertEqual([t["language"] for t in tracks],["pt-br","pt"])
+        self.assertIn("S01E01.pt-br.srt",tracks[0]["url"])
+    def test_subtitle_text_validation(self):
+        self.assertTrue(build.subtitle_format_ok("1\n00:00:01,000 --> 00:00:03,000\nTeste\n"))
+        self.assertTrue(build.subtitle_format_ok("WEBVTT\n\n00:00:01.000 --> 00:00:03.000\nTeste"))
+        self.assertFalse(build.subtitle_format_ok("<html>Error</html>"))
+    def test_international_subtitle_candidates(self):
+        rows=build.international_commons_rows()
+        self.assertEqual(len(rows),3)
+        self.assertTrue(all(r.get("subtitle_candidate") for r in rows))
+        self.assertTrue(all(not build.selected_for_brazil(r) for r in rows))
+
 if __name__=="__main__":
     unittest.main()
