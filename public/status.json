@@ -1,34 +1,34 @@
 {
-  "updated_utc": "2026-12-13T18:46:42.259844+00:00",
+  "updated_utc": "2026-12-13T19:03:58.482829+00:00",
   "counts": {
-    "playlist": 487,
+    "playlist": 495,
     "brasil": 435,
-    "portugues": 487,
+    "portugues": 495,
     "esportes": 16,
     "lutas": 3,
     "futebol": 6,
     "cinema": 33,
     "monitorados-respondendo": 17,
-    "verificados": 354,
+    "verificados": 356,
     "brasil-verificados": 344,
-    "filmes-pt": 19,
+    "filmes-pt": 27,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 19,
+    "filmes": 27,
     "canais-filmes": 38,
-    "filmes-vod": 19,
-    "vod-legendado-externo": 48,
-    "vod-ptbr-verificados": 6,
+    "filmes-vod": 27,
+    "vod-legendado-externo": 56,
+    "vod-ptbr-verificados": 8,
     "series": 32,
     "canais-series": 63,
     "series-vod": 32,
     "infantil": 36,
     "internacional": 0,
     "radios": 0,
-    "legendas_externas": 48,
+    "legendas_externas": 56,
     "grupos_principais": 7,
-    "vod_total": 51,
+    "vod_total": 59,
     "canais_lineares": 436,
     "grupos": {
       "TV ao vivo": 283,
@@ -36,10 +36,10 @@
       "Canais de filmes": 38,
       "Canais de séries": 63,
       "Infantil": 36,
-      "Filmes": 19,
+      "Filmes": 27,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 354,
+    "resposta_confirmada_playlist": 356,
     "pluto_br": 181,
     "runtime_br": 11,
     "kenan_kel": 1
@@ -228,12 +228,12 @@
     {
       "source": "commons-ptbr",
       "state": "curated",
-      "entries": 66,
-      "tracks": 63
+      "entries": 74,
+      "tracks": 71
     }
   ],
   "dedup": {
-    "importadas": 37322,
+    "importadas": 37330,
     "excluidas_por_filtro": 0,
     "duplicadas_removidas": 1463,
     "fora_escopo_previo": 28773,
@@ -242,16 +242,16 @@
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 48,
-    "testados_cache": 2819,
-    "responderam": 2498,
+    "testados_nesta_execucao": 40,
+    "testados_cache": 2859,
+    "responderam": 2512,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
-    "links_confirmados": 64,
-    "itens_consultados": 1600
+    "links_confirmados": 72,
+    "itens_consultados": 1680
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -281,10 +281,10 @@
       "series": 35
     },
     "estado": "ok",
-    "consultas_nesta_execucao": 76,
+    "consultas_nesta_execucao": 58,
     "requisicoes_http": 160,
     "titulos_elegiveis": 2152,
-    "titulos_com_candidatas": 121,
+    "titulos_com_candidatas": 123,
     "candidatos_distintos_por_tipo": {
       "movie": 210,
       "series": 3
@@ -298,20 +298,25 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 1,
+      "movie": 2,
       "series": 0
     },
     "faltam": {
-      "movie": 49,
+      "movie": 48,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 1,
+      "movie": 2,
       "series": 0
     },
     "novos_titulos": [
       {
         "titulo": "A Noite dos Mortos-Vivos (1968)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-13"
+      },
+      {
+        "titulo": "The Big Combo (1955)",
         "tipo": "movie",
         "primeira_data": "2026-12-13"
       }

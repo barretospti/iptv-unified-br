@@ -60,6 +60,26 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:MarinaWeek_2021_-_Epis%C3%B3dio_1_Oceano_Sustent%C3%A1vel-_perspectivas_do_Brasil_e_dos_pa%C3%ADses_N%C3%B3rdicos.webm"
   },
   {
+    "titulo": "Systems Theory- 1 Analysis and Synthesis",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Systems_Theory-_1_Analysis_and_Synthesis.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASystems+Theory-+1+Analysis+and+Synthesis.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Systems_Theory-_1_Analysis_and_Synthesis.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Systems_Theory-_1_Analysis_and_Synthesis.webm"
+  },
+  {
+    "titulo": "The Big Combo (1955)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Big_Combo_1955.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0047878.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Big_Combo_1955.webm"
+  },
+  {
     "titulo": "096 - SCP Short Film",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/2/2f/096_-_SCP_Short_Film.webm",
@@ -68,6 +88,16 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:096_-_SCP_Short_Film.webm.pt-br.srt",
     "licenca_video": "https://creativecommons.org/licenses/by/3.0",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:096_-_SCP_Short_Film.webm"
+  },
+  {
+    "titulo": "A Greve (1925)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Strike_%281925%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015361.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Strike_%281925%29.webm"
   },
   {
     "titulo": "Aurora (1927)",
@@ -180,6 +210,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Faust_%281926%29.webm"
   },
   {
+    "titulo": "Fragmento de um Império (1929)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/1/13/Fragment_of_an_Empire_%281929%29_by_Fridrikh_Ermler.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0020232.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Fragment_of_an_Empire_%281929%29_by_Fridrikh_Ermler.webm"
+  },
+  {
     "titulo": "Histórias do Brasil - Dois impeachments em apenas dez dias",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Hist%C3%B3rias_do_Brasil_-_Dois_impeachments_em_apenas_dez_dias.webm",
@@ -208,6 +248,16 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Intolerance_%281916%29.ogv.pt-br.srt",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Intolerance_%281916%29.ogv"
+  },
+  {
+    "titulo": "Jejum de Amor (1940)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/f/fb/His_Girl_Friday_%281940%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0032599.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:His_Girl_Friday_%281940%29.webm"
   },
   {
     "titulo": "Johnknee & Ill - Gift",
@@ -268,6 +318,16 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:L%C3%A1bios_sem_Beijos_%281930%29_-_Humberto_Mauro_-_Filme_Brasileiro_Completo.webm.pt-br.srt",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:L%C3%A1bios_sem_Beijos_%281930%29_-_Humberto_Mauro_-_Filme_Brasileiro_Completo.webm"
+  },
+  {
+    "titulo": "Marrocos (1930)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/a/af/Morocco_%281930%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0021156.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Morocco_%281930%29.webm"
   },
   {
     "titulo": "McLintock! (1963)",
@@ -358,6 +418,16 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Phantom_of_the_Opera_%281925%29.webm"
+  },
+  {
+    "titulo": "O Fim de São Petersburgo (1927)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/0/05/%D0%9A%D0%BE%D0%BD%D0%B5%D1%86_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%281927%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018066.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B5%D1%86_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%281927%29.webm"
   },
   {
     "titulo": "O Gabinete do Dr. Caligari (1920)",
@@ -470,13 +540,23 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm"
   },
   {
-    "titulo": "Systems Theory- 1 Analysis and Synthesis",
-    "tipo": "series",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Systems_Theory-_1_Analysis_and_Synthesis.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASystems+Theory-+1+Analysis+and+Synthesis.webm&lang=pt-br&trackformat=srt",
+    "titulo": "The Little Minister (1921)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/6/69/The_Little_Minister_%281921%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012398.pt-BR.srt",
     "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Systems_Theory-_1_Analysis_and_Synthesis.webm.pt-br.srt",
-    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Systems_Theory-_1_Analysis_and_Synthesis.webm"
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Little_Minister_%281921%29.webm"
+  },
+  {
+    "titulo": "The Most Dangerous Game (1932)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/c/c8/The_Most_Dangerous_Game_%281932%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0023238.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Most_Dangerous_Game_%281932%29.webm"
   }
 ]

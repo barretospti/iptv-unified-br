@@ -2127,6 +2127,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Cosmos: A Personal Voyage [1980] - Episódio 10 - S01E10 - The Edge of Forever",
+    "tipo": "series",
+    "video": "https://archive.org/download/cosmos_202209/S01E10%20-%20The%20Edge%20of%20Forever.mp4",
+    "candidatas": [
+      {
+        "file_id": 2084037,
+        "idioma": "pt-br",
+        "arquivo": "Carl Sagans Cosmos 1x10 - The Edge of Forever",
+        "release": "Carl Sagan's Cosmos 1x10 - The Edge of Forever",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/carl-sagan-s-cosmos-1x10-the-edge-of-forever",
+        "downloads": 3789,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 10
+      },
+      {
+        "file_id": 2083820,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos - 1x10",
+        "release": "Cosmos - 1x10",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1x10",
+        "downloads": 908,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 10
+      },
+      {
+        "file_id": 2084406,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos.A.Space.Time.Odyssey.S01E10.720p.HDTV.X264-DIMENSION-por",
+        "release": "Cosmos.A.Space.Time.Odyssey.S01E10.720p.HDTV.X264-DIMENSION",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6560586-cosmos-a-space-time-odyssey-s01e10-720p-hdtv-x264-dimension",
+        "downloads": 497,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 10
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Cosmos: A Personal Voyage [1980] - Episódio 9 - S01E09 - The Lives of the Stars",
     "tipo": "series",
     "video": "https://archive.org/download/cosmos_202209/S01E09%20-%20The%20Lives%20of%20the%20Stars.mp4",
@@ -3851,6 +3892,36 @@
         "hash_match": false,
         "temporada": 1,
         "episodio": 3
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Tower Prep - Complete Series - Episódio 10 - Part 10",
+    "tipo": "series",
+    "video": "https://archive.org/download/tower-prep-complete/Tower_Prep_S01E10_Phone_Home.mp4",
+    "candidatas": [
+      {
+        "file_id": 3379485,
+        "idioma": "pt-br",
+        "arquivo": "Tower Prep - 01x10",
+        "release": "Tower Prep - 01x10",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/tower-prep-01x10",
+        "downloads": 289,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 10
+      },
+      {
+        "file_id": 3379464,
+        "idioma": "pt-br",
+        "arquivo": "Tower.Prep.S01E10.HDTV.XviD-2HD",
+        "release": "Tower.Prep.S01E10.HDTV.XviD-2HD",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/4021591-tower-prep-s01e10-hdtv-xvid-2hd",
+        "downloads": 186,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 10
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
