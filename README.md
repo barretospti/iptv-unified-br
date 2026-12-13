@@ -67,3 +67,11 @@ O catálogo aceita obras internacionais com áudio em português ou legenda em p
 - [Índice JSON de legendas e créditos](https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas.json)
 
 O vínculo usa `#EXTVLCOPT:sub-file=` e um aviso no título. Alguns players ignoram a diretiva, inclusive versões de aplicativos chamadas OpenIPTV; nesse caso, utilize o arquivo original de legenda (URL no índice) em um player que aceite legendas externas. A busca integrada ao OpenSubtitles depende de API própria, credenciais e limites de uso; não está ativada. Nenhuma senha ou chave deve ser publicada neste repositório.
+
+
+## OpenSubtitles — somente PT-BR
+
+Crie um consumidor gratuito em https://www.opensubtitles.com/en/consumers com nome IPTVUnifiedBR. Em Settings → Secrets and variables → Actions, crie um repository secret chamado OPENSUBTITLES_API_KEY. Nunca coloque a chave em arquivos, commits, issues ou listas M3U.
+
+A pesquisa automática usa a API REST oficial /subtitles, idioma pt-br, até 80 consultas por execução, com cache de 30 dias. Filmes precisam de título e ano correspondentes; séries precisam de título, temporada e episódio. Não usa traduções automáticas nem resultados marcados como apenas falas estrangeiras. Resultados são publicados em public/opensubtitles-ptbr.json como candidatos, sem chaves nem links temporários de download. A correspondência por título não comprova sincronização. Faça o download pessoal no OpenSubtitles ou no player com sua própria conta e respeite a cota. Não são publicados arquivos de legendas do OpenSubtitles no repositório público. A playlist principal somente inclui VOD com indicação de áudio em português ou legenda explicitamente PT-BR já disponível; encontrar um candidato na API não é suficiente para incluí-lo automaticamente. Legendas genéricas pt/por e PT-PT deixam de ser aceitas como evidência de legenda brasileira.
+
