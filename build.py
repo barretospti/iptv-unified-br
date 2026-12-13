@@ -276,6 +276,18 @@ def language_probe(r):
         return {"state":"faixas_lidas" if streams else "nao_confirmado","audio":audio,"legendas":subs}
     except Exception: return {"state":"nao_confirmado"}
 
+def commons_queue(rows,last_check,previous):
+    # Give new shows a turn before revisiting other episodes, even across runs.
+    ordered=sorted(rows,key=lambda r:(last_check(r),not r.get("external_subtitle"),
+        r["kind"]!="series",editorial_rank(os_query(r)),r["title"]))
+    seen=set(previous)
+    first,rest=[],[]
+    for r in ordered:
+        title=vod_title_key(r) or r["url"]
+        (rest if title in seen else first).append(r)
+        seen.add(title)
+    return first+rest
+
 def quality_audit(rows):
     CACHE.mkdir(exist_ok=True)
     path=CACHE/"quality-v2.json"
@@ -311,13 +323,8 @@ def quality_audit(rows):
     candidates=[r for r in candidates if not r["source"].startswith("commons-")]
     with cf.ThreadPoolExecutor(max_workers=16) as pool:
         cache.update(pool.map(inspect,candidates))
-    first=set()
-    def commons_priority(r):
-        title=vod_title_key(r)
-        repeat=title in first
-        first.add(title)
-        return (cache.get(key(r),{}).get("time",0),repeat,not r.get("external_subtitle"))
-    for r in sorted(commons,key=commons_priority)[:30]:
+    previous={vod_title_key(r) for r in vod if r.get("commons_file") and key(r) in cache}
+    for r in commons_queue(commons,lambda r:cache.get(key(r),{}).get("time",0),previous)[:30]:
         status=probe(r)
         candidates.append(r)
         cache[key(r)]={"time":now,"response":status}
@@ -1093,6 +1100,7 @@ def main():
       "canais-filmes":lambda r:simple_group(r)=="Canais de filmes",
       "filmes-vod":lambda r:r["kind"]=="movie",
       "vod-legendado-externo":lambda r:bool(r.get("external_subtitle")),
+      "vod-ptbr-verificados":lambda r:r["kind"] in DAILY_TARGET and r["sub"] and r["responded"],
       "series":lambda r:r["kind"]=="series",
       "canais-series":lambda r:simple_group(r)=="Canais de séries",
       "series-vod":lambda r:r["kind"]=="series",

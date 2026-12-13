@@ -4,6 +4,9 @@
 
 | Serviço | Conteúdo | Acesso |
 |---|---|---|
+| TV UFG | Transmissão da universidade via Eduplay | [Player da TV UFG](https://www.tvufg.org.br/aovivo/index.php) |
+| TV Viçosa | Vídeos e informações da emissora | [FRATEVI](https://fratevi.org.br/) |
+| TV Paraense | Orientações da emissora para assistir pelo aplicativo | [TV Paraense Plus](https://portaltvparaense.com.br/ao-vivo-no-app/) |
 | Disney+ Brasil | A Imperatriz Se Casou Novamente — episódio 2 completo | [YouTube oficial](https://www.youtube.com/watch?v=9giOPln0LIA) |
 | Disney Jr. Brasil | Princesinha Sofia: Realeza Mágica — Piquenique de uma Família Real, episódio completo | [YouTube oficial](https://www.youtube.com/watch?v=TkhKaOy6O-M) |
 | Disney Jr. Brasil | Canal de desenhos em português, incluindo episódios completos | [Canal oficial](https://www.youtube.com/channel/UCunkR_ekffRWZppVa1E6tIA) |

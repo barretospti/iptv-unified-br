@@ -178,7 +178,10 @@ https://example.org/en.m3u8
         self.assertTrue(all(r["attrs"]["license"] and r["attrs"]["author"] for r in rows))
         self.assertTrue(all(not build.selected_for_brazil(r) for r in rows))
         series=[r for r in rows if r["kind"]=="series"]
-        self.assertEqual(len({build.vod_title_key(r) for r in series}),8)
+        self.assertEqual(len({build.vod_title_key(r) for r in series}),14)
+        previous={build.vod_title_key(series[0])}
+        queue=build.commons_queue(series,lambda r:0,previous)
+        self.assertEqual(len(previous|{build.vod_title_key(r) for r in queue[:13]}),14)
         srt="1\n00:00:01,000 --> 00:00:02,000\nOlá\n\n2\n00:01:00,000 --> 00:01:10,000\nFim\n"
         self.assertTrue(build.sufficient_track(srt,80))
         self.assertFalse(build.sufficient_track(srt,6000))

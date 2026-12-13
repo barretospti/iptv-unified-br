@@ -430,5 +430,92 @@
     "license": "Public domain",
     "show": "Brasil Hoje",
     "duration": 164
+  },
+  {
+    "title": "Histórias do Brasil - Santos Dumont",
+    "file": "Histórias do Brasil - Santos Dumont.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Hist%C3%B3rias_do_Brasil_-_Santos_Dumont.webm",
+    "author": "TV Senado",
+    "license": "Attribution",
+    "duration": 270,
+    "show": "Histórias do Brasil"
+  },
+  {
+    "title": "Histórias do Brasil - Dois impeachments em apenas dez dias",
+    "file": "Histórias do Brasil - Dois impeachments em apenas dez dias.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Hist%C3%B3rias_do_Brasil_-_Dois_impeachments_em_apenas_dez_dias.webm",
+    "author": "TV Senado",
+    "license": "Attribution",
+    "duration": 272,
+    "show": "Histórias do Brasil"
+  },
+  {
+    "title": "Estado da Arte - Lange de Morretes- artista e malacólogo",
+    "file": "Estado da Arte - Lange de Morretes- artista e malacólogo.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Estado_da_Arte_-_Lange_de_Morretes-_artista_e_malac%C3%B3logo.webm",
+    "author": "UFPR TV",
+    "license": "https://creativecommons.org/licenses/by/3.0",
+    "duration": 869,
+    "show": "Estado da Arte"
+  },
+  {
+    "title": "ESOcast 199 Light- Astronomers Capture First Image of a Black Hole",
+    "file": "ESOcast 199 Light- Astronomers Capture First Image of a Black Hole.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/ESOcast_199_Light-_Astronomers_Capture_First_Image_of_a_Black_Hole.webm",
+    "author": "European Southern Observatory (ESO)",
+    "license": "https://creativecommons.org/licenses/by/4.0",
+    "duration": 102,
+    "show": "ESOcast"
+  },
+  {
+    "title": "Systems Theory- 1 Analysis and Synthesis",
+    "file": "Systems Theory- 1 Analysis and Synthesis.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Systems_Theory-_1_Analysis_and_Synthesis.webm",
+    "author": "Complexity Academy",
+    "license": "https://creativecommons.org/licenses/by/3.0",
+    "duration": 340,
+    "show": "Systems Theory"
+  },
+  {
+    "title": "Complexity Science- 8 Self-Organization",
+    "file": "Complexity Science- 8 Self-Organization.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Complexity_Science-_8_Self-Organization.webm",
+    "author": "Complexity Academy",
+    "license": "https://creativecommons.org/licenses/by/3.0",
+    "duration": 353,
+    "show": "Complexity Science"
+  },
+  {
+    "title": "MarinaWeek 2021 - Episódio 1 Oceano Sustentável- perspectivas do Brasil e dos países Nórdicos",
+    "file": "MarinaWeek 2021 - Episódio 1 Oceano Sustentável- perspectivas do Brasil e dos países Nórdicos.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/MarinaWeek_2021_-_Epis%C3%B3dio_1_Oceano_Sustent%C3%A1vel-_perspectivas_do_Brasil_e_dos_pa%C3%ADses_N%C3%B3rdicos.webm",
+    "author": "Cátedra UNESCO para Sustentabilidade do Oceano",
+    "license": "https://creativecommons.org/licenses/by/3.0",
+    "duration": 5928,
+    "show": "MarinaWeek 2021"
+  },
+  {
+    "title": "Gus Visser and His Singing Duck",
+    "file": "Gus Visser and His Singing Duck.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Gus_Visser_and_His_Singing_Duck.webm",
+    "author": "Theodore Willard Case",
+    "license": "Public domain",
+    "duration": 116
+  },
+  {
+    "title": "Rachel Huang - Mira's Journal (2022)",
+    "file": "Rachel Huang - Mira's Journal (2022).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Rachel_Huang_-_Mira%27s_Journal_%282022%29.webm",
+    "author": "Rachel Huang / Kevin MacLeod",
+    "license": "https://creativecommons.org/licenses/by/3.0",
+    "duration": 71
+  },
+  {
+    "title": "The Story of Satoshi Tajiri",
+    "file": "The Story of Satoshi Tajiri.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/The_Story_of_Satoshi_Tajiri.webm",
+    "author": "Video Game Story Time / music by Ross Budgen (CC BY 4.0)",
+    "license": "https://creativecommons.org/licenses/by/3.0",
+    "duration": 498
   }
 ]
