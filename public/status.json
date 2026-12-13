@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13T13:19:28.245080+00:00",
+  "updated_utc": "2026-12-13T13:21:10.638932+00:00",
   "counts": {
     "playlist": 451,
     "brasil": 435,
@@ -229,22 +229,47 @@
   },
   "quality_audit": {
     "testados_nesta_execucao": 100,
-    "testados_cache": 1513,
-    "responderam": 1268,
+    "testados_cache": 1613,
+    "responderam": 1368,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
     "links_confirmados": 1,
-    "itens_consultados": 240
+    "itens_consultados": 320
   },
   "opensubtitles": {
     "estado": "ok",
     "consultas_nesta_execucao": 80,
     "titulos_elegiveis": 1024,
-    "titulos_com_candidatas": 22,
+    "titulos_com_candidatas": 34,
+    "candidatos_distintos_por_tipo": {
+      "movie": 31,
+      "series": 0
+    },
     "downloads": 0
+  },
+  "meta_diaria": {
+    "data_brasilia": "2026-12-13",
+    "meta": {
+      "movie": 50,
+      "series": 50
+    },
+    "novos_confirmados": {
+      "movie": 0,
+      "series": 0
+    },
+    "faltam": {
+      "movie": 50,
+      "series": 50
+    },
+    "total_disponivel_com_legenda_ptbr": {
+      "movie": 0,
+      "series": 0
+    },
+    "novos_titulos": [],
+    "criterio": "VOD na playlist, resposta de midia positiva e evidencia de legenda PT-BR; series distintas, nao episodios. Sincronizacao integral nao garantida."
   },
   "upstream_checked_entries": 168,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",

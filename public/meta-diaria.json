@@ -1,0 +1,22 @@
+{
+  "data_brasilia": "2026-12-13",
+  "meta": {
+    "movie": 50,
+    "series": 50
+  },
+  "novos_confirmados": {
+    "movie": 0,
+    "series": 0
+  },
+  "faltam": {
+    "movie": 50,
+    "series": 50
+  },
+  "total_disponivel_com_legenda_ptbr": {
+    "movie": 0,
+    "series": 0
+  },
+  "novos_titulos": [],
+  "titulos_registrados": {},
+  "criterio": "VOD na playlist, resposta de midia positiva e evidencia de legenda PT-BR; series distintas, nao episodios. Sincronizacao integral nao garantida."
+}
