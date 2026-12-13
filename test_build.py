@@ -119,7 +119,7 @@ https://example.org/en.m3u8
     def test_external_subtitle_match(self):
         meta={"files":[{"name":"Episode.S01E01.pt-br.srt"},{"name":"Episode.S01E01.pt.vtt"},{"name":"Episode.S01E02.pt-br.srt"},{"name":"Episode.S01E01.es.srt"}]}
         tracks=build.archive_subtitle_candidates("https://archive.org/download/show/Episode.S01E01.mp4",meta)
-        self.assertEqual([t["language"] for t in tracks],["pt-br","pt"])
+        self.assertEqual([t["language"] for t in tracks],["pt-br"])
         self.assertIn("S01E01.pt-br.srt",tracks[0]["url"])
     def test_subtitle_text_validation(self):
         self.assertTrue(build.subtitle_format_ok("1\n00:00:01,000 --> 00:00:03,000\nTeste\n"))
@@ -130,6 +130,26 @@ https://example.org/en.m3u8
         self.assertEqual(len(rows),3)
         self.assertTrue(all(r.get("subtitle_candidate") for r in rows))
         self.assertTrue(all(not build.selected_for_brazil(r) for r in rows))
+
+    def test_os_movie_exact_year_and_language(self):
+        q=build.os_query({"title":"Example Film (1930)","kind":"movie"})
+        self.assertEqual(q["languages"],"pt-br")
+        def entry(lang,year):
+            return {"attributes":{"language":lang,"feature_details":{"feature_type":"Movie","title":"Example Film","year":year},"files":[{"file_id":123}],"download_count":10}}
+        hits=build.os_matches(q,{"data":[entry("pt",1930),entry("pt-br",1931),entry("pt-br",1930)]})
+        self.assertEqual(len(hits),1)
+        self.assertEqual(hits[0]["file_id"],123)
+    def test_os_episode_exact(self):
+        q=build.os_query({"title":"Example Show - S01E02 Episode name","kind":"series"})
+        self.assertEqual(q["query"],"Example Show")
+        self.assertEqual(q["episode_number"],2)
+        def entry(ep):
+            return {"attributes":{"language":"pt-br","feature_details":{"feature_type":"Episode","parent_title":"Example Show","season_number":1,"episode_number":ep},"files":[{"file_id":ep}]}}
+        self.assertEqual([x["file_id"] for x in build.os_matches(q,{"data":[entry(1),entry(2)]})],[2])
+    def test_ptbr_only_subtitle(self):
+        src=("fixture","https://example.org/list.m3u","world","movie",False,"https://example.org/")
+        rows=list(build.parse('#EXTM3U\n#EXTINF:-1 subtitle-language="pt",Filme\nhttps://example.org/f.mp4\n#EXTINF:-1 subtitle-language="pt-BR",Filme 2\nhttps://example.org/g.mp4\n',src))
+        self.assertEqual([build.selected_for_brazil(r) for r in rows],[False,True])
 
 if __name__=="__main__":
     unittest.main()
