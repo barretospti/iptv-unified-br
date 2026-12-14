@@ -1,34 +1,34 @@
 {
-  "updated_utc": "2026-12-14T21:01:24.241117+00:00",
+  "updated_utc": "2026-12-14T21:04:27.261331+00:00",
   "counts": {
-    "playlist": 529,
+    "playlist": 530,
     "brasil": 435,
-    "portugues": 529,
+    "portugues": 530,
     "esportes": 16,
     "lutas": 3,
     "futebol": 6,
     "cinema": 33,
     "monitorados-respondendo": 15,
-    "verificados": 361,
+    "verificados": 362,
     "brasil-verificados": 340,
-    "filmes-pt": 61,
+    "filmes-pt": 62,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 61,
+    "filmes": 62,
     "canais-filmes": 38,
-    "filmes-vod": 61,
-    "vod-legendado-externo": 90,
-    "vod-ptbr-verificados": 17,
+    "filmes-vod": 62,
+    "vod-legendado-externo": 91,
+    "vod-ptbr-verificados": 18,
     "series": 32,
     "canais-series": 63,
     "series-vod": 32,
     "infantil": 36,
     "internacional": 0,
     "radios": 0,
-    "legendas_externas": 90,
+    "legendas_externas": 91,
     "grupos_principais": 7,
-    "vod_total": 93,
+    "vod_total": 94,
     "canais_lineares": 436,
     "grupos": {
       "TV ao vivo": 283,
@@ -36,10 +36,10 @@
       "Canais de filmes": 38,
       "Canais de séries": 63,
       "Infantil": 36,
-      "Filmes": 61,
+      "Filmes": 62,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 361,
+    "resposta_confirmada_playlist": 362,
     "pluto_br": 181,
     "runtime_br": 11,
     "kenan_kel": 1
@@ -88,7 +88,7 @@
     {
       "source": "doubo-esportes",
       "state": "fresh",
-      "entries": 193
+      "entries": 190
     },
     {
       "source": "doubo-motor",
@@ -219,7 +219,7 @@
     },
     {
       "source": "nexus-licensed-vod",
-      "state": "fresh",
+      "state": "cached_daily",
       "entries": 4689
     },
     {
@@ -230,30 +230,30 @@
     {
       "source": "commons-ptbr",
       "state": "curated",
-      "entries": 108,
-      "tracks": 105
+      "entries": 109,
+      "tracks": 106
     }
   ],
   "dedup": {
-    "importadas": 37498,
+    "importadas": 37496,
     "excluidas_por_filtro": 0,
     "duplicadas_removidas": 1469,
-    "fora_escopo_previo": 28944,
+    "fora_escopo_previo": 28941,
     "falhas_persistentes": 0,
     "excluidas_por_escopo_idioma": 6529,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 429,
-    "testados_cache": 3094,
-    "responderam": 2696,
+    "testados_nesta_execucao": 53,
+    "testados_cache": 3104,
+    "responderam": 2703,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
-    "links_confirmados": 106,
-    "itens_consultados": 2640
+    "links_confirmados": 107,
+    "itens_consultados": 2720
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -283,8 +283,8 @@
       "series": 35
     },
     "estado": "ok",
-    "consultas_nesta_execucao": 65,
-    "requisicoes_http": 130,
+    "consultas_nesta_execucao": 0,
+    "requisicoes_http": 0,
     "titulos_elegiveis": 2152,
     "titulos_com_candidatas": 136,
     "candidatos_distintos_por_tipo": {
@@ -300,15 +300,15 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 4,
+      "movie": 5,
       "series": 0
     },
     "faltam": {
-      "movie": 46,
+      "movie": 45,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 11,
+      "movie": 12,
       "series": 0
     },
     "novos_titulos": [
@@ -329,6 +329,11 @@
       },
       {
         "titulo": "A Vingança do Cameraman (1912)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-14"
+      },
+      {
+        "titulo": "Love Affair (1939)",
         "tipo": "movie",
         "primeira_data": "2026-12-14"
       }
