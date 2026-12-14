@@ -12,6 +12,18 @@ Na busca de legendas, cada lote de 80 consultas comporta 56 filmes, 16 episódio
 
 ## 14/12/2026
 
+### Revisão de 06h01 de Brasília
+
+A [publicação](https://github.com/barretospti/iptv-unified-br/actions/runs/49249421097) acrescentou três filmes, de 56 para 59. A lista geral passou de 524 para 527 entradas. Não houve acréscimo de séries nem de mininovelas ou minisséries. Mantidos os 32 episódios. O total com resposta de mídia passou de 364 para 365 porque Humanity and Paper Balloons voltou a responder. O contador diário de três filmes e zero séries inclui recuperações de mídia. Nenhum dos três novos filmes entrou na lista verificada.
+
+As bases title.basics e title.ratings do IMDb em 14/12/2026 confirmaram os curtas de Georges Méliès [Viagem à Lua](https://www.imdb.com/title/tt0000417/) (1902, 8,1), [O Reino das Fadas](https://www.imdb.com/title/tt0000465/) (1903, 7,3) e [Viagem Através do Impossível](https://www.imdb.com/title/tt0000499/) (1904, 7,4). A cópia de Viagem à Lua termina no resgate, sem desfile. As três cópias de domínio público foram abertas com FFmpeg e receberam 176 marcações descritivas PT-BR de IA com tempos aproximados a partir de amostras de oito segundos. [Créditos e edições](public/legendas-livres/README.md). O novo teste de leitura sequencial de Steamboat Bill Jr. terminou sem erro, copiando o fluxo sem decodificar. Ainda falta conferir sincronia no aparelho.
+
+Após a atualização das fontes, a busca de 56 séries e 20 mininovelas ou minisséries em 36 arquivos só encontrou o canal homônimo de Animal Kingdom. [Ofertas](SERIES.md) de Power Book IV e Godfather of Harlem por assinatura e de Quem é a Verdadeira Herdeira? com 55 capítulos anunciados gratuitamente no Globoplay. Não localizei fonte externa autorizada com legenda PT-BR para estas obras nem para as do [PineDrama](https://support.tiktok.com/pt_BR/using-tiktok/exploring-videos/pinedrama).
+
+Passaram os 41 testes e a conferência do corte 7,0 nos filmes e filas pessoais. As quatro listas públicas e as 45 legendas com 28.286 marcações foram verificadas após a atualização do cache. Os 140 candidatos abaixo do corte e as 27 pendências do catálogo permanecem fora. Sem nova identificação segura entre os 18 sem nota.
+
+Na próxima rodada, priorizar longas policiais e de suspense e retestar os três vídeos. Para [O Garoto](https://www.imdb.com/title/tt0012349/) (1921, 8,2) e [A Vingança do Cameraman](https://www.imdb.com/title/tt0001527/) (1912, 7,7), comparar as duas versões de cada filme em .source-cache/next6.json. Não encontrei SRT no Commons nas seis variantes de idioma consultadas. Verificar letreiros, áudio e edição antes de legendar. The Iron Mask continua sem faixa sincronizada.
+
 ### Revisão de 03h02 de Brasília
 
 A [publicação](https://github.com/barretospti/iptv-unified-br/actions/runs/49223543239) passou de 523 para 524 itens e de 55 para 56 filmes. Entrou [Steamboat Bill Jr.](https://www.imdb.com/title/tt0019421/) (1928, IMDb 7,8 nas bases de títulos e avaliações consultadas em 14/12/2026). O corte 7,0 foi reconferido nos filmes e nas filas pessoais. A mídia verificada passou de 362 para 364 itens porque Escravos do Desejo e Fausto voltaram a responder. O contador diário registrou dois filmes e zero séries. Ambos os filmes já estavam no catálogo.
