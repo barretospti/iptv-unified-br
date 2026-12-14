@@ -1,6 +1,6 @@
 # Progresso do IPTV BR
 
-Última geração em 2026-12-14T06:02:21.741479+00:00 (UTC). Metas de 2026-12-14 em Brasília.
+Última geração em 2026-12-14T08:01:29.446218+00:00 (UTC). Metas de 2026-12-14 em Brasília.
 
 | Categoria | Meta | Novos confirmados | Faltam | Fila pessoal |
 |---|---:|---:|---:|---:|

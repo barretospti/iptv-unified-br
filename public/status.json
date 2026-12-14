@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-14T06:02:21.741479+00:00",
+  "updated_utc": "2026-12-14T08:01:29.446218+00:00",
   "counts": {
     "playlist": 524,
     "brasil": 435,
@@ -242,16 +242,16 @@
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 126,
-    "testados_cache": 3061,
-    "responderam": 2675,
+    "testados_nesta_execucao": 23,
+    "testados_cache": 3073,
+    "responderam": 2685,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
     "links_confirmados": 101,
-    "itens_consultados": 2400
+    "itens_consultados": 2480
   },
   "opensubtitles": {
     "prioridades_pessoais": {
