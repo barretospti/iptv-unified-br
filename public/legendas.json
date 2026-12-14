@@ -30,6 +30,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Night_of_the_Living_Dead_%281968%29.webm"
   },
   {
+    "titulo": "A Vingança do Cameraman (1912)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/d/db/Mest%27_Kinomatograficheskogo_Operatora_%281912%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0001527.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Mest%27_Kinomatograficheskogo_Operatora_%281912%29.webm"
+  },
+  {
     "titulo": "A Viúva Alegre (1925)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Merry_Widow_%281925%29.webm",
@@ -608,6 +618,16 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_%281920%29.webm"
+  },
+  {
+    "titulo": "O Garoto (1921)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Kid_%281921%29_by_Charlie_Chaplin.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012349.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Kid_%281921%29_by_Charlie_Chaplin.webm"
   },
   {
     "titulo": "O Grande Roubo do Trem (1903)",

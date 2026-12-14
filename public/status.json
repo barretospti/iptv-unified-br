@@ -1,34 +1,34 @@
 {
-  "updated_utc": "2026-12-14T09:01:15.085198+00:00",
+  "updated_utc": "2026-12-14T21:01:24.241117+00:00",
   "counts": {
-    "playlist": 527,
+    "playlist": 529,
     "brasil": 435,
-    "portugues": 527,
+    "portugues": 529,
     "esportes": 16,
     "lutas": 3,
     "futebol": 6,
     "cinema": 33,
-    "monitorados-respondendo": 17,
-    "verificados": 365,
-    "brasil-verificados": 345,
-    "filmes-pt": 59,
+    "monitorados-respondendo": 15,
+    "verificados": 361,
+    "brasil-verificados": 340,
+    "filmes-pt": 61,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 59,
+    "filmes": 61,
     "canais-filmes": 38,
-    "filmes-vod": 59,
-    "vod-legendado-externo": 88,
-    "vod-ptbr-verificados": 16,
+    "filmes-vod": 61,
+    "vod-legendado-externo": 90,
+    "vod-ptbr-verificados": 17,
     "series": 32,
     "canais-series": 63,
     "series-vod": 32,
     "infantil": 36,
     "internacional": 0,
     "radios": 0,
-    "legendas_externas": 88,
+    "legendas_externas": 90,
     "grupos_principais": 7,
-    "vod_total": 91,
+    "vod_total": 93,
     "canais_lineares": 436,
     "grupos": {
       "TV ao vivo": 283,
@@ -36,10 +36,10 @@
       "Canais de filmes": 38,
       "Canais de séries": 63,
       "Infantil": 36,
-      "Filmes": 59,
+      "Filmes": 61,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 365,
+    "resposta_confirmada_playlist": 361,
     "pluto_br": 181,
     "runtime_br": 11,
     "kenan_kel": 1
@@ -58,7 +58,7 @@
     {
       "source": "m3upt",
       "state": "fresh",
-      "entries": 439
+      "entries": 438
     },
     {
       "source": "freecasthub",
@@ -83,7 +83,7 @@
     {
       "source": "doubo-cinema",
       "state": "fresh",
-      "entries": 120
+      "entries": 135
     },
     {
       "source": "doubo-esportes",
@@ -102,8 +102,9 @@
     },
     {
       "source": "legal-free-live",
-      "state": "fresh",
-      "entries": 2
+      "state": "cached",
+      "entries": 2,
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "coldopen",
@@ -118,7 +119,7 @@
     {
       "source": "nexonic-br",
       "state": "fresh",
-      "entries": 82
+      "entries": 83
     },
     {
       "source": "doubo-br",
@@ -148,7 +149,7 @@
     {
       "source": "nexonic-por",
       "state": "fresh",
-      "entries": 122
+      "entries": 123
     },
     {
       "source": "iptv-org-pt",
@@ -168,12 +169,12 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4376
+      "entries": 4400
     },
     {
       "source": "doubo-world",
       "state": "fresh",
-      "entries": 3932
+      "entries": 4012
     },
     {
       "source": "nexus-online",
@@ -192,8 +193,9 @@
     },
     {
       "source": "legal-free-movies",
-      "state": "fresh",
-      "entries": 912
+      "state": "cached",
+      "entries": 912,
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "publicdomain-movies",
@@ -208,7 +210,7 @@
     {
       "source": "nexonic-radio-br",
       "state": "fresh",
-      "entries": 903
+      "entries": 860
     },
     {
       "source": "commons-br",
@@ -217,7 +219,7 @@
     },
     {
       "source": "nexus-licensed-vod",
-      "state": "cached_daily",
+      "state": "fresh",
       "entries": 4689
     },
     {
@@ -228,35 +230,35 @@
     {
       "source": "commons-ptbr",
       "state": "curated",
-      "entries": 106,
-      "tracks": 103
+      "entries": 108,
+      "tracks": 105
     }
   ],
   "dedup": {
-    "importadas": 37419,
+    "importadas": 37498,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1465,
-    "fora_escopo_previo": 28828,
+    "duplicadas_removidas": 1469,
+    "fora_escopo_previo": 28944,
     "falhas_persistentes": 0,
-    "excluidas_por_escopo_idioma": 6572,
+    "excluidas_por_escopo_idioma": 6529,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 12,
-    "testados_cache": 3085,
-    "responderam": 2695,
+    "testados_nesta_execucao": 429,
+    "testados_cache": 3094,
+    "responderam": 2696,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
-    "links_confirmados": 104,
-    "itens_consultados": 2560
+    "links_confirmados": 106,
+    "itens_consultados": 2640
   },
   "opensubtitles": {
     "prioridades_pessoais": {
       "movie": 50,
-      "series": 3
+      "series": 2
     },
     "diagnostico_series": {
       "episodios_na_fonte": 3563,
@@ -281,8 +283,8 @@
       "series": 35
     },
     "estado": "ok",
-    "consultas_nesta_execucao": 80,
-    "requisicoes_http": 160,
+    "consultas_nesta_execucao": 65,
+    "requisicoes_http": 130,
     "titulos_elegiveis": 2152,
     "titulos_com_candidatas": 136,
     "candidatos_distintos_por_tipo": {
@@ -298,15 +300,15 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 3,
+      "movie": 4,
       "series": 0
     },
     "faltam": {
-      "movie": 47,
+      "movie": 46,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 10,
+      "movie": 11,
       "series": 0
     },
     "novos_titulos": [
@@ -324,11 +326,16 @@
         "titulo": "Humanity and Paper Balloons (1937)",
         "tipo": "movie",
         "primeira_data": "2026-12-14"
+      },
+      {
+        "titulo": "A Vingança do Cameraman (1912)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-14"
       }
     ],
     "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
   },
-  "upstream_checked_entries": 166,
+  "upstream_checked_entries": 167,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
   "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz",
   "epg_brasil_alternativo": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"

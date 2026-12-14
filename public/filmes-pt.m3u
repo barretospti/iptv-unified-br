@@ -13,6 +13,9 @@ https://upload.wikimedia.org/wikipedia/commons/0/09/The_Big_Trail_%281930%29.web
 #EXTINF:-1 author="George A. Romero" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Night_of_the_Living_Dead_%281968%29.webm" group-title="Filmes" tvg-type="movie",A Noite dos Mortos-Vivos (1968) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ANight+of+the+Living+Dead+%281968%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/2/24/Night_of_the_Living_Dead_%281968%29.webm
+#EXTINF:-1 author="Ladislas Starevich" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Mest%27_Kinomatograficheskogo_Operatora_%281912%29.webm" group-title="Filmes" tvg-type="movie",A Vingança do Cameraman (1912) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0001527.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/d/db/Mest%27_Kinomatograficheskogo_Operatora_%281912%29.webm
 #EXTINF:-1 author="Erich von Stroheim" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Merry_Widow_%281925%29.webm" group-title="Filmes" tvg-type="movie",A Viúva Alegre (1925) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0016104.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Merry_Widow_%281925%29.webm
@@ -115,6 +118,9 @@ https://upload.wikimedia.org/wikipedia/commons/0/05/%D0%9A%D0%BE%D0%BD%D0%B5%D1%
 #EXTINF:-1 author="Robert Wiene" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_%281920%29.webm" group-title="Filmes" tvg-type="movie",O Gabinete do Dr. Caligari (1920) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/caligari.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/8/88/The_Cabinet_of_Dr._Caligari_%281920%29.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Kid_%281921%29_by_Charlie_Chaplin.webm" group-title="Filmes" tvg-type="movie",O Garoto (1921) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012349.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Kid_%281921%29_by_Charlie_Chaplin.webm
 #EXTINF:-1 author="Edwin S. Porter" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Great_Train_Robbery_%281903%29_-_yt.webm" group-title="Filmes" tvg-type="movie",O Grande Roubo do Trem (1903) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0000439.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/4/42/The_Great_Train_Robbery_%281903%29_-_yt.webm
