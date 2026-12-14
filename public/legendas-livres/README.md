@@ -81,3 +81,7 @@ Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última mar
 ## Convict 13 (1920)
 
 [Curta de Edward F. Cline e Buster Keaton](https://commons.wikimedia.org/wiki/File:Convict_13_%281920%29.webm), edição muda de 24min24s. A [legenda descritiva PT-BR](commons-tt0011071.pt-BR.srt) foi produzida com IA a partir dos letreiros do vídeo e da [faixa espanhola dos colaboradores do Commons, revisão 1105992844](https://commons.wikimedia.org/w/index.php?oldid=1105992844). Os tempos foram refeitos para esta cópia com amostras de um quadro por segundo. As descrições de ações aparecem entre colchetes. A adaptação é distribuída sob CC BY-SA 4.0.
+
+## Steamboat Bill Jr. (1928)
+
+[Filme mudo de Charles Reisner com Buster Keaton](https://commons.wikimedia.org/wiki/File:Steamboat_Bill_Jr._%281928%29.webm), cópia de 70min21s. A [legenda descritiva PT-BR](commons-tt0019421.pt-BR.srt) combina tradução automática por IA da [faixa espanhola dos colaboradores do Commons, revisão 605424806](https://commons.wikimedia.org/w/index.php?oldid=605424806), ajustes aos letreiros desta edição e descrições de ações entre colchetes. A sincronização é aproximada, refeita com amostras a cada três segundos. Adaptação sob CC BY-SA 4.0.
