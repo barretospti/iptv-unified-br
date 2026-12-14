@@ -73,3 +73,11 @@ Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última mar
 ## Steamboat Willie (1928)
 
 [Curta original de 1928 no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Steamboat_Willie_%281928%29_by_Walt_Disney.webm), de Walt Disney e Ub Iwerks, com créditos adicionais na página do arquivo. A [legenda automática PT-BR](commons-tt0019422.pt-BR.srt) foi adaptada com IA da [faixa espanhola dos colaboradores do Commons, revisão 1021313680](https://commons.wikimedia.org/w/index.php?oldid=1021313680). Os 85 tempos originais foram preservados, incluindo as indicações de sons e música. Vale a licença CC BY-SA 4.0 indicada acima para a tradução. Falta testar a sincronia integral no aparelho.
+
+## O Grande Roubo do Trem (1903)
+
+[Curta de Edwin S. Porter](https://commons.wikimedia.org/wiki/File:The_Great_Train_Robbery_%281903%29_-_yt.webm), edição muda de 11min51s. A [legenda descritiva PT-BR](commons-tt0000439.pt-BR.srt) foi escrita com IA a partir dos quadros desta edição, amostrados a cada cinco segundos. Traduz os cartões de abertura e encerramento e descreve as ações sem inventar falas. Os tempos das descrições são aproximados. A faixa do projeto é disponibilizada sob CC BY-SA 4.0.
+
+## Convict 13 (1920)
+
+[Curta de Edward F. Cline e Buster Keaton](https://commons.wikimedia.org/wiki/File:Convict_13_%281920%29.webm), edição muda de 24min24s. A [legenda descritiva PT-BR](commons-tt0011071.pt-BR.srt) foi produzida com IA a partir dos letreiros do vídeo e da [faixa espanhola dos colaboradores do Commons, revisão 1105992844](https://commons.wikimedia.org/w/index.php?oldid=1105992844). Os tempos foram refeitos para esta cópia com amostras de um quadro por segundo. As descrições de ações aparecem entre colchetes. A adaptação é distribuída sob CC BY-SA 4.0.

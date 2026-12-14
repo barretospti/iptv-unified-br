@@ -482,7 +482,9 @@ def write_list(path, rows):
             head+=' tvg-type="'+r["kind"]+'"'
         title=r["title"]
         if r.get("external_subtitle") and not r["pt"]:
-            if r.get("automatic_ptbr"):
+            if r.get("descriptive_ptbr"):
+                title+=" [Legenda descritiva PT-BR]"
+            elif r.get("automatic_ptbr"):
                 title+=" [Legenda automática PT-BR]"
             else:
                 title+=" [Legenda externa PT-BR]" if r["external_subtitle"]["language"]=="pt-br" else " [Legenda externa PT]"
@@ -634,6 +636,7 @@ def commons_catalog():
             if item.get("translation"):
                 r["translation"]=item["translation"]
                 r["automatic_ptbr"]=item.get("automatic_ptbr",False)
+                r["descriptive_ptbr"]=item.get("descriptive_ptbr",False)
             yield r
 
 def sufficient_track(text,duration,intertitles=False):

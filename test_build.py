@@ -226,7 +226,7 @@ https://example.org/en.m3u8
         from legendas_pessoais import STAMP
         folder=Path(__file__).parent/"public"/"legendas-livres"
         for row in build.commons_catalog():
-            if not row.get("automatic_ptbr"): continue
+            if not (row.get("automatic_ptbr") or row.get("descriptive_ptbr")): continue
             with self.subTest(title=row["title"]):
                 track=(folder/(row["translation"]+".pt-BR.srt")).read_text(encoding="utf8")
                 starts=[tuple(map(int,m.groups()[:4])) for m in STAMP.finditer(track)]
@@ -245,7 +245,8 @@ https://example.org/en.m3u8
             self.assertEqual(len(rows),len(titles))
             self.assertTrue(any(r["automatic_ptbr"] for r in rows))
             for row,title in zip(rows,titles):
-                self.assertTrue(title.endswith(" [Legenda automática PT-BR]" if row["automatic_ptbr"] else " [Legenda externa PT-BR]"))
+                label="descritiva" if row.get("descriptive_ptbr") else "automática" if row["automatic_ptbr"] else "externa"
+                self.assertTrue(title.endswith(f" [Legenda {label} PT-BR]"))
 
     def test_silent_film_intertitles(self):
         track="".join(f"{n}\n00:{minute:02d}:00,000 --> 00:{minute:02d}:02,000\nLetreiro\n\n"

@@ -942,5 +942,27 @@
     "intertitles": false,
     "translation": "commons-tt0019422",
     "automatic_ptbr": true
+  },
+  {
+    "title": "O Grande Roubo do Trem (1903)",
+    "file": "The Great Train Robbery (1903) - yt.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Great_Train_Robbery_%281903%29_-_yt.webm",
+    "author": "Edwin S. Porter",
+    "license": "Public domain",
+    "duration": 711,
+    "intertitles": true,
+    "translation": "commons-tt0000439",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "Convict 13 (1920)",
+    "file": "Convict 13 (1920).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Convict_13_%281920%29.webm",
+    "author": "Edward F. Cline and Buster Keaton",
+    "license": "Public domain",
+    "duration": 1464,
+    "intertitles": true,
+    "translation": "commons-tt0011071",
+    "descriptive_ptbr": true
   }
 ]

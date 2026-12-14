@@ -33,7 +33,7 @@ def main():
         if name in ("playlist.m3u", "filmes-vod.m3u"):
             for r in rows:
                 path = "legendas-livres/" + r["translation"] + ".pt-BR.srt"
-                label = "automática" if r.get("automatic_ptbr") else "externa"
+                label = "descritiva" if r.get("descriptive_ptbr") else "automática" if r.get("automatic_ptbr") else "externa"
                 block = (r["title"] + f" [Legenda {label} PT-BR]\n"
                          + "#EXTVLCOPT:sub-file=" + BASE + path + "\n" + r["url"] + "\n")
                 if text.count(block) != 1 or lines.count(r["url"]) != 1:
