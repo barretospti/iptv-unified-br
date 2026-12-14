@@ -4,7 +4,7 @@ Priorizar ficção com tensão crescente, conflitos familiares, escolhas difíce
 
 ## Pesquisa em lote de 13 e 14/12/2026
 
-Das 60 séries pesquisadas no Brasil, 55 têm oferta por assinatura e cinco ficaram sem oferta de streaming identificada. Em [Bosch, o primeiro episódio está anunciado como gratuito no Prime Video](https://www.primevideo.com/-/pt/detail/0P0DV8Z9VVEL112BN1FL17DW9T), sujeito às condições da plataforma. Não localizei temporada completa gratuita dessas séries com mídia autorizada para o IPTV.
+Das 62 séries pesquisadas no Brasil, 57 têm oferta por assinatura e cinco ficaram sem oferta de streaming identificada. Em [Bosch, o primeiro episódio está anunciado como gratuito no Prime Video](https://www.primevideo.com/-/pt/detail/0P0DV8Z9VVEL112BN1FL17DW9T), sujeito às condições da plataforma. Não localizei temporada completa gratuita dessas séries com mídia autorizada para o IPTV.
 
 Para começar, escolha **Ozark** pelo risco crescente para a família, **Better Call Saul** pela transformação gradual do protagonista ou **Snowfall** pela ascensão de um traficante e pelo preço que ele paga. A ordem abaixo indica afinidade editorial. Breaking Bad aparece ao fim como referência.
 
@@ -71,6 +71,8 @@ Os links nos títulos levam às ofertas do JustWatch Brasil. Cada serviço pode 
 | [The Affair](https://www.justwatch.com/br/serie/the-affair) · Infidelidade | 2014 | Sem oferta identificada no Brasil |
 | [Power Book II: Ghost](https://www.justwatch.com/br/serie/power-book-ii-ghost) | 2020 | MGM+ |
 | [Power Book III: Raising Kanan](https://www.justwatch.com/br/serie/power-book-iii-raising-kanan) | 2021 | MGM+ |
+| [Power Book IV: Force](https://www.justwatch.com/br/serie/power-book-iv-force) | 2022 | MGM+ |
+| [Godfather of Harlem](https://www.justwatch.com/br/serie/godfather-of-harlem) | 2019 | Disney+ |
 | [Breaking Bad](https://www.justwatch.com/br/serie/breaking-bad) | 2008 | Netflix |
 
 A busca local percorreu 36 arquivos, incluindo catálogos de origem, playlists e índices de legendas. A única coincidência de nome foi um canal alemão de atividades ao ar livre chamado Animal Kingdom. Ele foi descartado. O catálogo de pesquisa fica em [series-alvo.json](series-alvo.json). Execute `python buscar_series.py` após renovar as fontes locais. O script compara nomes originais e alternativos e deixa a confirmação de cada correspondência para revisão.
@@ -96,13 +98,15 @@ Em [Sneaky Pete](https://www.primevideo.com/-/pt/detail/0H7IG219C1SMXMM10KCWWB5S
 
 ## Curadoria por formato
 
-A busca reserva 20% do esforço às séries e 10% às mininovelas e minisséries. Seis das 60 produções americanas acima estão marcadas como minisséries em [series-alvo.json](series-alvo.json). Elas entram somente no segundo grupo. Os 70% restantes são para filmes.
+A busca reserva 20% do esforço às séries e 10% às mininovelas e minisséries. Seis das 62 produções americanas acima estão marcadas como minisséries em [series-alvo.json](series-alvo.json). Elas entram somente no segundo grupo. Os 70% restantes são para filmes.
 
 A [lista complementar](minisséries-alvo.json) inclui oito [novelinhas do Globoplay](https://gshow.globo.com/globoplay/noticia/alem-de-cinderela-e-o-segredo-do-pobre-milionario-as-novelinhas-que-chegaram-em-dezembro-no-globoplay.ghtml), [O Acerto de Contas das Gêmeas Trocadas](https://gshow.globo.com/globoplay/noticia/o-acerto-de-contas-das-gemeas-trocadas-conheca-o-elenco-e-personagens-da-novela-vertical.ghtml) e um título do [catálogo para licenciamento da Unisun](https://unisunhk.com/). Verificar também novas ofertas do [PineDrama](https://shortdrama.tiktok.com/br/). Uma página de aplicativo ou uma oferta de licença não é um episódio disponível no IPTV. Para publicar, conferir a autorização de reprodução externa, a sequência dos episódios, o idioma e os links diretos.
 
 Também acompanhamos [Herdeira por Direito, Milionária por Vingança](https://gshow.globo.com/globoplay/noticia/herdeira-por-direito-milionaria-por-vinganca-nova-novelinha-do-globoplay-estreia-em-3-de-novembro.ghtml) e [O Preço Para Salvar Meu Filho](https://gshow.globo.com/globoplay/noticia/nova-novelinha-o-preco-para-salvar-meu-filho-estreia-em-formato-vertical-no-globoplay.ghtml), ambas do Globoplay. Não identificamos links autorizados para reprodução direta fora do serviço.
 
 Em 14/12 incluímos na busca [Amor Sob Vigilância](https://gshow.globo.com/globoplay/noticia/obsessao-alimentada-pelo-mundo-virtual-autora-de-amor-sob-vigilancia-conta-o-que-esperar-da-novelinha.ghtml), suspense vertical do Globoplay. A oferta no aplicativo não inclui um endereço de reprodução autorizado para a playlist.
+
+Em 14/12, o [Gshow](https://gshow.globo.com/globoplay/noticia/quem-e-a-verdadeira-herdeira-novelinha-turca-chega-ao-globoplay-com-romance-vinganca-e-segredos.ghtml) foi consultado sobre **Quem é a Verdadeira Herdeira?**. O Globoplay anunciou 55 capítulos gratuitos de dois minutos. Ainda faltam confirmação de legenda PT-BR e autorização para reprodução externa.
 
 ## Próxima revisão
 

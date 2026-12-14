@@ -975,5 +975,38 @@
     "intertitles": true,
     "translation": "commons-tt0019421",
     "descriptive_ptbr": true
+  },
+  {
+    "title": "Viagem à Lua (1902)",
+    "file": "Le Voyage dans la Lune (Georges Méliès, 1902).ogv",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Le_Voyage_dans_la_Lune_%28Georges_M%C3%A9li%C3%A8s%2C_1902%29.ogv",
+    "author": "Georges Méliès",
+    "license": "Public domain",
+    "duration": 674,
+    "intertitles": true,
+    "translation": "commons-tt0000417",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "O Reino das Fadas (1903)",
+    "file": "Le Royaume des fées (1903).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Le_Royaume_des_f%C3%A9es_%281903%29.webm",
+    "author": "Georges Méliès",
+    "license": "Public domain",
+    "duration": 993,
+    "intertitles": true,
+    "translation": "commons-tt0000465",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "Viagem Através do Impossível (1904)",
+    "file": "Voyage à travers l'impossible (1904).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Voyage_%C3%A0_travers_l%27impossible_%281904%29.webm",
+    "author": "Georges Méliès",
+    "license": "Public domain",
+    "duration": 1214,
+    "intertitles": true,
+    "translation": "commons-tt0000499",
+    "descriptive_ptbr": true
   }
 ]

@@ -85,3 +85,15 @@ Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última mar
 ## Steamboat Bill Jr. (1928)
 
 [Filme mudo de Charles Reisner com Buster Keaton](https://commons.wikimedia.org/wiki/File:Steamboat_Bill_Jr._%281928%29.webm), cópia de 70min21s. A [legenda descritiva PT-BR](commons-tt0019421.pt-BR.srt) combina tradução automática por IA da [faixa espanhola dos colaboradores do Commons, revisão 605424806](https://commons.wikimedia.org/w/index.php?oldid=605424806), ajustes aos letreiros desta edição e descrições de ações entre colchetes. A sincronização é aproximada, refeita com amostras a cada três segundos. Adaptação sob CC BY-SA 4.0.
+
+## Viagem à Lua (1902)
+
+[Curta de Georges Méliès no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_%28Georges_M%C3%A9li%C3%A8s%2C_1902%29.ogv), edição de 11min14s. Esta cópia em preto e branco termina no resgate no mar, sem o desfile da versão restaurada. A [legenda descritiva PT-BR](commons-tt0000417.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada oito segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## O Reino das Fadas (1903)
+
+[Curta de Georges Méliès no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Royaume_des_f%C3%A9es_%281903%29.webm), edição de 16min33s. A [legenda descritiva PT-BR](commons-tt0000465.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada oito segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## Viagem Através do Impossível (1904)
+
+[Curta de Georges Méliès no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Voyage_%C3%A0_travers_l%27impossible_%281904%29.webm), edição de 20min14s. A [legenda descritiva PT-BR](commons-tt0000499.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada oito segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.

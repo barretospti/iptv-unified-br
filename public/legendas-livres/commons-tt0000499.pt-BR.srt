@@ -1,0 +1,306 @@
+1
+00:00:01,000 --> 00:00:07,000
+VIAGEM ATRAVÉS DO IMPOSSÍVEL
+
+2
+00:00:12,000 --> 00:00:18,000
+[Uma assembleia se reúne em torno de uma
+mesa.]
+
+3
+00:00:23,000 --> 00:00:29,000
+[Dois homens trazem um globo para o centro
+da sala.]
+
+4
+00:00:38,000 --> 00:00:44,000
+[Um inventor apresenta seu projeto de
+viagem.]
+
+5
+00:00:51,000 --> 00:00:57,000
+[Um grande desenho se abre diante da
+plateia.]
+
+6
+00:01:08,000 --> 00:01:14,000
+[Os presentes se levantam para examinar o
+plano.]
+
+7
+00:01:22,000 --> 00:01:28,000
+[Na oficina, operários trabalham entre
+rodas e engrenagens.]
+
+8
+00:01:45,000 --> 00:01:51,000
+[Um homem de verde aponta para as
+máquinas.]
+
+9
+00:02:05,000 --> 00:02:11,000
+[Os visitantes chegam à oficina.]
+
+10
+00:02:28,000 --> 00:02:34,000
+[Um por um, os viajantes entram no salão.]
+
+11
+00:02:49,000 --> 00:02:55,000
+[O inventor mostra os veículos da
+expedição.]
+
+12
+00:03:12,000 --> 00:03:18,000
+[O grupo se reúne diante de uma grande
+roda.]
+
+13
+00:03:35,000 --> 00:03:41,000
+[Os visitantes saem da oficina.]
+
+14
+00:03:49,000 --> 00:03:55,000
+[Entre os equipamentos estão um automóvel
+e um balão.]
+
+15
+00:04:08,000 --> 00:04:14,000
+[Uma explosão tinge a oficina de
+vermelho.]
+
+16
+00:04:26,000 --> 00:04:32,000
+[Os operários correm de um lado para o
+outro.]
+
+17
+00:04:42,000 --> 00:04:48,000
+[A comitiva examina o automóvel.]
+
+18
+00:04:59,000 --> 00:05:05,000
+[Na estação, carregadores empilham a
+bagagem.]
+
+19
+00:05:17,000 --> 00:05:23,000
+[Um funcionário confere a passagem dos
+viajantes.]
+
+20
+00:05:36,000 --> 00:05:42,000
+[O grupo atravessa a plataforma.]
+
+21
+00:05:56,000 --> 00:06:02,000
+[Carregadores levam as malas até o trem.]
+
+22
+00:06:13,000 --> 00:06:19,000
+[O trem deixa a estação.]
+
+23
+00:06:26,000 --> 00:06:32,000
+[Entre montanhas, o trem cruza uma ponte.]
+
+24
+00:06:43,000 --> 00:06:49,000
+[A fumaça da locomotiva encobre os
+trilhos.]
+
+25
+00:06:55,000 --> 00:07:01,000
+[Passageiros se debruçam nas janelas do
+vagão.]
+
+26
+00:07:09,000 --> 00:07:15,000
+[O grupo desembarca em uma estação nas
+montanhas.]
+
+27
+00:07:30,000 --> 00:07:36,000
+[Os viajantes se reúnem com suas malas.]
+
+28
+00:07:45,000 --> 00:07:51,000
+[Um automóvel sai do vagão de carga.]
+
+29
+00:08:01,000 --> 00:08:07,000
+[Os passageiros se apertam no carro.]
+
+30
+00:08:18,000 --> 00:08:24,000
+[O automóvel atravessa uma parede.]
+
+31
+00:08:34,000 --> 00:08:40,000
+[A colisão interrompe uma refeição.]
+
+32
+00:08:52,000 --> 00:08:58,000
+[O carro segue pelas montanhas nevadas.]
+
+33
+00:09:07,000 --> 00:09:13,000
+[O veículo despenca por uma encosta.]
+
+34
+00:09:23,000 --> 00:09:29,000
+[Os viajantes ficam espalhados entre as
+pedras.]
+
+35
+00:09:41,000 --> 00:09:47,000
+[Uma nuvem de poeira cobre os destroços.]
+
+36
+00:09:50,000 --> 00:09:56,000
+[No hospital, os feridos estão cobertos de
+ataduras.]
+
+37
+00:10:10,000 --> 00:10:16,000
+[O grupo volta a se pôr de pé.]
+
+38
+00:10:23,000 --> 00:10:29,000
+[Os passageiros retornam ao trem.]
+
+39
+00:10:49,000 --> 00:10:55,000
+[O trem sobe uma encosta íngreme.]
+
+40
+00:11:06,000 --> 00:11:12,000
+[A locomotiva sai dos trilhos e se lança
+no espaço.]
+
+41
+00:11:21,000 --> 00:11:27,000
+[Balões mantêm os vagões no ar.]
+
+42
+00:11:40,000 --> 00:11:46,000
+[Entre nuvens escuras, aparece o Sol.]
+
+43
+00:11:58,000 --> 00:12:04,000
+[O rosto do Sol se aproxima.]
+
+44
+00:12:11,000 --> 00:12:17,000
+[O trem entra pela boca do Sol.]
+
+45
+00:12:26,000 --> 00:12:32,000
+[Os vagões caem num terreno em chamas.]
+
+46
+00:12:44,000 --> 00:12:50,000
+[Entre fumaça e destroços, os passageiros
+saem do trem.]
+
+47
+00:13:07,000 --> 00:13:13,000
+[O grupo tenta se proteger do calor.]
+
+48
+00:13:29,000 --> 00:13:35,000
+[Árvores retorcidas cercam os viajantes.]
+
+49
+00:13:48,000 --> 00:13:54,000
+[O inventor conduz o grupo até um
+compartimento refrigerado.]
+
+50
+00:14:11,000 --> 00:14:17,000
+[Os viajantes entram para se refrescar.]
+
+51
+00:14:30,000 --> 00:14:36,000
+[O inventor fecha a porta.]
+
+52
+00:14:49,000 --> 00:14:55,000
+[Ao abrir a porta, ele descobre os
+companheiros congelados.]
+
+53
+00:15:13,000 --> 00:15:19,000
+[Uma fogueira derrete o gelo.]
+
+54
+00:15:30,000 --> 00:15:36,000
+[O grupo sai do compartimento.]
+
+55
+00:15:46,000 --> 00:15:52,000
+[Os viajantes se preparam para voltar.]
+
+56
+00:16:05,000 --> 00:16:11,000
+[A turma embarca num submarino.]
+
+57
+00:16:25,000 --> 00:16:31,000
+[O submarino parte da superfície do Sol.]
+
+58
+00:16:44,000 --> 00:16:50,000
+[Um paraquedas amortece a queda.]
+
+59
+00:16:58,000 --> 00:17:04,000
+[O submarino mergulha no mar.]
+
+60
+00:17:14,000 --> 00:17:20,000
+[Dentro da embarcação, os passageiros se
+reúnem.]
+
+61
+00:17:32,000 --> 00:17:38,000
+[Um tripulante gira a roda de uma
+escotilha.]
+
+62
+00:17:55,000 --> 00:18:01,000
+[Fumaça e chamas invadem a cabine.]
+
+63
+00:18:11,000 --> 00:18:17,000
+[A tripulação tenta conter o fogo.]
+
+64
+00:18:27,000 --> 00:18:33,000
+[Na praia, pessoas observam o mar.]
+
+65
+00:18:41,000 --> 00:18:47,000
+[Uma explosão lança destroços sobre a
+areia.]
+
+66
+00:18:58,000 --> 00:19:04,000
+[Os viajantes saem dos restos do
+submarino.]
+
+67
+00:19:20,000 --> 00:19:26,000
+[O grupo comemora o retorno.]
+
+68
+00:19:41,000 --> 00:19:47,000
+[Uma multidão aguarda a comitiva.]
+
+69
+00:19:56,000 --> 00:20:02,000
+[Os viajantes são recebidos em festa.]
+
+70
+00:20:08,000 --> 00:20:14,000
+[Cartela final.]
