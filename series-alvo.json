@@ -439,5 +439,20 @@
     "alternativo": "",
     "servicos": "Disney+",
     "fonte": "https://www.justwatch.com/br/serie/godfather-of-harlem"
+  },
+  {
+    "titulo": "The Deuce",
+    "ano": 2017,
+    "alternativo": "",
+    "servicos": "HBO Max",
+    "fonte": "https://www.justwatch.com/br/serie/the-deuce"
+  },
+  {
+    "titulo": "The Fall of the House of Usher",
+    "ano": 2023,
+    "alternativo": "A Queda da Casa de Usher",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/the-fall-of-the-house-of-usher",
+    "minisserie": true
   }
 ]

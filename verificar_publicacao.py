@@ -1,5 +1,6 @@
 """Confere as listas públicas e cada tradução distribuída pelo projeto após o push."""
 from concurrent.futures import ThreadPoolExecutor
+import json
 from pathlib import Path
 
 import build
@@ -22,7 +23,18 @@ def check_track(row):
     return text.count("-->")
 
 
+def eligible_translations(rows, excluded, urls, name):
+    for row in rows:
+        if row["kind"] == "movie" and build.vod_title_key(row) in excluded:
+            if row["url"] in urls:
+                raise ValueError(f"{name} contém filme fora do corte IMDb: {row['title']}")
+            continue
+        yield row
+
+
 def main():
+    # Usar o relatório da mesma geração das listas, pois a nota pode mudar depois.
+    excluded = json.loads((ROOT / "revisao-filmes.json").read_text(encoding="utf8"))["catalogo"]
     rows = [r for r in build.commons_catalog() if r.get("translation")]
     for name in ("playlist.m3u", "filmes-vod.m3u", "series-vod.m3u", "verificados.m3u"):
         text = published(name)
@@ -30,8 +42,9 @@ def main():
         urls = {line for line in lines if line.startswith(("http://", "https://"))}
         print(name, text.count("#EXTINF"), "itens,", sum(r["url"] in urls for r in rows),
               "com tradução do projeto")
+        active = list(eligible_translations(rows, excluded, urls, name))
         if name in ("playlist.m3u", "filmes-vod.m3u"):
-            for r in rows:
+            for r in active:
                 path = "legendas-livres/" + r["translation"] + ".pt-BR.srt"
                 label = "descritiva" if r.get("descriptive_ptbr") else "automática" if r.get("automatic_ptbr") else "externa"
                 block = (r["title"] + f" [Legenda {label} PT-BR]\n"

@@ -1008,5 +1008,27 @@
     "intertitles": true,
     "translation": "commons-tt0000499",
     "descriptive_ptbr": true
+  },
+  {
+    "title": "A Vingança do Cameraman (1912)",
+    "file": "Mest' Kinomatograficheskogo Operatora (1912).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Mest%27_Kinomatograficheskogo_Operatora_%281912%29.webm",
+    "author": "Ladislas Starevich",
+    "license": "Public domain",
+    "duration": 711,
+    "intertitles": true,
+    "translation": "commons-tt0001527",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "O Garoto (1921)",
+    "file": "The Kid (1921) by Charlie Chaplin.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Kid_%281921%29_by_Charlie_Chaplin.webm",
+    "author": "Charles Chaplin",
+    "license": "Public domain",
+    "duration": 4100,
+    "intertitles": true,
+    "translation": "commons-tt0012349",
+    "descriptive_ptbr": true
   }
 ]

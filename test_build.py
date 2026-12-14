@@ -3,6 +3,15 @@ import build
 
 SRC=("fixture","https://example.org/list.m3u","br","live",False,"https://example.org/")
 class TestBuild(unittest.TestCase):
+    def test_publication_respects_rating_exclusions(self):
+        from verificar_publicacao import eligible_translations
+        movie = dict(kind="movie", title="Exemplo (1941)", url="https://example.org/film")
+        excluded = {build.vod_title_key(movie): {"motivo": "abaixo_de_7"}}
+        self.assertEqual(list(eligible_translations([movie], excluded, set(), "lista")), [])
+        self.assertEqual(list(eligible_translations([movie], {}, set(), "lista")), [movie])
+        with self.assertRaisesRegex(ValueError, "fora do corte IMDb"):
+            list(eligible_translations([movie], excluded, {movie["url"]}, "lista"))
+
     def test_filter_and_classify(self):
         data='''#EXTM3U
 #EXTINF:-1 tvg-id="SFT.br" group-title="Sports",SFT Combat
