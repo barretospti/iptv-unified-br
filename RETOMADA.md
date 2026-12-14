@@ -12,6 +12,18 @@ Na busca de legendas, cada lote de 80 consultas comporta 56 filmes, 16 episódio
 
 ## 13/12/2026
 
+### Revisão de 23h44 de Brasília
+
+A [publicação](https://github.com/barretospti/iptv-unified-br/actions/runs/49200087767) subiu de 521 para 523 itens e de 53 para 55 filmes. Adicionados dois curtas mudos com legenda descritiva PT-BR criada com IA. [O Grande Roubo do Trem](https://www.imdb.com/title/tt0000439/) (1903, nota 7,2) recebeu 49 marcações e [Convict 13](https://www.imdb.com/title/tt0011071/) (1920, nota 7,1) recebeu 53. Fonte das notas em 13/12/2026 nas bases de títulos e avaliações do IMDb. O filtro 7,0 foi reconferido nas listas públicas de filmes e nas filas de candidatos.
+
+A leitura sequencial com FFmpeg permitiu verificar o fim de Convict 13. A faixa espanhola pertencia a outra duração. Os tempos foram refeitos com amostras de um segundo desta edição. No filme de 1903 a única marcação indicava silêncio. Foram descritas as ações a partir de amostras a cada cinco segundos. Os tempos são aproximados. As 41 legendas públicas foram conferidas com os arquivos locais e os 41 testes passaram. Nenhum dos dois curtas entrou em verificados.m3u. O indicador diário permaneceu em sete filmes e zero séries.
+
+Nenhuma série ou mininovela nova na lista, que manteve 32 episódios. Após atualizar as fontes, foram pesquisadas 52 séries e 18 mininovelas ou minisséries em 36 arquivos. A única coincidência foi o canal homônimo de Animal Kingdom. Acrescentados ao monitoramento The Cleaning Lady, The Affair e duas [novelinhas do Globoplay](SERIES.md). As ofertas de aplicativo continuam separadas da reprodução externa.
+
+Na próxima revisão, priorizar longas de crime e suspense. Verificar sequencialmente os letreiros finais de Steamboat Bill Jr. e a sincronia das legendas no aparelho. A pesquisa de títulos sem nota no catálogo continua pendente quando faltam ano, identificação ou votos.
+
+
+
 ### Revisão de 20h46 de Brasília
 
 A [publicação](https://github.com/barretospti/iptv-unified-br/actions/runs/49180333533) passou de 520 para 521 itens e de 52 para 53 filmes. Entrou o curta [Steamboat Willie (1928)](https://www.imdb.com/title/tt0019422/), nota 7,4 na base IMDb consultada em 13/12/2026. Testados dois segundos de vídeo e áudio com FFmpeg. A tradução automática PT-BR preserva as 85 marcações espanholas da edição do Commons, inclusive sons e música. Conferidos o histórico da faixa e os créditos. As URLs públicas da lista geral, filmes e séries foram conferidas e as 39 traduções publicadas correspondem aos arquivos locais. O título ainda não consta em verificados.m3u. Contador remoto diário de sete filmes e zero séries. Os 41 testes passaram e os filmes públicos e das filas de legendas atendem ao corte 7,0.
