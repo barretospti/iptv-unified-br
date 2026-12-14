@@ -105,3 +105,7 @@ Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última mar
 ## O Garoto (1921)
 
 [Filme de Charles Chaplin no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Kid_%281921%29_by_Charlie_Chaplin.webm), edição de 68min20s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0012349.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## Sherlock Jr. (1924)
+
+[Filme de Buster Keaton no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sherlock_Jr.%281924%29.webm), edição de 44min34s. Versão sem áudio, com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0015324.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.

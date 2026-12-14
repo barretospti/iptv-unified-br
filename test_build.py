@@ -3,6 +3,27 @@ import build
 
 SRC=("fixture","https://example.org/list.m3u","br","live",False,"https://example.org/")
 class TestBuild(unittest.TestCase):
+    def test_rating_refresh_on_push(self):
+        import gzip, io, json, os, urllib.error
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        ids = json.loads(Path(build.__file__).with_name("filmes-imdb.json").read_text(encoding="utf8"))
+        def data(score):
+            return gzip.compress(("tconst\taverageRating\tnumVotes\n" +
+                "".join(f"{code}\t{score}\t50\n" for code in set(ids.values()))).encode())
+        with TemporaryDirectory() as tmp, patch.object(build, "CACHE", Path(tmp)), \
+                patch.dict(os.environ, GITHUB_EVENT_NAME="push"), \
+                patch("urllib.request.urlopen") as fetch:
+            (Path(tmp)/"imdb-ratings.tsv.gz").write_bytes(data(7.0))
+            response = io.BytesIO(data(6.9))
+            response.headers = {"ETag": '"revision"'}
+            fetch.return_value = response
+            self.assertEqual(set(build.movie_ratings().values()), {6.9})
+            fetch.side_effect = urllib.error.HTTPError("url", 304, "Not Modified", {}, None)
+            self.assertEqual(set(build.movie_ratings().values()), {6.9})
+            self.assertEqual(fetch.call_args.args[0].get_header("If-none-match"), '"revision"')
+
     def test_publication_respects_rating_exclusions(self):
         from verificar_publicacao import eligible_translations
         movie = dict(kind="movie", title="Exemplo (1941)", url="https://example.org/film")

@@ -1053,14 +1053,29 @@ def movie_ratings():
                 if code in wanted: values[code.decode()]=float(score)
         if len(values)<len(wanted)//2: raise ValueError("Dados IMDb incompletos")
         return {k:values[v] for k,v in ids.items() if v in values}
-    if path.exists() and time.time()-path.stat().st_mtime<86400: return read(path)
+    # Revalidar na publicação para que a cache de ontem não mantenha filmes abaixo do corte.
+    if (path.exists() and os.environ.get("GITHUB_EVENT_NAME")!="push"
+            and time.time()-path.stat().st_mtime<3*3600):
+        return read(path)
+    tag=path.with_suffix(".etag")
+    request=urllib.request.Request("https://datasets.imdbws.com/title.ratings.tsv.gz")
     try:
+        if path.exists() and tag.exists():
+            request.add_header("If-None-Match",tag.read_text(encoding="utf8").strip())
         tmp=path.with_suffix(".part")
-        with urllib.request.urlopen("https://datasets.imdbws.com/title.ratings.tsv.gz",timeout=45) as response:
+        with urllib.request.urlopen(request,timeout=45) as response:
+            etag=response.headers.get("ETag")
             tmp.write_bytes(response.read(32*1024*1024))
         ratings=read(tmp)
+        tag.unlink(missing_ok=True)
         tmp.replace(path)
+        if etag: tag.write_text(etag,encoding="utf8")
         return ratings
+    except urllib.error.HTTPError as exc:
+        if not path.exists(): raise
+        if exc.code==304: path.touch()
+        else: print("IMDb indisponível, usando última base validada",exc.code)
+        return read(path)
     except (ValueError,OSError,EOFError):
         if path.exists(): return read(path)
         raise
