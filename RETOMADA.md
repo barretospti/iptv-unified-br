@@ -10,6 +10,18 @@ Em cada revisão, conferir [as pendências](public/revisao-filmes.json). Para fi
 
 Na busca de legendas, cada lote de 80 consultas comporta 56 filmes, 16 episódios de séries e 8 de mininovelas ou minisséries quando há candidatos suficientes. Redistribuir as vagas ociosas. A classificação usa as minisséries marcadas em series-alvo.json e os títulos de minisséries-alvo.json. Consultar os três grupos em cada rodada. Contabilizar a obra episódica uma única vez na meta de séries. Manter a busca em lote de todas as séries de `series-alvo.json` e a meta diária de 50 filmes.
 
+## 14/12/2026
+
+### Revisão de 03h02 de Brasília
+
+A [publicação](https://github.com/barretospti/iptv-unified-br/actions/runs/49223543239) passou de 523 para 524 itens e de 55 para 56 filmes. Entrou [Steamboat Bill Jr.](https://www.imdb.com/title/tt0019421/) (1928, IMDb 7,8 nas bases de títulos e avaliações consultadas em 14/12/2026). O corte 7,0 foi reconferido nos filmes e nas filas pessoais. A mídia verificada passou de 362 para 364 itens porque Escravos do Desejo e Fausto voltaram a responder. O contador diário registrou dois filmes e zero séries. Ambos os filmes já estavam no catálogo.
+
+O FFmpeg abriu o vídeo mudo de 70min21s do Commons e a amostragem alcançou o fim. Houve aviso de interrupção na leitura, embora o pedido separado do trecho final tenha recebido HTTP 206. O filme ainda não consta em verificados.m3u. Falta conferir reprodução contínua e sincronia no aparelho. A legenda PT-BR feita com IA tem 90 marcações. Os tempos foram refeitos a partir de quadros a cada três segundos. Os 41 testes passaram. As quatro listas e 42 legendas públicas da revisão d974045 foram conferidas, com 28.110 marcações.
+
+Séries sem acréscimo, com 32 episódios mantidos. Mininovelas e minisséries sem acréscimo. Após atualizar as fontes, buscar_series.py pesquisou 54 séries e 19 títulos curtos ou minisséries em 36 arquivos. O canal linear homônimo de Animal Kingdom ficou de fora. Power Book II e III (MGM+) e Amor Sob Vigilância (Globoplay) entraram no [monitoramento](SERIES.md). Só foram encontradas ofertas em aplicativo, sem fonte externa autorizada com episódios completos em PT-BR.
+
+Na próxima rodada, priorizar longas policiais e de suspense, retestar o vídeo de Steamboat Bill Jr. e revisar The Iron Mask (1929, tt0020030, IMDb 7,0). Este ficou de fora porque a tradução falha no prólogo falado e os últimos tempos da faixa espanhola ultrapassam a edição de 6.186 segundos. Buscar outra faixa ou edição antes de publicar. Manter em espera as obras sem ano, identificação ou nota confirmada.
+
 ## 13/12/2026
 
 ### Revisão de 23h44 de Brasília
