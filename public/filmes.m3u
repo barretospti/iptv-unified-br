@@ -22,6 +22,12 @@ https://upload.wikimedia.org/wikipedia/commons/1/11/Sunrise_-_A_Song_of_Two_Huma
 #EXTINF:-1 author="Edgar G. Ulmer" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Detour_%281945%29_by_Edgar_G._Ulmer.webm" group-title="Filmes" tvg-type="movie",Detour (1945) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0037638.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/b/b7/Detour_%281945%29_by_Edgar_G._Ulmer.webm
+#EXTINF:-1 author="John Cromwell" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Of_Human_Bondage_%281934%29.webm" group-title="Filmes" tvg-type="movie",Escravos do Desejo (1934) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0025586.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/d/df/Of_Human_Bondage_%281934%29.webm
+#EXTINF:-1 author="F. W. Murnau" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Faust_%281926%29.webm" group-title="Filmes" tvg-type="movie",Fausto (1926) [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AFaust+%281926%29.webm&lang=pt-br&trackformat=srt
+https://upload.wikimedia.org/wikipedia/commons/3/33/Faust_%281926%29.webm
 #EXTINF:-1 author="Joseph H. Lewis / Philip Yordan" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Big_Combo_1955.webm" group-title="Filmes" tvg-type="movie",The Big Combo (1955) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0047878.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Big_Combo_1955.webm
@@ -52,12 +58,6 @@ https://upload.wikimedia.org/wikipedia/commons/2/23/Cops_%28Edward_F._Cline_and_
 #EXTINF:-1 author="Michael Gordon" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Cyrano_de_Bergerac_%281950%29.webm" group-title="Filmes" tvg-type="movie",Cyrano de Bergerac (1950) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0042367.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/a/a1/Cyrano_de_Bergerac_%281950%29.webm
-#EXTINF:-1 author="John Cromwell" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Of_Human_Bondage_%281934%29.webm" group-title="Filmes" tvg-type="movie",Escravos do Desejo (1934) [Legenda automática PT-BR]
-#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0025586.pt-BR.srt
-https://upload.wikimedia.org/wikipedia/commons/d/df/Of_Human_Bondage_%281934%29.webm
-#EXTINF:-1 author="F. W. Murnau" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Faust_%281926%29.webm" group-title="Filmes" tvg-type="movie",Fausto (1926) [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AFaust+%281926%29.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/3/33/Faust_%281926%29.webm
 #EXTINF:-1 author="Fridrikh Ermler" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Fragment_of_an_Empire_%281929%29_by_Fridrikh_Ermler.webm" group-title="Filmes" tvg-type="movie",Fragmento de um Império (1929) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0020232.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/1/13/Fragment_of_an_Empire_%281929%29_by_Fridrikh_Ermler.webm
@@ -142,6 +142,9 @@ https://upload.wikimedia.org/wikipedia/commons/f/f1/Sintel_movie_4K.webm
 #EXTINF:-1 author="Andy Goralczyk / Blender Foundation" license="https://creativecommons.org/licenses/by/4.0" source-url="https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm" group-title="Filmes" tvg-type="movie",Spring [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASpring+-+Blender+Open+Movie.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm
+#EXTINF:-1 author="Charles Reisner and Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Steamboat_Bill_Jr._%281928%29.webm" group-title="Filmes" tvg-type="movie",Steamboat Bill Jr. (1928) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019421.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/a/a7/Steamboat_Bill_Jr._%281928%29.webm
 #EXTINF:-1 author="Walt Disney / Ub Iwerks / Johnny Cannon / Les Clark / Wilfred Jackson / Bert Lewis" license="Public domain (US)" source-url="https://commons.wikimedia.org/wiki/File:Steamboat_Willie_%281928%29_by_Walt_Disney.webm" group-title="Filmes" tvg-type="movie",Steamboat Willie (1928) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019422.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/5/5f/Steamboat_Willie_%281928%29_by_Walt_Disney.webm

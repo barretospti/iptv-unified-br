@@ -80,6 +80,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Detour_%281945%29_by_Edgar_G._Ulmer.webm"
   },
   {
+    "titulo": "Escravos do Desejo (1934)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/d/df/Of_Human_Bondage_%281934%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0025586.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Of_Human_Bondage_%281934%29.webm"
+  },
+  {
     "titulo": "ESOcast 199 Light- Astronomers Capture First Image of a Black Hole",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/0/08/ESOcast_199_Light-_Astronomers_Capture_First_Image_of_a_Black_Hole.webm",
@@ -88,6 +98,16 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:ESOcast_199_Light-_Astronomers_Capture_First_Image_of_a_Black_Hole.webm.pt-br.srt",
     "licenca_video": "https://creativecommons.org/licenses/by/4.0",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:ESOcast_199_Light-_Astronomers_Capture_First_Image_of_a_Black_Hole.webm"
+  },
+  {
+    "titulo": "Fausto (1926)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/3/33/Faust_%281926%29.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AFaust+%281926%29.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Faust_%281926%29.webm.pt-br.srt",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Faust_%281926%29.webm"
   },
   {
     "titulo": "JohnKnee & Ill - Looking",
@@ -290,16 +310,6 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Cyrano_de_Bergerac_%281950%29.webm"
   },
   {
-    "titulo": "Escravos do Desejo (1934)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/d/df/Of_Human_Bondage_%281934%29.webm",
-    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0025586.pt-BR.srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Of_Human_Bondage_%281934%29.webm"
-  },
-  {
     "titulo": "Estado da Arte - Lange de Morretes- artista e malacólogo",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/5/57/Estado_da_Arte_-_Lange_de_Morretes-_artista_e_malac%C3%B3logo.webm",
@@ -308,16 +318,6 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Estado_da_Arte_-_Lange_de_Morretes-_artista_e_malac%C3%B3logo.webm.pt-br.srt",
     "licenca_video": "https://creativecommons.org/licenses/by/3.0",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Estado_da_Arte_-_Lange_de_Morretes-_artista_e_malac%C3%B3logo.webm"
-  },
-  {
-    "titulo": "Fausto (1926)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/3/33/Faust_%281926%29.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AFaust+%281926%29.webm&lang=pt-br&trackformat=srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Faust_%281926%29.webm.pt-br.srt",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Faust_%281926%29.webm"
   },
   {
     "titulo": "Fragmento de um Império (1929)",
@@ -768,6 +768,16 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Spring_-_Blender_Open_Movie.webm.pt-br.srt",
     "licenca_video": "https://creativecommons.org/licenses/by/4.0",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm"
+  },
+  {
+    "titulo": "Steamboat Bill Jr. (1928)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Steamboat_Bill_Jr._%281928%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019421.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Steamboat_Bill_Jr._%281928%29.webm"
   },
   {
     "titulo": "Steamboat Willie (1928)",
