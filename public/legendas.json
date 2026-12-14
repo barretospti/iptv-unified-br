@@ -210,16 +210,6 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Die_Austernprinzessin_%281919%29.webm"
   },
   {
-    "titulo": "Bahen (1941)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bahen%2C_1941.webm",
-    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0139047.pt-BR.srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Bahen%2C_1941.webm"
-  },
-  {
     "titulo": "Barbed Wire (1927)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Barbed_Wire_%281927%29.webm",

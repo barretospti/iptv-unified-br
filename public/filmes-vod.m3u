@@ -49,9 +49,6 @@ https://upload.wikimedia.org/wikipedia/commons/c/c9/Strike_%281925%29.webm
 #EXTINF:-1 author="Ernst Lubitsch" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Die_Austernprinzessin_%281919%29.webm" group-title="Filmes" tvg-type="movie",A Princesa das Ostras (1919) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0009893.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/a/ad/Die_Austernprinzessin_%281919%29.webm
-#EXTINF:-1 author="Mehboob Khan" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Bahen%2C_1941.webm" group-title="Filmes" tvg-type="movie",Bahen (1941) [Legenda automática PT-BR]
-#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0139047.pt-BR.srt
-https://upload.wikimedia.org/wikipedia/commons/1/10/Bahen%2C_1941.webm
 #EXTINF:-1 author="Rowland V. Lee / Paramount Pictures" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Barbed_Wire_%281927%29.webm" group-title="Filmes" tvg-type="movie",Barbed Wire (1927) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017662.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/d/d6/Barbed_Wire_%281927%29.webm
