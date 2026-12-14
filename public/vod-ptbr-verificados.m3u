@@ -32,6 +32,9 @@ https://upload.wikimedia.org/wikipedia/commons/0/08/ESOcast_199_Light-_Astronome
 #EXTINF:-1 author="F. W. Murnau" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Faust_%281926%29.webm" group-title="Filmes" tvg-type="movie",Fausto (1926) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AFaust+%281926%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/3/33/Faust_%281926%29.webm
+#EXTINF:-1 author="Sadao Yamanaka" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Humanity_%26_Paper_Balloons_%281937%29.webm" group-title="Filmes" tvg-type="movie",Humanity and Paper Balloons (1937) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0029314.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/e/ea/Humanity_%26_Paper_Balloons_%281937%29.webm
 #EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:JohnKnee_%26_Ill_-_Looking.webm" series-title="JohnKnee & Ill" episode-title="JohnKnee & Ill - Looking" group-title="Séries" tvg-type="series",JohnKnee & Ill - Looking [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AJohnKnee+%26+Ill+-+Looking.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/3/32/JohnKnee_%26_Ill_-_Looking.webm

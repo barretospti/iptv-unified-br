@@ -1,34 +1,34 @@
 {
-  "updated_utc": "2026-12-14T08:01:29.446218+00:00",
+  "updated_utc": "2026-12-14T09:01:15.085198+00:00",
   "counts": {
-    "playlist": 524,
+    "playlist": 527,
     "brasil": 435,
-    "portugues": 524,
+    "portugues": 527,
     "esportes": 16,
     "lutas": 3,
     "futebol": 6,
     "cinema": 33,
     "monitorados-respondendo": 17,
-    "verificados": 364,
+    "verificados": 365,
     "brasil-verificados": 345,
-    "filmes-pt": 56,
+    "filmes-pt": 59,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 56,
+    "filmes": 59,
     "canais-filmes": 38,
-    "filmes-vod": 56,
-    "vod-legendado-externo": 85,
-    "vod-ptbr-verificados": 15,
+    "filmes-vod": 59,
+    "vod-legendado-externo": 88,
+    "vod-ptbr-verificados": 16,
     "series": 32,
     "canais-series": 63,
     "series-vod": 32,
     "infantil": 36,
     "internacional": 0,
     "radios": 0,
-    "legendas_externas": 85,
+    "legendas_externas": 88,
     "grupos_principais": 7,
-    "vod_total": 88,
+    "vod_total": 91,
     "canais_lineares": 436,
     "grupos": {
       "TV ao vivo": 283,
@@ -36,10 +36,10 @@
       "Canais de filmes": 38,
       "Canais de séries": 63,
       "Infantil": 36,
-      "Filmes": 56,
+      "Filmes": 59,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 364,
+    "resposta_confirmada_playlist": 365,
     "pluto_br": 181,
     "runtime_br": 11,
     "kenan_kel": 1
@@ -168,7 +168,7 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4378
+      "entries": 4376
     },
     {
       "source": "doubo-world",
@@ -228,30 +228,30 @@
     {
       "source": "commons-ptbr",
       "state": "curated",
-      "entries": 103,
-      "tracks": 100
+      "entries": 106,
+      "tracks": 103
     }
   ],
   "dedup": {
-    "importadas": 37418,
+    "importadas": 37419,
     "excluidas_por_filtro": 0,
     "duplicadas_removidas": 1465,
-    "fora_escopo_previo": 28830,
+    "fora_escopo_previo": 28828,
     "falhas_persistentes": 0,
     "excluidas_por_escopo_idioma": 6572,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 23,
-    "testados_cache": 3073,
-    "responderam": 2685,
+    "testados_nesta_execucao": 12,
+    "testados_cache": 3085,
+    "responderam": 2695,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
-    "links_confirmados": 101,
-    "itens_consultados": 2480
+    "links_confirmados": 104,
+    "itens_consultados": 2560
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -298,15 +298,15 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 2,
+      "movie": 3,
       "series": 0
     },
     "faltam": {
-      "movie": 48,
+      "movie": 47,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 9,
+      "movie": 10,
       "series": 0
     },
     "novos_titulos": [
@@ -317,6 +317,11 @@
       },
       {
         "titulo": "Fausto (1926)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-14"
+      },
+      {
+        "titulo": "Humanity and Paper Balloons (1937)",
         "tipo": "movie",
         "primeira_data": "2026-12-14"
       }

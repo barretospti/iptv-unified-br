@@ -28,6 +28,9 @@ https://upload.wikimedia.org/wikipedia/commons/d/df/Of_Human_Bondage_%281934%29.
 #EXTINF:-1 author="F. W. Murnau" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Faust_%281926%29.webm" group-title="Filmes" tvg-type="movie",Fausto (1926) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AFaust+%281926%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/3/33/Faust_%281926%29.webm
+#EXTINF:-1 author="Sadao Yamanaka" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Humanity_%26_Paper_Balloons_%281937%29.webm" group-title="Filmes" tvg-type="movie",Humanity and Paper Balloons (1937) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0029314.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/e/ea/Humanity_%26_Paper_Balloons_%281937%29.webm
 #EXTINF:-1 author="Joseph H. Lewis / Philip Yordan" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Big_Combo_1955.webm" group-title="Filmes" tvg-type="movie",The Big Combo (1955) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0047878.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Big_Combo_1955.webm
@@ -64,9 +67,6 @@ https://upload.wikimedia.org/wikipedia/commons/1/13/Fragment_of_an_Empire_%28192
 #EXTINF:-1 author="Victor Sjöström" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:He_Who_Gets_Slapped_1924.webm" group-title="Filmes" tvg-type="movie",He Who Gets Slapped (1924) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0014972.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/b/be/He_Who_Gets_Slapped_1924.webm
-#EXTINF:-1 author="Sadao Yamanaka" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Humanity_%26_Paper_Balloons_%281937%29.webm" group-title="Filmes" tvg-type="movie",Humanity and Paper Balloons (1937) [Legenda automática PT-BR]
-#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0029314.pt-BR.srt
-https://upload.wikimedia.org/wikipedia/commons/e/ea/Humanity_%26_Paper_Balloons_%281937%29.webm
 #EXTINF:-1 author="D. W. Griffith" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Intolerance_%281916%29.ogv" group-title="Filmes" tvg-type="movie",Intolerância (1916) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AIntolerance+%281916%29.ogv&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/e/e7/Intolerance_%281916%29.ogv
@@ -121,6 +121,9 @@ https://upload.wikimedia.org/wikipedia/commons/4/42/The_Great_Train_Robbery_%281
 #EXTINF:-1 author="Paul Leni" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Man_Who_Laughs_%281928%29.webm" group-title="Filmes" tvg-type="movie",O Homem que Ri (1928) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AThe+Man+Who+Laughs+%281928%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Man_Who_Laughs_%281928%29.webm
+#EXTINF:-1 author="Georges Méliès" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Le_Royaume_des_f%C3%A9es_%281903%29.webm" group-title="Filmes" tvg-type="movie",O Reino das Fadas (1903) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0000465.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/1/1d/Le_Royaume_des_f%C3%A9es_%281903%29.webm
 #EXTINF:-1 author="D. W. Griffith / Adolphe d'Ennery / Eugène Cormon" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Orphans_of_the_Storm_%281921%29.webm" group-title="Filmes" tvg-type="movie",Órfãs da Tempestade (1921) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012532.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/d/d3/Orphans_of_the_Storm_%281921%29.webm
@@ -157,6 +160,12 @@ https://upload.wikimedia.org/wikipedia/commons/6/69/The_Little_Minister_%281921%
 #EXTINF:-1 author="Irving Pichel and Ernest B. Schoedsack" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Most_Dangerous_Game_%281932%29.webm" group-title="Filmes" tvg-type="movie",The Most Dangerous Game (1932) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0023238.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/c/c8/The_Most_Dangerous_Game_%281932%29.webm
+#EXTINF:-1 author="Georges Méliès" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_%28Georges_M%C3%A9li%C3%A8s%2C_1902%29.ogv" group-title="Filmes" tvg-type="movie",Viagem à Lua (1902) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0000417.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/a/a2/Le_Voyage_dans_la_Lune_%28Georges_M%C3%A9li%C3%A8s%2C_1902%29.ogv
+#EXTINF:-1 author="Georges Méliès" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Voyage_%C3%A0_travers_l%27impossible_%281904%29.webm" group-title="Filmes" tvg-type="movie",Viagem Através do Impossível (1904) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0000499.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/a/a2/Voyage_%C3%A0_travers_l%27impossible_%281904%29.webm
 #EXTINF:-1 author="D. W. Griffith" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Way_Down_East_%28film%2C_1920%29.webm" group-title="Filmes" tvg-type="movie",Way Down East (1920) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011841.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/2/27/Way_Down_East_%28film%2C_1920%29.webm

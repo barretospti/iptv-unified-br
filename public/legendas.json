@@ -110,6 +110,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Faust_%281926%29.webm"
   },
   {
+    "titulo": "Humanity and Paper Balloons (1937)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Humanity_%26_Paper_Balloons_%281937%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0029314.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Humanity_%26_Paper_Balloons_%281937%29.webm"
+  },
+  {
     "titulo": "JohnKnee & Ill - Looking",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/3/32/JohnKnee_%26_Ill_-_Looking.webm",
@@ -358,16 +368,6 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Hist%C3%B3rias_do_Brasil_-_Santos_Dumont.webm.pt-br.srt",
     "licenca_video": "Attribution",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Hist%C3%B3rias_do_Brasil_-_Santos_Dumont.webm"
-  },
-  {
-    "titulo": "Humanity and Paper Balloons (1937)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Humanity_%26_Paper_Balloons_%281937%29.webm",
-    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0029314.pt-BR.srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Humanity_%26_Paper_Balloons_%281937%29.webm"
   },
   {
     "titulo": "Intolerância (1916)",
@@ -630,6 +630,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Man_Who_Laughs_%281928%29.webm"
   },
   {
+    "titulo": "O Reino das Fadas (1903)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Le_Royaume_des_f%C3%A9es_%281903%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0000465.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Le_Royaume_des_f%C3%A9es_%281903%29.webm"
+  },
+  {
     "titulo": "Oi, Tudo Bem- EP 01",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Oi%2C_Tudo_Bem-_EP_01.webm",
@@ -818,6 +828,26 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Most_Dangerous_Game_%281932%29.webm"
+  },
+  {
+    "titulo": "Viagem à Lua (1902)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Le_Voyage_dans_la_Lune_%28Georges_M%C3%A9li%C3%A8s%2C_1902%29.ogv",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0000417.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_%28Georges_M%C3%A9li%C3%A8s%2C_1902%29.ogv"
+  },
+  {
+    "titulo": "Viagem Através do Impossível (1904)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Voyage_%C3%A0_travers_l%27impossible_%281904%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0000499.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Voyage_%C3%A0_travers_l%27impossible_%281904%29.webm"
   },
   {
     "titulo": "Way Down East (1920)",

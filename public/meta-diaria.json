@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 2,
+    "movie": 3,
     "series": 0
   },
   "faltam": {
-    "movie": 48,
+    "movie": 47,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 9,
+    "movie": 10,
     "series": 0
   },
   "novos_titulos": [
@@ -24,6 +24,11 @@
     },
     {
       "titulo": "Fausto (1926)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-14"
+    },
+    {
+      "titulo": "Humanity and Paper Balloons (1937)",
       "tipo": "movie",
       "primeira_data": "2026-12-14"
     }
@@ -91,6 +96,11 @@
     },
     "movie:fausto:1926": {
       "titulo": "Fausto (1926)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-14"
+    },
+    "movie:humanity and paper balloons:1937": {
+      "titulo": "Humanity and Paper Balloons (1937)",
       "tipo": "movie",
       "primeira_data": "2026-12-14"
     }
