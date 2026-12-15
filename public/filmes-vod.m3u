@@ -37,6 +37,9 @@ https://upload.wikimedia.org/wikipedia/commons/e/ea/Humanity_%26_Paper_Balloons_
 #EXTINF:-1 author="Leo McCarey" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Love_Affair_%281939%29_by_Leo_McCarey.webm" group-title="Filmes" tvg-type="movie",Love Affair (1939) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0031593.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/2/2c/Love_Affair_%281939%29_by_Leo_McCarey.webm
+#EXTINF:-1 author="Josef von Sternberg" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Morocco_%281930%29.webm" group-title="Filmes" tvg-type="movie",Marrocos (1930) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0021156.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/a/af/Morocco_%281930%29.webm
 #EXTINF:-1 author="Joseph H. Lewis / Philip Yordan" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Big_Combo_1955.webm" group-title="Filmes" tvg-type="movie",The Big Combo (1955) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0047878.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Big_Combo_1955.webm
@@ -85,9 +88,6 @@ https://upload.wikimedia.org/wikipedia/commons/c/c3/Life_with_Father_%281947%29_
 #EXTINF:-1 author="Cecil B. DeMille" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Male_and_Female_%281919%29.webm" group-title="Filmes" tvg-type="movie",Male and Female (1919) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0010418.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/4/44/Male_and_Female_%281919%29.webm
-#EXTINF:-1 author="Josef von Sternberg" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Morocco_%281930%29.webm" group-title="Filmes" tvg-type="movie",Marrocos (1930) [Legenda automática PT-BR]
-#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0021156.pt-BR.srt
-https://upload.wikimedia.org/wikipedia/commons/a/af/Morocco_%281930%29.webm
 #EXTINF:-1 author="Andrew V. McLaglen" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:McLintock%21_%281963_film%29.webm" group-title="Filmes" tvg-type="movie",McLintock! (1963) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AMcLintock%21+%281963+film%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/0/02/McLintock%21_%281963_film%29.webm

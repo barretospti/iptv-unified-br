@@ -1,45 +1,45 @@
 {
-  "updated_utc": "2026-12-14T21:08:12.252302+00:00",
+  "updated_utc": "2026-12-15T10:08:06.131700+00:00",
   "counts": {
-    "playlist": 529,
-    "brasil": 435,
-    "portugues": 529,
+    "playlist": 537,
+    "brasil": 443,
+    "portugues": 537,
     "esportes": 16,
     "lutas": 3,
     "futebol": 6,
-    "cinema": 33,
-    "monitorados-respondendo": 15,
-    "verificados": 362,
-    "brasil-verificados": 340,
+    "cinema": 34,
+    "monitorados-respondendo": 17,
+    "verificados": 377,
+    "brasil-verificados": 354,
     "filmes-pt": 61,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
     "filmes": 61,
-    "canais-filmes": 38,
+    "canais-filmes": 39,
     "filmes-vod": 61,
     "vod-legendado-externo": 90,
-    "vod-ptbr-verificados": 18,
+    "vod-ptbr-verificados": 19,
     "series": 32,
-    "canais-series": 63,
+    "canais-series": 65,
     "series-vod": 32,
-    "infantil": 36,
+    "infantil": 37,
     "internacional": 0,
     "radios": 0,
     "legendas_externas": 90,
     "grupos_principais": 7,
     "vod_total": 93,
-    "canais_lineares": 436,
+    "canais_lineares": 444,
     "grupos": {
-      "TV ao vivo": 283,
+      "TV ao vivo": 287,
       "Esportes": 16,
-      "Canais de filmes": 38,
-      "Canais de séries": 63,
-      "Infantil": 36,
+      "Canais de filmes": 39,
+      "Canais de séries": 65,
+      "Infantil": 37,
       "Filmes": 61,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 362,
+    "resposta_confirmada_playlist": 377,
     "pluto_br": 181,
     "runtime_br": 11,
     "kenan_kel": 1
@@ -58,7 +58,7 @@
     {
       "source": "m3upt",
       "state": "fresh",
-      "entries": 438
+      "entries": 440
     },
     {
       "source": "freecasthub",
@@ -78,12 +78,12 @@
     {
       "source": "doubo-futebol",
       "state": "fresh",
-      "entries": 23
+      "entries": 22
     },
     {
       "source": "doubo-cinema",
       "state": "fresh",
-      "entries": 135
+      "entries": 134
     },
     {
       "source": "doubo-esportes",
@@ -114,7 +114,7 @@
     {
       "source": "cattv-br",
       "state": "fresh",
-      "entries": 137
+      "entries": 139
     },
     {
       "source": "nexonic-br",
@@ -124,7 +124,7 @@
     {
       "source": "doubo-br",
       "state": "fresh",
-      "entries": 29
+      "entries": 31
     },
     {
       "source": "nexus-br",
@@ -134,7 +134,7 @@
     {
       "source": "iptv-org-br",
       "state": "fresh",
-      "entries": 240
+      "entries": 249
     },
     {
       "source": "iptv-com-br",
@@ -144,7 +144,7 @@
     {
       "source": "iptv-org-por",
       "state": "fresh",
-      "entries": 322
+      "entries": 333
     },
     {
       "source": "nexonic-por",
@@ -169,17 +169,17 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4400
+      "entries": 4385
     },
     {
       "source": "doubo-world",
       "state": "fresh",
-      "entries": 4012
+      "entries": 3946
     },
     {
       "source": "nexus-online",
       "state": "fresh",
-      "entries": 7629
+      "entries": 7633
     },
     {
       "source": "free-tv",
@@ -189,7 +189,7 @@
     {
       "source": "iptv-org-world",
       "state": "fresh",
-      "entries": 10076
+      "entries": 10132
     },
     {
       "source": "legal-free-movies",
@@ -235,25 +235,25 @@
     }
   ],
   "dedup": {
-    "importadas": 37496,
+    "importadas": 37499,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1469,
-    "fora_escopo_previo": 28942,
+    "duplicadas_removidas": 1490,
+    "fora_escopo_previo": 28916,
     "falhas_persistentes": 0,
     "excluidas_por_escopo_idioma": 6529,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 12,
-    "testados_cache": 3115,
-    "responderam": 2710,
+    "testados_nesta_execucao": 160,
+    "testados_cache": 3139,
+    "responderam": 2731,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
     "links_confirmados": 106,
-    "itens_consultados": 2800
+    "itens_consultados": 2880
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -294,53 +294,33 @@
     "downloads": 0
   },
   "meta_diaria": {
-    "data_brasilia": "2026-12-14",
+    "data_brasilia": "2026-12-15",
     "meta": {
       "movie": 50,
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 5,
+      "movie": 1,
       "series": 0
     },
     "faltam": {
-      "movie": 45,
+      "movie": 49,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 12,
+      "movie": 13,
       "series": 0
     },
     "novos_titulos": [
       {
-        "titulo": "Escravos do Desejo (1934)",
+        "titulo": "Marrocos (1930)",
         "tipo": "movie",
-        "primeira_data": "2026-12-14"
-      },
-      {
-        "titulo": "Fausto (1926)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-14"
-      },
-      {
-        "titulo": "Humanity and Paper Balloons (1937)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-14"
-      },
-      {
-        "titulo": "A Vingança do Cameraman (1912)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-14"
-      },
-      {
-        "titulo": "Love Affair (1939)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-14"
+        "primeira_data": "2026-12-15"
       }
     ],
     "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
   },
-  "upstream_checked_entries": 167,
+  "upstream_checked_entries": 170,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
   "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz",
   "epg_brasil_alternativo": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"
