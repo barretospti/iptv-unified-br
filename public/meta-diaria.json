@@ -1,5 +1,5 @@
 {
-  "data_brasilia": "2026-12-15",
+  "data_brasilia": "2026-12-16",
   "meta": {
     "movie": 50,
     "series": 50
@@ -13,14 +13,14 @@
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 13,
+    "movie": 14,
     "series": 0
   },
   "novos_titulos": [
     {
-      "titulo": "Marrocos (1930)",
+      "titulo": "Nada de Novo no Front (1930)",
       "tipo": "movie",
-      "primeira_data": "2026-12-15"
+      "primeira_data": "2026-12-16"
     }
   ],
   "titulos_registrados": {
@@ -108,6 +108,11 @@
       "titulo": "Marrocos (1930)",
       "tipo": "movie",
       "primeira_data": "2026-12-15"
+    },
+    "movie:nada de novo no front:1930": {
+      "titulo": "Nada de Novo no Front (1930)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-16"
     }
   },
   "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."

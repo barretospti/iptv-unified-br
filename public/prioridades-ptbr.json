@@ -351,6 +351,25 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Sita_Sings_the_Blues (2008)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/Sita_Sings_the_Blues_1080p_dirac_vorbis.ogg/Sita_Sings_the_Blues_1080p_dirac_vorbis.mp4",
+    "candidatas": [
+      {
+        "file_id": 4371720,
+        "idioma": "pt-br",
+        "arquivo": "Sita sings the Blues",
+        "release": "Sita sings the Blues",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/4282877",
+        "downloads": 759,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "He Walked by Night (1948)",
     "tipo": "movie",
     "video": "https://archive.org/download/He_Walked_by_Night_1948/He_Walked_by_Night.mp4",
@@ -676,47 +695,6 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
-    "titulo": "Dracula (1931) (1931)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/dracula.-1931/Dracula%20(1931)/Dracula.1931.mp4",
-    "candidatas": [
-      {
-        "file_id": 3364238,
-        "idioma": "pt-br",
-        "arquivo": "Dracula.1931.720p.BluRay.x264-CiNEFiLE",
-        "release": "Dracula.1931.720p.BluRay.x264-CiNEFiLE",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5820999-dracula-1931-720p-bluray-x264-cinefile",
-        "downloads": 6405,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 3362863,
-        "idioma": "pt-br",
-        "arquivo": "1931 - Dracula",
-        "release": "Dracula - 1931",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3157702-dracula-1931",
-        "downloads": 3266,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 3363357,
-        "idioma": "pt-br",
-        "arquivo": "DRACULA - Classic Horror Series [1931-Eng-DVDrip]-haSak",
-        "release": "DRACULA - Classic Horror Series [1931-Eng-DVDrip]-haSak",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3644706-dracula-classic-horror-series-1931-eng-dvdrip-hasak",
-        "downloads": 2279,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
     "titulo": "Frankenstein ( 1931) English FULL HD (1931)",
     "tipo": "movie",
     "video": "https://archive.org/download/frankenstein-1931-english/Frankenstein%20(1931)%20English.mp4",
@@ -963,47 +941,6 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
-    "titulo": "Kwaidan (1964) (1964)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/kwaidan-1964_202510/Kwaidan%201964.ia.mp4",
-    "candidatas": [
-      {
-        "file_id": 642218,
-        "idioma": "pt-br",
-        "arquivo": "Kwaidan.[DivX5.DVDRip.VBR-MP3].CD1",
-        "release": "Kwaidan.[DivX5.DVDRip.VBR-MP3].2CDs",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/kwaidan-divx5-dvdrip-vbr-mp3-2cds",
-        "downloads": 3105,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 644092,
-        "idioma": "pt-br",
-        "arquivo": "Kwaidan.1964.720p.WEB-DL.AAC2.0.H.264-GABE",
-        "release": "Kwaidan.1964.720p.WEB-DL.AAC2.0.H.264-GABE",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/kwaidan-1964-720p-web-dl-aac2-0-h-264-gabe",
-        "downloads": 2672,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 642382,
-        "idioma": "pt-br",
-        "arquivo": "Kwaidan.[DivX5.DVDRip.VBR-MP3].CD1 POR",
-        "release": "Kwaidan.[DivX5.DVDRip.VBR-MP3]",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3256946-kwaidan-divx5-dvdrip-vbr-mp3",
-        "downloads": 2145,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
     "titulo": "Rockstar ( 2011) (2011)",
     "tipo": "movie",
     "video": "https://archive.org/download/rockstar-2011/Rockstar%20(2011).mp4",
@@ -1097,47 +1034,6 @@
         "release": "Onibaba.1964.720p.BluRay.x264-PHOBOS",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5920153-onibaba-1964-720p-bluray-x264-phobos",
         "downloads": 1474,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "Faust (1926) (1926)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/faust.-1926/Faust.1926.ia.mp4",
-    "candidatas": [
-      {
-        "file_id": 580532,
-        "idioma": "pt-br",
-        "arquivo": "Faust-1926",
-        "release": "Faust (1926) DVDRip (SiRiUs sHaRe)",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3093414-faust-1926",
-        "downloads": 2765,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 581340,
-        "idioma": "pt-br",
-        "arquivo": "Faust.1926.Domestic.Release.1080p.Bluray.DTS.x264-GCJM",
-        "release": "Faust.1926.Domestic.Release.1080p.Bluray.DTS.x264-GCJM",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/faust-1926-domestic-release-1080p-bluray-dts-x264-gcjm",
-        "downloads": 1050,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 580575,
-        "idioma": "pt-br",
-        "arquivo": "FaustBRRogel",
-        "release": "Faust (1926, Murnau)",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/faust-1926-murnau",
-        "downloads": 990,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -1302,47 +1198,6 @@
         "release": "The.bird.with.the.crystal.plumage.1970.DvDivX-BLooDWeiSeR.avi",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-bird-with-the-crystal-plumage-1970-dvdivx-bloodweiser-avi",
         "downloads": 1591,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "The Fly (1958) (1958)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/the.-fly.-1958/The%20Fly%20(1958)/The.Fly.1958.ia.mp4",
-    "candidatas": [
-      {
-        "file_id": 1425193,
-        "idioma": "pt-br",
-        "arquivo": "The.Fly.1958",
-        "release": "The.Fly.1958",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3126219-the-fly-1958",
-        "downloads": 1934,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 1425665,
-        "idioma": "pt-br",
-        "arquivo": "The.Fly.1958.1080p.BluRay.x264.anoXmous_",
-        "release": "The.Fly.1958.1080p.BluRay.x264.anoXmous_",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-fly-1958-1080p-bluray-x264-anoxmous_",
-        "downloads": 1920,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 1425064,
-        "idioma": "pt-br",
-        "arquivo": "a mosca traduzida",
-        "release": "Fly, The (1958)",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/103282-fly-the-1958",
-        "downloads": 1120,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -1556,77 +1411,6 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
-    "titulo": "The Collector (1965) (1965)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/the.-collector.-1965/The.Collector.1965.mp4",
-    "candidatas": [
-      {
-        "file_id": 1425960,
-        "idioma": "pt-br",
-        "arquivo": "The Collector (1965) - Wyler BR",
-        "release": "The Collector (1965) - Wyler",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-collector-1965-wyler",
-        "downloads": 1537,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 1426003,
-        "idioma": "pt-br",
-        "arquivo": "The Collector.1965",
-        "release": "The Collector.1965.xvid.mp3.Domo.DVDrip",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-collector-1965-xvid-mp3-domo-dvdrip",
-        "downloads": 1272,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 1426893,
-        "idioma": "pt-br",
-        "arquivo": "The.Collector.1965.720p.BluRay.X264",
-        "release": "The.Collector.1965.720p.BluRay.X264",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6718026-the-collector-1965-720p-bluray-x264",
-        "downloads": 1095,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "Kuroneko (1968) (1968)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/kuroneko-1968_202510/Kuroneko%201968.ia.mp4",
-    "candidatas": [
-      {
-        "file_id": 740622,
-        "idioma": "pt-br",
-        "arquivo": "kuroneko.1968.720p.bluray.criterion.x264-publichd-por",
-        "release": "kuroneko.1968.720p.bluray.criterion.x264-publichd",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/kuroneko-1968-720p-bluray-criterion-x264-publichd",
-        "downloads": 1530,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 740009,
-        "idioma": "pt-br",
-        "arquivo": "Kuroneko [Black Cat from the Grove]",
-        "release": "Yabu no naka no kuroneko",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3504986-yabu-no-naka-no-kuroneko",
-        "downloads": 1439,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
     "titulo": "Scarlet Street (1945) (1945)",
     "tipo": "movie",
     "video": "https://archive.org/download/scarlet-street-1945_202511/Scarlet%20Street%20(1945)/mp4/Scarlet%20Street%20-%201945.ia.mp4",
@@ -1660,77 +1444,6 @@
         "release": "Scarlet Street 1945 1080p BluRay x264 AAC - Ozlem",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6603128-scarlet-street-1945-1080p-bluray-x264-aac-ozlem",
         "downloads": 961,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "Sintel (2010)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/sintel_202207/data/sintel.mp4",
-    "candidatas": [
-      {
-        "file_id": 65420,
-        "idioma": "pt-br",
-        "arquivo": "Sintel.2010.2K.SURROUND.x264-VODO",
-        "release": "Sintel.2010.2K.SURROUND.x264-VODO",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3863187-sintel",
-        "downloads": 1418,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 65971,
-        "idioma": "pt-br",
-        "arquivo": "Sintel.2010.HDRip.XviD.AC3-ViSiON",
-        "release": "Sintel.2010.HDRip.XviD.AC3-ViSiON",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3868310-sintel-2010-hdrip-xvid-ac3-vision",
-        "downloads": 553,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "The Hourglass Sanatorium (1973) (1973)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/the.-hourglass.-sanatorium.-1973/The%20Hourglass%20Sanatorium%20(1973)/The.Hourglass.Sanatorium.1973.ia.mp4",
-    "candidatas": [
-      {
-        "file_id": 3899660,
-        "idioma": "pt-br",
-        "arquivo": "Sanatorium_pod_klepsydra.pt",
-        "release": "Sanatorium_pod_klepsydra",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/sanatorium_pod_klepsydra",
-        "downloads": 1346,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 6960409,
-        "idioma": "pt-br",
-        "arquivo": "The.Hourglass.Sanatorium.1973.720p.BluRay.x264.AAC-[YTS.MX]_pt",
-        "release": "The.Hourglass.Sanatorium.1973.720p.BluRay.x264.AAC-[YTS.MX]",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-hourglass-sanatorium-1973-720p-bluray-x264-aac-yts-mx-pt-br",
-        "downloads": 1080,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 12749470,
-        "idioma": "pt-br",
-        "arquivo": "The.Hourglass.Sanatorium.1973.1080p.BluRay.x265.AAC1.0-Pahe.in.pt-BR",
-        "release": "The.Hourglass.Sanatorium.1973.1080p.BluRay.x265.AAC1.0-Pahe.in.mkv",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-hourglass-sanatorium-1973-1080p-bluray-x265-aac1-0-pahe-in-mkv",
-        "downloads": 18,
         "hash_match": false,
         "temporada": null,
         "episodio": null
@@ -2018,6 +1731,268 @@
         "release": "Impact (1949)",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/13715332-impact-1949",
         "downloads": 15,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Road House (1948) (1948)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/road-house-1948/Road%20House%20(1948).mp4",
+    "candidatas": [
+      {
+        "file_id": 4263011,
+        "idioma": "pt-br",
+        "arquivo": "Road House [Richard Widmark] (1948) DVDRip Oldies",
+        "release": "Road House [Richard Widmark] (1948) DVDRip Oldies",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/road-house-richard-widmark-1948-dvdrip-oldies",
+        "downloads": 607,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4262950,
+        "idioma": "pt-br",
+        "arquivo": "Road House.1948.DVDRip.XviD.ptbr",
+        "release": "Road House.1948.DVDRip.XviD.ptbr",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/road-house-1948-dvdrip-xvid-ptbr",
+        "downloads": 536,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Pearl of Death (1944) (1944)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-pearl.-of.-death.-1944/The%20Pearl%20Of%20Death%20(1944)/mp4/The.Pearl.Of.Death.1944.mp4",
+    "candidatas": [
+      {
+        "file_id": 4577674,
+        "idioma": "pt-br",
+        "arquivo": "Pearl Of Death - Bluray",
+        "release": "Pearl Of Death - Bluray",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/pearl-of-death-bluray",
+        "downloads": 597,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 7072659,
+        "idioma": "pt-br",
+        "arquivo": "The_Pearl_of_Death_(1944)_mp4_1h08m41s",
+        "release": "The_Pearl_of_Death_(1944)_mp4_1h08m41s",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the_pearl_of_death_-1944-_mp4_1h08m41s",
+        "downloads": 129,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Morgiana (1972) (1972)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/morgiana.-1972/Morgiana%20(1972)/Morgiana.1972.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 4369170,
+        "idioma": "pt-br",
+        "arquivo": "Morgiana(1972)Juraj Herz.DVD-Rip.by. RickMKO pt-br",
+        "release": "Morgiana(1972)Juraj Herz.DVD-Rip.by. RickMKO",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/morgiana-1972-juraj-herz-dvd-rip-by-rickmko",
+        "downloads": 590,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 7002361,
+        "idioma": "pt-br",
+        "arquivo": "morgiana.1972.720p.bluray.x264-bipolar",
+        "release": "morgiana.1972.720p.bluray.x264-bipolar",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/morgiana-1972-720p-bluray-x264-bipolar",
+        "downloads": 411,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4369266,
+        "idioma": "pt-br",
+        "arquivo": "Morgiana.1972.DVDRip.x264.ptbr",
+        "release": "Morgiana.1972.DVDRip.x264",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/morgiana-1972-dvdrip-x264",
+        "downloads": 380,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Night Has a Thousand Eyes (1948) (1948)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/night.-has.-a.-thousand.-eyes.-1948/Night%20Has%20A%20Thousand%20Eyes%20(1948)/mp4/Night.Has.A.Thousand.Eyes.1948.mp4",
+    "candidatas": [
+      {
+        "file_id": 4255523,
+        "idioma": "pt-br",
+        "arquivo": "The night has a thousand eyes (1948). pt br subtitle",
+        "release": "THE NIGHT HAS A THOUSAND EYES",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-night-has-a-thousand-eyes",
+        "downloads": 578,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4255563,
+        "idioma": "pt-br",
+        "arquivo": "The night has a thousand eyes (1948). ptbr subtitles",
+        "release": "Night Has a Thousand Eyes (1948) John Farrow - Edward G. Robinson, Gail Russell, John Lund. SPANISH",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/night-has-a-thousand-eyes-1948-john-farrow-edward-g-robinson-gail-russell-john-lund-spanish",
+        "downloads": 455,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 7584653,
+        "idioma": "pt-br",
+        "arquivo": "John Farrow - Night Has a Thousand Eyes 1948",
+        "release": "Night.Has.A.Thousand.Eyes.1948.1080p.BluRay.x265-RARBG",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/night-has-a-thousand-eyes-1948-1080p-bluray-x265-rarbg",
+        "downloads": 219,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Tower Prep - Complete Series - Episódio 1 - Part 1",
+    "tipo": "series",
+    "video": "https://archive.org/download/tower-prep-complete/Tower_Prep_S01E01_New_Kid.mp4",
+    "candidatas": [
+      {
+        "file_id": 3391613,
+        "idioma": "pt-br",
+        "arquivo": "Tower.Prep.S01E01.Pilot.HDTV.XviD-2HD",
+        "release": "Tower.Prep.S01E01.Pilot.HDTV.XviD-2HD",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/tower-prep-s01e01-pilot-hdtv-xvid-2hd",
+        "downloads": 541,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 1
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "House of Strangers (1949) (1949)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/house-of-strangers-1949_202511/House%20of%20Strangers%20(1949)/House%20of%20Strangers%20-%201949.mp4",
+    "candidatas": [
+      {
+        "file_id": 3546194,
+        "idioma": "pt-br",
+        "arquivo": "House of Strangers (1949)",
+        "release": "House of Strangers",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3654387-house-of-strangers",
+        "downloads": 535,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4771710,
+        "idioma": "pt-br",
+        "arquivo": "House.Of.Strangers.1949.720p.BluRay.x264-.YTS.AG",
+        "release": "House Of Strangers (1949) [YTS.AG]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/house-of-strangers-1949-yts-ag",
+        "downloads": 506,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 3546161,
+        "idioma": "pt-br",
+        "arquivo": "House.of.Strangers.1949.FOX.FiLM.NOiR.DVDRip.XviD.AC3-C00LdUdE",
+        "release": "House.of.Strangers.1949.FOX.FiLM.NOiR.DVDRip.XviD.AC3-C00LdUdE",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/house-of-strangers-1949-fox-film-noir-dvdrip-xvid-ac3-c00ldude",
+        "downloads": 503,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Four Horsemen of the Apocalypse (1921)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/FourHorsemenOfTheApocalypse/FourHorsemenOfTheApocalypse.mp4",
+    "candidatas": [
+      {
+        "file_id": 927685,
+        "idioma": "pt-br",
+        "arquivo": "The Four Horsemen of the Apocalypse (Rex Ingram_ 1921).pt.br",
+        "release": "The Four Horsemen of the Apocalypse (Rex Ingram, 1921).pt.br",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-four-horsemen-of-the-apocalypse-rex-ingram-1921-pt-br",
+        "downloads": 398,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Little Lord Fauntleroy (1936)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/LittleLordFauntleroyh264/little_lord_fauntleroy.4.mp4",
+    "candidatas": [
+      {
+        "file_id": 897220,
+        "idioma": "pt-br",
+        "arquivo": "O Pequeno Lorde Fountleroy .srt",
+        "release": "O Pequeno Lorde Fountleroy .srt",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/o-pequeno-lorde-fountleroy-srt",
+        "downloads": 358,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 5274294,
+        "idioma": "pt-br",
+        "arquivo": "Little.Lord.Fauntleroy.1936.720p",
+        "release": "little.lord.fauntleroy.1936.720p.bluray.x264-geckos",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/little-lord-fauntleroy-1936-720p-bluray-x264-geckos-pt-br",
+        "downloads": 316,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 897250,
+        "idioma": "pt-br",
+        "arquivo": "Little Lord Fauntleroy (John Cromwell_ 1936).pt.br",
+        "release": "Little Lord Fauntleroy (John Cromwell, 1936).pt.br",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/little-lord-fauntleroy-john-cromwell-1936-pt-br",
+        "downloads": 282,
         "hash_match": false,
         "temporada": null,
         "episodio": null

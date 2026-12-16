@@ -1,47 +1,47 @@
 {
-  "updated_utc": "2026-12-15T10:08:06.131700+00:00",
+  "updated_utc": "2026-12-16T06:00:05.954727+00:00",
   "counts": {
-    "playlist": 537,
-    "brasil": 443,
-    "portugues": 537,
-    "esportes": 16,
+    "playlist": 471,
+    "brasil": 377,
+    "portugues": 471,
+    "esportes": 13,
     "lutas": 3,
-    "futebol": 6,
-    "cinema": 34,
+    "futebol": 4,
+    "cinema": 31,
     "monitorados-respondendo": 17,
-    "verificados": 377,
-    "brasil-verificados": 354,
+    "verificados": 379,
+    "brasil-verificados": 355,
     "filmes-pt": 61,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
     "filmes": 61,
-    "canais-filmes": 39,
+    "canais-filmes": 36,
     "filmes-vod": 61,
     "vod-legendado-externo": 90,
-    "vod-ptbr-verificados": 19,
+    "vod-ptbr-verificados": 20,
     "series": 32,
-    "canais-series": 65,
+    "canais-series": 64,
     "series-vod": 32,
-    "infantil": 37,
+    "infantil": 34,
     "internacional": 0,
     "radios": 0,
     "legendas_externas": 90,
     "grupos_principais": 7,
     "vod_total": 93,
-    "canais_lineares": 444,
+    "canais_lineares": 378,
     "grupos": {
-      "TV ao vivo": 287,
-      "Esportes": 16,
-      "Canais de filmes": 39,
-      "Canais de séries": 65,
-      "Infantil": 37,
+      "TV ao vivo": 231,
+      "Esportes": 13,
+      "Canais de filmes": 36,
+      "Canais de séries": 64,
+      "Infantil": 34,
       "Filmes": 61,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 377,
+    "resposta_confirmada_playlist": 379,
     "pluto_br": 181,
-    "runtime_br": 11,
+    "runtime_br": 10,
     "kenan_kel": 1
   },
   "sources": [
@@ -78,17 +78,17 @@
     {
       "source": "doubo-futebol",
       "state": "fresh",
-      "entries": 22
+      "entries": 24
     },
     {
       "source": "doubo-cinema",
       "state": "fresh",
-      "entries": 134
+      "entries": 138
     },
     {
       "source": "doubo-esportes",
       "state": "fresh",
-      "entries": 191
+      "entries": 194
     },
     {
       "source": "doubo-motor",
@@ -98,7 +98,7 @@
     {
       "source": "doubo-documentarios",
       "state": "fresh",
-      "entries": 92
+      "entries": 93
     },
     {
       "source": "legal-free-live",
@@ -114,17 +114,17 @@
     {
       "source": "cattv-br",
       "state": "fresh",
-      "entries": 139
+      "entries": 145
     },
     {
       "source": "nexonic-br",
       "state": "fresh",
-      "entries": 83
+      "entries": 82
     },
     {
       "source": "doubo-br",
       "state": "fresh",
-      "entries": 31
+      "entries": 29
     },
     {
       "source": "nexus-br",
@@ -134,7 +134,7 @@
     {
       "source": "iptv-org-br",
       "state": "fresh",
-      "entries": 249
+      "entries": 252
     },
     {
       "source": "iptv-com-br",
@@ -144,12 +144,12 @@
     {
       "source": "iptv-org-por",
       "state": "fresh",
-      "entries": 333
+      "entries": 336
     },
     {
       "source": "nexonic-por",
       "state": "fresh",
-      "entries": 123
+      "entries": 124
     },
     {
       "source": "iptv-org-pt",
@@ -169,12 +169,12 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4385
+      "entries": 4398
     },
     {
       "source": "doubo-world",
       "state": "fresh",
-      "entries": 3946
+      "entries": 3980
     },
     {
       "source": "nexus-online",
@@ -189,7 +189,7 @@
     {
       "source": "iptv-org-world",
       "state": "fresh",
-      "entries": 10132
+      "entries": 10154
     },
     {
       "source": "legal-free-movies",
@@ -210,7 +210,7 @@
     {
       "source": "nexonic-radio-br",
       "state": "fresh",
-      "entries": 860
+      "entries": 886
     },
     {
       "source": "commons-br",
@@ -219,8 +219,8 @@
     },
     {
       "source": "nexus-licensed-vod",
-      "state": "cached_daily",
-      "entries": 4689
+      "state": "fresh",
+      "entries": 4669
     },
     {
       "source": "commons-international",
@@ -235,33 +235,33 @@
     }
   ],
   "dedup": {
-    "importadas": 37499,
+    "importadas": 37594,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1490,
-    "fora_escopo_previo": 28916,
-    "falhas_persistentes": 0,
-    "excluidas_por_escopo_idioma": 6529,
+    "duplicadas_removidas": 1225,
+    "fora_escopo_previo": 28995,
+    "falhas_persistentes": 344,
+    "excluidas_por_escopo_idioma": 6532,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 160,
-    "testados_cache": 3139,
-    "responderam": 2731,
+    "testados_nesta_execucao": 432,
+    "testados_cache": 3133,
+    "responderam": 2723,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
     "links_confirmados": 106,
-    "itens_consultados": 2880
+    "itens_consultados": 2956
   },
   "opensubtitles": {
     "prioridades_pessoais": {
       "movie": 50,
-      "series": 2
+      "series": 3
     },
     "diagnostico_series": {
-      "episodios_na_fonte": 3563,
+      "episodios_na_fonte": 3544,
       "episodios_identificaveis": 1327,
       "exemplos_sem_identificacao": [
         "Sita Sings the Blues - Episódio 1 - Part 1",
@@ -279,22 +279,22 @@
       ]
     },
     "elegiveis_distintos_por_tipo": {
-      "movie": 795,
+      "movie": 793,
       "series": 35
     },
     "estado": "ok",
-    "consultas_nesta_execucao": 0,
-    "requisicoes_http": 0,
-    "titulos_elegiveis": 2152,
+    "consultas_nesta_execucao": 2,
+    "requisicoes_http": 2,
+    "titulos_elegiveis": 2150,
     "titulos_com_candidatas": 136,
     "candidatos_distintos_por_tipo": {
-      "movie": 210,
+      "movie": 211,
       "series": 3
     },
     "downloads": 0
   },
   "meta_diaria": {
-    "data_brasilia": "2026-12-15",
+    "data_brasilia": "2026-12-16",
     "meta": {
       "movie": 50,
       "series": 50
@@ -308,19 +308,19 @@
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 13,
+      "movie": 14,
       "series": 0
     },
     "novos_titulos": [
       {
-        "titulo": "Marrocos (1930)",
+        "titulo": "Nada de Novo no Front (1930)",
         "tipo": "movie",
-        "primeira_data": "2026-12-15"
+        "primeira_data": "2026-12-16"
       }
     ],
     "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
   },
-  "upstream_checked_entries": 170,
+  "upstream_checked_entries": 166,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
   "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz",
   "epg_brasil_alternativo": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"

@@ -170,6 +170,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Morocco_%281930%29.webm"
   },
   {
+    "titulo": "Nada de Novo no Front (1930)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/5/55/All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AAll+Quiet+on+the+Western+Front+%281930%2C+sound+version%29.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm.pt-br.srt",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm"
+  },
+  {
     "titulo": "Systems Theory- 1 Analysis and Synthesis",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Systems_Theory-_1_Analysis_and_Synthesis.webm",
@@ -528,16 +538,6 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Morevna_Episode_3.0.2_%28English%29.webm.pt-br.srt",
     "licenca_video": "https://creativecommons.org/licenses/by/4.0",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Morevna_Episode_3.0.2_%28English%29.webm"
-  },
-  {
-    "titulo": "Nada de Novo no Front (1930)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/5/55/All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AAll+Quiet+on+the+Western+Front+%281930%2C+sound+version%29.webm&lang=pt-br&trackformat=srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm.pt-br.srt",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm"
   },
   {
     "titulo": "Nasce uma Estrela (1937)",

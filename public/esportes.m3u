@@ -23,11 +23,5 @@ https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8
 https://jmp2.uk/plu-63eba66da8b2270008436b10.m3u8
 #EXTINF:-1 tvg-id="BandSports.br@SD" tvg-logo="https://i.imgur.com/EuPvzJe.png" group-title="Esportes",Band Sports (1080p)
 https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8
-#EXTINF:-1 tvg-id="CanaldoInter.br" tvg-chno="666" tvg-name="Canal do Inter" tvg-logo="https://i.imgur.com/TQFWEIS.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Esportes",Canal do Inter (720p)
-https://video01.soultv.com.br/internacional/internacional/playlist.m3u8
-#EXTINF:-1 tvg-id="NSports.br" tvg-chno="733" tvg-name="N Sports" tvg-logo="https://i.imgur.com/7QnJojr.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Esportes",N Sports (1080p)
-https://ogc-nsprt-tcl-roku-syndication.otteravision.com/ogc/nsprt/nsprt.m3u8
-#EXTINF:-1 tvg-id="TVMaticFight.br" tvg-chno="904" tvg-name="TVMatic Fight" tvg-logo="https://i.imgur.com/l5PBcKN.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="Esportes",TVMatic Fight (720p)
-http://cdn.tvmatic.net/fight.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at@BR" tvg-name="Red Bull TV (BR)" tvg-country="AT" tvg-language="Portuguese" tvg-logo="https://i.postimg.cc/8c78JM28/image.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Esportes",Red Bull TV (BR)
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8

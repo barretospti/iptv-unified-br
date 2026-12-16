@@ -56,26 +56,14 @@
   {
     "categoria": "Futebol",
     "canal": "Canal do Inter",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "Canal do Inter (720p)",
-        "fonte": "nexus-br",
-        "checagem": "indisponivel_no_servidor: <urlopen error [Errno -2] Name or service not known>"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Futebol",
     "canal": "N Sports",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "N Sports (1080p)",
-        "fonte": "nexus-br",
-        "checagem": "indisponivel_no_servidor: <urlopen error [Errno -2] Name or service not known>"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Futebol",

@@ -50,6 +50,9 @@ https://upload.wikimedia.org/wikipedia/commons/6/6c/MarinaWeek_2021_-_Epis%C3%B3
 #EXTINF:-1 author="Josef von Sternberg" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Morocco_%281930%29.webm" group-title="Filmes" tvg-type="movie",Marrocos (1930) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0021156.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/a/af/Morocco_%281930%29.webm
+#EXTINF:-1 author="Lewis Milestone" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm" group-title="Filmes" tvg-type="movie",Nada de Novo no Front (1930) [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AAll+Quiet+on+the+Western+Front+%281930%2C+sound+version%29.webm&lang=pt-br&trackformat=srt
+https://upload.wikimedia.org/wikipedia/commons/5/55/All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm
 #EXTINF:-1 author="Complexity Academy" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Systems_Theory-_1_Analysis_and_Synthesis.webm" series-title="Systems Theory" episode-title="Systems Theory- 1 Analysis and Synthesis" group-title="Séries" tvg-type="series",Systems Theory- 1 Analysis and Synthesis [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASystems+Theory-+1+Analysis+and+Synthesis.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/1/1f/Systems_Theory-_1_Analysis_and_Synthesis.webm
@@ -158,9 +161,6 @@ https://upload.wikimedia.org/wikipedia/commons/5/56/Mokey%27s_Show_-_Is_Not_Chri
 #EXTINF:-1 author="Morevna Project" license="https://creativecommons.org/licenses/by/4.0" source-url="https://commons.wikimedia.org/wiki/File:Morevna_Episode_3.0.2_%28English%29.webm" series-title="Morevna" episode-title="Morevna Episode 3.0.2 (English)" group-title="Séries" tvg-type="series",Morevna Episode 3.0.2 (English) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AMorevna+Episode+3.0.2+%28English%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/a/a7/Morevna_Episode_3.0.2_%28English%29.webm
-#EXTINF:-1 author="Lewis Milestone" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm" group-title="Filmes" tvg-type="movie",Nada de Novo no Front (1930) [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AAll+Quiet+on+the+Western+Front+%281930%2C+sound+version%29.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/5/55/All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm
 #EXTINF:-1 author="William A. Wellman" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:A_Star_Is_Born_%281937%29.webm" group-title="Filmes" tvg-type="movie",Nasce uma Estrela (1937) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0029606.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/b/be/A_Star_Is_Born_%281937%29.webm
