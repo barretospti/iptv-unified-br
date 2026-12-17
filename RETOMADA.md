@@ -12,6 +12,15 @@ Na busca de legendas, cada lote de 80 consultas comporta 56 filmes, 16 episódio
 
 ## 17/12/2026
 
+### Revisão de 11h13 de Brasília
+
+- De `19587d0` a `db83a3b`, entraram quatro filmes únicos, de 64 para 68. Séries e mininovelas/minisséries sem acréscimos, com 32 episódios no total. Ornamental Hairpin e Outubro já estavam na lista. O contador diário de mídia confirmada marca 8/50 filmes e 0/50 séries e inclui retornos.
+- Filmes (70%). Dois longas, The Penalty (1920, 7,3, crime) e Our Hospitality (1923, 7,7), e dois curtas, The Boat (1921, 7,1) e The Electric House (1922, 7,2). Notas conferidas em 17/12 na [base IMDb](https://datasets.imdbws.com/title.ratings.tsv.gz). Três novos IDs e um existente. Nenhum filme abaixo de 7 ou sem nota na lista e nas duas filas. Revisão sem novas correspondências seguras. The Bat (1926), Outside the Law (1920) e Aelita (1924) abaixo do corte. Scarlet Street aguarda legenda com licença e edição compatíveis.
+- Originais do Commons em domínio público com resposta parcial HTTP 206 local. Decodificadas as versões de 240p da mesma edição. Sem faixas TimedText adequadas, criadas 663 marcações de letreiros e descrições em PT-BR com IA, tempos aproximados e [créditos](public/legendas-livres/README.md). Só Our Hospitality entre os quatro apareceu na lista verificada da última geração.
+- Séries (20%) e formatos curtos (10%). Fontes atualizadas e duas buscas em lote com buscar_series.py, chegando a 60 séries e 28 obras curtas em 36 arquivos. Animal Kingdom linear descartado. The Punisher e The Good Fight por assinatura, The Patient como minissérie e Fatinha de Malhação em 50 capítulos verticais no Globoplay. Pesquisa também fora dos aplicativos sem episódios ordenados em PT-BR com reprodução externa autorizada. Ver [fontes e ofertas](SERIES.md).
+- 43 testes passaram. Actions 50071022849 e 50072552908 concluídas com sucesso. As quatro listas públicas coincidem com o checkout, com 486 itens gerais, 397 com resposta de mídia ou manifesto (antes 390/478), 54 legendas e 27.722 marcações conferidas. Zero consultas ao OpenSubtitles na geração final.
+- Próxima rodada. Retestar as três mídias ausentes da lista verificada e conferir a sincronia das quatro legendas no aparelho. Priorizar crime e ficção científica, revisar The Play House (1921), Three Ages (1923) e College (1927) por edição e nota. Atualizar as fontes e repetir o lote das 88 obras episódicas, procurando também novos catálogos autorizados.
+
 ### Revisão de 08h08 de Brasília
 
 [Publicação eed7c3e](https://github.com/barretospti/iptv-unified-br/actions/runs/50038524391) comparada com 57dea7e. Entraram três filmes, de 61 para 64. Nenhuma série, mininovela ou minissérie nova. Mantidos 32 episódios. A lista geral passou de 476 para 478 entradas. O número com resposta de mídia caiu de 391 para 388. Entre as novidades, só Neighbors apareceu em verificados.m3u. O indicador automático do dia passou de um para três filmes e permaneceu em zero séries. Inclui recuperações de mídia.
