@@ -1,31 +1,26 @@
 {
-  "data_brasilia": "2026-12-16",
+  "data_brasilia": "2026-12-17",
   "meta": {
     "movie": 50,
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 2,
+    "movie": 1,
     "series": 0
   },
   "faltam": {
-    "movie": 48,
+    "movie": 49,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 15,
+    "movie": 16,
     "series": 0
   },
   "novos_titulos": [
     {
-      "titulo": "Nada de Novo no Front (1930)",
+      "titulo": "O Fantasma da Ópera (1925)",
       "tipo": "movie",
-      "primeira_data": "2026-12-16"
-    },
-    {
-      "titulo": "O Corcunda de Notre Dame (1923)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-16"
+      "primeira_data": "2026-12-17"
     }
   ],
   "titulos_registrados": {
@@ -123,6 +118,11 @@
       "titulo": "O Corcunda de Notre Dame (1923)",
       "tipo": "movie",
       "primeira_data": "2026-12-16"
+    },
+    "movie:o fantasma da opera:1925": {
+      "titulo": "O Fantasma da Ópera (1925)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
     }
   },
   "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."

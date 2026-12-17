@@ -1,16 +1,16 @@
 {
-  "updated_utc": "2026-12-17T00:11:20.977187+00:00",
+  "updated_utc": "2026-12-17T05:58:40.990232+00:00",
   "counts": {
-    "playlist": 472,
-    "brasil": 378,
-    "portugues": 472,
+    "playlist": 476,
+    "brasil": 382,
+    "portugues": 476,
     "esportes": 13,
     "lutas": 3,
     "futebol": 4,
     "cinema": 31,
     "monitorados-respondendo": 17,
-    "verificados": 386,
-    "brasil-verificados": 361,
+    "verificados": 391,
+    "brasil-verificados": 365,
     "filmes-pt": 61,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
@@ -19,27 +19,27 @@
     "canais-filmes": 36,
     "filmes-vod": 61,
     "vod-legendado-externo": 90,
-    "vod-ptbr-verificados": 21,
+    "vod-ptbr-verificados": 22,
     "series": 32,
     "canais-series": 64,
     "series-vod": 32,
-    "infantil": 34,
+    "infantil": 35,
     "internacional": 0,
     "radios": 0,
     "legendas_externas": 90,
     "grupos_principais": 7,
     "vod_total": 93,
-    "canais_lineares": 379,
+    "canais_lineares": 383,
     "grupos": {
-      "TV ao vivo": 232,
+      "TV ao vivo": 235,
       "Esportes": 13,
       "Canais de filmes": 36,
       "Canais de séries": 64,
-      "Infantil": 34,
+      "Infantil": 35,
       "Filmes": 61,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 386,
+    "resposta_confirmada_playlist": 391,
     "pluto_br": 181,
     "runtime_br": 10,
     "kenan_kel": 1
@@ -88,7 +88,7 @@
     {
       "source": "doubo-esportes",
       "state": "fresh",
-      "entries": 194
+      "entries": 192
     },
     {
       "source": "doubo-motor",
@@ -134,7 +134,7 @@
     {
       "source": "iptv-org-br",
       "state": "fresh",
-      "entries": 252
+      "entries": 256
     },
     {
       "source": "iptv-com-br",
@@ -144,7 +144,7 @@
     {
       "source": "iptv-org-por",
       "state": "fresh",
-      "entries": 336
+      "entries": 339
     },
     {
       "source": "nexonic-por",
@@ -189,7 +189,7 @@
     {
       "source": "iptv-org-world",
       "state": "fresh",
-      "entries": 10154
+      "entries": 10164
     },
     {
       "source": "legal-free-movies",
@@ -235,25 +235,25 @@
     }
   ],
   "dedup": {
-    "importadas": 37734,
+    "importadas": 37749,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1243,
-    "fora_escopo_previo": 29091,
+    "duplicadas_removidas": 1250,
+    "fora_escopo_previo": 29095,
     "falhas_persistentes": 344,
     "excluidas_por_escopo_idioma": 6557,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 141,
-    "testados_cache": 3161,
-    "responderam": 2750,
+    "testados_nesta_execucao": 143,
+    "testados_cache": 3179,
+    "responderam": 2764,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
     "links_confirmados": 106,
-    "itens_consultados": 3116
+    "itens_consultados": 3196
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -294,33 +294,28 @@
     "downloads": 0
   },
   "meta_diaria": {
-    "data_brasilia": "2026-12-16",
+    "data_brasilia": "2026-12-17",
     "meta": {
       "movie": 50,
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 2,
+      "movie": 1,
       "series": 0
     },
     "faltam": {
-      "movie": 48,
+      "movie": 49,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 15,
+      "movie": 16,
       "series": 0
     },
     "novos_titulos": [
       {
-        "titulo": "Nada de Novo no Front (1930)",
+        "titulo": "O Fantasma da Ópera (1925)",
         "tipo": "movie",
-        "primeira_data": "2026-12-16"
-      },
-      {
-        "titulo": "O Corcunda de Notre Dame (1923)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-16"
+        "primeira_data": "2026-12-17"
       }
     ],
     "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
