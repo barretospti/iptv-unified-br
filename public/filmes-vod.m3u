@@ -43,6 +43,9 @@ https://upload.wikimedia.org/wikipedia/commons/a/af/Morocco_%281930%29.webm
 #EXTINF:-1 author="Lewis Milestone" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm" group-title="Filmes" tvg-type="movie",Nada de Novo no Front (1930) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AAll+Quiet+on+the+Western+Front+%281930%2C+sound+version%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/5/55/All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm
+#EXTINF:-1 author="Wallace Worsley" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Hunchback_of_Notre_Dame_%28Wallace_Worsley%2C_1923%29.webm" group-title="Filmes" tvg-type="movie",O Corcunda de Notre Dame (1923) [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/notre-dame.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/f/f1/The_Hunchback_of_Notre_Dame_%28Wallace_Worsley%2C_1923%29.webm
 #EXTINF:-1 author="Joseph H. Lewis / Philip Yordan" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Big_Combo_1955.webm" group-title="Filmes" tvg-type="movie",The Big Combo (1955) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0047878.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Big_Combo_1955.webm
@@ -100,9 +103,6 @@ https://upload.wikimedia.org/wikipedia/commons/b/be/A_Star_Is_Born_%281937%29.we
 #EXTINF:-1 author="F. W. Murnau / Henrik Galeen" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Nosferatu_%281922%29.webm" group-title="Filmes" tvg-type="movie",Nosferatu (1922) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ANosferatu+%281922%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/7/78/Nosferatu_%281922%29.webm
-#EXTINF:-1 author="Wallace Worsley" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Hunchback_of_Notre_Dame_%28Wallace_Worsley%2C_1923%29.webm" group-title="Filmes" tvg-type="movie",O Corcunda de Notre Dame (1923) [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/notre-dame.pt-BR.srt
-https://upload.wikimedia.org/wikipedia/commons/f/f1/The_Hunchback_of_Notre_Dame_%28Wallace_Worsley%2C_1923%29.webm
 #EXTINF:-1 author="Serguei Eisenstein" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Battleship_Potemkin_%281925%29.webm" group-title="Filmes" tvg-type="movie",O Encouraçado Potemkin (1925) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/potemkin.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/2/2d/Battleship_Potemkin_%281925%29.webm

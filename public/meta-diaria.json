@@ -5,20 +5,25 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 1,
+    "movie": 2,
     "series": 0
   },
   "faltam": {
-    "movie": 49,
+    "movie": 48,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 14,
+    "movie": 15,
     "series": 0
   },
   "novos_titulos": [
     {
       "titulo": "Nada de Novo no Front (1930)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-16"
+    },
+    {
+      "titulo": "O Corcunda de Notre Dame (1923)",
       "tipo": "movie",
       "primeira_data": "2026-12-16"
     }
@@ -111,6 +116,11 @@
     },
     "movie:nada de novo no front:1930": {
       "titulo": "Nada de Novo no Front (1930)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-16"
+    },
+    "movie:o corcunda de notre dame:1923": {
+      "titulo": "O Corcunda de Notre Dame (1923)",
       "tipo": "movie",
       "primeira_data": "2026-12-16"
     }
