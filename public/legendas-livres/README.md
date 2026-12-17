@@ -157,3 +157,11 @@ Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última mar
 ## The Unknown (1927)
 
 [Filme de Tod Browning no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Unknown_%281927%29.webm), edição de 52min01s. Versão curta sem áudio, com letreiros em inglês adaptados para PT-BR. A ação termina por volta de 49min15s, seguida por créditos e tela preta. A [legenda descritiva PT-BR](commons-tt0018528.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Last Command (1928)
+
+[Filme de Josef von Sternberg no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Last_Command_%281928%29.webm), edição de 88min15s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0019071.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## Orlacs Hände (1924)
+
+[Filme de Robert Wiene no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Orlacs_H%C3%A4nde_%281924%29.webm), edição de 97min39s. Cópia muda com letreiros em alemão adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0015202.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.

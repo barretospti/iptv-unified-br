@@ -1162,5 +1162,27 @@
     "intertitles": true,
     "translation": "commons-tt0018528",
     "descriptive_ptbr": true
+  },
+  {
+    "title": "The Last Command (1928)",
+    "file": "The Last Command (1928).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/The_Last_Command_%281928%29.webm",
+    "author": "Josef von Sternberg",
+    "license": "Public domain",
+    "duration": 5295,
+    "intertitles": true,
+    "translation": "commons-tt0019071",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "Orlacs Hände (1924)",
+    "file": "Orlacs Hände (1924).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Orlacs_H%C3%A4nde_%281924%29.webm",
+    "author": "Robert Wiene",
+    "license": "Public domain",
+    "duration": 5859,
+    "intertitles": true,
+    "translation": "commons-tt0015202",
+    "descriptive_ptbr": true
   }
 ]

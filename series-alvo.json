@@ -528,5 +528,20 @@
     "servicos": "Apple TV",
     "fonte": "https://www.justwatch.com/br/serie/the-crowded-room",
     "minisserie": true
+  },
+  {
+    "titulo": "StartUp",
+    "ano": 2016,
+    "alternativo": "",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/startup"
+  },
+  {
+    "titulo": "Dopesick",
+    "ano": 2021,
+    "alternativo": "",
+    "servicos": "Disney+",
+    "fonte": "https://www.justwatch.com/br/serie/dopesick",
+    "minisserie": true
   }
 ]
