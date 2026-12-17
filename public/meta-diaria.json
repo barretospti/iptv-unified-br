@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 3,
+    "movie": 5,
     "series": 0
   },
   "faltam": {
-    "movie": 47,
+    "movie": 45,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 18,
+    "movie": 20,
     "series": 0
   },
   "novos_titulos": [
@@ -29,6 +29,16 @@
     },
     {
       "titulo": "O Gabinete do Dr. Caligari (1920)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    {
+      "titulo": "O Grande Roubo do Trem (1903)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    {
+      "titulo": "O Homem que Ri (1928)",
       "tipo": "movie",
       "primeira_data": "2026-12-17"
     }
@@ -141,6 +151,16 @@
     },
     "movie:o gabinete do dr caligari:1920": {
       "titulo": "O Gabinete do Dr. Caligari (1920)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    "movie:o grande roubo do trem:1903": {
+      "titulo": "O Grande Roubo do Trem (1903)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    "movie:o homem que ri:1928": {
+      "titulo": "O Homem que Ri (1928)",
       "tipo": "movie",
       "primeira_data": "2026-12-17"
     }

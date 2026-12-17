@@ -220,6 +220,26 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_%281920%29.webm"
   },
   {
+    "titulo": "O Grande Roubo do Trem (1903)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Great_Train_Robbery_%281903%29_-_yt.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0000439.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Great_Train_Robbery_%281903%29_-_yt.webm"
+  },
+  {
+    "titulo": "O Homem que Ri (1928)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Man_Who_Laughs_%281928%29.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AThe+Man+Who+Laughs+%281928%29.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:The_Man_Who_Laughs_%281928%29.webm.pt-br.srt",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Man_Who_Laughs_%281928%29.webm"
+  },
+  {
     "titulo": "Systems Theory- 1 Analysis and Synthesis",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Systems_Theory-_1_Analysis_and_Synthesis.webm",
@@ -628,26 +648,6 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Kid_%281921%29_by_Charlie_Chaplin.webm"
-  },
-  {
-    "titulo": "O Grande Roubo do Trem (1903)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Great_Train_Robbery_%281903%29_-_yt.webm",
-    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0000439.pt-BR.srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Great_Train_Robbery_%281903%29_-_yt.webm"
-  },
-  {
-    "titulo": "O Homem que Ri (1928)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Man_Who_Laughs_%281928%29.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AThe+Man+Who+Laughs+%281928%29.webm&lang=pt-br&trackformat=srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:The_Man_Who_Laughs_%281928%29.webm.pt-br.srt",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Man_Who_Laughs_%281928%29.webm"
   },
   {
     "titulo": "O Reino das Fadas (1903)",
