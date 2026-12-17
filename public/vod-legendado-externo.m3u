@@ -71,6 +71,9 @@ https://upload.wikimedia.org/wikipedia/commons/4/42/The_Great_Train_Robbery_%281
 #EXTINF:-1 author="Paul Leni" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Man_Who_Laughs_%281928%29.webm" group-title="Filmes" tvg-type="movie",O Homem que Ri (1928) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AThe+Man+Who+Laughs+%281928%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Man_Who_Laughs_%281928%29.webm
+#EXTINF:-1 author="Hiroshi Shimizu" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Ornamental_Hairpin_%281941%29_by_Hiroshi_Shimizu.webm" group-title="Filmes" tvg-type="movie",Ornamental Hairpin (1941) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0427424.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/a/a2/Ornamental_Hairpin_%281941%29_by_Hiroshi_Shimizu.webm
 #EXTINF:-1 author="Complexity Academy" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Systems_Theory-_1_Analysis_and_Synthesis.webm" series-title="Systems Theory" episode-title="Systems Theory- 1 Analysis and Synthesis" group-title="Séries" tvg-type="series",Systems Theory- 1 Analysis and Synthesis [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASystems+Theory-+1+Analysis+and+Synthesis.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/1/1f/Systems_Theory-_1_Analysis_and_Synthesis.webm
@@ -206,9 +209,9 @@ https://upload.wikimedia.org/wikipedia/commons/f/fb/Oi%2C_Tudo_bem-_EP_02.webm
 #EXTINF:-1 author="D. W. Griffith / Adolphe d'Ennery / Eugène Cormon" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Orphans_of_the_Storm_%281921%29.webm" group-title="Filmes" tvg-type="movie",Órfãs da Tempestade (1921) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012532.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/d/d3/Orphans_of_the_Storm_%281921%29.webm
-#EXTINF:-1 author="Hiroshi Shimizu" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Ornamental_Hairpin_%281941%29_by_Hiroshi_Shimizu.webm" group-title="Filmes" tvg-type="movie",Ornamental Hairpin (1941) [Legenda automática PT-BR]
-#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0427424.pt-BR.srt
-https://upload.wikimedia.org/wikipedia/commons/a/a2/Ornamental_Hairpin_%281941%29_by_Hiroshi_Shimizu.webm
+#EXTINF:-1 author="Buster Keaton e John G. Blystone" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Our_Hospitality_%281923%29_by_Buster_Keaton_and_John_G._Blystone.webm" group-title="Filmes" tvg-type="movie",Our Hospitality (1923) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0014341.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/b/b7/Our_Hospitality_%281923%29_by_Buster_Keaton_and_John_G._Blystone.webm
 #EXTINF:-1 author="Grigori Aleksandrov / Sergei Eisenstein" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:1927._%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C_%28%D0%AD%D0%B9%D0%B7%D0%B5%D0%BD%D1%88%D1%82%D0%B5%D0%B9%D0%BD%29.webm" group-title="Filmes" tvg-type="movie",Outubro (1928) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018217.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/b/b0/1927._%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C_%28%D0%AD%D0%B9%D0%B7%D0%B5%D0%BD%D1%88%D1%82%D0%B5%D0%B9%D0%BD%29.webm
@@ -248,6 +251,12 @@ https://upload.wikimedia.org/wikipedia/commons/a/a7/Steamboat_Bill_Jr._%281928%2
 #EXTINF:-1 author="Walt Disney / Ub Iwerks / Johnny Cannon / Les Clark / Wilfred Jackson / Bert Lewis" license="Public domain (US)" source-url="https://commons.wikimedia.org/wiki/File:Steamboat_Willie_%281928%29_by_Walt_Disney.webm" group-title="Filmes" tvg-type="movie",Steamboat Willie (1928) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019422.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/5/5f/Steamboat_Willie_%281928%29_by_Walt_Disney.webm
+#EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm" group-title="Filmes" tvg-type="movie",The Boat (1921) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011984.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm
+#EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Electric_House_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm" group-title="Filmes" tvg-type="movie",The Electric House (1922) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0013099.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/2/25/The_Electric_House_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm
 #EXTINF:-1 author="Boris Barnet" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Girl_with_a_Hatbox_%281927%29.webm" group-title="Filmes" tvg-type="movie",The Girl with the Hat Box (1927) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017809.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/3/32/The_Girl_with_a_Hatbox_%281927%29.webm

@@ -1,45 +1,45 @@
 {
-  "updated_utc": "2026-12-17T13:14:47.938226+00:00",
+  "updated_utc": "2026-12-17T14:05:13.896879+00:00",
   "counts": {
-    "playlist": 478,
-    "brasil": 381,
-    "portugues": 478,
+    "playlist": 485,
+    "brasil": 385,
+    "portugues": 485,
     "esportes": 13,
     "lutas": 3,
     "futebol": 4,
-    "cinema": 31,
+    "cinema": 32,
     "monitorados-respondendo": 17,
-    "verificados": 390,
-    "brasil-verificados": 360,
-    "filmes-pt": 64,
+    "verificados": 395,
+    "brasil-verificados": 364,
+    "filmes-pt": 67,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 64,
-    "canais-filmes": 36,
-    "filmes-vod": 64,
-    "vod-legendado-externo": 93,
-    "vod-ptbr-verificados": 26,
+    "filmes": 67,
+    "canais-filmes": 37,
+    "filmes-vod": 67,
+    "vod-legendado-externo": 96,
+    "vod-ptbr-verificados": 27,
     "series": 32,
     "canais-series": 64,
     "series-vod": 32,
     "infantil": 35,
     "internacional": 0,
     "radios": 0,
-    "legendas_externas": 93,
+    "legendas_externas": 96,
     "grupos_principais": 7,
-    "vod_total": 96,
-    "canais_lineares": 382,
+    "vod_total": 99,
+    "canais_lineares": 386,
     "grupos": {
-      "TV ao vivo": 234,
+      "TV ao vivo": 237,
       "Esportes": 13,
-      "Canais de filmes": 36,
+      "Canais de filmes": 37,
       "Canais de séries": 64,
       "Infantil": 35,
-      "Filmes": 64,
+      "Filmes": 67,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 390,
+    "resposta_confirmada_playlist": 395,
     "pluto_br": 181,
     "runtime_br": 10,
     "kenan_kel": 1
@@ -129,7 +129,7 @@
     {
       "source": "nexus-br",
       "state": "fresh",
-      "entries": 232
+      "entries": 238
     },
     {
       "source": "iptv-org-br",
@@ -179,7 +179,7 @@
     {
       "source": "nexus-online",
       "state": "fresh",
-      "entries": 7607
+      "entries": 7664
     },
     {
       "source": "free-tv",
@@ -230,30 +230,30 @@
     {
       "source": "commons-ptbr",
       "state": "curated",
-      "entries": 111,
-      "tracks": 108
+      "entries": 114,
+      "tracks": 111
     }
   ],
   "dedup": {
-    "importadas": 37615,
+    "importadas": 37681,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1246,
-    "fora_escopo_previo": 28963,
-    "falhas_persistentes": 344,
+    "duplicadas_removidas": 1256,
+    "fora_escopo_previo": 29014,
+    "falhas_persistentes": 342,
     "excluidas_por_escopo_idioma": 6557,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 64,
-    "testados_cache": 3208,
-    "responderam": 2785,
+    "testados_nesta_execucao": 23,
+    "testados_cache": 3228,
+    "responderam": 2803,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
-    "links_confirmados": 109,
-    "itens_consultados": 3356
+    "links_confirmados": 112,
+    "itens_consultados": 3436
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -300,15 +300,15 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 5,
+      "movie": 6,
       "series": 0
     },
     "faltam": {
-      "movie": 45,
+      "movie": 44,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 20,
+      "movie": 21,
       "series": 0
     },
     "novos_titulos": [
@@ -336,11 +336,16 @@
         "titulo": "O Homem que Ri (1928)",
         "tipo": "movie",
         "primeira_data": "2026-12-17"
+      },
+      {
+        "titulo": "Ornamental Hairpin (1941)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-17"
       }
     ],
     "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
   },
-  "upstream_checked_entries": 165,
+  "upstream_checked_entries": 172,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
   "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz",
   "epg_brasil_alternativo": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"

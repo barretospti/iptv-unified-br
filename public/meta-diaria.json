@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 5,
+    "movie": 6,
     "series": 0
   },
   "faltam": {
-    "movie": 45,
+    "movie": 44,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 20,
+    "movie": 21,
     "series": 0
   },
   "novos_titulos": [
@@ -39,6 +39,11 @@
     },
     {
       "titulo": "O Homem que Ri (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    {
+      "titulo": "Ornamental Hairpin (1941)",
       "tipo": "movie",
       "primeira_data": "2026-12-17"
     }
@@ -161,6 +166,11 @@
     },
     "movie:o homem que ri:1928": {
       "titulo": "O Homem que Ri (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    "movie:ornamental hairpin:1941": {
+      "titulo": "Ornamental Hairpin (1941)",
       "tipo": "movie",
       "primeira_data": "2026-12-17"
     }
