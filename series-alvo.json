@@ -513,5 +513,20 @@
     "servicos": "Apple TV",
     "fonte": "https://www.justwatch.com/br/serie/em-defesa-de-jacob",
     "minisserie": true
+  },
+  {
+    "titulo": "Will Trent",
+    "ano": 2023,
+    "alternativo": "Will Trent: Agente Especial",
+    "servicos": "Disney+ e Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/will-trent"
+  },
+  {
+    "titulo": "The Crowded Room",
+    "ano": 2023,
+    "alternativo": "No Meio da Multidão",
+    "servicos": "Apple TV",
+    "fonte": "https://www.justwatch.com/br/serie/the-crowded-room",
+    "minisserie": true
   }
 ]

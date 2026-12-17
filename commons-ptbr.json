@@ -1140,5 +1140,27 @@
     "intertitles": true,
     "translation": "commons-tt0018526",
     "descriptive_ptbr": true
+  },
+  {
+    "title": "Three Ages (1923)",
+    "file": "Three Ages (1923) by Buster Keaton and Edward F. Cline.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Three_Ages_%281923%29_by_Buster_Keaton_and_Edward_F._Cline.webm",
+    "author": "Buster Keaton e Edward F. Cline",
+    "license": "Public domain",
+    "duration": 3839,
+    "intertitles": true,
+    "translation": "commons-tt0014538",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "The Unknown (1927)",
+    "file": "The Unknown (1927).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/The_Unknown_%281927%29.webm",
+    "author": "Tod Browning",
+    "license": "Public domain",
+    "duration": 3121,
+    "intertitles": true,
+    "translation": "commons-tt0018528",
+    "descriptive_ptbr": true
   }
 ]

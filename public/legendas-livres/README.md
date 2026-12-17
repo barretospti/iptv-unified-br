@@ -149,3 +149,11 @@ Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última mar
 ## Underworld (1927)
 
 [Filme de Josef von Sternberg no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Underworld_%281927%29.webm), edição de 80min56s. Drama criminal mudo. Letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0018526.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## Three Ages (1923)
+
+[Filme de Buster Keaton e Edward F. Cline no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Three_Ages_%281923%29_by_Buster_Keaton_and_Edward_F._Cline.webm), edição de 63min59s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0014538.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Unknown (1927)
+
+[Filme de Tod Browning no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Unknown_%281927%29.webm), edição de 52min01s. Versão curta sem áudio, com letreiros em inglês adaptados para PT-BR. A ação termina por volta de 49min15s, seguida por créditos e tela preta. A [legenda descritiva PT-BR](commons-tt0018528.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.

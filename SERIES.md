@@ -4,7 +4,7 @@ Priorizar ficção com tensão crescente, conflitos familiares, escolhas difíce
 
 ## Pesquisa em lote de 13 a 17/12/2026
 
-Das 72 séries pesquisadas no Brasil, 66 têm oferta por assinatura e seis ficaram sem oferta de streaming identificada. Em [Bosch, o primeiro episódio está anunciado como gratuito no Prime Video](https://www.primevideo.com/-/pt/detail/0P0DV8Z9VVEL112BN1FL17DW9T), sujeito às condições da plataforma. Não localizei temporada completa gratuita dessas séries com mídia autorizada para o IPTV.
+Das 74 séries pesquisadas no Brasil, 68 têm oferta por assinatura e seis ficaram sem oferta de streaming identificada. Em [Bosch, o primeiro episódio está anunciado como gratuito no Prime Video](https://www.primevideo.com/-/pt/detail/0P0DV8Z9VVEL112BN1FL17DW9T), sujeito às condições da plataforma. Não localizei temporada completa gratuita dessas séries com mídia autorizada para o IPTV.
 
 Para começar, escolha **Ozark** pelo risco crescente para a família, **Better Call Saul** pela transformação gradual do protagonista ou **Snowfall** pela ascensão de um traficante e pelo preço que ele paga. A ordem abaixo indica afinidade editorial. Breaking Bad aparece ao fim como referência.
 
@@ -83,6 +83,8 @@ Os links nos títulos levam às ofertas do JustWatch Brasil. Cada serviço pode 
 | [The Chi](https://www.justwatch.com/br/serie/the-chi) | 2018 | Sem oferta identificada no Brasil |
 | [Presumed Innocent](https://www.justwatch.com/br/serie/presumed-innocent) | 2024 | Apple TV |
 | [Defending Jacob](https://www.justwatch.com/br/serie/em-defesa-de-jacob) | 2020 | Apple TV |
+| [Will Trent](https://www.justwatch.com/br/serie/will-trent) | 2023 | Disney+ e Netflix |
+| [The Crowded Room](https://www.justwatch.com/br/serie/the-crowded-room) | 2023 | Apple TV |
 | [Breaking Bad](https://www.justwatch.com/br/serie/breaking-bad) | 2008 | Netflix |
 
 A busca local percorreu 36 arquivos, incluindo catálogos de origem, playlists e índices de legendas. A única coincidência de nome foi um canal alemão de atividades ao ar livre chamado Animal Kingdom. Ele foi descartado. O catálogo de pesquisa fica em [series-alvo.json](series-alvo.json). Execute `python buscar_series.py` após renovar as fontes locais. O script compara nomes originais e alternativos e deixa a confirmação de cada correspondência para revisão.
@@ -108,7 +110,7 @@ Em [Sneaky Pete](https://www.primevideo.com/-/pt/detail/0H7IG219C1SMXMM10KCWWB5S
 
 ## Curadoria por formato
 
-A busca reserva 20% do esforço às séries e 10% às mininovelas e minisséries. Dez das 72 produções americanas acima estão marcadas como minisséries em [series-alvo.json](series-alvo.json). Elas entram somente no segundo grupo. Os 70% restantes são para filmes.
+A busca reserva 20% do esforço às séries e 10% às mininovelas e minisséries. Onze das 74 produções americanas acima estão marcadas como minisséries em [series-alvo.json](series-alvo.json). Elas entram somente no segundo grupo. Os 70% restantes são para filmes.
 
 A [lista complementar](minisséries-alvo.json) inclui oito [novelinhas do Globoplay](https://gshow.globo.com/globoplay/noticia/alem-de-cinderela-e-o-segredo-do-pobre-milionario-as-novelinhas-que-chegaram-em-dezembro-no-globoplay.ghtml), [O Acerto de Contas das Gêmeas Trocadas](https://gshow.globo.com/globoplay/noticia/o-acerto-de-contas-das-gemeas-trocadas-conheca-o-elenco-e-personagens-da-novela-vertical.ghtml) e um título do [catálogo para licenciamento da Unisun](https://unisunhk.com/). Verificar também novas ofertas do [PineDrama](https://shortdrama.tiktok.com/br/). Uma página de aplicativo ou uma oferta de licença não é um episódio disponível no IPTV. Para publicar, conferir a autorização de reprodução externa, a sequência dos episódios, o idioma e os links diretos.
 
@@ -125,6 +127,8 @@ Em 17/12, a [programação do Globoplay](https://gshow.globo.com/globoplay/notic
 A versão vertical de [Fatinha de Malhação](https://gshow.globo.com/globoplay/noticia/interpretada-por-juliana-paiva-fatinha-de-malhacao-ganha-novelinha-no-globoplay.ghtml) tem 50 episódios curtos no Globoplay. Em 17/12, não identifiquei oferta externa autorizada com legendas PT-BR para a sequência completa.
 
 Em 17/12, o canal [Novelah Drama](https://www.youtube.com/channel/UCg_sxXh07OeCQCUn9CzhXzg) anunciou dramas em português no YouTube. Não confirmei uma licença para mídia direta externa nem a sequência completa com legendas PT-BR. Mantido fora da lista.
+
+Em 17/12, a [ReelShort](https://www.reelshort.com/pt/movie/sniper-americano-a-%C3%BAltima-rodada-693a61fbc7e864b3d60dbfeb) listava 63 episódios de Sniper Americano: A Última Rodada. O [catálogo de vingança](https://www.reelshort.com/pt/tags/vingan%C3%A7a-movies-6a3bd3f6e5cc68f9bb0d62fb) anuncia episódios iniciais gratuitos e versão dublada. Não foi confirmada a disponibilidade dos 63 capítulos com legenda PT-BR e autorização para reprodução externa.
 
 ## Próxima revisão
 
