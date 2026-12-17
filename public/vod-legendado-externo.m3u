@@ -227,6 +227,9 @@ https://upload.wikimedia.org/wikipedia/commons/f/fb/Oi%2C_Tudo_bem-_EP_02.webm
 #EXTINF:-1 author="D. W. Griffith / Adolphe d'Ennery / Eugène Cormon" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Orphans_of_the_Storm_%281921%29.webm" group-title="Filmes" tvg-type="movie",Órfãs da Tempestade (1921) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012532.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/d/d3/Orphans_of_the_Storm_%281921%29.webm
+#EXTINF:-1 author="Robert Wiene" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Orlacs_H%C3%A4nde_%281924%29.webm" group-title="Filmes" tvg-type="movie",Orlacs Hände (1924) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015202.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/f/f7/Orlacs_H%C3%A4nde_%281924%29.webm
 #EXTINF:-1 author="Sohrab Modi" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Prithvi_Vallabh_%281943%29.webm" group-title="Filmes" tvg-type="movie",Prithvi Vallabh (1943) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0243505.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/2/28/Prithvi_Vallabh_%281943%29.webm
@@ -266,6 +269,9 @@ https://upload.wikimedia.org/wikipedia/commons/d/df/The_Goat_%281921%29_by_Buste
 #EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_High_Sign_%28Edward_F._Cline_and_Buster_Keaton%2C_1921%29.webm" group-title="Filmes" tvg-type="movie",The High Sign (1921) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012278.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/d/db/The_High_Sign_%28Edward_F._Cline_and_Buster_Keaton%2C_1921%29.webm
+#EXTINF:-1 author="Josef von Sternberg" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Last_Command_%281928%29.webm" group-title="Filmes" tvg-type="movie",The Last Command (1928) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019071.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/3/33/The_Last_Command_%281928%29.webm
 #EXTINF:-1 author="Penrhyn Stanlaws, Paramount Pictures" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Little_Minister_%281921%29.webm" group-title="Filmes" tvg-type="movie",The Little Minister (1921) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012398.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/6/69/The_Little_Minister_%281921%29.webm
