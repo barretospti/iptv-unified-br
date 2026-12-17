@@ -137,3 +137,11 @@ Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última mar
 ## The Penalty (1920)
 
 [Filme de Wallace Worsley no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Penalty_%28Wallace_Worsley%2C_1920%29.webm), edição de 86min30s. Cópia de 1920 com letreiros em inglês adaptados para PT-BR a partir da versão oficial de 240p sem áudio. A [legenda descritiva PT-BR](commons-tt0011565.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The High Sign (1921)
+
+[Filme de Buster Keaton e Edward F. Cline no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_High_Sign_%28Edward_F._Cline_and_Buster_Keaton%2C_1921%29.webm), edição de 20min46s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0012278.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Play House (1921)
+
+[Filme de Buster Keaton e Edward F. Cline no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Play_House_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm), edição de 24min15s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0012570.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.

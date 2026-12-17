@@ -491,5 +491,27 @@
     "servicos": "Disney+",
     "fonte": "https://www.justwatch.com/br/serie/the-patient",
     "minisserie": true
+  },
+  {
+    "titulo": "The Chi",
+    "ano": 2018,
+    "alternativo": "",
+    "servicos": "Sem oferta identificada no Brasil",
+    "fonte": "https://www.justwatch.com/br/serie/the-chi"
+  },
+  {
+    "titulo": "Presumed Innocent",
+    "ano": 2024,
+    "alternativo": "Presumível Inocente",
+    "servicos": "Apple TV",
+    "fonte": "https://www.justwatch.com/br/serie/presumed-innocent"
+  },
+  {
+    "titulo": "Defending Jacob",
+    "ano": 2020,
+    "alternativo": "Em Defesa de Jacob",
+    "servicos": "Apple TV",
+    "fonte": "https://www.justwatch.com/br/serie/em-defesa-de-jacob",
+    "minisserie": true
   }
 ]
