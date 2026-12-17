@@ -270,6 +270,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:1927._%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C_%28%D0%AD%D0%B9%D0%B7%D0%B5%D0%BD%D1%88%D1%82%D0%B5%D0%B9%D0%BD%29.webm"
   },
   {
+    "titulo": "Sherlock Jr. (1924)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Sherlock_Jr.%281924%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015324.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Sherlock_Jr.%281924%29.webm"
+  },
+  {
     "titulo": "Systems Theory- 1 Analysis and Synthesis",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Systems_Theory-_1_Analysis_and_Synthesis.webm",
@@ -730,16 +740,6 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Prithvi_Vallabh_%281943%29.webm"
   },
   {
-    "titulo": "Sherlock Jr. (1924)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Sherlock_Jr.%281924%29.webm",
-    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015324.pt-BR.srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Sherlock_Jr.%281924%29.webm"
-  },
-  {
     "titulo": "Sikandar (1941)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Sikandar_1941.webm",
@@ -880,6 +880,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Goat_%281921%29_by_Buster_Keaton_and_Malcolm_St._Clair.webm"
   },
   {
+    "titulo": "The High Sign (1921)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/d/db/The_High_Sign_%28Edward_F._Cline_and_Buster_Keaton%2C_1921%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012278.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_High_Sign_%28Edward_F._Cline_and_Buster_Keaton%2C_1921%29.webm"
+  },
+  {
     "titulo": "The Little Minister (1921)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/6/69/The_Little_Minister_%281921%29.webm",
@@ -908,6 +918,16 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Penalty_%28Wallace_Worsley%2C_1920%29.webm"
+  },
+  {
+    "titulo": "The Play House (1921)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/9/94/The_Play_House_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012570.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Play_House_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm"
   },
   {
     "titulo": "The Scarecrow (1920)",

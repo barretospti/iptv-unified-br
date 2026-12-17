@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 8,
+    "movie": 9,
     "series": 0
   },
   "faltam": {
-    "movie": 42,
+    "movie": 41,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 23,
+    "movie": 24,
     "series": 0
   },
   "novos_titulos": [
@@ -54,6 +54,11 @@
     },
     {
       "titulo": "Outubro (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    {
+      "titulo": "Sherlock Jr. (1924)",
       "tipo": "movie",
       "primeira_data": "2026-12-17"
     }
@@ -191,6 +196,11 @@
     },
     "movie:outubro:1928": {
       "titulo": "Outubro (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    "movie:sherlock jr:1924": {
+      "titulo": "Sherlock Jr. (1924)",
       "tipo": "movie",
       "primeira_data": "2026-12-17"
     }
