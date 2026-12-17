@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-17T17:07:21.936451+00:00",
+  "updated_utc": "2026-12-17T17:12:45.843282+00:00",
   "counts": {
-    "playlist": 488,
+    "playlist": 489,
     "brasil": 385,
-    "portugues": 488,
+    "portugues": 489,
     "esportes": 13,
     "lutas": 3,
     "futebol": 4,
@@ -11,14 +11,14 @@
     "monitorados-respondendo": 17,
     "verificados": 401,
     "brasil-verificados": 367,
-    "filmes-pt": 70,
+    "filmes-pt": 71,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 70,
+    "filmes": 71,
     "canais-filmes": 37,
-    "filmes-vod": 70,
-    "vod-legendado-externo": 99,
+    "filmes-vod": 71,
+    "vod-legendado-externo": 100,
     "vod-ptbr-verificados": 30,
     "series": 32,
     "canais-series": 64,
@@ -26,9 +26,9 @@
     "infantil": 35,
     "internacional": 0,
     "radios": 0,
-    "legendas_externas": 99,
+    "legendas_externas": 100,
     "grupos_principais": 7,
-    "vod_total": 102,
+    "vod_total": 103,
     "canais_lineares": 386,
     "grupos": {
       "TV ao vivo": 237,
@@ -36,7 +36,7 @@
       "Canais de filmes": 37,
       "Canais de séries": 64,
       "Infantil": 35,
-      "Filmes": 70,
+      "Filmes": 71,
       "Séries": 32
     },
     "resposta_confirmada_playlist": 401,
@@ -124,7 +124,7 @@
     {
       "source": "doubo-br",
       "state": "fresh",
-      "entries": 29
+      "entries": 30
     },
     {
       "source": "nexus-br",
@@ -230,30 +230,30 @@
     {
       "source": "commons-ptbr",
       "state": "curated",
-      "entries": 117,
-      "tracks": 114
+      "entries": 118,
+      "tracks": 115
     }
   ],
   "dedup": {
-    "importadas": 37690,
+    "importadas": 37692,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1262,
+    "duplicadas_removidas": 1263,
     "fora_escopo_previo": 29014,
     "falhas_persistentes": 342,
     "excluidas_por_escopo_idioma": 6557,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 97,
-    "testados_cache": 3262,
-    "responderam": 2838,
+    "testados_nesta_execucao": 17,
+    "testados_cache": 3279,
+    "responderam": 2854,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
-    "links_confirmados": 115,
-    "itens_consultados": 3596
+    "links_confirmados": 116,
+    "itens_consultados": 3676
   },
   "opensubtitles": {
     "prioridades_pessoais": {
