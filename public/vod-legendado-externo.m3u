@@ -53,12 +53,18 @@ https://upload.wikimedia.org/wikipedia/commons/a/af/Morocco_%281930%29.webm
 #EXTINF:-1 author="Lewis Milestone" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm" group-title="Filmes" tvg-type="movie",Nada de Novo no Front (1930) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AAll+Quiet+on+the+Western+Front+%281930%2C+sound+version%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/5/55/All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm
+#EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Neighbors_%281920%29_by_Buster_Keaton_and_Edward_F._Cline.webm" group-title="Filmes" tvg-type="movie",Neighbors (1920) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011508.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/d/da/Neighbors_%281920%29_by_Buster_Keaton_and_Edward_F._Cline.webm
 #EXTINF:-1 author="Wallace Worsley" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Hunchback_of_Notre_Dame_%28Wallace_Worsley%2C_1923%29.webm" group-title="Filmes" tvg-type="movie",O Corcunda de Notre Dame (1923) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/notre-dame.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/f/f1/The_Hunchback_of_Notre_Dame_%28Wallace_Worsley%2C_1923%29.webm
 #EXTINF:-1 author="Rupert Julian" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Phantom_of_the_Opera_%281925%29.webm" group-title="Filmes" tvg-type="movie",O Fantasma da Ópera (1925) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/fantasma-da-opera.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/c/c4/The_Phantom_of_the_Opera_%281925%29.webm
+#EXTINF:-1 author="Robert Wiene" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_%281920%29.webm" group-title="Filmes" tvg-type="movie",O Gabinete do Dr. Caligari (1920) [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/caligari.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/8/88/The_Cabinet_of_Dr._Caligari_%281920%29.webm
 #EXTINF:-1 author="Complexity Academy" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Systems_Theory-_1_Analysis_and_Synthesis.webm" series-title="Systems Theory" episode-title="Systems Theory- 1 Analysis and Synthesis" group-title="Séries" tvg-type="series",Systems Theory- 1 Analysis and Synthesis [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASystems+Theory-+1+Analysis+and+Synthesis.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/1/1f/Systems_Theory-_1_Analysis_and_Synthesis.webm
@@ -179,9 +185,6 @@ https://upload.wikimedia.org/wikipedia/commons/2/2d/Battleship_Potemkin_%281925%
 #EXTINF:-1 author="Vsevolod Pudovkin / Mikhail Doller" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B5%D1%86_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%281927%29.webm" group-title="Filmes" tvg-type="movie",O Fim de São Petersburgo (1927) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018066.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/0/05/%D0%9A%D0%BE%D0%BD%D0%B5%D1%86_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0_%281927%29.webm
-#EXTINF:-1 author="Robert Wiene" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari_%281920%29.webm" group-title="Filmes" tvg-type="movie",O Gabinete do Dr. Caligari (1920) [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/caligari.pt-BR.srt
-https://upload.wikimedia.org/wikipedia/commons/8/88/The_Cabinet_of_Dr._Caligari_%281920%29.webm
 #EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Kid_%281921%29_by_Charlie_Chaplin.webm" group-title="Filmes" tvg-type="movie",O Garoto (1921) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012349.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Kid_%281921%29_by_Charlie_Chaplin.webm
@@ -248,12 +251,18 @@ https://upload.wikimedia.org/wikipedia/commons/5/5f/Steamboat_Willie_%281928%29_
 #EXTINF:-1 author="Boris Barnet" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Girl_with_a_Hatbox_%281927%29.webm" group-title="Filmes" tvg-type="movie",The Girl with the Hat Box (1927) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017809.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/3/32/The_Girl_with_a_Hatbox_%281927%29.webm
+#EXTINF:-1 author="Buster Keaton e Malcolm St. Clair" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Goat_%281921%29_by_Buster_Keaton_and_Malcolm_St._Clair.webm" group-title="Filmes" tvg-type="movie",The Goat (1921) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012224.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/d/df/The_Goat_%281921%29_by_Buster_Keaton_and_Malcolm_St._Clair.webm
 #EXTINF:-1 author="Penrhyn Stanlaws, Paramount Pictures" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Little_Minister_%281921%29.webm" group-title="Filmes" tvg-type="movie",The Little Minister (1921) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012398.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/6/69/The_Little_Minister_%281921%29.webm
 #EXTINF:-1 author="Irving Pichel and Ernest B. Schoedsack" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Most_Dangerous_Game_%281932%29.webm" group-title="Filmes" tvg-type="movie",The Most Dangerous Game (1932) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0023238.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/c/c8/The_Most_Dangerous_Game_%281932%29.webm
+#EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Scarecrow_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm" group-title="Filmes" tvg-type="movie",The Scarecrow (1920) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011656.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Scarecrow_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm
 #EXTINF:-1 author="Georges Méliès" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_%28Georges_M%C3%A9li%C3%A8s%2C_1902%29.ogv" group-title="Filmes" tvg-type="movie",Viagem à Lua (1902) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0000417.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/a/a2/Le_Voyage_dans_la_Lune_%28Georges_M%C3%A9li%C3%A8s%2C_1902%29.ogv

@@ -1364,6 +1364,47 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "The Fly (1958) (1958)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-fly.-1958/The%20Fly%20(1958)/The.Fly.1958.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 1425193,
+        "idioma": "pt-br",
+        "arquivo": "The.Fly.1958",
+        "release": "The.Fly.1958",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3126219-the-fly-1958",
+        "downloads": 1934,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 1425665,
+        "idioma": "pt-br",
+        "arquivo": "The.Fly.1958.1080p.BluRay.x264.anoXmous_",
+        "release": "The.Fly.1958.1080p.BluRay.x264.anoXmous_",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-fly-1958-1080p-bluray-x264-anoxmous_",
+        "downloads": 1920,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 1425064,
+        "idioma": "pt-br",
+        "arquivo": "a mosca traduzida",
+        "release": "Fly, The (1958)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/103282-fly-the-1958",
+        "downloads": 1120,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "The Killers (1946) (1946)",
     "tipo": "movie",
     "video": "https://archive.org/download/the-killers-1946_202511/The%20Killers%20(1946)/mp4/The%20Killers%20-%201946.mp4",
@@ -1949,47 +1990,6 @@
         "release": "The Fallen Idol [The Criterion Collection] [1948] - Carol Reed",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-fallen-idol-the-criterion-collection-1948-carol-reed",
         "downloads": 440,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "The Scarlet Claw (1944) (1944)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/the.-scarlet.-claw.-1944/The%20Scarlet%20Claw%20(1944)/The.Scarlet.Claw.1944.mp4",
-    "candidatas": [
-      {
-        "file_id": 4556908,
-        "idioma": "pt-br",
-        "arquivo": "The.Scarlet.Claw.1944.1080p.BluRay.x264-[YTS.AG]",
-        "release": "The.Scarlet.Claw.1944.1080p.BluRay.x264-[YTS.AG]",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-scarlet-claw-1944-1080p-bluray-x264-yts-ag",
-        "downloads": 696,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 4556777,
-        "idioma": "pt-br",
-        "arquivo": "Sherlock Holmes - The Scarlet Claw (1944) DVDRip (SiRiUs sHaRe)",
-        "release": "Sherlock Holmes - The Scarlet Claw (1944) DVDRip (SiRiUs sHaRe)",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/sherlock-holmes-the-scarlet-claw-1944-dvdrip-sirius-share",
-        "downloads": 552,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 4556862,
-        "idioma": "pt-br",
-        "arquivo": "The Scarlet Claw (1944)",
-        "release": "The.Scarlet.Claw.1944",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-scarlet-claw-1944",
-        "downloads": 285,
         "hash_match": false,
         "temporada": null,
         "episodio": null

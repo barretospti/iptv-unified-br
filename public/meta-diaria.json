@@ -5,20 +5,30 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 1,
+    "movie": 3,
     "series": 0
   },
   "faltam": {
-    "movie": 49,
+    "movie": 47,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 16,
+    "movie": 18,
     "series": 0
   },
   "novos_titulos": [
     {
       "titulo": "O Fantasma da Ópera (1925)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    {
+      "titulo": "Neighbors (1920)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    {
+      "titulo": "O Gabinete do Dr. Caligari (1920)",
       "tipo": "movie",
       "primeira_data": "2026-12-17"
     }
@@ -121,6 +131,16 @@
     },
     "movie:o fantasma da opera:1925": {
       "titulo": "O Fantasma da Ópera (1925)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    "movie:neighbors:1920": {
+      "titulo": "Neighbors (1920)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    "movie:o gabinete do dr caligari:1920": {
+      "titulo": "O Gabinete do Dr. Caligari (1920)",
       "tipo": "movie",
       "primeira_data": "2026-12-17"
     }
