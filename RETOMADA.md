@@ -10,7 +10,35 @@ Em cada revisão, conferir [as pendências](public/revisao-filmes.json). Para fi
 
 Na busca de legendas, cada lote de 80 consultas comporta 56 filmes, 16 episódios de séries e 8 de mininovelas ou minisséries quando há candidatos suficientes. Redistribuir as vagas ociosas. A classificação usa as minisséries marcadas em series-alvo.json e os títulos de minisséries-alvo.json. Consultar os três grupos em cada rodada. Contabilizar a obra episódica uma única vez na meta de séries. Manter a busca em lote de todas as séries de `series-alvo.json` e a meta diária de 50 filmes.
 
+## 17/12/2026
+
+### Revisão de 08h08 de Brasília
+
+[Publicação eed7c3e](https://github.com/barretospti/iptv-unified-br/actions/runs/50038524391) comparada com 57dea7e. Entraram três filmes, de 61 para 64. Nenhuma série, mininovela ou minissérie nova. Mantidos 32 episódios. A lista geral passou de 476 para 478 entradas. O número com resposta de mídia caiu de 391 para 388. Entre as novidades, só Neighbors apareceu em verificados.m3u. O indicador automático do dia passou de um para três filmes e permaneceu em zero séries. Inclui recuperações de mídia.
+
+Notas confirmadas na [base IMDb](https://datasets.imdbws.com/title.ratings.tsv.gz) de 17/12. Entraram [Neighbors](https://www.imdb.com/title/tt0011508/) (1920, 7,5), [The Scarecrow](https://www.imdb.com/title/tt0011656/) (1920, 7,8) e [The Goat](https://www.imdb.com/title/tt0012224/) (1921, 7,7). São três curtas mudos com 215 marcações descritivas e letreiros adaptados em PT-BR com IA. [Edições e créditos](public/legendas-livres/README.md). Amostragem a cada dois segundos, com sincronia aproximada. Para Neighbors foi decodificada a versão oficial de 240p e o original respondeu HTTP 206, assim como O Garoto e Sherlock Jr. Os outros dois novos filmes foram decodificados a partir dos originais.
+
+Identificado [Astro Boy](https://www.imdb.com/title/tt0375568/) (2009, animação de 94 minutos, 6,3), agora excluído por nota. Reconferido o corte em filmes e filas pessoais. As duas cópias de Scarlet Street (1945) no Commons não apresentaram faixa SRT nas variantes PT-BR, PT, EN, ES, FR e IT consultadas. A busca por The Iron Mask encontrou a mesma edição já pendente.
+
+Atualizadas as fontes e pesquisadas 58 séries e 26 mininovelas ou minisséries em 36 arquivos. Apenas o canal homônimo de Animal Kingdom apareceu. Entraram no [monitoramento](SERIES.md) Goliath, The Undoing e três produções verticais anunciadas pelo Globoplay. Sem mídia externa autorizada com PT-BR localizada. Os 43 testes passaram. As quatro playlists públicas foram comparadas à geração local e as 50 legendas ativas somam 27.059 marcações. O OpenSubtitles registrou zero consultas na publicação.
+
+Na próxima rodada, retestar The Goat e The Scarecrow. Priorizar longas policiais, buscar outra fonte para Scarlet Street e verificar Our Hospitality (1923, tt0014341), The Boat (1921, tt0011984) e The Electric House (1922, tt0013099) no lote local dec17.json. Conferir a oferta vertical de 22/12 após a estreia. O registro de 14/12 às 18h08 foi recuperado do rascunho local nesta rodada e não entra no saldo de hoje.
+
 ## 14/12/2026
+
+### Revisão de 18h08 de Brasília
+
+Entraram três filmes e saiu um, saldo de **+2 filmes** (59 para 61). Séries e mininovelas ou minisséries não tiveram acréscimos. Permanecem 32 episódios em VOD. A playlist passou de 527 para 529 itens. A lista com resposta de mídia passou de 365 para 362. Dos três novos filmes, só A Vingança do Cameraman entrou nessa lista. O contador diário automático de cinco filmes e zero séries inclui recuperações de mídia.
+
+A [primeira publicação](https://github.com/barretospti/iptv-unified-br/actions/runs/49390660979) incluiu [O Garoto](https://www.imdb.com/title/tt0012349/) (1921, 8,2) e [A Vingança do Cameraman](https://www.imdb.com/title/tt0001527/) (1912, 7,7). A [segunda](https://github.com/barretospti/iptv-unified-br/actions/runs/49392051936) incluiu [Sherlock Jr.](https://www.imdb.com/title/tt0015324/) (1924, 8,1). As cópias sem áudio foram decodificadas com FFmpeg e amostradas a cada dois segundos. Há 340 marcações com descrições e letreiros adaptados por IA em [PT-BR](public/legendas-livres/README.md). A sincronia é aproximada. Os três curtas de Méliès da rodada anterior responderam HTTP 206 com cabeçalhos de mídia válidos em teste local.
+
+Notas conferidas em 14/12/2026 em [title.ratings do IMDb](https://datasets.imdbws.com/title.ratings.tsv.gz). A [terceira publicação](https://github.com/barretospti/iptv-unified-br/actions/runs/49393037982) retirou [Bahen](https://www.imdb.com/title/tt0139047/) (1941) do catálogo. A base local atualizada indicou 6,9 com 21 votos, enquanto o servidor ainda o mantinha na lista mesmo após revalidação. Mantidos identificador e legenda para reavaliação futura. A geração agora consulta mudanças na base a cada três horas ou em cada push e verifica a versão pelo ETag. A verificação pública passou a rejeitar filmes traduzidos que apareçam nas listas apesar da exclusão registrada por nota.
+
+Após atualizar as fontes, buscar_series.py pesquisou 57 séries e 22 mininovelas ou minisséries em 36 arquivos. Só coincidiu o canal linear Animal Kingdom. Foram adicionados ao [monitoramento](SERIES.md) The Deuce (HBO Max), A Queda da Casa de Usher (Netflix) e Ganhei um Amor de Natal (Globoplay, 51 capítulos anunciados, sete abertos). Sem fonte de reprodução externa autorizada com PT-BR localizada. O primeiro lote fez 65 consultas ao OpenSubtitles. As duas gerações seguintes registraram zero.
+
+Os 43 testes passaram. As quatro listas públicas coincidiram com a geração 8322744 e as 47 legendas ativas somaram 26.844 marcações. Corte confirmado nos filmes e filas pessoais. Seguem 140 candidatos abaixo do corte e 27 pendências no catálogo, 18 delas sem nota confirmada.
+
+Próxima rodada, retestar O Garoto e Sherlock Jr. e procurar longas de crime, suspense e ficção científica. Não repetir as três cópias de Sherlock Jr. já comparadas. A busca por The Lodger, Orlac e Mabuse não trouxe outro longa utilizável no Commons. Continuar por outros acervos autorizados e procurar outra edição de The Iron Mask. Confirmar o funcionamento das legendas no aparelho quando disponível.
 
 ### Revisão de 06h01 de Brasília
 
