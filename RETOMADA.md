@@ -12,6 +12,15 @@ Na busca de legendas, cada lote de 80 consultas comporta 56 filmes, 16 episódio
 
 ## 17/12/2026
 
+### Revisão de 20h20 de Brasília
+
+- De `e6391b6` a `afc846c`, dois longas novos (73 para 75), nenhuma série nova e nenhuma mininovela ou minissérie nova. Permanecem 32 episódios. A execução anterior já havia confirmado The Boat. O contador diário de mídia com resposta continuou em 12/50 filmes e 0/50 séries. As duas estreias e sete filmes das rodadas anteriores seguem fora da lista verificada.
+- Filmes (70%). The Last Command (1928, tt0019071, 7,9) e Orlacs Hände (1924, tt0015202, 7,0). Dois novos IDs por título, edição e ano, conferidos em 17/12 nas bases [IMDb de títulos](https://datasets.imdbws.com/title.basics.tsv.gz) e [notas](https://datasets.imdbws.com/title.ratings.tsv.gz). Nenhuma nova correspondência segura nas 18 pendências sem nota. Nove filmes do catálogo e 141 candidatos abaixo do corte continuam excluídos. Publicados e duas filas conferidos.
+- Os dois originais em domínio público no Commons responderam HTTP 206. Decodificadas as versões de 240p sem áudio. Sem faixa aberta localizada na consulta anterior, foram adaptados os letreiros em inglês e alemão, com descrições de ações e 639 marcações PT-BR por IA. [Créditos por edição](public/legendas-livres/README.md). Tempos aproximados, sem teste de sincronia no aparelho.
+- Séries (20%). Atualizadas 30 fontes e executadas duas buscas em lote. Agora 64 séries, incluindo StartUp na Netflix. Mininovelas e minisséries (10%). São 33 alvos, incluindo Dopesick no Disney+ e Segunda Chance para Vingança na ReelShort, com dublagem e capítulos bloqueados. Não encontrei sequência completa autorizada para reprodução externa com legenda PT-BR. Nos 36 arquivos, a única ocorrência foi o canal Animal Kingdom, descartado. [Ofertas e fontes](SERIES.md).
+- 43 testes e [Actions 50180904684](https://github.com/barretospti/iptv-unified-br/actions/runs/50180904684) passaram. Conferidas as quatro URLs da revisão e da main após atualização do cache. 493 itens, 403 com resposta de mídia ou manifesto (antes 404/491, saiu AXN dos verificados), 61 legendas e 29.350 marcações. Zero consultas ao OpenSubtitles na geração.
+- Próxima rodada. O Commons indicou domínio público sem TimedText nas seis variantes para quatro candidatos de 1927 e 1928. Priorizar The Cat and the Canary (7,1), The Docks of New York (7,5) e The Cameraman (8,0), todos com HTTP 206 local. Conferir duração, montagem e áudio antes da tradução. A consulta de The Crowd (8,0) retornou HTTP 429 e encerrou o lote sem novas tentativas. Reavaliar o limite antes de retomar e testar os nove pendentes. Atualizar as fontes e repetir a busca das 97 obras episódicas.
+
 ### Revisão de 17h12 de Brasília
 
 - De `143ec6d` a `c35a841`, mais dois filmes (71 para 73), nenhuma série nova e nenhuma mininovela ou minissérie nova. Mantidos 32 episódios. Os dois Steamboat mudaram de ordem. O contador diário de mídia confirmada foi de 9 para 11/50 filmes e continua em 0/50 séries. As duas estreias ainda não constam da lista verificada.
