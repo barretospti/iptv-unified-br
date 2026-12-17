@@ -12,6 +12,15 @@ Na busca de legendas, cada lote de 80 consultas comporta 56 filmes, 16 episódio
 
 ## 17/12/2026
 
+### Revisão de 14h13 de Brasília
+
+- De `19b9eac` a `96eac90`, três filmes novos (68 para 71), nenhuma série ou mininovela/minissérie nova e 32 episódios mantidos. Sherlock Jr. só mudou de posição. O contador diário de mídia confirmada passou de 8 para 9/50 filmes e continua em 0/50 séries. Nenhuma das três estreias desta rodada apareceu em verificados.m3u.
+- Filmes (70%). Publicados o longa criminal Underworld (1927, tt0018526, 7,5) e os curtas The High Sign (1921, tt0012278, 7,6) e The Play House (1921, tt0012570, 7,4). Conferência em 17/12 por ano e título nas bases [IMDb de obras](https://datasets.imdbws.com/title.basics.tsv.gz) e [notas](https://datasets.imdbws.com/title.ratings.tsv.gz). Três IDs cadastrados. Nenhum filme abaixo de 7 ou sem nota na reprodução ou nas duas filas. Sem correspondências novas seguras na revisão.
+- Commons indicou domínio público. HTTP 206 local para os três originais e os quatro da rodada anterior. Versões de 240p da mesma edição decodificadas integralmente, sem áudio. Sem TimedText nas seis variantes consultadas. Foram criadas 533 marcações PT-BR por IA com letreiros adaptados e ações descritas, tempos aproximados e [créditos por edição](public/legendas-livres/README.md). Sincronia no aparelho pendente.
+- Séries (20%). Atualizadas 30 fontes locais de canais, conteúdo misto e séries. Duas execuções de buscar_series.py, antes e depois da ampliação. Agora são 62 séries, incluindo The Chi sem oferta brasileira identificada e Presumed Innocent na Apple TV. Mininovelas e minisséries (10%) somam 29 alvos, incluindo Defending Jacob na Apple TV. Consultado também Novelah Drama no YouTube, sem confirmação de sequência completa PT-BR e licença para reprodução direta. Em 36 arquivos só coincidiu o canal Animal Kingdom, descartado. [Ofertas e fontes](SERIES.md).
+- Passaram 43 testes e as Actions 50109391052 e 50110672056. Após renovação do cache, as quatro URLs da main e da revisão publicada coincidiram com os arquivos locais. São 489 itens gerais, 401 com resposta de mídia ou manifesto (antes 397/486), 57 legendas conferidas e 28.255 marcações. Zero consultas ao OpenSubtitles na geração final.
+- Próxima rodada. Retestar as seis mídias ainda fora da lista verificada e conferir a sincronia. Seguir com Three Ages (1923, tt0014538, 7,0), cópia Commons de 63min59s em domínio público com HTTP 206 e sem faixa TimedText localizada. Preparar PT-BR e seguir buscando crime e ficção científica. Descartados por nota College (6,9), Day Dreams (6,9), The Paleface (6,8), The Blacksmith (6,8) e The Racket (6,5). Renovar a pesquisa das 91 obras episódicas e procurar distribuidores externos.
+
 ### Revisão de 11h13 de Brasília
 
 - De `19587d0` a `db83a3b`, entraram quatro filmes únicos, de 64 para 68. Séries e mininovelas/minisséries sem acréscimos, com 32 episódios no total. Ornamental Hairpin e Outubro já estavam na lista. O contador diário de mídia confirmada marca 8/50 filmes e 0/50 séries e inclui retornos.
