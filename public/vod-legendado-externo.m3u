@@ -83,6 +83,12 @@ https://upload.wikimedia.org/wikipedia/commons/b/b0/1927._%D0%9E%D0%BA%D1%82%D1%
 #EXTINF:-1 author="Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Sherlock_Jr.%281924%29.webm" group-title="Filmes" tvg-type="movie",Sherlock Jr. (1924) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015324.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/f/fb/Sherlock_Jr.%281924%29.webm
+#EXTINF:-1 author="Charles Reisner and Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Steamboat_Bill_Jr._%281928%29.webm" group-title="Filmes" tvg-type="movie",Steamboat Bill Jr. (1928) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019421.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/a/a7/Steamboat_Bill_Jr._%281928%29.webm
+#EXTINF:-1 author="Walt Disney / Ub Iwerks / Johnny Cannon / Les Clark / Wilfred Jackson / Bert Lewis" license="Public domain (US)" source-url="https://commons.wikimedia.org/wiki/File:Steamboat_Willie_%281928%29_by_Walt_Disney.webm" group-title="Filmes" tvg-type="movie",Steamboat Willie (1928) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019422.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/5/5f/Steamboat_Willie_%281928%29_by_Walt_Disney.webm
 #EXTINF:-1 author="Complexity Academy" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Systems_Theory-_1_Analysis_and_Synthesis.webm" series-title="Systems Theory" episode-title="Systems Theory- 1 Analysis and Synthesis" group-title="Séries" tvg-type="series",Systems Theory- 1 Analysis and Synthesis [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASystems+Theory-+1+Analysis+and+Synthesis.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/1/1f/Systems_Theory-_1_Analysis_and_Synthesis.webm
@@ -245,12 +251,6 @@ https://upload.wikimedia.org/wikipedia/commons/b/bc/Spooky_Month_5_-_Tender_Trea
 #EXTINF:-1 author="Andy Goralczyk / Blender Foundation" license="https://creativecommons.org/licenses/by/4.0" source-url="https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm" group-title="Filmes" tvg-type="movie",Spring [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASpring+-+Blender+Open+Movie.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm
-#EXTINF:-1 author="Charles Reisner and Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Steamboat_Bill_Jr._%281928%29.webm" group-title="Filmes" tvg-type="movie",Steamboat Bill Jr. (1928) [Legenda descritiva PT-BR]
-#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019421.pt-BR.srt
-https://upload.wikimedia.org/wikipedia/commons/a/a7/Steamboat_Bill_Jr._%281928%29.webm
-#EXTINF:-1 author="Walt Disney / Ub Iwerks / Johnny Cannon / Les Clark / Wilfred Jackson / Bert Lewis" license="Public domain (US)" source-url="https://commons.wikimedia.org/wiki/File:Steamboat_Willie_%281928%29_by_Walt_Disney.webm" group-title="Filmes" tvg-type="movie",Steamboat Willie (1928) [Legenda automática PT-BR]
-#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019422.pt-BR.srt
-https://upload.wikimedia.org/wikipedia/commons/5/5f/Steamboat_Willie_%281928%29_by_Walt_Disney.webm
 #EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm" group-title="Filmes" tvg-type="movie",The Boat (1921) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011984.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm
@@ -281,6 +281,12 @@ https://upload.wikimedia.org/wikipedia/commons/9/94/The_Play_House_%281921%29_by
 #EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Scarecrow_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm" group-title="Filmes" tvg-type="movie",The Scarecrow (1920) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011656.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Scarecrow_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm
+#EXTINF:-1 author="Tod Browning" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Unknown_%281927%29.webm" group-title="Filmes" tvg-type="movie",The Unknown (1927) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018528.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/3/30/The_Unknown_%281927%29.webm
+#EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Three_Ages_%281923%29_by_Buster_Keaton_and_Edward_F._Cline.webm" group-title="Filmes" tvg-type="movie",Three Ages (1923) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0014538.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/4/42/Three_Ages_%281923%29_by_Buster_Keaton_and_Edward_F._Cline.webm
 #EXTINF:-1 author="Josef von Sternberg" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Underworld_%281927%29.webm" group-title="Filmes" tvg-type="movie",Underworld (1927) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018526.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/a/a1/Underworld_%281927%29.webm

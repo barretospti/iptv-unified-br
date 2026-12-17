@@ -1,34 +1,34 @@
 {
-  "updated_utc": "2026-12-17T17:12:45.843282+00:00",
+  "updated_utc": "2026-12-17T20:11:18.933722+00:00",
   "counts": {
-    "playlist": 489,
+    "playlist": 491,
     "brasil": 385,
-    "portugues": 489,
+    "portugues": 491,
     "esportes": 13,
     "lutas": 3,
     "futebol": 4,
     "cinema": 32,
     "monitorados-respondendo": 17,
-    "verificados": 401,
+    "verificados": 403,
     "brasil-verificados": 367,
-    "filmes-pt": 71,
+    "filmes-pt": 73,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 71,
+    "filmes": 73,
     "canais-filmes": 37,
-    "filmes-vod": 71,
-    "vod-legendado-externo": 100,
-    "vod-ptbr-verificados": 30,
+    "filmes-vod": 73,
+    "vod-legendado-externo": 102,
+    "vod-ptbr-verificados": 32,
     "series": 32,
     "canais-series": 64,
     "series-vod": 32,
     "infantil": 35,
     "internacional": 0,
     "radios": 0,
-    "legendas_externas": 100,
+    "legendas_externas": 102,
     "grupos_principais": 7,
-    "vod_total": 103,
+    "vod_total": 105,
     "canais_lineares": 386,
     "grupos": {
       "TV ao vivo": 237,
@@ -36,12 +36,12 @@
       "Canais de filmes": 37,
       "Canais de séries": 64,
       "Infantil": 35,
-      "Filmes": 71,
+      "Filmes": 73,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 401,
+    "resposta_confirmada_playlist": 403,
     "pluto_br": 181,
-    "runtime_br": 10,
+    "runtime_br": 11,
     "kenan_kel": 1
   },
   "sources": [
@@ -119,7 +119,7 @@
     {
       "source": "nexonic-br",
       "state": "fresh",
-      "entries": 83
+      "entries": 82
     },
     {
       "source": "doubo-br",
@@ -169,7 +169,7 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4400
+      "entries": 4401
     },
     {
       "source": "doubo-world",
@@ -210,7 +210,7 @@
     {
       "source": "nexonic-radio-br",
       "state": "fresh",
-      "entries": 912
+      "entries": 907
     },
     {
       "source": "commons-br",
@@ -230,30 +230,30 @@
     {
       "source": "commons-ptbr",
       "state": "curated",
-      "entries": 118,
-      "tracks": 115
+      "entries": 120,
+      "tracks": 117
     }
   ],
   "dedup": {
-    "importadas": 37692,
+    "importadas": 37689,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1263,
-    "fora_escopo_previo": 29014,
+    "duplicadas_removidas": 1262,
+    "fora_escopo_previo": 29015,
     "falhas_persistentes": 342,
-    "excluidas_por_escopo_idioma": 6557,
+    "excluidas_por_escopo_idioma": 6552,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 17,
-    "testados_cache": 3279,
-    "responderam": 2854,
+    "testados_nesta_execucao": 78,
+    "testados_cache": 3294,
+    "responderam": 2867,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
-    "links_confirmados": 116,
-    "itens_consultados": 3676
+    "links_confirmados": 118,
+    "itens_consultados": 3756
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -300,15 +300,15 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 9,
+      "movie": 11,
       "series": 0
     },
     "faltam": {
-      "movie": 41,
+      "movie": 39,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 24,
+      "movie": 26,
       "series": 0
     },
     "novos_titulos": [
@@ -354,6 +354,16 @@
       },
       {
         "titulo": "Sherlock Jr. (1924)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-17"
+      },
+      {
+        "titulo": "Steamboat Bill Jr. (1928)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-17"
+      },
+      {
+        "titulo": "Steamboat Willie (1928)",
         "tipo": "movie",
         "primeira_data": "2026-12-17"
       }
