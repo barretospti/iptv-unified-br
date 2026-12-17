@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 6,
+    "movie": 8,
     "series": 0
   },
   "faltam": {
-    "movie": 44,
+    "movie": 42,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 21,
+    "movie": 23,
     "series": 0
   },
   "novos_titulos": [
@@ -44,6 +44,16 @@
     },
     {
       "titulo": "Ornamental Hairpin (1941)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    {
+      "titulo": "Our Hospitality (1923)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    {
+      "titulo": "Outubro (1928)",
       "tipo": "movie",
       "primeira_data": "2026-12-17"
     }
@@ -171,6 +181,16 @@
     },
     "movie:ornamental hairpin:1941": {
       "titulo": "Ornamental Hairpin (1941)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    "movie:our hospitality:1923": {
+      "titulo": "Our Hospitality (1923)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    "movie:outubro:1928": {
+      "titulo": "Outubro (1928)",
       "tipo": "movie",
       "primeira_data": "2026-12-17"
     }
