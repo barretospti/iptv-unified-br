@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 11,
+    "movie": 12,
     "series": 0
   },
   "faltam": {
-    "movie": 39,
+    "movie": 38,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 26,
+    "movie": 27,
     "series": 0
   },
   "novos_titulos": [
@@ -69,6 +69,11 @@
     },
     {
       "titulo": "Steamboat Willie (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    {
+      "titulo": "The Boat (1921)",
       "tipo": "movie",
       "primeira_data": "2026-12-17"
     }
@@ -221,6 +226,11 @@
     },
     "movie:steamboat willie:1928": {
       "titulo": "Steamboat Willie (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    "movie:the boat:1921": {
+      "titulo": "The Boat (1921)",
       "tipo": "movie",
       "primeira_data": "2026-12-17"
     }

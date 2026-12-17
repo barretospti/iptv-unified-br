@@ -95,3 +95,6 @@ https://upload.wikimedia.org/wikipedia/commons/1/1f/Systems_Theory-_1_Analysis_a
 #EXTINF:-1 author="Joseph H. Lewis / Philip Yordan" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Big_Combo_1955.webm" group-title="Filmes" tvg-type="movie",The Big Combo (1955) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0047878.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Big_Combo_1955.webm
+#EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm" group-title="Filmes" tvg-type="movie",The Boat (1921) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011984.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm

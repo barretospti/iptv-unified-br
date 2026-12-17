@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T20:11:18.933722+00:00",
+  "updated_utc": "2026-12-17T22:10:49.626196+00:00",
   "counts": {
     "playlist": 491,
     "brasil": 385,
@@ -9,7 +9,7 @@
     "futebol": 4,
     "cinema": 32,
     "monitorados-respondendo": 17,
-    "verificados": 403,
+    "verificados": 404,
     "brasil-verificados": 367,
     "filmes-pt": 73,
     "series-pt": 32,
@@ -19,7 +19,7 @@
     "canais-filmes": 37,
     "filmes-vod": 73,
     "vod-legendado-externo": 102,
-    "vod-ptbr-verificados": 32,
+    "vod-ptbr-verificados": 33,
     "series": 32,
     "canais-series": 64,
     "series-vod": 32,
@@ -39,7 +39,7 @@
       "Filmes": 73,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 403,
+    "resposta_confirmada_playlist": 404,
     "pluto_br": 181,
     "runtime_br": 11,
     "kenan_kel": 1
@@ -58,7 +58,7 @@
     {
       "source": "m3upt",
       "state": "fresh",
-      "entries": 440
+      "entries": 443
     },
     {
       "source": "freecasthub",
@@ -235,25 +235,25 @@
     }
   ],
   "dedup": {
-    "importadas": 37689,
+    "importadas": 37692,
     "excluidas_por_filtro": 0,
     "duplicadas_removidas": 1262,
-    "fora_escopo_previo": 29015,
+    "fora_escopo_previo": 29018,
     "falhas_persistentes": 342,
     "excluidas_por_escopo_idioma": 6552,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 78,
-    "testados_cache": 3294,
-    "responderam": 2867,
+    "testados_nesta_execucao": 105,
+    "testados_cache": 3311,
+    "responderam": 2870,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
     "links_confirmados": 118,
-    "itens_consultados": 3756
+    "itens_consultados": 3836
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -300,15 +300,15 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 11,
+      "movie": 12,
       "series": 0
     },
     "faltam": {
-      "movie": 39,
+      "movie": 38,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 26,
+      "movie": 27,
       "series": 0
     },
     "novos_titulos": [
@@ -364,6 +364,11 @@
       },
       {
         "titulo": "Steamboat Willie (1928)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-17"
+      },
+      {
+        "titulo": "The Boat (1921)",
         "tipo": "movie",
         "primeira_data": "2026-12-17"
       }
