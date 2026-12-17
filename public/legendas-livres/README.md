@@ -109,3 +109,15 @@ Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última mar
 ## Sherlock Jr. (1924)
 
 [Filme de Buster Keaton no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sherlock_Jr.%281924%29.webm), edição de 44min34s. Versão sem áudio, com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0015324.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Goat (1921)
+
+[Filme de Buster Keaton e Malcolm St. Clair no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Goat_%281921%29_by_Buster_Keaton_and_Malcolm_St._Clair.webm), edição de 23min23s. Versão sem áudio, com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0012224.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## Neighbors (1920)
+
+[Filme de Buster Keaton e Edward F. Cline no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Neighbors_%281920%29_by_Buster_Keaton_and_Edward_F._Cline.webm), edição de 17min30s. Amostras da transcodificação oficial de 240p da mesma edição, com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0011508.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Scarecrow (1920)
+
+[Filme de Buster Keaton e Edward F. Cline no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Scarecrow_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm), edição de 19min06s. Versão sem áudio, com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0011656.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.

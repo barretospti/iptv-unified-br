@@ -454,5 +454,20 @@
     "servicos": "Netflix",
     "fonte": "https://www.justwatch.com/br/serie/the-fall-of-the-house-of-usher",
     "minisserie": true
+  },
+  {
+    "titulo": "Goliath",
+    "ano": 2016,
+    "alternativo": "Golias",
+    "servicos": "Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/goliath"
+  },
+  {
+    "titulo": "The Undoing",
+    "ano": 2020,
+    "alternativo": "The Undoing: Já Devias Saber",
+    "servicos": "HBO Max",
+    "fonte": "https://www.justwatch.com/br/serie/the-undoing",
+    "minisserie": true
   }
 ]

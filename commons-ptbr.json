@@ -1030,5 +1030,38 @@
     "intertitles": true,
     "translation": "commons-tt0015324",
     "descriptive_ptbr": true
+  },
+  {
+    "title": "The Goat (1921)",
+    "file": "The Goat (1921) by Buster Keaton and Malcolm St. Clair.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/The_Goat_%281921%29_by_Buster_Keaton_and_Malcolm_St._Clair.webm",
+    "author": "Buster Keaton e Malcolm St. Clair",
+    "license": "Public domain",
+    "duration": 1403,
+    "intertitles": true,
+    "translation": "commons-tt0012224",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "Neighbors (1920)",
+    "file": "Neighbors (1920) by Buster Keaton and Edward F. Cline.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Neighbors_%281920%29_by_Buster_Keaton_and_Edward_F._Cline.webm",
+    "author": "Buster Keaton e Edward F. Cline",
+    "license": "Public domain",
+    "duration": 1050,
+    "intertitles": true,
+    "translation": "commons-tt0011508",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "The Scarecrow (1920)",
+    "file": "The Scarecrow (Edward F. Cline and Buster Keaton, 1920).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Scarecrow_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm",
+    "author": "Buster Keaton e Edward F. Cline",
+    "license": "Public domain",
+    "duration": 1146,
+    "intertitles": true,
+    "translation": "commons-tt0011656",
+    "descriptive_ptbr": true
   }
 ]
