@@ -4,7 +4,7 @@ Priorizar ficção com tensão crescente, conflitos familiares, escolhas difíce
 
 ## Pesquisa em lote de 13 a 17/12/2026
 
-Das 66 séries pesquisadas no Brasil, 61 têm oferta por assinatura e cinco ficaram sem oferta de streaming identificada. Em [Bosch, o primeiro episódio está anunciado como gratuito no Prime Video](https://www.primevideo.com/-/pt/detail/0P0DV8Z9VVEL112BN1FL17DW9T), sujeito às condições da plataforma. Não localizei temporada completa gratuita dessas séries com mídia autorizada para o IPTV.
+Das 69 séries pesquisadas no Brasil, 64 têm oferta por assinatura e cinco ficaram sem oferta de streaming identificada. Em [Bosch, o primeiro episódio está anunciado como gratuito no Prime Video](https://www.primevideo.com/-/pt/detail/0P0DV8Z9VVEL112BN1FL17DW9T), sujeito às condições da plataforma. Não localizei temporada completa gratuita dessas séries com mídia autorizada para o IPTV.
 
 Para começar, escolha **Ozark** pelo risco crescente para a família, **Better Call Saul** pela transformação gradual do protagonista ou **Snowfall** pela ascensão de um traficante e pelo preço que ele paga. A ordem abaixo indica afinidade editorial. Breaking Bad aparece ao fim como referência.
 
@@ -77,6 +77,9 @@ Os links nos títulos levam às ofertas do JustWatch Brasil. Cada serviço pode 
 | [The Fall of the House of Usher](https://www.justwatch.com/br/serie/the-fall-of-the-house-of-usher) | 2023 | Netflix |
 | [Goliath](https://www.justwatch.com/br/serie/goliath) | 2016 | Prime Video |
 | [The Undoing](https://www.justwatch.com/br/serie/the-undoing) | 2020 | HBO Max |
+| [The Punisher](https://www.justwatch.com/br/serie/marvels-the-punisher) | 2017 | Disney+ |
+| [The Good Fight](https://www.justwatch.com/br/serie/the-good-fight) | 2017 | Paramount+ |
+| [The Patient](https://www.justwatch.com/br/serie/the-patient) | 2022 | Disney+ |
 | [Breaking Bad](https://www.justwatch.com/br/serie/breaking-bad) | 2008 | Netflix |
 
 A busca local percorreu 36 arquivos, incluindo catálogos de origem, playlists e índices de legendas. A única coincidência de nome foi um canal alemão de atividades ao ar livre chamado Animal Kingdom. Ele foi descartado. O catálogo de pesquisa fica em [series-alvo.json](series-alvo.json). Execute `python buscar_series.py` após renovar as fontes locais. O script compara nomes originais e alternativos e deixa a confirmação de cada correspondência para revisão.
@@ -102,7 +105,7 @@ Em [Sneaky Pete](https://www.primevideo.com/-/pt/detail/0H7IG219C1SMXMM10KCWWB5S
 
 ## Curadoria por formato
 
-A busca reserva 20% do esforço às séries e 10% às mininovelas e minisséries. Oito das 66 produções americanas acima estão marcadas como minisséries em [series-alvo.json](series-alvo.json). Elas entram somente no segundo grupo. Os 70% restantes são para filmes.
+A busca reserva 20% do esforço às séries e 10% às mininovelas e minisséries. Nove das 69 produções americanas acima estão marcadas como minisséries em [series-alvo.json](series-alvo.json). Elas entram somente no segundo grupo. Os 70% restantes são para filmes.
 
 A [lista complementar](minisséries-alvo.json) inclui oito [novelinhas do Globoplay](https://gshow.globo.com/globoplay/noticia/alem-de-cinderela-e-o-segredo-do-pobre-milionario-as-novelinhas-que-chegaram-em-dezembro-no-globoplay.ghtml), [O Acerto de Contas das Gêmeas Trocadas](https://gshow.globo.com/globoplay/noticia/o-acerto-de-contas-das-gemeas-trocadas-conheca-o-elenco-e-personagens-da-novela-vertical.ghtml) e um título do [catálogo para licenciamento da Unisun](https://unisunhk.com/). Verificar também novas ofertas do [PineDrama](https://shortdrama.tiktok.com/br/). Uma página de aplicativo ou uma oferta de licença não é um episódio disponível no IPTV. Para publicar, conferir a autorização de reprodução externa, a sequência dos episódios, o idioma e os links diretos.
 
@@ -115,6 +118,8 @@ Em 14/12, o [Gshow](https://gshow.globo.com/globoplay/noticia/quem-e-a-verdadeir
 Em 14/12 acrescentamos à pesquisa o projeto vertical [Ganhei um Amor de Natal](https://gshow.globo.com/globoplay/noticia/nova-novelinha-globoplay-entenda-a-trama-do-projeto-vertical-ganhei-um-amor-de-natal.ghtml), anunciado pelo Globoplay. Ainda não encontramos episódios com legendas PT-BR e autorização para reprodução externa.
 
 Em 17/12, a [programação do Globoplay](https://gshow.globo.com/globoplay/noticia/avenida-brasil-e-guerreiros-do-sol-ganham-versao-em-formato-vertical-com-foco-em-personagens-iconicos-saiba-mais.ghtml) indicava as versões verticais de Carminha (15/12) e Rosa e Otília (29/12), além de Vivendo Secretamente com Meu Chefe (22/12). Os sete primeiros capítulos de cada título são anunciados como gratuitos no aplicativo. A licença de exibição do Globoplay não confirma autorização externa. As estreias futuras ficam apenas em acompanhamento.
+
+A versão vertical de [Fatinha de Malhação](https://gshow.globo.com/globoplay/noticia/interpretada-por-juliana-paiva-fatinha-de-malhacao-ganha-novelinha-no-globoplay.ghtml) tem 50 episódios curtos no Globoplay. Em 17/12, não identifiquei oferta externa autorizada com legendas PT-BR para a sequência completa.
 
 ## Próxima revisão
 

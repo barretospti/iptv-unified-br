@@ -469,5 +469,27 @@
     "servicos": "HBO Max",
     "fonte": "https://www.justwatch.com/br/serie/the-undoing",
     "minisserie": true
+  },
+  {
+    "titulo": "The Punisher",
+    "ano": 2017,
+    "alternativo": "O Justiceiro",
+    "servicos": "Disney+",
+    "fonte": "https://www.justwatch.com/br/serie/marvels-the-punisher"
+  },
+  {
+    "titulo": "The Good Fight",
+    "ano": 2017,
+    "alternativo": "",
+    "servicos": "Paramount+",
+    "fonte": "https://www.justwatch.com/br/serie/the-good-fight"
+  },
+  {
+    "titulo": "The Patient",
+    "ano": 2022,
+    "alternativo": "O Paciente",
+    "servicos": "Disney+",
+    "fonte": "https://www.justwatch.com/br/serie/the-patient",
+    "minisserie": true
   }
 ]

@@ -121,3 +121,15 @@ Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última mar
 ## The Scarecrow (1920)
 
 [Filme de Buster Keaton e Edward F. Cline no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Scarecrow_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm), edição de 19min06s. Versão sem áudio, com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0011656.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Boat (1921)
+
+[Filme de Buster Keaton e Edward F. Cline no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm), edição de 26min55s. Letreiros em inglês adaptados para PT-BR a partir da versão oficial de 240p sem áudio da mesma edição. A [legenda descritiva PT-BR](commons-tt0011984.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Electric House (1922)
+
+[Filme de Buster Keaton e Edward F. Cline no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Electric_House_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm), edição de 22min39s. Letreiros em inglês adaptados para PT-BR a partir da versão oficial de 240p sem áudio da mesma edição. A [legenda descritiva PT-BR](commons-tt0013099.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## Our Hospitality (1923)
+
+[Filme de Buster Keaton e John G. Blystone no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Our_Hospitality_%281923%29_by_Buster_Keaton_and_John_G._Blystone.webm), edição de 74min10s. Letreiros em inglês adaptados para PT-BR a partir da versão oficial de 240p sem áudio da mesma edição. A [legenda descritiva PT-BR](commons-tt0014341.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.

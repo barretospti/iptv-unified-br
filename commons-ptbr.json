@@ -1063,5 +1063,38 @@
     "intertitles": true,
     "translation": "commons-tt0011656",
     "descriptive_ptbr": true
+  },
+  {
+    "title": "The Boat (1921)",
+    "file": "The Boat (1921) by Buster Keaton and Edward F. Cline.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm",
+    "author": "Buster Keaton e Edward F. Cline",
+    "license": "Public domain",
+    "duration": 1615,
+    "intertitles": true,
+    "translation": "commons-tt0011984",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "The Electric House (1922)",
+    "file": "The Electric House (1922) by Buster Keaton and Edward F. Cline.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/The_Electric_House_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm",
+    "author": "Buster Keaton e Edward F. Cline",
+    "license": "Public domain",
+    "duration": 1359,
+    "intertitles": true,
+    "translation": "commons-tt0013099",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "Our Hospitality (1923)",
+    "file": "Our Hospitality (1923) by Buster Keaton and John G. Blystone.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Our_Hospitality_%281923%29_by_Buster_Keaton_and_John_G._Blystone.webm",
+    "author": "Buster Keaton e John G. Blystone",
+    "license": "Public domain",
+    "duration": 4450,
+    "intertitles": true,
+    "translation": "commons-tt0014341",
+    "descriptive_ptbr": true
   }
 ]
