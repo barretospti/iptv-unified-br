@@ -133,3 +133,7 @@ Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última mar
 ## Our Hospitality (1923)
 
 [Filme de Buster Keaton e John G. Blystone no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Our_Hospitality_%281923%29_by_Buster_Keaton_and_John_G._Blystone.webm), edição de 74min10s. Letreiros em inglês adaptados para PT-BR a partir da versão oficial de 240p sem áudio da mesma edição. A [legenda descritiva PT-BR](commons-tt0014341.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Penalty (1920)
+
+[Filme de Wallace Worsley no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Penalty_%28Wallace_Worsley%2C_1920%29.webm), edição de 86min30s. Cópia de 1920 com letreiros em inglês adaptados para PT-BR a partir da versão oficial de 240p sem áudio. A [legenda descritiva PT-BR](commons-tt0011565.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
