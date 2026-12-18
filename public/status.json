@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18T11:27:15.562226+00:00",
+  "updated_utc": "2026-12-18T12:43:35.637800+00:00",
   "counts": {
     "playlist": 515,
     "brasil": 386,
@@ -8,8 +8,8 @@
     "lutas": 3,
     "futebol": 4,
     "cinema": 31,
-    "monitorados-respondendo": 14,
-    "verificados": 405,
+    "monitorados-respondendo": 17,
+    "verificados": 407,
     "brasil-verificados": 359,
     "filmes-pt": 96,
     "series-pt": 32,
@@ -19,7 +19,7 @@
     "canais-filmes": 36,
     "filmes-vod": 96,
     "vod-legendado-externo": 125,
-    "vod-ptbr-verificados": 42,
+    "vod-ptbr-verificados": 44,
     "series": 32,
     "canais-series": 64,
     "series-vod": 32,
@@ -39,7 +39,7 @@
       "Filmes": 96,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 405,
+    "resposta_confirmada_playlist": 407,
     "pluto_br": 181,
     "runtime_br": 11,
     "kenan_kel": 1
@@ -219,7 +219,7 @@
     },
     {
       "source": "nexus-licensed-vod",
-      "state": "fresh",
+      "state": "cached_daily",
       "entries": 4669
     },
     {
@@ -244,17 +244,17 @@
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 420,
-    "testados_cache": 3376,
+    "testados_nesta_execucao": 14,
+    "testados_cache": 3379,
     "commons_pausa_segundos": 1,
-    "responderam": 2913,
+    "responderam": 2915,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
     "links_confirmados": 141,
-    "itens_consultados": 4396
+    "itens_consultados": 4476
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -301,15 +301,15 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 7,
+      "movie": 9,
       "series": 0
     },
     "faltam": {
-      "movie": 43,
+      "movie": 41,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 36,
+      "movie": 38,
       "series": 0
     },
     "novos_titulos": [
@@ -345,6 +345,16 @@
       },
       {
         "titulo": "The Black Pirate (1926)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-18"
+      },
+      {
+        "titulo": "The High Sign (1921)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-18"
+      },
+      {
+        "titulo": "The Idle Class (1921)",
         "tipo": "movie",
         "primeira_data": "2026-12-18"
       }
