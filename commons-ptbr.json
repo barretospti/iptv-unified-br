@@ -1360,5 +1360,60 @@
     "intertitles": true,
     "translation": "commons-tt0015400",
     "descriptive_ptbr": true
+  },
+  {
+    "title": "The Lost World (1925)",
+    "file": "The Lost World (1925).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/The_Lost_World_%281925%29.webm",
+    "author": "Harry O. Hoyt",
+    "license": "Public domain",
+    "duration": 6150,
+    "intertitles": true,
+    "translation": "commons-tt0016039",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "The Black Pirate (1926)",
+    "file": "The Black Pirate (1926).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/The_Black_Pirate_%281926%29.webm",
+    "author": "Albert Parker",
+    "license": "Public domain",
+    "duration": 5697,
+    "intertitles": true,
+    "translation": "commons-tt0016654",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "The Circus (1928)",
+    "file": "The Circus (1928) by Charlie Chaplin (restored version).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/The_Circus_%281928%29_by_Charlie_Chaplin_%28restored_version%29.webm",
+    "author": "Charles Chaplin",
+    "license": "Public domain",
+    "duration": 4292,
+    "intertitles": true,
+    "translation": "commons-tt0018773",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "Speedy (1928)",
+    "file": "Speedy (1928).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Speedy_%281928%29.webm",
+    "author": "Ted Wilde",
+    "license": "Public domain",
+    "duration": 5111,
+    "intertitles": true,
+    "translation": "commons-tt0019412",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "Wings (1927)",
+    "file": "Wings (1927).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Wings_%281927%29.webm",
+    "author": "William A. Wellman",
+    "license": "Public domain",
+    "duration": 8318,
+    "intertitles": true,
+    "translation": "commons-tt0018578",
+    "descriptive_ptbr": true
   }
 ]

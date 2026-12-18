@@ -661,5 +661,42 @@
     "servicos": "HBO Max e Netflix",
     "fonte": "https://www.justwatch.com/br/serie/the-staircase",
     "minisserie": true
+  },
+  {
+    "titulo": "The Diplomat",
+    "ano": 2023,
+    "alternativo": "A Diplomata",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/the-diplomat-2023"
+  },
+  {
+    "titulo": "The Terminal List",
+    "ano": 2022,
+    "alternativo": "A Lista Terminal",
+    "servicos": "Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/the-terminal-list"
+  },
+  {
+    "titulo": "Special Ops: Lioness",
+    "ano": 2023,
+    "alternativo": "Operação Lioness",
+    "servicos": "Paramount+",
+    "fonte": "https://www.justwatch.com/br/serie/special-ops-lioness"
+  },
+  {
+    "titulo": "Under the Banner of Heaven",
+    "ano": 2022,
+    "alternativo": "Em Nome do Céu",
+    "servicos": "Disney+",
+    "fonte": "https://www.justwatch.com/br/serie/under-the-banner-of-heaven",
+    "minisserie": true
+  },
+  {
+    "titulo": "Ripley",
+    "ano": 2024,
+    "alternativo": "",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/ripley",
+    "minisserie": true
   }
 ]

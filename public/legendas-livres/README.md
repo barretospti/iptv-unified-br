@@ -229,3 +229,23 @@ Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última mar
 ## The Thief of Bagdad (1924)
 
 [Filme de Raoul Walsh no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Thief_of_Bagdad_%281924%29.webm), edição de 146min03s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0015400.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Lost World (1925)
+
+[Filme de Harry O. Hoyt no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Lost_World_%281925%29.webm), edição de 102min30s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0016039.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Black Pirate (1926)
+
+[Filme de Albert Parker no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Black_Pirate_%281926%29.webm), edição de 94min57s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0016654.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Circus (1928)
+
+[Filme de Charles Chaplin no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Circus_%281928%29_by_Charlie_Chaplin_%28restored_version%29.webm), edição de 71min32s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0018773.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## Speedy (1928)
+
+[Filme de Ted Wilde no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Speedy_%281928%29.webm), edição de 85min11s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0019412.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## Wings (1927)
+
+[Filme de William A. Wellman no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wings_%281927%29.webm), edição de 138min38s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0018578.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
