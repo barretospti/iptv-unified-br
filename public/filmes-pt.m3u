@@ -37,6 +37,9 @@ https://upload.wikimedia.org/wikipedia/commons/d/df/Of_Human_Bondage_%281934%29.
 #EXTINF:-1 tvg-name="Fausto (1926)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/1c6448991213730065ab.png" author="F. W. Murnau" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Faust_%281926%29.webm" group-title="Filmes" tvg-type="movie",Fausto (1926) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AFaust+%281926%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/3/33/Faust_%281926%29.webm
+#EXTINF:-1 tvg-name="Gertie the Dinosaur (1914)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/15dc5db7b2e94de56bdf.png" author="Winsor McCay" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Winsor_McCay_%281914%29Gertie_the_Dinosaur.webm" group-title="Filmes" tvg-type="movie",Gertie the Dinosaur (1914) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0004008.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/a/ac/Winsor_McCay_%281914%29Gertie_the_Dinosaur.webm
 #EXTINF:-1 tvg-name="Humanity and Paper Balloons (1937)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/219dbf0a0d6d04f0a874.png" author="Sadao Yamanaka" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Humanity_%26_Paper_Balloons_%281937%29.webm" group-title="Filmes" tvg-type="movie",Humanity and Paper Balloons (1937) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0029314.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/e/ea/Humanity_%26_Paper_Balloons_%281937%29.webm
@@ -67,6 +70,9 @@ https://upload.wikimedia.org/wikipedia/commons/4/42/The_Great_Train_Robbery_%281
 #EXTINF:-1 tvg-name="O Homem que Ri (1928)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/76f74a83d01dfe470bad.png" author="Paul Leni" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Man_Who_Laughs_%281928%29.webm" group-title="Filmes" tvg-type="movie",O Homem que Ri (1928) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AThe+Man+Who+Laughs+%281928%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Man_Who_Laughs_%281928%29.webm
+#EXTINF:-1 tvg-name="O Sonho do Astrônomo (1898)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/122fb1225e2a01463246.png" author="Georges Méliès" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:La_Lune_%C3%A0_un_m%C3%A8tre_%281898%29.webm" group-title="Filmes" tvg-type="movie",O Sonho do Astrônomo (1898) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0000211.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/4/4d/La_Lune_%C3%A0_un_m%C3%A8tre_%281898%29.webm
 #EXTINF:-1 tvg-name="One Week (1920)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/89111797ca8c741e401c.png" author="Edward F. Cline e Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:One_Week_%281920%29.webm" group-title="Filmes" tvg-type="movie",One Week (1920) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011541.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/f/f0/One_Week_%281920%29.webm
@@ -217,6 +223,9 @@ https://upload.wikimedia.org/wikipedia/commons/f/f1/Sintel_movie_4K.webm
 #EXTINF:-1 tvg-name="Spring" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/db29e82a9287fc2834d8.png" author="Andy Goralczyk / Blender Foundation" license="https://creativecommons.org/licenses/by/4.0" source-url="https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm" group-title="Filmes" tvg-type="movie",Spring [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASpring+-+Blender+Open+Movie.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm
+#EXTINF:-1 tvg-name="Suspense (1913)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/fb77f0223fa200510ee4.png" author="Lois Weber e Phillips Smalley" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Suspense_%28Lois_Weber_and_Phillips_Smalley%2C_1913%29.webm" group-title="Filmes" tvg-type="movie",Suspense (1913) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0003424.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/6/61/Suspense_%28Lois_Weber_and_Phillips_Smalley%2C_1913%29.webm
 #EXTINF:-1 tvg-name="The Circus (1928)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/9e370c0abd5d6e911a27.png" author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Circus_%281928%29_by_Charlie_Chaplin_%28restored_version%29.webm" group-title="Filmes" tvg-type="movie",The Circus (1928) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018773.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/0/06/The_Circus_%281928%29_by_Charlie_Chaplin_%28restored_version%29.webm
@@ -262,6 +271,9 @@ https://upload.wikimedia.org/wikipedia/commons/5/5b/The_Thief_of_Bagdad_%281924%
 #EXTINF:-1 tvg-name="The Unknown (1927)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/2b53d2ea68ae62979dad.png" author="Tod Browning" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Unknown_%281927%29.webm" group-title="Filmes" tvg-type="movie",The Unknown (1927) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018528.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/3/30/The_Unknown_%281927%29.webm
+#EXTINF:-1 tvg-name="There It Is (1928)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/84c568a98dfb2d075d5e.png" author="Charley Bowers e Harold L. Muller" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:There_It_Is_%281928%29.webm" group-title="Filmes" tvg-type="movie",There It Is (1928) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019466.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/3/3e/There_It_Is_%281928%29.webm
 #EXTINF:-1 tvg-name="Three Ages (1923)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/ca18706b4aa8c11d070c.png" author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Three_Ages_%281923%29_by_Buster_Keaton_and_Edward_F._Cline.webm" group-title="Filmes" tvg-type="movie",Three Ages (1923) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0014538.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/4/42/Three_Ages_%281923%29_by_Buster_Keaton_and_Edward_F._Cline.webm

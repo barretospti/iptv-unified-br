@@ -140,6 +140,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Faust_%281926%29.webm"
   },
   {
+    "titulo": "Gertie the Dinosaur (1914)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Winsor_McCay_%281914%29Gertie_the_Dinosaur.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0004008.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Winsor_McCay_%281914%29Gertie_the_Dinosaur.webm"
+  },
+  {
     "titulo": "Humanity and Paper Balloons (1937)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Humanity_%26_Paper_Balloons_%281937%29.webm",
@@ -258,6 +268,16 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:The_Man_Who_Laughs_%281928%29.webm.pt-br.srt",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Man_Who_Laughs_%281928%29.webm"
+  },
+  {
+    "titulo": "O Sonho do Astrônomo (1898)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/4/4d/La_Lune_%C3%A0_un_m%C3%A8tre_%281898%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0000211.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:La_Lune_%C3%A0_un_m%C3%A8tre_%281898%29.webm"
   },
   {
     "titulo": "One Week (1920)",
@@ -1020,6 +1040,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm"
   },
   {
+    "titulo": "Suspense (1913)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/6/61/Suspense_%28Lois_Weber_and_Phillips_Smalley%2C_1913%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0003424.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Suspense_%28Lois_Weber_and_Phillips_Smalley%2C_1913%29.webm"
+  },
+  {
     "titulo": "The Circus (1928)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/0/06/The_Circus_%281928%29_by_Charlie_Chaplin_%28restored_version%29.webm",
@@ -1168,6 +1198,16 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Unknown_%281927%29.webm"
+  },
+  {
+    "titulo": "There It Is (1928)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/3/3e/There_It_Is_%281928%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019466.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:There_It_Is_%281928%29.webm"
   },
   {
     "titulo": "Three Ages (1923)",

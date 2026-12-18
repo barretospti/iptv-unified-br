@@ -1,34 +1,34 @@
 {
-  "updated_utc": "2026-12-18T14:30:32.618128+00:00",
+  "updated_utc": "2026-12-18T17:45:02.295817+00:00",
   "counts": {
-    "playlist": 512,
+    "playlist": 516,
     "brasil": 383,
-    "portugues": 512,
+    "portugues": 516,
     "esportes": 13,
     "lutas": 3,
     "futebol": 4,
     "cinema": 32,
-    "monitorados-respondendo": 17,
-    "verificados": 408,
-    "brasil-verificados": 356,
-    "filmes-pt": 96,
+    "monitorados-respondendo": 14,
+    "verificados": 411,
+    "brasil-verificados": 357,
+    "filmes-pt": 100,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 96,
+    "filmes": 100,
     "canais-filmes": 37,
-    "filmes-vod": 96,
-    "vod-legendado-externo": 125,
-    "vod-ptbr-verificados": 48,
+    "filmes-vod": 100,
+    "vod-legendado-externo": 129,
+    "vod-ptbr-verificados": 50,
     "series": 32,
     "canais-series": 64,
     "series-vod": 32,
     "infantil": 35,
     "internacional": 0,
     "radios": 0,
-    "legendas_externas": 125,
+    "legendas_externas": 129,
     "grupos_principais": 7,
-    "vod_total": 128,
+    "vod_total": 132,
     "canais_lineares": 384,
     "grupos": {
       "TV ao vivo": 235,
@@ -36,10 +36,10 @@
       "Canais de filmes": 37,
       "Canais de séries": 64,
       "Infantil": 35,
-      "Filmes": 96,
+      "Filmes": 100,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 408,
+    "resposta_confirmada_playlist": 411,
     "pluto_br": 181,
     "runtime_br": 10,
     "kenan_kel": 1
@@ -88,7 +88,7 @@
     {
       "source": "doubo-esportes",
       "state": "fresh",
-      "entries": 192
+      "entries": 190
     },
     {
       "source": "doubo-motor",
@@ -114,12 +114,12 @@
     {
       "source": "cattv-br",
       "state": "fresh",
-      "entries": 150
+      "entries": 139
     },
     {
       "source": "nexonic-br",
       "state": "fresh",
-      "entries": 82
+      "entries": 83
     },
     {
       "source": "doubo-br",
@@ -149,7 +149,7 @@
     {
       "source": "nexonic-por",
       "state": "fresh",
-      "entries": 125
+      "entries": 127
     },
     {
       "source": "iptv-org-pt",
@@ -169,7 +169,7 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4405
+      "entries": 4457
     },
     {
       "source": "doubo-world",
@@ -210,7 +210,7 @@
     {
       "source": "nexonic-radio-br",
       "state": "fresh",
-      "entries": 907
+      "entries": 1124
     },
     {
       "source": "commons-br",
@@ -230,31 +230,31 @@
     {
       "source": "commons-ptbr",
       "state": "curated",
-      "entries": 143,
-      "tracks": 140
+      "entries": 147,
+      "tracks": 144
     }
   ],
   "dedup": {
-    "importadas": 37793,
+    "importadas": 38056,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1258,
-    "fora_escopo_previo": 29102,
+    "duplicadas_removidas": 1249,
+    "fora_escopo_previo": 29150,
     "falhas_persistentes": 342,
-    "excluidas_por_escopo_idioma": 6552,
+    "excluidas_por_escopo_idioma": 6772,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 53,
-    "testados_cache": 3387,
+    "testados_nesta_execucao": 92,
+    "testados_cache": 3390,
     "commons_pausa_segundos": 1,
-    "responderam": 2924,
+    "responderam": 2928,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
-    "consultados_nesta_execucao": 80,
-    "links_confirmados": 141,
-    "itens_consultados": 4636
+    "consultados_nesta_execucao": 36,
+    "links_confirmados": 145,
+    "itens_consultados": 4672
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -301,15 +301,15 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 13,
+      "movie": 15,
       "series": 0
     },
     "faltam": {
-      "movie": 37,
+      "movie": 35,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 42,
+      "movie": 44,
       "series": 0
     },
     "novos_titulos": [
@@ -377,11 +377,21 @@
         "titulo": "The Navigator (1924)",
         "tipo": "movie",
         "primeira_data": "2026-12-18"
+      },
+      {
+        "titulo": "Gertie the Dinosaur (1914)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-18"
+      },
+      {
+        "titulo": "O Sonho do Astrônomo (1898)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-18"
       }
     ],
     "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
   },
-  "upstream_checked_entries": 170,
+  "upstream_checked_entries": 171,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
   "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz",
   "epg_brasil_alternativo": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"

@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 13,
+    "movie": 15,
     "series": 0
   },
   "faltam": {
-    "movie": 37,
+    "movie": 35,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 42,
+    "movie": 44,
     "series": 0
   },
   "novos_titulos": [
@@ -79,6 +79,16 @@
     },
     {
       "titulo": "The Navigator (1924)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    {
+      "titulo": "Gertie the Dinosaur (1914)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    {
+      "titulo": "O Sonho do Astrônomo (1898)",
       "tipo": "movie",
       "primeira_data": "2026-12-18"
     }
@@ -311,6 +321,16 @@
     },
     "movie:the navigator:1924": {
       "titulo": "The Navigator (1924)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    "movie:gertie the dinosaur:1914": {
+      "titulo": "Gertie the Dinosaur (1914)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    "movie:o sonho do astronomo:1898": {
+      "titulo": "O Sonho do Astrônomo (1898)",
       "tipo": "movie",
       "primeira_data": "2026-12-18"
     }
