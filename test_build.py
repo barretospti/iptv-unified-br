@@ -290,6 +290,23 @@ https://example.org/en.m3u8
                 self.assertEqual(len(starts),track.count("-->"))
                 self.assertEqual(starts,sorted(set(starts)))
 
+    def test_movie_name_and_card(self):
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        row=next(r for r in build.commons_catalog() if r["kind"]=="movie")
+        row["title"]="Ação, Câmera (1946)"
+        row["head"]+=' tvg-name="123"'
+        with TemporaryDirectory() as folder:
+            path=Path(folder)/"test.m3u"
+            row["movie_card"]=build.movie_card(row["title"],path.parent)
+            build.write_list(path,[row])
+            info=path.read_text(encoding="utf8").splitlines()[1]
+            self.assertEqual(info.count("tvg-name="),1)
+            self.assertIn('tvg-name="Ação, Câmera (1946)"',info)
+            self.assertIn('tvg-logo="'+row["movie_card"]+'"',info)
+            self.assertTrue((path.parent/row["movie_card"].split("/")[-1]).is_file())
+            self.assertTrue(info.endswith(","+row["title"]))
+
     def test_automatic_subtitle_label(self):
         from tempfile import TemporaryDirectory
         from pathlib import Path

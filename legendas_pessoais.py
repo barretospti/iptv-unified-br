@@ -113,6 +113,13 @@ def atom(path,data):
 def clean_title(t):
     return re.sub(r'[\r\n"]+'," ",str(t)).strip()
 
+def vod_extinf(item,label):
+    title=clean_title(item["titulo"])
+    kind=item["tipo"]
+    group="Filmes" if kind=="movie" else "Séries"
+    name=f' tvg-name="{title}"' if kind=="movie" else ""
+    return f'#EXTINF:-1{name} group-title="{group}" tvg-type="{kind}",{title}{label}'
+
 def export_playlist(root, saved, base):
     lines=base.rstrip().splitlines()
     urls=set(line.strip() for line in lines if line.startswith(("http://","https://")))
@@ -120,9 +127,8 @@ def export_playlist(root, saved, base):
         if item["video"] in urls: continue
         path=root/item["file"]
         if not path.is_file() or not media_parts(item["video"]): continue
-        group="Filmes" if item["tipo"]=="movie" else "Séries"
         label=" [PT-BR; conferir sincronia]" if not item.get("hash_match") else " [PT-BR]"
-        lines.extend(['#EXTINF:-1 group-title="'+group+'" tvg-type="'+item["tipo"]+'",'+clean_title(item["titulo"])+label,
+        lines.extend([vod_extinf(item,label),
             "#EXTVLCOPT:sub-file="+str(path.resolve()),item["video"]])
         urls.add(item["video"])
     atom(root/"playlist-pessoal.m3u","\n".join(lines)+"\n")

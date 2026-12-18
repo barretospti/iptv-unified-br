@@ -505,6 +505,40 @@ def simple_group(r):
 def group(r):
     return simple_group(r)
 
+def movie_card(title, folder):
+    """Keep the title readable even in players with a poster-only grid."""
+    from PIL import Image, ImageDraw, ImageFont
+    digest=hashlib.sha256(title.encode("utf8")).hexdigest()
+    path=folder/(digest[:20]+".png")
+    folder.mkdir(parents=True,exist_ok=True)
+    colors=["#133947","#342858","#502335","#173d36","#20345b"]
+    image=Image.new("RGB",(480,600),colors[int(digest[:2],16)%len(colors)])
+    draw=ImageDraw.Draw(image)
+    def font(size):
+        for face in ("DejaVuSans-Bold.ttf","arialbd.ttf"):
+            try: return ImageFont.truetype(face,size)
+            except OSError: pass
+        return ImageFont.load_default(size=size)
+    match=re.fullmatch(r"(.+?)\s*\((\d{4})\)",title)
+    name,year=match.groups() if match else (title,"")
+    for size in range(80,9,-2):
+        face=font(size)
+        lines=[]
+        for word in name.split():
+            if lines and draw.textlength(lines[-1]+" "+word,font=face)<=424:
+                lines[-1]+=" "+word
+            else:
+                lines.append(word)
+        text="\n".join(lines)
+        x,y,right,bottom=draw.multiline_textbbox((0,0),text,font=face,align="center")
+        if right-x<=424 and bottom-y<=360: break
+    draw.multiline_text((240-(right+x)/2,290-(bottom+y)/2),text,font=face,fill="white",align="center")
+    draw.rounded_rectangle((194,65,286,73),4,fill="#ffca76")
+    if year: draw.text((240,524),year,font=font(42),anchor="mm",fill="#ffca76")
+    image.save(path)
+    return "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/"+path.name
+
+
 def write_list(path, rows):
     lines=['#EXTM3U x-tvg-url="'+EPG+'"']
     for r in rows:
@@ -513,6 +547,14 @@ def write_list(path, rows):
         if r["kind"] in ("movie","series") and not r["attrs"].get("tvg-type"):
             head+=' tvg-type="'+r["kind"]+'"'
         title=r["title"]
+        if r["kind"]=="movie":
+            head=re.sub(r'\s+tvg-name="[^"]*"','',head,flags=re.I)
+            duration,_,attrs=head.partition(" ")
+            head=f'{duration} tvg-name="{safe_attr(title)}"'
+            if r.get("movie_card"):
+                attrs=re.sub(r'\s*tvg-logo="[^"]*"','',attrs,flags=re.I)
+                head+=f' tvg-logo="{r["movie_card"]}"'
+            head+=" "+attrs
         if r.get("external_subtitle") and not r["pt"]:
             if r.get("descriptive_ptbr"):
                 title+=" [Legenda descritiva PT-BR]"
@@ -1271,6 +1313,9 @@ def main():
       "internacional":lambda r:False,
       "radios":lambda r:False,
     }
+    for r in rows:
+        if r["kind"]=="movie" and not r["attrs"].get("tvg-logo"):
+            r["movie_card"]=movie_card(r["title"],OUT/"capas")
     counts={}
     for name,test in filters.items():
         selected=[r for r in rows if test(r)]

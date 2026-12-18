@@ -61,6 +61,7 @@ Foram acrescentados Fantasma por Acaso (1946), Os Bandeirantes (1940) e a colet�
 ## Execução local
 ```sh
 python -m unittest discover
+python -m pip install Pillow==12.2.0
 python build.py
 ```
 

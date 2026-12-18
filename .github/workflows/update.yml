@@ -38,6 +38,7 @@ jobs:
           path: .source-cache
           key: iptv-sources-${{ github.run_id }}
           restore-keys: iptv-sources-
+      - run: python -m pip install Pillow==12.2.0
       - run: python -m py_compile build.py && python -m unittest discover
       - name: Validar acesso OpenSubtitles PT-BR
         env:

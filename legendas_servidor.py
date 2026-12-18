@@ -73,10 +73,8 @@ class Library:
             items={item_id(r):self.items[item_id(r)] for r in queue if item_id(r) in self.items}
         for ident,r in items.items():
             if r["video"] in urls: continue
-            group="Filmes" if r["tipo"]=="movie" else "Séries"
-            title=lp.clean_title(r["titulo"])
             # These are candidates, not proof of a synchronized subtitle.
-            lines.extend(['#EXTINF:-1 group-title="'+group+'" tvg-type="'+r["tipo"]+'",'+title+" [PT-BR sob demanda]",
+            lines.extend([lp.vod_extinf(r," [PT-BR sob demanda]"),
                 "#EXTVLCOPT:sub-file="+origin+"/"+self.access+"/sub/"+ident+".srt",r["video"]])
             urls.add(r["video"])
         return "\n".join(lines)+"\n"

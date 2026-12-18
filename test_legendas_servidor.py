@@ -17,6 +17,7 @@ class TestLocalServer(unittest.TestCase):
             with patch.object(ls.lp,"json_get",return_value=[ROW]),patch.object(ls.lp,"fetch",return_value=b"#EXTM3U\n"),patch.object(ls.lp,"licensed_media",return_value=True),patch.object(ls.lp,"duration",return_value=100),patch.object(ls.lp,"os_download",return_value=(SRT,7,0)) as download:
                 playlist=lib.playlist("http://127.0.0.1:8765")
                 self.assertIn('group-title="Filmes"',playlist)
+                self.assertIn('tvg-name="Example Movie (1930)"',playlist)
                 self.assertIn("#EXTVLCOPT:sub-file=",playlist)
                 self.assertEqual(lib.playlist("http://127.0.0.1:8765",True).count("#EXTINF:"),1)
                 ident=ls.item_id(ROW)

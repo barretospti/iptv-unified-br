@@ -23,5 +23,6 @@ class TestPersonal(unittest.TestCase):
             lp.export_playlist(root,saved,"#EXTM3U\n")
             data=(root/"playlist-pessoal.m3u").read_text()
             self.assertIn('group-title="Filmes"',data)
+            self.assertIn('tvg-name="Example"',data)
             self.assertIn("#EXTVLCOPT:sub-file=",data)
             self.assertIn("conferir sincronia",data)
