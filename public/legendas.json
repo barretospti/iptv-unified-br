@@ -330,6 +330,26 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm"
   },
   {
+    "titulo": "The Cameraman (1928)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/d/d8/The_Cameraman_%281928%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018742.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Cameraman_%281928%29.webm"
+  },
+  {
+    "titulo": "The Cat and the Canary (1927)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/9/96/The_Cat_and_the_Canary_%281927%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017739.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Cat_and_the_Canary_%281927%29.webm"
+  },
+  {
     "titulo": "096 - SCP Short Film",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/2/2f/096_-_SCP_Short_Film.webm",
@@ -858,6 +878,16 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Spring_-_Blender_Open_Movie.webm.pt-br.srt",
     "licenca_video": "https://creativecommons.org/licenses/by/4.0",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm"
+  },
+  {
+    "titulo": "The Docks of New York (1928)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/7/75/The_Docks_of_New_York_%281928%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018839.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Docks_of_New_York_%281928%29.webm"
   },
   {
     "titulo": "The Electric House (1922)",

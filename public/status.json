@@ -1,45 +1,45 @@
 {
-  "updated_utc": "2026-12-17T23:14:18.505265+00:00",
+  "updated_utc": "2026-12-18T02:12:04.804509+00:00",
   "counts": {
-    "playlist": 493,
-    "brasil": 385,
-    "portugues": 493,
+    "playlist": 497,
+    "brasil": 386,
+    "portugues": 497,
     "esportes": 13,
     "lutas": 3,
     "futebol": 4,
     "cinema": 31,
     "monitorados-respondendo": 17,
-    "verificados": 403,
-    "brasil-verificados": 366,
-    "filmes-pt": 75,
+    "verificados": 406,
+    "brasil-verificados": 367,
+    "filmes-pt": 78,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 75,
+    "filmes": 78,
     "canais-filmes": 36,
-    "filmes-vod": 75,
-    "vod-legendado-externo": 104,
-    "vod-ptbr-verificados": 33,
+    "filmes-vod": 78,
+    "vod-legendado-externo": 107,
+    "vod-ptbr-verificados": 35,
     "series": 32,
     "canais-series": 64,
     "series-vod": 32,
     "infantil": 35,
     "internacional": 0,
     "radios": 0,
-    "legendas_externas": 104,
+    "legendas_externas": 107,
     "grupos_principais": 7,
-    "vod_total": 107,
-    "canais_lineares": 386,
+    "vod_total": 110,
+    "canais_lineares": 387,
     "grupos": {
-      "TV ao vivo": 238,
+      "TV ao vivo": 239,
       "Esportes": 13,
       "Canais de filmes": 36,
       "Canais de séries": 64,
       "Infantil": 35,
-      "Filmes": 75,
+      "Filmes": 78,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 403,
+    "resposta_confirmada_playlist": 406,
     "pluto_br": 181,
     "runtime_br": 11,
     "kenan_kel": 1
@@ -134,7 +134,7 @@
     {
       "source": "iptv-org-br",
       "state": "fresh",
-      "entries": 256
+      "entries": 257
     },
     {
       "source": "iptv-com-br",
@@ -144,7 +144,7 @@
     {
       "source": "iptv-org-por",
       "state": "fresh",
-      "entries": 339
+      "entries": 340
     },
     {
       "source": "nexonic-por",
@@ -189,7 +189,7 @@
     {
       "source": "iptv-org-world",
       "state": "fresh",
-      "entries": 10164
+      "entries": 10186
     },
     {
       "source": "legal-free-movies",
@@ -230,30 +230,30 @@
     {
       "source": "commons-ptbr",
       "state": "curated",
-      "entries": 122,
-      "tracks": 119
+      "entries": 125,
+      "tracks": 122
     }
   ],
   "dedup": {
-    "importadas": 37689,
+    "importadas": 37716,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1266,
-    "fora_escopo_previo": 29009,
+    "duplicadas_removidas": 1268,
+    "fora_escopo_previo": 29030,
     "falhas_persistentes": 342,
     "excluidas_por_escopo_idioma": 6552,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 17,
-    "testados_cache": 3326,
-    "responderam": 2879,
+    "testados_nesta_execucao": 55,
+    "testados_cache": 3341,
+    "responderam": 2893,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
-    "links_confirmados": 120,
-    "itens_consultados": 3916
+    "links_confirmados": 123,
+    "itens_consultados": 3996
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -300,15 +300,15 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 12,
+      "movie": 14,
       "series": 0
     },
     "faltam": {
-      "movie": 38,
+      "movie": 36,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 27,
+      "movie": 29,
       "series": 0
     },
     "novos_titulos": [
@@ -369,6 +369,16 @@
       },
       {
         "titulo": "The Boat (1921)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-17"
+      },
+      {
+        "titulo": "The Cameraman (1928)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-17"
+      },
+      {
+        "titulo": "The Cat and the Canary (1927)",
         "tipo": "movie",
         "primeira_data": "2026-12-17"
       }

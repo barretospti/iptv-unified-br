@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 12,
+    "movie": 14,
     "series": 0
   },
   "faltam": {
-    "movie": 38,
+    "movie": 36,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 27,
+    "movie": 29,
     "series": 0
   },
   "novos_titulos": [
@@ -74,6 +74,16 @@
     },
     {
       "titulo": "The Boat (1921)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    {
+      "titulo": "The Cameraman (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    {
+      "titulo": "The Cat and the Canary (1927)",
       "tipo": "movie",
       "primeira_data": "2026-12-17"
     }
@@ -231,6 +241,16 @@
     },
     "movie:the boat:1921": {
       "titulo": "The Boat (1921)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    "movie:the cameraman:1928": {
+      "titulo": "The Cameraman (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-17"
+    },
+    "movie:the cat and the canary:1927": {
+      "titulo": "The Cat and the Canary (1927)",
       "tipo": "movie",
       "primeira_data": "2026-12-17"
     }

@@ -98,6 +98,12 @@ https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Big_Combo_1955.webm
 #EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm" group-title="Filmes" tvg-type="movie",The Boat (1921) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011984.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm
+#EXTINF:-1 author="Buster Keaton e Edward Sedgwick" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Cameraman_%281928%29.webm" group-title="Filmes" tvg-type="movie",The Cameraman (1928) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018742.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/d/d8/The_Cameraman_%281928%29.webm
+#EXTINF:-1 author="Paul Leni" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Cat_and_the_Canary_%281927%29.webm" group-title="Filmes" tvg-type="movie",The Cat and the Canary (1927) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017739.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/9/96/The_Cat_and_the_Canary_%281927%29.webm
 #EXTINF:-1 author="MrKlay" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:096_-_SCP_Short_Film.webm" group-title="Filmes" tvg-type="movie",096 - SCP Short Film [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3A096+-+SCP+Short+Film.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/2/2f/096_-_SCP_Short_Film.webm
@@ -257,6 +263,9 @@ https://upload.wikimedia.org/wikipedia/commons/b/bc/Spooky_Month_5_-_Tender_Trea
 #EXTINF:-1 author="Andy Goralczyk / Blender Foundation" license="https://creativecommons.org/licenses/by/4.0" source-url="https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm" group-title="Filmes" tvg-type="movie",Spring [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASpring+-+Blender+Open+Movie.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm
+#EXTINF:-1 author="Josef von Sternberg" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Docks_of_New_York_%281928%29.webm" group-title="Filmes" tvg-type="movie",The Docks of New York (1928) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018839.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/7/75/The_Docks_of_New_York_%281928%29.webm
 #EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Electric_House_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm" group-title="Filmes" tvg-type="movie",The Electric House (1922) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0013099.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/2/25/The_Electric_House_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm
