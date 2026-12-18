@@ -12,6 +12,15 @@ Na busca de legendas, cada lote de 80 consultas comporta 56 filmes, 16 episódio
 
 ## 17/12/2026
 
+### Revisão de 23h13 de Brasília
+
+- De `01bd76f` a `273f056`, três longas inéditos no catálogo (75 para 78), nenhuma série nova e nenhuma mininovela ou minissérie nova. Mantidos 32 episódios. O canal Food Network não entra na meta. The Cameraman e The Cat and the Canary já aparecem em verificados.m3u. O contador diário subiu de 12 para 14/50 filmes e permaneceu em 0/50 séries distintas.
+- Filmes (70%). The Cat and the Canary (1927, tt0017739, 7,1), The Docks of New York (1928, tt0018839, 7,5) e The Cameraman (1928, tt0018742, 8,0). Três IDs conferidos em 17/12 com as bases [IMDb de obras](https://datasets.imdbws.com/title.basics.tsv.gz) e [notas](https://datasets.imdbws.com/title.ratings.tsv.gz). Nenhum filme sem nota ou abaixo do corte nos publicados e nas duas filas. A revisão não revelou outro vínculo seguro para as 18 pendências sem nota. Nove filmes do catálogo e 141 candidatos abaixo do corte continuam excluídos.
+- HTTP 206 local para os três originais do Commons, os nove pendentes da rodada anterior e The Crowd, que havia retornado 429. Para os três publicados, versões de 240p sem áudio decodificadas integralmente. Sem TimedText localizado na pesquisa anterior, adaptei os letreiros em inglês e descrevi ações em 840 marcações PT-BR por IA. [Fontes, edições e créditos](public/legendas-livres/README.md). Sincronia aproximada, sem teste no aparelho.
+- Séries (20%). Atualizadas 30 fontes e executadas duas buscas em lote. São 66 séries, incluindo The Good Wife no Paramount+ e Queen of the South sem oferta brasileira identificada. Mininovelas e minisséries (10%) somam 36, incluindo Griselda na Netflix, The Offer no Paramount+ e Globoplay e os 69 capítulos de Meu Marido Duplicado na ReelShort, com acesso premium desde o 15º. Nenhuma sequência completa com PT-BR e permissão externa confirmada. Nos 36 arquivos, descartado o canal Animal Kingdom. [Ofertas e referências](SERIES.md).
+- 43 testes e [Actions 50207289280](https://github.com/barretospti/iptv-unified-br/actions/runs/50207289280) passaram. As quatro listas da main e da revisão publicada coincidiram com o checkout. 497 itens gerais, 406 com resposta de mídia ou manifesto (antes 403/493), 64 legendas conferidas e 30.190 marcações. Nenhuma consulta ao OpenSubtitles na geração.
+- Próxima rodada. Preparar [The Crowd](https://commons.wikimedia.org/wiki/File:The_Crowd_(1928).webm) (1928, tt0018806, 8,0), ainda fora da lista. Conferir áudio, cópia de 93min14s e letreiros antes da tradução. Acompanhar The Docks of New York e os nove anteriores fora da lista verificada. Ampliar a busca de suspense e ficção científica, atualizar fontes e repetir o lote das 102 obras episódicas.
+
 ### Revisão de 20h20 de Brasília
 
 - De `e6391b6` a `afc846c`, dois longas novos (73 para 75), nenhuma série nova e nenhuma mininovela ou minissérie nova. Permanecem 32 episódios. A execução anterior já havia confirmado The Boat. O contador diário de mídia com resposta continuou em 12/50 filmes e 0/50 séries. As duas estreias e sete filmes das rodadas anteriores seguem fora da lista verificada.
