@@ -225,3 +225,7 @@ Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última mar
 ## The Pilgrim (1923)
 
 [Filme de Charles Chaplin no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Pilgrim_%281923%29.webm), edição de 46min55s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0014358.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Thief of Bagdad (1924)
+
+[Filme de Raoul Walsh no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Thief_of_Bagdad_%281924%29.webm), edição de 146min03s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0015400.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
