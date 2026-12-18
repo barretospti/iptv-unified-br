@@ -80,6 +80,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Brasil_Hoje_n._45_%281973%29_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Pirassununga%2C_S%C3%A3o_Paulo.webm"
   },
   {
+    "titulo": "Chess Fever (1925)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Chess_Fever_%281925%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015673.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Chess_Fever_%281925%29.webm"
+  },
+  {
     "titulo": "CUTE DUDES - 1 - Valentine's Day",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/9/98/CUTE_DUDES_-_1_-_Valentine%27s_Day.webm",
@@ -498,6 +508,16 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Navigator_%281924%29.webm"
+  },
+  {
+    "titulo": "The Pilgrim (1923)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/7/70/The_Pilgrim_%281923%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0014358.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Pilgrim_%281923%29.webm"
   },
   {
     "titulo": "096 - SCP Short Film",
@@ -1138,16 +1158,6 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Penalty_%28Wallace_Worsley%2C_1920%29.webm"
-  },
-  {
-    "titulo": "The Pilgrim (1923)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/7/70/The_Pilgrim_%281923%29.webm",
-    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0014358.pt-BR.srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Pilgrim_%281923%29.webm"
   },
   {
     "titulo": "The Play House (1921)",

@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 15,
+    "movie": 17,
     "series": 0
   },
   "faltam": {
-    "movie": 35,
+    "movie": 33,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 44,
+    "movie": 46,
     "series": 0
   },
   "novos_titulos": [
@@ -89,6 +89,16 @@
     },
     {
       "titulo": "O Sonho do Astrônomo (1898)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    {
+      "titulo": "Chess Fever (1925)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    {
+      "titulo": "The Pilgrim (1923)",
       "tipo": "movie",
       "primeira_data": "2026-12-18"
     }
@@ -331,6 +341,16 @@
     },
     "movie:o sonho do astronomo:1898": {
       "titulo": "O Sonho do Astrônomo (1898)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    "movie:chess fever:1925": {
+      "titulo": "Chess Fever (1925)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    "movie:the pilgrim:1923": {
+      "titulo": "The Pilgrim (1923)",
       "tipo": "movie",
       "primeira_data": "2026-12-18"
     }

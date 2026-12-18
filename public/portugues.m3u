@@ -225,6 +225,12 @@ https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
 http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalUOL.br@SD" tvg-logo="https://conteudo.imguol.com.br/c/play/logo_canaluol_2024.svg" tvg-country="BR" tvg-language="por" group-title="TV ao vivo",Canal UOL (1080p)
 https://video24.mais.uol.com.br/live/6146.m3u8
+#EXTINF:-1 tvg-id="CatveFM.br@SD" tvg-logo="https://i.imgur.com/w89yw36.png" tvg-country="BR" tvg-language="por" group-title="TV ao vivo",Catve FM (720p) [Not 24/7]
+https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="CatveMasterTV.br@SD" tvg-logo="https://i.imgur.com/4m7Iazm.png" tvg-country="BR" tvg-language="por" group-title="TV ao vivo",Catve Master TV (720p) [Not 24/7]
+https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="Catve2.br@SD" tvg-logo="https://i.imgur.com/qiVfsfB.png" tvg-country="BR" tvg-language="por" group-title="TV ao vivo",Catve2 (720p)
+https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8
 #EXTINF:-1 tvg-id="ConexaoTV.br@SD" tvg-logo="https://i.imgur.com/CJ9SPsZ.png" tvg-country="BR" tvg-language="por" group-title="TV ao vivo",Conexão TV (720p)
 https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="FalaLitoral.br@SD" tvg-logo="https://i.imgur.com/NF6PL8O.png" tvg-country="BR" tvg-language="por" group-title="TV ao vivo",Fala Litoral (480p)
@@ -235,8 +241,8 @@ http://200.77.176.130:8000/udp/224.0.0.4:49152
 http://186.219.52.187/rede_tv/index.m3u8
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="TV ao vivo",TNT Latin America Brazil (720p)
 https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8
-#EXTINF:-1 tvg-id="TVArapuan.br@SD" tvg-logo="https://i.imgur.com/3395A2h.png" tvg-country="BR" tvg-language="por" group-title="TV ao vivo",TV Arapuan (720p)
-https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
+#EXTINF:-1 tvg-id="TVBrasilOeste.br@SD" tvg-logo="https://i.imgur.com/noqGfuy.png" tvg-country="BR" tvg-language="por" group-title="TV ao vivo",TV Brasil Oeste (720p)
+https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMaisMarica.br@SD" tvg-logo="https://i.imgur.com/lgCRX7q.png" tvg-country="BR" tvg-language="por" group-title="TV ao vivo",TV Mais Maricá (1080p)
 https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPassoFundo.br@SD" tvg-logo="https://i.imgur.com/QFE6TiV.png" tvg-country="BR" tvg-language="por" group-title="TV ao vivo",TV Passo Fundo (720p)
@@ -255,12 +261,6 @@ https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 #EXTINF:-1 tvg-id="CanalFDR.br" tvg-logo="https://i.imgur.com/7SE4CkE.png" tvg-quality="1080p" group-title="TV ao vivo",Canal FDR
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
-#EXTINF:-1 tvg-id="CatveFM.br" tvg-logo="https://i.imgur.com/w89yw36.png" tvg-quality="720p" group-title="TV ao vivo",Catve FM
-https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="CatveMasterTV.br" tvg-logo="https://i.imgur.com/4m7Iazm.png" tvg-quality="720p" group-title="TV ao vivo",Catve Master TV
-https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="Catve2.br" tvg-logo="https://i.imgur.com/qiVfsfB.png" tvg-quality="720p" group-title="TV ao vivo",Catve2
-https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8
 #EXTINF:-1 tvg-id="COMBrasil.br" tvg-logo="https://i.imgur.com/GrjGwKM.png" tvg-quality="1080p" group-title="TV ao vivo",COM Brasil
 https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
 #EXTINF:-1 tvg-id="ConecTVBrasil.br" tvg-logo="https://i.imgur.com/XN6jjMR.png" tvg-quality="720p" group-title="TV ao vivo",ConecTV Brasil
@@ -321,8 +321,8 @@ https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAlternativa.br" tvg-logo="https://i.imgur.com/wM9xXhc.png" tvg-quality="410p" group-title="TV ao vivo",TV Alternativa
 https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBrasilOeste.br" tvg-logo="https://i.imgur.com/noqGfuy.png" tvg-quality="720p" group-title="TV ao vivo",TV Brasil Oeste
-https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
+#EXTINF:-1 tvg-id="TVArapuan.br" tvg-logo="https://i.imgur.com/3395A2h.png" tvg-quality="720p" group-title="TV ao vivo",TV Arapuan
+https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBRICSPortuguese.br" tvg-logo="https://i.imgur.com/vLpm8tN.png" tvg-quality="1080p" group-title="TV ao vivo",TV BRICS Portuguese
 https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCAJUIWEB.br" group-title="TV ao vivo",TV CAJUI WEB
@@ -801,6 +801,9 @@ https://upload.wikimedia.org/wikipedia/commons/1/11/Sunrise_-_A_Song_of_Two_Huma
 #EXTINF:-1 author="Agência Nacional" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Brasil_Hoje_n._45_%281973%29_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Pirassununga%2C_S%C3%A3o_Paulo.webm" series-title="Brasil Hoje" episode-title="Brasil Hoje - Pirassununga (1973)" group-title="Séries" tvg-type="series",Brasil Hoje - Pirassununga (1973) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ABrasil+Hoje+n.+45+%281973%29+-+Document%C3%A1rio+da+Ag%C3%AAncia+Nacional+sobre+a+cidade+de+Pirassununga%2C+S%C3%A3o+Paulo.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/4/4e/Brasil_Hoje_n._45_%281973%29_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Pirassununga%2C_S%C3%A3o_Paulo.webm
+#EXTINF:-1 tvg-name="Chess Fever (1925)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/ea948ce8a8d2df657bfd.png" author="Vsevolod Pudovkin e Nikolai Shpikovsky" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Chess_Fever_%281925%29.webm" group-title="Filmes" tvg-type="movie",Chess Fever (1925) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015673.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/c/cf/Chess_Fever_%281925%29.webm
 #EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:CUTE_DUDES_-_1_-_Valentine%27s_Day.webm" series-title="Cute Dudes" episode-title="CUTE DUDES - 1 - Valentine's Day" group-title="Séries" tvg-type="series",CUTE DUDES - 1 - Valentine's Day [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACUTE+DUDES+-+1+-+Valentine%27s+Day.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/9/98/CUTE_DUDES_-_1_-_Valentine%27s_Day.webm
@@ -927,6 +930,9 @@ https://upload.wikimedia.org/wikipedia/commons/c/c8/The_Most_Dangerous_Game_%281
 #EXTINF:-1 tvg-name="The Navigator (1924)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/dcd18c23a4f5061b7952.png" author="Donald Crisp e Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Navigator_%281924%29.webm" group-title="Filmes" tvg-type="movie",The Navigator (1924) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015163.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/4/42/The_Navigator_%281924%29.webm
+#EXTINF:-1 tvg-name="The Pilgrim (1923)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/b224e1b6fc96f58f83bb.png" author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Pilgrim_%281923%29.webm" group-title="Filmes" tvg-type="movie",The Pilgrim (1923) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0014358.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/7/70/The_Pilgrim_%281923%29.webm
 #EXTINF:-1 tvg-name="096 - SCP Short Film" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/f3c3f9541dee89249775.png" author="MrKlay" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:096_-_SCP_Short_Film.webm" group-title="Filmes" tvg-type="movie",096 - SCP Short Film [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3A096+-+SCP+Short+Film.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/2/2f/096_-_SCP_Short_Film.webm
@@ -1119,9 +1125,6 @@ https://upload.wikimedia.org/wikipedia/commons/2/2e/The_Lost_World_%281925%29.we
 #EXTINF:-1 tvg-name="The Penalty (1920)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/971d6f411477c5a3cee6.png" author="Wallace Worsley" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Penalty_%28Wallace_Worsley%2C_1920%29.webm" group-title="Filmes" tvg-type="movie",The Penalty (1920) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011565.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/d/df/The_Penalty_%28Wallace_Worsley%2C_1920%29.webm
-#EXTINF:-1 tvg-name="The Pilgrim (1923)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/b224e1b6fc96f58f83bb.png" author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Pilgrim_%281923%29.webm" group-title="Filmes" tvg-type="movie",The Pilgrim (1923) [Legenda descritiva PT-BR]
-#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0014358.pt-BR.srt
-https://upload.wikimedia.org/wikipedia/commons/7/70/The_Pilgrim_%281923%29.webm
 #EXTINF:-1 tvg-name="The Play House (1921)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/15e4c5564ce4c71c2896.png" author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Play_House_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm" group-title="Filmes" tvg-type="movie",The Play House (1921) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012570.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/9/94/The_Play_House_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm
