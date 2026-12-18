@@ -632,5 +632,34 @@
     "servicos": "Paramount+",
     "fonte": "https://www.justwatch.com/br/serie/dexter-new-blood",
     "minisserie": true
+  },
+  {
+    "titulo": "Dark Winds",
+    "ano": 2022,
+    "alternativo": "Ventos Escuros",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/dark-winds"
+  },
+  {
+    "titulo": "Tokyo Vice",
+    "ano": 2022,
+    "alternativo": "",
+    "servicos": "HBO Max",
+    "fonte": "https://www.justwatch.com/br/serie/tokyo-vice"
+  },
+  {
+    "titulo": "The Last Thing He Told Me",
+    "ano": 2023,
+    "alternativo": "A Última Coisa Que Ele Me Falou",
+    "servicos": "Apple TV",
+    "fonte": "https://www.justwatch.com/br/serie/the-last-thing-he-told-me"
+  },
+  {
+    "titulo": "The Staircase",
+    "ano": 2022,
+    "alternativo": "A Escada",
+    "servicos": "HBO Max e Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/the-staircase",
+    "minisserie": true
   }
 ]

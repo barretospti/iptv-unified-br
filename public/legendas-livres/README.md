@@ -189,3 +189,39 @@ Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última mar
 ## The Navigator (1924)
 
 [Filme de Donald Crisp e Buster Keaton no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Navigator_%281924%29.webm), edição de 64min52s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0015163.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Immigrant (1917)
+
+[Filme de Charles Chaplin no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Immigrant_%281917%29.webm), edição de 20min43s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0008133.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## Easy Street (1917)
+
+[Filme de Charles Chaplin no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Easy_Street_%281917%29.webm), edição de 23min21s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0007880.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## Pay Day (1922)
+
+[Filme de Charles Chaplin no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pay_Day_%281922%29.webm), edição de 21min06s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0013486.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Adventurer (1917)
+
+[Filme de Charles Chaplin no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Adventurer_%281917%29.webm), edição de 25min55s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0007613.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Cure (1917)
+
+[Filme de Charles Chaplin no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Cure_%281917%29.webm), edição de 25min25s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0007832.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## A Dog's Life (1918)
+
+[Filme de Charles Chaplin no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_Dog%27s_Life_%281918%29.webm), edição de 34min40s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0009018.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Idle Class (1921)
+
+[Filme de Charles Chaplin no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Idle_Class_%281921%29.webm), edição de 30min02s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0012304.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Rink (1916)
+
+[Filme de Charles Chaplin no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Rink_%281916%29.webm), edição de 23min06s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0007264.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## The Pilgrim (1923)
+
+[Filme de Charles Chaplin no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Pilgrim_%281923%29.webm), edição de 46min55s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0014358.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.

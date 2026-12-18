@@ -4,7 +4,7 @@ Priorizar ficção com tensão crescente, conflitos familiares, escolhas difíce
 
 ## Pesquisa em lote de 13 a 18/12/2026
 
-Das 88 séries pesquisadas no Brasil, 80 têm oferta por assinatura e oito ficaram sem oferta de streaming identificada. Em [Bosch, o primeiro episódio está anunciado como gratuito no Prime Video](https://www.primevideo.com/-/pt/detail/0P0DV8Z9VVEL112BN1FL17DW9T), sujeito às condições da plataforma. Não localizei temporada completa gratuita dessas séries com mídia autorizada para o IPTV.
+Das 92 séries pesquisadas no Brasil, 84 têm oferta por assinatura e oito ficaram sem oferta de streaming identificada. Em [Bosch, o primeiro episódio está anunciado como gratuito no Prime Video](https://www.primevideo.com/-/pt/detail/0P0DV8Z9VVEL112BN1FL17DW9T), sujeito às condições da plataforma. Não localizei temporada completa gratuita dessas séries com mídia autorizada para o IPTV.
 
 Para começar, escolha **Ozark** pelo risco crescente para a família, **Better Call Saul** pela transformação gradual do protagonista ou **Snowfall** pela ascensão de um traficante e pelo preço que ele paga. A ordem abaixo indica afinidade editorial. Breaking Bad aparece ao fim como referência.
 
@@ -99,6 +99,10 @@ Os links nos títulos levam às ofertas do JustWatch Brasil. Cada serviço pode 
 | [The Dropout](https://www.justwatch.com/br/serie/the-dropout) | 2022 | Disney+ |
 | [The Act](https://www.justwatch.com/br/serie/the-act) | 2019 | Universal+ via Prime Video |
 | [Dexter: New Blood](https://www.justwatch.com/br/serie/dexter-new-blood) | 2021 | Paramount+ |
+| [Dark Winds](https://www.justwatch.com/br/serie/dark-winds) | 2022 | Netflix |
+| [Tokyo Vice](https://www.justwatch.com/br/serie/tokyo-vice) | 2022 | HBO Max |
+| [The Last Thing He Told Me](https://www.justwatch.com/br/serie/the-last-thing-he-told-me) | 2023 | Apple TV |
+| [The Staircase](https://www.justwatch.com/br/serie/the-staircase) | 2022 | HBO Max e Netflix |
 | [Breaking Bad](https://www.justwatch.com/br/serie/breaking-bad) | 2008 | Netflix |
 
 A busca local percorreu 36 arquivos, incluindo catálogos de origem, playlists e índices de legendas. A única coincidência de nome foi um canal alemão de atividades ao ar livre chamado Animal Kingdom. Ele foi descartado. O catálogo de pesquisa fica em [series-alvo.json](series-alvo.json). Execute `python buscar_series.py` após renovar as fontes locais. O script compara nomes originais e alternativos e deixa a confirmação de cada correspondência para revisão.
@@ -124,7 +128,7 @@ Em [Sneaky Pete](https://www.primevideo.com/-/pt/detail/0H7IG219C1SMXMM10KCWWB5S
 
 ## Curadoria por formato
 
-A busca reserva 20% do esforço às séries e 10% às mininovelas e minisséries. Dezessete das 88 produções americanas acima estão marcadas como minisséries em [series-alvo.json](series-alvo.json). Elas entram somente no segundo grupo. Os 70% restantes são para filmes.
+A busca reserva 20% do esforço às séries e 10% às mininovelas e minisséries. Dezoito das 92 produções americanas acima estão marcadas como minisséries em [series-alvo.json](series-alvo.json). Elas entram somente no segundo grupo. Os 70% restantes são para filmes.
 
 A [lista complementar](minisséries-alvo.json) inclui oito [novelinhas do Globoplay](https://gshow.globo.com/globoplay/noticia/alem-de-cinderela-e-o-segredo-do-pobre-milionario-as-novelinhas-que-chegaram-em-dezembro-no-globoplay.ghtml), [O Acerto de Contas das Gêmeas Trocadas](https://gshow.globo.com/globoplay/noticia/o-acerto-de-contas-das-gemeas-trocadas-conheca-o-elenco-e-personagens-da-novela-vertical.ghtml) e um título do [catálogo para licenciamento da Unisun](https://unisunhk.com/). Verificar também novas ofertas do [PineDrama](https://shortdrama.tiktok.com/br/). Uma página de aplicativo ou uma oferta de licença não é um episódio disponível no IPTV. Para publicar, conferir a autorização de reprodução externa, a sequência dos episódios, o idioma e os links diretos.
 
@@ -155,6 +159,9 @@ Em 18/12, as páginas oficiais da ReelShort indicavam os seguintes limites de ac
 | [Apaixonado Pela Assassina](https://www.reelshort.com/pt/movie/apaixonado-pela-assassina-688c3be4e7b40d9b9e03f7af) | 81 | 11º |
 | [Agente das Sombras](https://www.reelshort.com/pt/movie/agente-das-sombras-6adb69f7d323ac26ba05918a) | 72 | 11º |
 | [Tarde Demais Para Voltar](https://www.reelshort.com/pt/movie/tarde-demais-para-voltar-6a8c02eb39688c99fd03fc33) | 62 | 17º |
+| [A Vingança de um Soldado](https://www.reelshort.com/pt/movie/a-vingan%C3%A7a-de-um-soldado-6ae20465e9a86a35830da908) | 41 | 10º |
+| [A Parceira Dele, A Vingança Dela](https://www.reelshort.com/pt/movie/a-parceira-dele-a-vingan%C3%A7a-dela-6ad8aaff5e245373710c24e4) | 32 | 8º |
+| [A Vingança da Madrinha](https://www.reelshort.com/pt/movie/a-vingan%C3%A7a-da-madrinha-6b08ee8ebc25a1580c0ab00d) | 20 | 8º |
 
 ## Próxima revisão
 

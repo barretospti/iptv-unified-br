@@ -1,0 +1,527 @@
+1
+00:00:04,000 --> 00:00:08,000
+VIDA DE CACHORRO
+
+2
+00:00:14,000 --> 00:00:18,000
+Amanhece.
+
+3
+00:00:28,000 --> 00:00:33,000
+[Um homem dorme encolhido junto a uma
+cerca.]
+
+4
+00:00:44,000 --> 00:00:48,000
+[Ele tenta se cobrir com o casaco.]
+
+5
+00:01:00,000 --> 00:01:05,000
+[Uma cadelinha dorme em meio aos restos de
+comida.]
+
+6
+00:01:20,000 --> 00:01:24,000
+[Um vendedor passa com uma cesta.]
+
+7
+00:01:38,000 --> 00:01:42,000
+[O homem observa o outro lado da cerca.]
+
+8
+00:01:56,000 --> 00:02:00,000
+[Ele estica a mão por entre as tábuas.]
+
+9
+00:02:16,000 --> 00:02:20,000
+[Um policial aparece atrás dele.]
+
+10
+00:02:32,000 --> 00:02:36,000
+[O homem rola por baixo da cerca.]
+
+11
+00:02:52,000 --> 00:02:56,000
+[O policial se levanta e o persegue.]
+
+12
+00:03:08,000 --> 00:03:12,000
+[A cadelinha procura comida.]
+
+13
+00:03:22,000 --> 00:03:28,000
+[Homens se aglomeram na entrada de uma
+agência de empregos.]
+
+14
+00:03:42,000 --> 00:03:46,000
+[O recém-chegado corre até o guichê.]
+
+15
+00:03:58,000 --> 00:04:02,000
+[Outro candidato chega primeiro.]
+
+16
+00:04:16,000 --> 00:04:21,000
+[O atendente abre uma janela do lado
+oposto.]
+
+17
+00:04:32,000 --> 00:04:37,000
+[Os desempregados correm de um lado para o
+outro.]
+
+18
+00:04:50,000 --> 00:04:55,000
+[O último candidato fica sozinho no
+banco.]
+
+19
+00:05:10,000 --> 00:05:14,000
+[Sem trabalho, ele volta à rua.]
+
+20
+00:05:26,000 --> 00:05:30,000
+[A cadelinha revira uma lata.]
+
+21
+00:05:44,000 --> 00:05:49,000
+[O homem se senta na calçada ao lado de
+uma cesta.]
+
+22
+00:06:00,000 --> 00:06:04,000
+[Outros cães cercam a cadelinha.]
+
+23
+00:06:20,000 --> 00:06:24,000
+[Ela tenta escapar da matilha.]
+
+24
+00:06:40,000 --> 00:06:44,000
+[O homem entra no meio da briga.]
+
+25
+00:06:56,000 --> 00:07:00,000
+[Ele afasta os cães maiores.]
+
+26
+00:07:12,000 --> 00:07:16,000
+[Um policial surge no fim da rua.]
+
+27
+00:07:26,000 --> 00:07:31,000
+[O homem foge com a cadelinha nos braços.]
+
+28
+00:07:42,000 --> 00:07:46,000
+[Os dois se acomodam junto à cerca.]
+
+29
+00:08:00,000 --> 00:08:04,000
+Um pouco de ternura no bairro da pesada.
+
+30
+00:08:16,000 --> 00:08:20,000
+[Casais dançam ao som da orquestra.]
+
+31
+00:08:34,000 --> 00:08:38,000
+[Um senhor de barba observa o salão.]
+
+32
+00:08:52,000 --> 00:08:57,000
+[Na rua, um vendedor trabalha no carrinho
+de lanches.]
+
+33
+00:09:10,000 --> 00:09:14,000
+[O homem se aproxima do balcão.]
+
+34
+00:09:28,000 --> 00:09:33,000
+[Ele acompanha cada movimento do
+vendedor.]
+
+35
+00:09:40,000 --> 00:09:45,000
+[A cadelinha espera junto à roda do
+carrinho.]
+
+36
+00:09:56,000 --> 00:10:01,000
+[Quando o vendedor se vira, um lanche
+desaparece.]
+
+37
+00:10:16,000 --> 00:10:20,000
+[O homem mastiga e disfarça.]
+
+38
+00:10:32,000 --> 00:10:37,000
+[O vendedor procura o que acabou de
+preparar.]
+
+39
+00:10:48,000 --> 00:10:52,000
+[A dupla se afasta do carrinho.]
+
+40
+00:11:04,000 --> 00:11:10,000
+[Na entrada do salão, barram o homem por
+causa da cadela.]
+
+41
+00:11:22,000 --> 00:11:26,000
+[Ele volta para a calçada.]
+
+42
+00:11:40,000 --> 00:11:45,000
+[O homem esconde a companheira dentro da
+calça.]
+
+43
+00:12:00,000 --> 00:12:04,000
+[Ele entra no Lanterna Verde.]
+
+44
+00:12:18,000 --> 00:12:22,000
+[Uma cauda aparece por trás do casaco.]
+
+45
+00:12:34,000 --> 00:12:39,000
+[O homem se senta perto do grande tambor.]
+
+46
+00:12:50,000 --> 00:12:54,000
+[O músico se prepara para tocar.]
+
+47
+00:13:08,000 --> 00:13:12,000
+[O rabo da cadela bate no instrumento.]
+
+48
+00:13:20,000 --> 00:13:24,000
+[Os músicos olham para o novo cliente.]
+
+49
+00:13:32,000 --> 00:13:36,000
+Uma nova cantora canta uma velha canção.
+
+50
+00:13:52,000 --> 00:13:56,000
+[Uma jovem aparece no palco.]
+
+51
+00:14:12,000 --> 00:14:17,000
+[A plateia acompanha a música em
+silêncio.]
+
+52
+00:14:30,000 --> 00:14:35,000
+[O ouvinte ao lado do homem começa a
+chorar.]
+
+53
+00:14:50,000 --> 00:14:54,000
+[A cantora ergue o rosto e continua.]
+
+54
+00:15:10,000 --> 00:15:14,000
+[O músico enxuga as lágrimas.]
+
+55
+00:15:32,000 --> 00:15:36,000
+[Os clientes se emocionam com a canção.]
+
+56
+00:15:50,000 --> 00:15:54,000
+[A jovem termina de cantar.]
+
+57
+00:16:08,000 --> 00:16:12,000
+[A cadelinha põe a cabeça para fora.]
+
+58
+00:16:26,000 --> 00:16:30,000
+[O músico se assusta com a aparição.]
+
+59
+00:16:42,000 --> 00:16:47,000
+[O dono da cadela tenta explicar o que
+aconteceu.]
+
+60
+00:17:00,000 --> 00:17:04,000
+[A cantora deixa o palco.]
+
+61
+00:17:20,000 --> 00:17:24,000
+[Ela espera sozinha junto à cortina.]
+
+62
+00:17:38,000 --> 00:17:43,000
+[O gerente se aproxima e aponta para os
+clientes.]
+
+63
+00:18:00,000 --> 00:18:05,000
+Se sorrir e piscar para eles, vão pagar
+uma bebida.
+
+64
+00:18:18,000 --> 00:18:22,000
+[Ela vai até o homem da cadelinha.]
+
+65
+00:18:34,000 --> 00:18:38,000
+[A cantora ensaia uma piscadela.]
+
+66
+00:18:46,000 --> 00:18:50,000
+Estou flertando.
+
+67
+00:19:00,000 --> 00:19:04,000
+[Ele tenta imitar o gesto.]
+
+68
+00:19:16,000 --> 00:19:20,000
+[Os dois se juntam aos casais na pista.]
+
+69
+00:19:34,000 --> 00:19:40,000
+[O salão está tão cheio que eles mal
+conseguem se mexer.]
+
+70
+00:19:52,000 --> 00:19:57,000
+[O dançarino tenta abrir espaço com os
+pés.]
+
+71
+00:20:10,000 --> 00:20:14,000
+[Os dois rodopiam entre os outros pares.]
+
+72
+00:20:28,000 --> 00:20:32,000
+[Eles deixam a pista e se sentam.]
+
+73
+00:20:44,000 --> 00:20:48,000
+[Um garçom chega à mesa.]
+
+74
+00:21:04,000 --> 00:21:08,000
+E para a moça?
+
+75
+00:21:14,000 --> 00:21:18,000
+[O homem apalpa os bolsos vazios.]
+
+76
+00:21:26,000 --> 00:21:30,000
+[O garçom o põe para fora.]
+
+77
+00:21:44,000 --> 00:21:48,000
+[Dois homens seguem um freguês pela rua.]
+
+78
+00:22:00,000 --> 00:22:04,000
+[Eles o derrubam e pegam a carteira.]
+
+79
+00:22:18,000 --> 00:22:22,000
+[Um policial se aproxima.]
+
+80
+00:22:32,000 --> 00:22:37,000
+[Os ladrões enterram a carteira na terra
+solta.]
+
+81
+00:22:52,000 --> 00:22:56,000
+[A cantora volta ao salão.]
+
+82
+00:23:04,000 --> 00:23:08,000
+[O homem e a cadelinha dormem junto à
+cerca.]
+
+83
+00:23:08,000 --> 00:23:12,000
+Temos estranhos entre nós.
+
+84
+00:23:24,000 --> 00:23:28,000
+[Os dois ladrões espiam o terreno.]
+
+85
+00:23:42,000 --> 00:23:46,000
+[Um deles volta para avisar o parceiro.]
+
+86
+00:24:00,000 --> 00:24:04,000
+[A cantora enfrenta o gerente.]
+
+87
+00:24:20,000 --> 00:24:25,000
+[A cadelinha fareja a terra ao lado do
+dono.]
+
+88
+00:24:40,000 --> 00:24:44,000
+[Ela cava e puxa a carteira.]
+
+89
+00:24:54,000 --> 00:24:58,000
+[O homem se senta e examina o achado.]
+
+90
+00:25:04,000 --> 00:25:08,000
+De volta ao Lanterna Verde.
+
+91
+00:25:18,000 --> 00:25:23,000
+[Com a carteira cheia, ele chama o
+garçom.]
+
+92
+00:25:38,000 --> 00:25:43,000
+[O funcionário agora o recebe de braços
+abertos.]
+
+93
+00:25:54,000 --> 00:25:58,000
+[A cantora atravessa o salão.]
+
+94
+00:26:14,000 --> 00:26:18,000
+[O homem chama a jovem.]
+
+95
+00:26:30,000 --> 00:26:34,000
+[Ela o encontra junto à mesa.]
+
+96
+00:26:48,000 --> 00:26:53,000
+[Ele mostra o dinheiro e conta seus
+planos.]
+
+97
+00:27:08,000 --> 00:27:12,000
+Vamos morar no campo.
+
+98
+00:27:24,000 --> 00:27:28,000
+[O casal conversa de mãos dadas.]
+
+99
+00:27:42,000 --> 00:27:46,000
+[Os ladrões reconhecem a carteira.]
+
+100
+00:27:58,000 --> 00:28:02,000
+[Eles atraem o homem para um canto.]
+
+101
+00:28:14,000 --> 00:28:18,000
+[Um golpe o deixa desacordado.]
+
+102
+00:28:30,000 --> 00:28:35,000
+[Os ladrões se sentam para dividir o
+dinheiro.]
+
+103
+00:28:48,000 --> 00:28:52,000
+[O homem desperta e espia pela cortina.]
+
+104
+00:29:04,000 --> 00:29:08,000
+[Ele acerta um dos ladrões por trás.]
+
+105
+00:29:22,000 --> 00:29:28,000
+[Escondido, passa os braços por baixo dos
+braços do ladrão.]
+
+106
+00:29:42,000 --> 00:29:46,000
+[O comparsa continua contando as notas.]
+
+107
+00:30:00,000 --> 00:30:05,000
+[As mãos do falso parceiro recolhem o
+dinheiro.]
+
+108
+00:30:20,000 --> 00:30:24,000
+[O outro ladrão estranha a divisão.]
+
+109
+00:30:40,000 --> 00:30:46,000
+[O homem puxa a carteira e recua para trás
+da cortina.]
+
+110
+00:31:00,000 --> 00:31:04,000
+[O ladrão descobre o truque.]
+
+111
+00:31:18,000 --> 00:31:22,000
+[Começa uma perseguição pelo salão.]
+
+112
+00:31:36,000 --> 00:31:40,000
+[A cantora se abaixa atrás do balcão.]
+
+113
+00:31:52,000 --> 00:31:58,000
+[O homem aparece do lado de fora da janela
+do carrinho.]
+
+114
+00:32:08,000 --> 00:32:12,000
+[O vendedor tenta segurá-lo.]
+
+115
+00:32:24,000 --> 00:32:28,000
+[O casal se reúne na rua.]
+
+116
+00:32:36,000 --> 00:32:40,000
+[O vendedor observa pela janela.]
+
+117
+00:32:48,000 --> 00:32:52,000
+Quando os sonhos se realizam.
+
+118
+00:33:00,000 --> 00:33:06,000
+[No campo, o homem trabalha entre fileiras
+de terra arada.]
+
+119
+00:33:20,000 --> 00:33:25,000
+[Ele interrompe o trabalho e olha para a
+casa.]
+
+120
+00:33:40,000 --> 00:33:45,000
+[De volta à cozinha, ele beija a
+companheira.]
+
+121
+00:34:00,000 --> 00:34:04,000
+[Os dois se debruçam sobre um berço.]
+
+122
+00:34:20,000 --> 00:34:25,000
+[A cadelinha está deitada com seus
+filhotes.]
+
+123
+00:34:32,000 --> 00:34:36,000
+[O casal sorri diante da ninhada.]
