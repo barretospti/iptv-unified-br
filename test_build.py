@@ -3,6 +3,33 @@ import build
 
 SRC=("fixture","https://example.org/list.m3u","br","live",False,"https://example.org/")
 class TestBuild(unittest.TestCase):
+    def test_retry_deadline(self):
+        self.assertEqual(build.retry_deadline(" 123 ",100),223)
+        self.assertEqual(build.retry_deadline("Thu, 01 Jan 1970 00:10:00 GMT",100),600)
+        self.assertEqual(build.retry_deadline("Thu, 01 Jan 1970 00:00:00 GMT",100),100)
+        for invalid in (None,"invalid","-1"):
+            self.assertEqual(build.retry_deadline(invalid,100),700)
+
+    def test_commons_throttle_survives_next_audit(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from urllib.error import HTTPError
+        rows=list(build.commons_catalog())[:2]
+        with TemporaryDirectory() as tmp, patch.object(build,"CACHE",Path(tmp)), \
+                patch("time.time",return_value=1000) as clock, \
+                patch("urllib.request.urlopen") as request:
+            request.side_effect=HTTPError(rows[0]["url"],429,"Limited",{"Retry-After":"720"},None)
+            first=build.quality_audit(rows)
+            self.assertEqual(first["commons_pausa_segundos"],720)
+            self.assertEqual(request.call_count,1)
+            clock.return_value=1719
+            self.assertEqual(build.quality_audit(rows)["testados_nesta_execucao"],0)
+            self.assertEqual(request.call_count,1)
+            clock.return_value=1720
+            with patch.object(build,"probe",return_value="resposta_midia"), patch("time.sleep"):
+                self.assertEqual(build.quality_audit(rows)["responderam"],2)
+
     def test_rating_refresh_on_push(self):
         import gzip, io, json, os, urllib.error
         from pathlib import Path

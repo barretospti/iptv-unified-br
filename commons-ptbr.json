@@ -1217,5 +1217,38 @@
     "intertitles": true,
     "translation": "commons-tt0017739",
     "descriptive_ptbr": true
+  },
+  {
+    "title": "The Crowd (1928)",
+    "file": "The Crowd (1928).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/The_Crowd_%281928%29.webm",
+    "author": "King Vidor",
+    "license": "Public domain",
+    "duration": 5594,
+    "intertitles": true,
+    "translation": "commons-tt0018806",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "One Week (1920)",
+    "file": "One Week (1920).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/One_Week_%281920%29.webm",
+    "author": "Edward F. Cline e Buster Keaton",
+    "license": "Public domain",
+    "duration": 1466,
+    "intertitles": true,
+    "translation": "commons-tt0011541",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "The Navigator (1924)",
+    "file": "The Navigator (1924).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Navigator_%281924%29.webm",
+    "author": "Donald Crisp e Buster Keaton",
+    "license": "Public domain",
+    "duration": 3892,
+    "intertitles": true,
+    "translation": "commons-tt0015163",
+    "descriptive_ptbr": true
   }
 ]

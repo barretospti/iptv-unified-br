@@ -573,5 +573,64 @@
     "servicos": "Paramount+ e Globoplay",
     "fonte": "https://www.justwatch.com/br/serie/the-offer",
     "minisserie": true
+  },
+  {
+    "titulo": "Hightown",
+    "ano": 2020,
+    "alternativo": "",
+    "servicos": "MGM+ via Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/hightown"
+  },
+  {
+    "titulo": "Damages",
+    "ano": 2007,
+    "alternativo": "Sem Escrúpulos",
+    "servicos": "Sony One via Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/damages"
+  },
+  {
+    "titulo": "American Crime Story",
+    "ano": 2016,
+    "alternativo": "",
+    "servicos": "Disney+",
+    "fonte": "https://www.justwatch.com/br/serie/american-crime-story"
+  },
+  {
+    "titulo": "The Recruit",
+    "ano": 2022,
+    "alternativo": "Recruta",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/the-recruit"
+  },
+  {
+    "titulo": "The Alienist",
+    "ano": 2018,
+    "alternativo": "O Alienista",
+    "servicos": "Sem oferta identificada no Brasil",
+    "fonte": "https://www.justwatch.com/br/serie/alienista"
+  },
+  {
+    "titulo": "The Dropout",
+    "ano": 2022,
+    "alternativo": "The Dropout: A História de uma Fraude",
+    "servicos": "Disney+",
+    "fonte": "https://www.justwatch.com/br/serie/the-dropout",
+    "minisserie": true
+  },
+  {
+    "titulo": "The Act",
+    "ano": 2019,
+    "alternativo": "",
+    "servicos": "Universal+ via Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/the-act",
+    "minisserie": true
+  },
+  {
+    "titulo": "Dexter: New Blood",
+    "ano": 2021,
+    "alternativo": "Dexter: Sangue Novo",
+    "servicos": "Paramount+",
+    "fonte": "https://www.justwatch.com/br/serie/dexter-new-blood",
+    "minisserie": true
   }
 ]

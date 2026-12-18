@@ -2,9 +2,9 @@
 
 Priorizar ficção com tensão crescente, conflitos familiares, escolhas difíceis e consequências que atravessam temporadas. Dar preferência à história em sequência, com episódios completos, temporada identificada e áudio ou legendas em português brasileiro.
 
-## Pesquisa em lote de 13 a 17/12/2026
+## Pesquisa em lote de 13 a 18/12/2026
 
-Das 80 séries pesquisadas no Brasil, 73 têm oferta por assinatura e sete ficaram sem oferta de streaming identificada. Em [Bosch, o primeiro episódio está anunciado como gratuito no Prime Video](https://www.primevideo.com/-/pt/detail/0P0DV8Z9VVEL112BN1FL17DW9T), sujeito às condições da plataforma. Não localizei temporada completa gratuita dessas séries com mídia autorizada para o IPTV.
+Das 88 séries pesquisadas no Brasil, 80 têm oferta por assinatura e oito ficaram sem oferta de streaming identificada. Em [Bosch, o primeiro episódio está anunciado como gratuito no Prime Video](https://www.primevideo.com/-/pt/detail/0P0DV8Z9VVEL112BN1FL17DW9T), sujeito às condições da plataforma. Não localizei temporada completa gratuita dessas séries com mídia autorizada para o IPTV.
 
 Para começar, escolha **Ozark** pelo risco crescente para a família, **Better Call Saul** pela transformação gradual do protagonista ou **Snowfall** pela ascensão de um traficante e pelo preço que ele paga. A ordem abaixo indica afinidade editorial. Breaking Bad aparece ao fim como referência.
 
@@ -91,6 +91,14 @@ Os links nos títulos levam às ofertas do JustWatch Brasil. Cada serviço pode 
 | [The Good Wife](https://www.justwatch.com/br/serie/the-good-wife-pelo-direito-de-recomecar) | 2009 | Paramount+ |
 | [Griselda](https://www.justwatch.com/br/serie/griselda) | 2024 | Netflix |
 | [The Offer](https://www.justwatch.com/br/serie/the-offer) | 2022 | Paramount+ e Globoplay |
+| [Hightown](https://www.justwatch.com/br/serie/hightown) | 2020 | MGM+ via Prime Video |
+| [Damages](https://www.justwatch.com/br/serie/damages) | 2007 | Sony One via Prime Video |
+| [American Crime Story](https://www.justwatch.com/br/serie/american-crime-story) | 2016 | Disney+ |
+| [The Recruit](https://www.justwatch.com/br/serie/the-recruit) | 2022 | Netflix |
+| [The Alienist](https://www.justwatch.com/br/serie/alienista) | 2018 | Sem oferta identificada no Brasil |
+| [The Dropout](https://www.justwatch.com/br/serie/the-dropout) | 2022 | Disney+ |
+| [The Act](https://www.justwatch.com/br/serie/the-act) | 2019 | Universal+ via Prime Video |
+| [Dexter: New Blood](https://www.justwatch.com/br/serie/dexter-new-blood) | 2021 | Paramount+ |
 | [Breaking Bad](https://www.justwatch.com/br/serie/breaking-bad) | 2008 | Netflix |
 
 A busca local percorreu 36 arquivos, incluindo catálogos de origem, playlists e índices de legendas. A única coincidência de nome foi um canal alemão de atividades ao ar livre chamado Animal Kingdom. Ele foi descartado. O catálogo de pesquisa fica em [series-alvo.json](series-alvo.json). Execute `python buscar_series.py` após renovar as fontes locais. O script compara nomes originais e alternativos e deixa a confirmação de cada correspondência para revisão.
@@ -116,7 +124,7 @@ Em [Sneaky Pete](https://www.primevideo.com/-/pt/detail/0H7IG219C1SMXMM10KCWWB5S
 
 ## Curadoria por formato
 
-A busca reserva 20% do esforço às séries e 10% às mininovelas e minisséries. Quatorze das 80 produções americanas acima estão marcadas como minisséries em [series-alvo.json](series-alvo.json). Elas entram somente no segundo grupo. Os 70% restantes são para filmes.
+A busca reserva 20% do esforço às séries e 10% às mininovelas e minisséries. Dezessete das 88 produções americanas acima estão marcadas como minisséries em [series-alvo.json](series-alvo.json). Elas entram somente no segundo grupo. Os 70% restantes são para filmes.
 
 A [lista complementar](minisséries-alvo.json) inclui oito [novelinhas do Globoplay](https://gshow.globo.com/globoplay/noticia/alem-de-cinderela-e-o-segredo-do-pobre-milionario-as-novelinhas-que-chegaram-em-dezembro-no-globoplay.ghtml), [O Acerto de Contas das Gêmeas Trocadas](https://gshow.globo.com/globoplay/noticia/o-acerto-de-contas-das-gemeas-trocadas-conheca-o-elenco-e-personagens-da-novela-vertical.ghtml) e um título do [catálogo para licenciamento da Unisun](https://unisunhk.com/). Verificar também novas ofertas do [PineDrama](https://shortdrama.tiktok.com/br/). Uma página de aplicativo ou uma oferta de licença não é um episódio disponível no IPTV. Para publicar, conferir a autorização de reprodução externa, a sequência dos episódios, o idioma e os links diretos.
 
@@ -139,6 +147,14 @@ Em 17/12, a [ReelShort](https://www.reelshort.com/pt/movie/sniper-americano-a-%C
 Em 17/12, a página de [Segunda Chance para Vingança](https://www.reelshort.com/pt/movie/segunda-chance-para-vingan%C3%A7a-6836ae33a41ac438950d18d1) indicava dublagem e episódios que exigem desbloqueio na ReelShort. Não encontrei a sequência completa com legendas PT-BR e permissão de reprodução externa.
 
 Em 17/12, a página de [Meu Marido Duplicado](https://www.reelshort.com/pt/movie/meu-marido-duplicado-69b0fe35f4eee44af6059d91) listava 69 episódios, com acesso premium a partir do 15º. Não encontrei permissão para reproduzir a sequência completa com legendas PT-BR em um player externo.
+
+Em 18/12, as páginas oficiais da ReelShort indicavam os seguintes limites de acesso. Não encontrei permissão para reproduzir as temporadas completas em um player externo com legendas PT-BR.
+
+| Drama curto | Episódios | Primeiro episódio premium |
+|---|---:|---:|
+| [Apaixonado Pela Assassina](https://www.reelshort.com/pt/movie/apaixonado-pela-assassina-688c3be4e7b40d9b9e03f7af) | 81 | 11º |
+| [Agente das Sombras](https://www.reelshort.com/pt/movie/agente-das-sombras-6adb69f7d323ac26ba05918a) | 72 | 11º |
+| [Tarde Demais Para Voltar](https://www.reelshort.com/pt/movie/tarde-demais-para-voltar-6a8c02eb39688c99fd03fc33) | 62 | 17º |
 
 ## Próxima revisão
 

@@ -2,6 +2,7 @@
 """Aggregate public media links; never proxy or download video."""
 import concurrent.futures as cf
 import datetime as dt
+from email.utils import parsedate_to_datetime
 import json
 import hashlib
 import gzip
@@ -113,6 +114,25 @@ def target_matches(r):
     if r["kind"]!="live": return []
     t=norm(r["title"]+" "+r["attrs"].get("tvg-name",""))
     return [(g,n) for g,items in TARGETS.items() for n,rx in items.items() if re.search(rx,t,re.I)]
+def retry_deadline(value, now):
+    """Parse Retry-After as a delay or HTTP date, with a fallback for missing headers."""
+    value=(value or "").strip()
+    try:
+        if value.isascii() and value.isdecimal():
+            return now+int(value)
+        date=parsedate_to_datetime(value)
+        if date.tzinfo is None:
+            date=date.replace(tzinfo=dt.timezone.utc)
+        return max(now,date.timestamp())
+    except (TypeError,ValueError,OverflowError,OSError):
+        return now+600
+
+def commons_pause():
+    try:
+        return max(0,float((CACHE/"commons-retry-until").read_text())-time.time())
+    except (OSError,ValueError):
+        return 0
+
 def probe(r):
     # Read a small manifest or media prefix only. Never download full video.
     try:
@@ -125,6 +145,13 @@ def probe(r):
             if buf and (mime.startswith(("video/","audio/")) or (len(buf)>188 and buf[0]==0x47 and buf[188]==0x47)):
                 return "resposta_midia"
             return "resposta_nao_confirmada"
+    except urllib.error.HTTPError as exc:
+        if exc.code==429 and r.get("source","").startswith("commons-"):
+            deadline=retry_deadline(exc.headers.get("Retry-After") if exc.headers else None,time.time())
+            CACHE.mkdir(exist_ok=True)
+            (CACHE/"commons-retry-until").write_text(str(deadline))
+            return "limite_http_429"
+        return "indisponivel_no_servidor: "+str(exc)[:120]
     except Exception as exc:
         return "indisponivel_no_servidor: "+str(exc)[:120]
 def target_report(rows):
@@ -298,6 +325,8 @@ def quality_audit(rows):
     def key(r): return hashlib.sha256(r["url"].encode()).hexdigest()
     def fresh(r):
         d=cache.get(key(r),{})
+        if d.get("response")=="limite_http_429":
+            return False
         valid=d.get("response") in ("manifesto_hls","resposta_midia")
         days=1 if r["kind"]=="live" else 14
         return now-d.get("time",0)<(days*86400 if valid else 5*3600)
@@ -309,7 +338,9 @@ def quality_audit(rows):
     def priority(r):
         return (not (r.get("subtitle_candidate") or r.get("external_subtitle") or any(media_evidence(r))),
                 cache.get(key(r),{}).get("time",0), editorial_rank(os_query(r)))
-    candidates += sorted((r for r in vod if not fresh(r)),key=priority)[:100]
+    paused=commons_pause()>0
+    candidates += sorted((r for r in vod if not fresh(r)
+                          and not (paused and r["source"].startswith("commons-"))),key=priority)[:100]
     def inspect(r):
         status=probe(r)
         old=cache.get(key(r),{})
@@ -335,6 +366,7 @@ def quality_audit(rows):
     cache={k:v for k,v in cache.items() if k in active}
     path.write_text(json.dumps(cache,ensure_ascii=False),encoding="utf8")
     report={"testados_nesta_execucao":len(candidates),"testados_cache":len(cache),
+            "commons_pausa_segundos":round(commons_pause()),
             "responderam":0,"vod_audio_pt_confirmado":0,"vod_legenda_pt_confirmada":0}
     for r in rows:
         d=cache.get(key(r),{})
