@@ -698,5 +698,20 @@
     "servicos": "Netflix",
     "fonte": "https://www.justwatch.com/br/serie/ripley",
     "minisserie": true
+  },
+  {
+    "titulo": "The Last Frontier",
+    "ano": 2025,
+    "alternativo": "A Última Fronteira",
+    "servicos": "Apple TV",
+    "fonte": "https://www.justwatch.com/br/serie/the-last-frontier"
+  },
+  {
+    "titulo": "A Friend of the Family",
+    "ano": 2022,
+    "alternativo": "",
+    "servicos": "Universal+ via Prime Video",
+    "fonte": "https://www.justwatch.com/br/serie/a-friend-of-the-family",
+    "minisserie": true
   }
 ]
