@@ -12,6 +12,12 @@ Na busca de legendas, cada lote de 80 consultas comporta 56 filmes, 16 episódio
 
 ## 18/12/2026
 
+### Identificação dos filmes na lista e na grade
+
+A [publicação](https://github.com/barretospti/iptv-unified-br/actions/runs/50297589152) passou nos 46 testes. Conferidos os 96 filmes na lista geral e nas listas de filmes. Todos têm título no campo `tvg-name` e após a vírgula. A geração manteve a capa existente e criou 95 capas com título e ano quando disponível. Os endereços dos vídeos foram preservados. As listas pessoais também passam a incluir o nome ao serem regeneradas.
+
+Próximo passo de compatibilidade é conferir a exibição no aplicativo após atualizar a lista. A próxima revisão de curadoria segue a divisão 70/20/10.
+
 ### Revisão de 08h09 de Brasília
 
 - De `0579559` a `bdbb03c`, entraram **5 filmes** (91 para 96), **0 séries** e **0 mininovelas ou minisséries**. Permanecem 32 episódios. Speedy e The Black Pirate já constam em verificados.m3u. A meta de hoje subiu de 5 para 7/50 filmes confirmados e continua em 0/50 séries distintas. A lista geral passou de 510 a 515 itens. A lista verificada caiu de 409 para 405 após duas entradas de filmes e saldo negativo de seis canais.
