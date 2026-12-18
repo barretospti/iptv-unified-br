@@ -71,6 +71,9 @@ https://upload.wikimedia.org/wikipedia/commons/4/42/The_Great_Train_Robbery_%281
 #EXTINF:-1 author="Paul Leni" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Man_Who_Laughs_%281928%29.webm" group-title="Filmes" tvg-type="movie",O Homem que Ri (1928) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AThe+Man+Who+Laughs+%281928%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Man_Who_Laughs_%281928%29.webm
+#EXTINF:-1 author="Edward F. Cline e Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:One_Week_%281920%29.webm" group-title="Filmes" tvg-type="movie",One Week (1920) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011541.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/f/f0/One_Week_%281920%29.webm
 #EXTINF:-1 author="Hiroshi Shimizu" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Ornamental_Hairpin_%281941%29_by_Hiroshi_Shimizu.webm" group-title="Filmes" tvg-type="movie",Ornamental Hairpin (1941) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0427424.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/a/a2/Ornamental_Hairpin_%281941%29_by_Hiroshi_Shimizu.webm
@@ -104,6 +107,9 @@ https://upload.wikimedia.org/wikipedia/commons/d/d8/The_Cameraman_%281928%29.web
 #EXTINF:-1 author="Paul Leni" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Cat_and_the_Canary_%281927%29.webm" group-title="Filmes" tvg-type="movie",The Cat and the Canary (1927) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017739.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/9/96/The_Cat_and_the_Canary_%281927%29.webm
+#EXTINF:-1 author="King Vidor" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Crowd_%281928%29.webm" group-title="Filmes" tvg-type="movie",The Crowd (1928) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018806.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/7/76/The_Crowd_%281928%29.webm
 #EXTINF:-1 author="MrKlay" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:096_-_SCP_Short_Film.webm" group-title="Filmes" tvg-type="movie",096 - SCP Short Film [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3A096+-+SCP+Short+Film.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/2/2f/096_-_SCP_Short_Film.webm
@@ -287,6 +293,9 @@ https://upload.wikimedia.org/wikipedia/commons/6/69/The_Little_Minister_%281921%
 #EXTINF:-1 author="Irving Pichel and Ernest B. Schoedsack" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Most_Dangerous_Game_%281932%29.webm" group-title="Filmes" tvg-type="movie",The Most Dangerous Game (1932) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0023238.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/c/c8/The_Most_Dangerous_Game_%281932%29.webm
+#EXTINF:-1 author="Donald Crisp e Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Navigator_%281924%29.webm" group-title="Filmes" tvg-type="movie",The Navigator (1924) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015163.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/4/42/The_Navigator_%281924%29.webm
 #EXTINF:-1 author="Wallace Worsley" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Penalty_%28Wallace_Worsley%2C_1920%29.webm" group-title="Filmes" tvg-type="movie",The Penalty (1920) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011565.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/d/df/The_Penalty_%28Wallace_Worsley%2C_1920%29.webm

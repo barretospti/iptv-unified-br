@@ -1,91 +1,31 @@
 {
-  "data_brasilia": "2026-12-17",
+  "data_brasilia": "2026-12-18",
   "meta": {
     "movie": 50,
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 14,
+    "movie": 2,
     "series": 0
   },
   "faltam": {
-    "movie": 36,
+    "movie": 48,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 29,
+    "movie": 31,
     "series": 0
   },
   "novos_titulos": [
     {
-      "titulo": "O Fantasma da Ópera (1925)",
+      "titulo": "One Week (1920)",
       "tipo": "movie",
-      "primeira_data": "2026-12-17"
+      "primeira_data": "2026-12-18"
     },
     {
-      "titulo": "Neighbors (1920)",
+      "titulo": "The Crowd (1928)",
       "tipo": "movie",
-      "primeira_data": "2026-12-17"
-    },
-    {
-      "titulo": "O Gabinete do Dr. Caligari (1920)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-17"
-    },
-    {
-      "titulo": "O Grande Roubo do Trem (1903)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-17"
-    },
-    {
-      "titulo": "O Homem que Ri (1928)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-17"
-    },
-    {
-      "titulo": "Ornamental Hairpin (1941)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-17"
-    },
-    {
-      "titulo": "Our Hospitality (1923)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-17"
-    },
-    {
-      "titulo": "Outubro (1928)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-17"
-    },
-    {
-      "titulo": "Sherlock Jr. (1924)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-17"
-    },
-    {
-      "titulo": "Steamboat Bill Jr. (1928)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-17"
-    },
-    {
-      "titulo": "Steamboat Willie (1928)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-17"
-    },
-    {
-      "titulo": "The Boat (1921)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-17"
-    },
-    {
-      "titulo": "The Cameraman (1928)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-17"
-    },
-    {
-      "titulo": "The Cat and the Canary (1927)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-17"
+      "primeira_data": "2026-12-18"
     }
   ],
   "titulos_registrados": {
@@ -253,6 +193,16 @@
       "titulo": "The Cat and the Canary (1927)",
       "tipo": "movie",
       "primeira_data": "2026-12-17"
+    },
+    "movie:one week:1920": {
+      "titulo": "One Week (1920)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    "movie:the crowd:1928": {
+      "titulo": "The Crowd (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
     }
   },
   "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."

@@ -240,6 +240,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Man_Who_Laughs_%281928%29.webm"
   },
   {
+    "titulo": "One Week (1920)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/f/f0/One_Week_%281920%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011541.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:One_Week_%281920%29.webm"
+  },
+  {
     "titulo": "Ornamental Hairpin (1941)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ornamental_Hairpin_%281941%29_by_Hiroshi_Shimizu.webm",
@@ -348,6 +358,16 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Cat_and_the_Canary_%281927%29.webm"
+  },
+  {
+    "titulo": "The Crowd (1928)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/7/76/The_Crowd_%281928%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018806.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Crowd_%281928%29.webm"
   },
   {
     "titulo": "096 - SCP Short Film",
@@ -958,6 +978,16 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Most_Dangerous_Game_%281932%29.webm"
+  },
+  {
+    "titulo": "The Navigator (1924)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Navigator_%281924%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015163.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Navigator_%281924%29.webm"
   },
   {
     "titulo": "The Penalty (1920)",

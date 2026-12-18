@@ -1,34 +1,34 @@
 {
-  "updated_utc": "2026-12-18T02:12:04.804509+00:00",
+  "updated_utc": "2026-12-18T05:30:20.125125+00:00",
   "counts": {
-    "playlist": 497,
+    "playlist": 500,
     "brasil": 386,
-    "portugues": 497,
+    "portugues": 500,
     "esportes": 13,
     "lutas": 3,
     "futebol": 4,
     "cinema": 31,
     "monitorados-respondendo": 17,
-    "verificados": 406,
+    "verificados": 408,
     "brasil-verificados": 367,
-    "filmes-pt": 78,
+    "filmes-pt": 81,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 78,
+    "filmes": 81,
     "canais-filmes": 36,
-    "filmes-vod": 78,
-    "vod-legendado-externo": 107,
-    "vod-ptbr-verificados": 35,
+    "filmes-vod": 81,
+    "vod-legendado-externo": 110,
+    "vod-ptbr-verificados": 37,
     "series": 32,
     "canais-series": 64,
     "series-vod": 32,
     "infantil": 35,
     "internacional": 0,
     "radios": 0,
-    "legendas_externas": 107,
+    "legendas_externas": 110,
     "grupos_principais": 7,
-    "vod_total": 110,
+    "vod_total": 113,
     "canais_lineares": 387,
     "grupos": {
       "TV ao vivo": 239,
@@ -36,10 +36,10 @@
       "Canais de filmes": 36,
       "Canais de séries": 64,
       "Infantil": 35,
-      "Filmes": 78,
+      "Filmes": 81,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 406,
+    "resposta_confirmada_playlist": 408,
     "pluto_br": 181,
     "runtime_br": 11,
     "kenan_kel": 1
@@ -230,12 +230,12 @@
     {
       "source": "commons-ptbr",
       "state": "curated",
-      "entries": 125,
-      "tracks": 122
+      "entries": 128,
+      "tracks": 125
     }
   ],
   "dedup": {
-    "importadas": 37716,
+    "importadas": 37719,
     "excluidas_por_filtro": 0,
     "duplicadas_removidas": 1268,
     "fora_escopo_previo": 29030,
@@ -244,16 +244,17 @@
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 55,
-    "testados_cache": 3341,
-    "responderam": 2893,
+    "testados_nesta_execucao": 102,
+    "testados_cache": 3353,
+    "commons_pausa_segundos": 1,
+    "responderam": 2903,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
-    "links_confirmados": 123,
-    "itens_consultados": 3996
+    "links_confirmados": 126,
+    "itens_consultados": 4076
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -294,93 +295,33 @@
     "downloads": 0
   },
   "meta_diaria": {
-    "data_brasilia": "2026-12-17",
+    "data_brasilia": "2026-12-18",
     "meta": {
       "movie": 50,
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 14,
+      "movie": 2,
       "series": 0
     },
     "faltam": {
-      "movie": 36,
+      "movie": 48,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 29,
+      "movie": 31,
       "series": 0
     },
     "novos_titulos": [
       {
-        "titulo": "O Fantasma da Ópera (1925)",
+        "titulo": "One Week (1920)",
         "tipo": "movie",
-        "primeira_data": "2026-12-17"
+        "primeira_data": "2026-12-18"
       },
       {
-        "titulo": "Neighbors (1920)",
+        "titulo": "The Crowd (1928)",
         "tipo": "movie",
-        "primeira_data": "2026-12-17"
-      },
-      {
-        "titulo": "O Gabinete do Dr. Caligari (1920)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-17"
-      },
-      {
-        "titulo": "O Grande Roubo do Trem (1903)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-17"
-      },
-      {
-        "titulo": "O Homem que Ri (1928)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-17"
-      },
-      {
-        "titulo": "Ornamental Hairpin (1941)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-17"
-      },
-      {
-        "titulo": "Our Hospitality (1923)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-17"
-      },
-      {
-        "titulo": "Outubro (1928)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-17"
-      },
-      {
-        "titulo": "Sherlock Jr. (1924)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-17"
-      },
-      {
-        "titulo": "Steamboat Bill Jr. (1928)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-17"
-      },
-      {
-        "titulo": "Steamboat Willie (1928)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-17"
-      },
-      {
-        "titulo": "The Boat (1921)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-17"
-      },
-      {
-        "titulo": "The Cameraman (1928)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-17"
-      },
-      {
-        "titulo": "The Cat and the Canary (1927)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-17"
+        "primeira_data": "2026-12-18"
       }
     ],
     "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
