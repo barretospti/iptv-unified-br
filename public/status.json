@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18T17:50:47.685019+00:00",
+  "updated_utc": "2026-12-18T22:04:47.769655+00:00",
   "counts": {
     "playlist": 517,
     "brasil": 383,
@@ -8,9 +8,9 @@
     "lutas": 3,
     "futebol": 4,
     "cinema": 32,
-    "monitorados-respondendo": 14,
-    "verificados": 413,
-    "brasil-verificados": 357,
+    "monitorados-respondendo": 17,
+    "verificados": 406,
+    "brasil-verificados": 348,
     "filmes-pt": 101,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
@@ -19,7 +19,7 @@
     "canais-filmes": 37,
     "filmes-vod": 101,
     "vod-legendado-externo": 130,
-    "vod-ptbr-verificados": 52,
+    "vod-ptbr-verificados": 54,
     "series": 32,
     "canais-series": 64,
     "series-vod": 32,
@@ -39,7 +39,7 @@
       "Filmes": 101,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 413,
+    "resposta_confirmada_playlist": 406,
     "pluto_br": 181,
     "runtime_br": 10,
     "kenan_kel": 1
@@ -124,7 +124,7 @@
     {
       "source": "doubo-br",
       "state": "fresh",
-      "entries": 30
+      "entries": 27
     },
     {
       "source": "nexus-br",
@@ -235,19 +235,19 @@
     }
   ],
   "dedup": {
-    "importadas": 38060,
+    "importadas": 38057,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1252,
+    "duplicadas_removidas": 1249,
     "fora_escopo_previo": 29150,
     "falhas_persistentes": 342,
     "excluidas_por_escopo_idioma": 6772,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 6,
-    "testados_cache": 3396,
+    "testados_nesta_execucao": 79,
+    "testados_cache": 3404,
     "commons_pausa_segundos": 1,
-    "responderam": 2933,
+    "responderam": 2930,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
@@ -301,15 +301,15 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 17,
+      "movie": 19,
       "series": 0
     },
     "faltam": {
-      "movie": 33,
+      "movie": 31,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 46,
+      "movie": 48,
       "series": 0
     },
     "novos_titulos": [
@@ -395,6 +395,16 @@
       },
       {
         "titulo": "The Pilgrim (1923)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-18"
+      },
+      {
+        "titulo": "The Rink (1916)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-18"
+      },
+      {
+        "titulo": "The Scarecrow (1920)",
         "tipo": "movie",
         "primeira_data": "2026-12-18"
       }

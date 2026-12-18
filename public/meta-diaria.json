@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 17,
+    "movie": 19,
     "series": 0
   },
   "faltam": {
-    "movie": 33,
+    "movie": 31,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 46,
+    "movie": 48,
     "series": 0
   },
   "novos_titulos": [
@@ -99,6 +99,16 @@
     },
     {
       "titulo": "The Pilgrim (1923)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    {
+      "titulo": "The Rink (1916)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    {
+      "titulo": "The Scarecrow (1920)",
       "tipo": "movie",
       "primeira_data": "2026-12-18"
     }
@@ -351,6 +361,16 @@
     },
     "movie:the pilgrim:1923": {
       "titulo": "The Pilgrim (1923)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    "movie:the rink:1916": {
+      "titulo": "The Rink (1916)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    "movie:the scarecrow:1920": {
+      "titulo": "The Scarecrow (1920)",
       "tipo": "movie",
       "primeira_data": "2026-12-18"
     }
