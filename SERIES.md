@@ -4,7 +4,7 @@ Priorizar ficção com tensão crescente, conflitos familiares, escolhas difíce
 
 ## Pesquisa em lote de 13 a 18/12/2026
 
-Das 99 séries pesquisadas no Brasil, 91 têm oferta por assinatura e oito ficaram sem oferta de streaming identificada. Em [Bosch, o primeiro episódio está anunciado como gratuito no Prime Video](https://www.primevideo.com/-/pt/detail/0P0DV8Z9VVEL112BN1FL17DW9T), sujeito às condições da plataforma. Não localizei temporada completa gratuita dessas séries com mídia autorizada para o IPTV.
+Das 103 séries pesquisadas no Brasil, 95 têm oferta por assinatura e oito ficaram sem oferta de streaming identificada. Em [Bosch, o primeiro episódio está anunciado como gratuito no Prime Video](https://www.primevideo.com/-/pt/detail/0P0DV8Z9VVEL112BN1FL17DW9T), sujeito às condições da plataforma. Não localizei temporada completa gratuita dessas séries com mídia autorizada para o IPTV.
 
 Para começar, escolha **Ozark** pelo risco crescente para a família, **Better Call Saul** pela transformação gradual do protagonista ou **Snowfall** pela ascensão de um traficante e pelo preço que ele paga. A ordem abaixo indica afinidade editorial. Breaking Bad aparece ao fim como referência.
 
@@ -110,6 +110,10 @@ Os links nos títulos levam às ofertas do JustWatch Brasil. Cada serviço pode 
 | [Ripley](https://www.justwatch.com/br/serie/ripley) | 2024 | Netflix |
 | [The Last Frontier](https://www.justwatch.com/br/serie/the-last-frontier) | 2025 | Apple TV |
 | [A Friend of the Family](https://www.justwatch.com/br/serie/a-friend-of-the-family) | 2022 | Universal+ via Prime Video |
+| [Task](https://www.justwatch.com/br/serie/task) | 2025 | HBO Max |
+| [Paradise](https://www.justwatch.com/br/serie/paradise-2025) | 2025 | Disney+ |
+| [Tracker](https://www.justwatch.com/br/serie/tracker) | 2024 | Disney+ |
+| [Dope Thief](https://www.justwatch.com/br/serie/dope-thief) | 2025 | Apple TV |
 | [Breaking Bad](https://www.justwatch.com/br/serie/breaking-bad) | 2008 | Netflix |
 
 A busca local percorreu 36 arquivos, incluindo catálogos de origem, playlists e índices de legendas. A única coincidência de nome foi um canal alemão de atividades ao ar livre chamado Animal Kingdom. Ele foi descartado. O catálogo de pesquisa fica em [series-alvo.json](series-alvo.json). Execute `python buscar_series.py` após renovar as fontes locais. O script compara nomes originais e alternativos e deixa a confirmação de cada correspondência para revisão.
@@ -135,7 +139,7 @@ Em [Sneaky Pete](https://www.primevideo.com/-/pt/detail/0H7IG219C1SMXMM10KCWWB5S
 
 ## Curadoria por formato
 
-A busca reserva 20% do esforço às séries e 10% às mininovelas e minisséries. Vinte e uma das 99 produções americanas acima estão marcadas como minisséries em [series-alvo.json](series-alvo.json). Elas entram somente no segundo grupo. Os 70% restantes são para filmes.
+A busca reserva 20% do esforço às séries e 10% às mininovelas e minisséries. Vinte e duas das 103 produções americanas acima estão marcadas como minisséries em [series-alvo.json](series-alvo.json). Elas entram somente no segundo grupo. Os 70% restantes são para filmes.
 
 A [lista complementar](minisséries-alvo.json) inclui oito [novelinhas do Globoplay](https://gshow.globo.com/globoplay/noticia/alem-de-cinderela-e-o-segredo-do-pobre-milionario-as-novelinhas-que-chegaram-em-dezembro-no-globoplay.ghtml), [O Acerto de Contas das Gêmeas Trocadas](https://gshow.globo.com/globoplay/noticia/o-acerto-de-contas-das-gemeas-trocadas-conheca-o-elenco-e-personagens-da-novela-vertical.ghtml) e um título do [catálogo para licenciamento da Unisun](https://unisunhk.com/). Verificar também novas ofertas do [PineDrama](https://shortdrama.tiktok.com/br/). Uma página de aplicativo ou uma oferta de licença não é um episódio disponível no IPTV. Para publicar, conferir a autorização de reprodução externa, a sequência dos episódios, o idioma e os links diretos.
 
@@ -175,6 +179,10 @@ Em 18/12, as páginas oficiais da ReelShort indicavam os seguintes limites de ac
 | [Chefe, sua esposa é uma detetive!](https://www.reelshort.com/pt/movie/chefe-sua-esposa-%C3%A9-uma-detetive-68ca15bf6534935601061968) | 75 | 12º |
 | [Trinta Dias com o Chefe da Máfia](https://www.reelshort.com/pt/movie/trinta-dias-com-o-chefe-da-m%C3%A1fia-6af14145826c871ffe059ee7) | 46 | 10º |
 | [O Chefe da Máfia Me Reivindicou](https://www.reelshort.com/pt/movie/o-chefe-da-m%C3%A1fia-me-reivindicou-6ae86fcb4ed946fc47029951) | 47 | 9º |
+| [A Vingança da Mãe](https://www.reelshort.com/pt/movie/a-vingan%C3%A7a-da-m%C3%A3e-688c3799e7b40d9b9e03e917) | 41 | 10º |
+| [Escândalo](https://www.reelshort.com/pt/movie/esc%C3%A2ndalo-69e9d9c0ae32abe97200475d) | 70 | 11º |
+| [Preso pela Vingança: Dormindo com o Inimigo](https://www.reelshort.com/pt/movie/preso-pela-vingan%C3%A7a-dormindo-com-o-inimigo-65df9246a3b0350f6f0c2a81) | 66 | 7º |
+| [Vingança da irmã](https://www.reelshort.com/pt/movie/vingan%C3%A7a-da-irm%C3%A3-667a8240e3bffde36c0a62c2) | 60 | 10º |
 
 ## Próxima revisão
 

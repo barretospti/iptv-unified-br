@@ -249,3 +249,19 @@ Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última mar
 ## Wings (1927)
 
 [Filme de William A. Wellman no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wings_%281927%29.webm), edição de 138min38s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0018578.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada dois segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## O Sonho do Astrônomo (1898)
+
+[Curta de Georges Méliès no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:La_Lune_%C3%A0_un_m%C3%A8tre_%281898%29.webm), edição de 3min13s. Título original La Lune à un mètre. A [legenda descritiva PT-BR](commons-tt0000211.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada três segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## Suspense (1913)
+
+[Filme de Lois Weber e Phillips Smalley no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Suspense_%28Lois_Weber_and_Phillips_Smalley%2C_1913%29.webm), edição de 10min10s. Cópia muda com letreiros em inglês adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0003424.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada três segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## There It Is (1928)
+
+[Filme de Charley Bowers e Harold L. Muller no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:There_It_Is_%281928%29.webm), edição de 18min56s. Cópia muda com letreiros em inglês adaptados para PT-BR. A cartela final credita música de Maurice Saylor, mas esta cópia não contém áudio. A [legenda descritiva PT-BR](commons-tt0019466.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada seis segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## Gertie the Dinosaur (1914)
+
+[Filme de Winsor McCay no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Winsor_McCay_%281914%29Gertie_the_Dinosaur.webm), edição de 17min42s. Cópia muda com letreiros em inglês adaptados para PT-BR. Versão com prólogo e epílogo ao vivo. Restauração de 2002 da Cinemateca do Québec e dos Arquivos Nacionais do Canadá, identificada como domínio público no Commons. A [legenda descritiva PT-BR](commons-tt0004008.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada três segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.

@@ -1415,5 +1415,49 @@
     "intertitles": true,
     "translation": "commons-tt0018578",
     "descriptive_ptbr": true
+  },
+  {
+    "title": "O Sonho do Astrônomo (1898)",
+    "file": "La Lune à un mètre (1898).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/La_Lune_%C3%A0_un_m%C3%A8tre_%281898%29.webm",
+    "author": "Georges Méliès",
+    "license": "Public domain",
+    "duration": 193,
+    "intertitles": true,
+    "translation": "commons-tt0000211",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "Suspense (1913)",
+    "file": "Suspense (Lois Weber and Phillips Smalley, 1913).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Suspense_%28Lois_Weber_and_Phillips_Smalley%2C_1913%29.webm",
+    "author": "Lois Weber e Phillips Smalley",
+    "license": "Public domain",
+    "duration": 610,
+    "intertitles": true,
+    "translation": "commons-tt0003424",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "There It Is (1928)",
+    "file": "There It Is (1928).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/There_It_Is_%281928%29.webm",
+    "author": "Charley Bowers e Harold L. Muller",
+    "license": "Public domain",
+    "duration": 1136,
+    "intertitles": true,
+    "translation": "commons-tt0019466",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "Gertie the Dinosaur (1914)",
+    "file": "Winsor McCay (1914)Gertie the Dinosaur.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Winsor_McCay_%281914%29Gertie_the_Dinosaur.webm",
+    "author": "Winsor McCay",
+    "license": "Public domain",
+    "duration": 1062,
+    "intertitles": true,
+    "translation": "commons-tt0004008",
+    "descriptive_ptbr": true
   }
 ]

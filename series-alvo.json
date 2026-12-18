@@ -713,5 +713,34 @@
     "servicos": "Universal+ via Prime Video",
     "fonte": "https://www.justwatch.com/br/serie/a-friend-of-the-family",
     "minisserie": true
+  },
+  {
+    "titulo": "Task",
+    "ano": 2025,
+    "alternativo": "Task: Unidade Especial",
+    "servicos": "HBO Max",
+    "fonte": "https://www.justwatch.com/br/serie/task"
+  },
+  {
+    "titulo": "Paradise",
+    "ano": 2025,
+    "alternativo": "",
+    "servicos": "Disney+",
+    "fonte": "https://www.justwatch.com/br/serie/paradise-2025"
+  },
+  {
+    "titulo": "Tracker",
+    "ano": 2024,
+    "alternativo": "Tracker: Em Perseguição",
+    "servicos": "Disney+",
+    "fonte": "https://www.justwatch.com/br/serie/tracker"
+  },
+  {
+    "titulo": "Dope Thief",
+    "ano": 2025,
+    "alternativo": "Ladrões de Drogas",
+    "servicos": "Apple TV",
+    "fonte": "https://www.justwatch.com/br/serie/dope-thief",
+    "minisserie": true
   }
 ]
