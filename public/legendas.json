@@ -340,6 +340,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Systems_Theory-_1_Analysis_and_Synthesis.webm"
   },
   {
+    "titulo": "The Adventurer (1917)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Adventurer_%281917%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007613.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Adventurer_%281917%29.webm"
+  },
+  {
     "titulo": "The Big Combo (1955)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Big_Combo_1955.webm",
@@ -930,16 +940,6 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm"
   },
   {
-    "titulo": "The Adventurer (1917)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Adventurer_%281917%29.webm",
-    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007613.pt-BR.srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Adventurer_%281917%29.webm"
-  },
-  {
     "titulo": "The Cure (1917)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Cure_%281917%29.webm",
@@ -1108,6 +1108,16 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Scarecrow_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm"
+  },
+  {
+    "titulo": "The Thief of Bagdad (1924)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/5/5b/The_Thief_of_Bagdad_%281924%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015400.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Thief_of_Bagdad_%281924%29.webm"
   },
   {
     "titulo": "The Unknown (1927)",

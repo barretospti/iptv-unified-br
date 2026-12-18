@@ -88,6 +88,9 @@ https://upload.wikimedia.org/wikipedia/commons/a/a7/Steamboat_Bill_Jr._%281928%2
 #EXTINF:-1 author="Walt Disney / Ub Iwerks / Johnny Cannon / Les Clark / Wilfred Jackson / Bert Lewis" license="Public domain (US)" source-url="https://commons.wikimedia.org/wiki/File:Steamboat_Willie_%281928%29_by_Walt_Disney.webm" group-title="Filmes" tvg-type="movie",Steamboat Willie (1928) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019422.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/5/5f/Steamboat_Willie_%281928%29_by_Walt_Disney.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Adventurer_%281917%29.webm" group-title="Filmes" tvg-type="movie",The Adventurer (1917) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007613.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Adventurer_%281917%29.webm
 #EXTINF:-1 author="Joseph H. Lewis / Philip Yordan" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Big_Combo_1955.webm" group-title="Filmes" tvg-type="movie",The Big Combo (1955) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0047878.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Big_Combo_1955.webm
@@ -190,9 +193,6 @@ https://upload.wikimedia.org/wikipedia/commons/f/f1/Sintel_movie_4K.webm
 #EXTINF:-1 author="Andy Goralczyk / Blender Foundation" license="https://creativecommons.org/licenses/by/4.0" source-url="https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm" group-title="Filmes" tvg-type="movie",Spring [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASpring+-+Blender+Open+Movie.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm
-#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Adventurer_%281917%29.webm" group-title="Filmes" tvg-type="movie",The Adventurer (1917) [Legenda descritiva PT-BR]
-#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007613.pt-BR.srt
-https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Adventurer_%281917%29.webm
 #EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Cure_%281917%29.webm" group-title="Filmes" tvg-type="movie",The Cure (1917) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007832.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Cure_%281917%29.webm
@@ -244,6 +244,9 @@ https://upload.wikimedia.org/wikipedia/commons/3/31/The_Rink_%281916%29.webm
 #EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Scarecrow_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm" group-title="Filmes" tvg-type="movie",The Scarecrow (1920) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011656.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Scarecrow_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm
+#EXTINF:-1 author="Raoul Walsh" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Thief_of_Bagdad_%281924%29.webm" group-title="Filmes" tvg-type="movie",The Thief of Bagdad (1924) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015400.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/5/5b/The_Thief_of_Bagdad_%281924%29.webm
 #EXTINF:-1 author="Tod Browning" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Unknown_%281927%29.webm" group-title="Filmes" tvg-type="movie",The Unknown (1927) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018528.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/3/30/The_Unknown_%281927%29.webm
