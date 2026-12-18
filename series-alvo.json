@@ -543,5 +543,35 @@
     "servicos": "Disney+",
     "fonte": "https://www.justwatch.com/br/serie/dopesick",
     "minisserie": true
+  },
+  {
+    "titulo": "Queen of the South",
+    "ano": 2016,
+    "alternativo": "A Rainha do Sul",
+    "servicos": "Sem oferta identificada no Brasil",
+    "fonte": "https://www.justwatch.com/br/serie/queen-of-the-south"
+  },
+  {
+    "titulo": "The Good Wife",
+    "ano": 2009,
+    "alternativo": "The Good Wife: Pelo Direito de Recomeçar",
+    "servicos": "Paramount+",
+    "fonte": "https://www.justwatch.com/br/serie/the-good-wife-pelo-direito-de-recomecar"
+  },
+  {
+    "titulo": "Griselda",
+    "ano": 2024,
+    "alternativo": "",
+    "servicos": "Netflix",
+    "fonte": "https://www.justwatch.com/br/serie/griselda",
+    "minisserie": true
+  },
+  {
+    "titulo": "The Offer",
+    "ano": 2022,
+    "alternativo": "A Oferta",
+    "servicos": "Paramount+ e Globoplay",
+    "fonte": "https://www.justwatch.com/br/serie/the-offer",
+    "minisserie": true
   }
 ]

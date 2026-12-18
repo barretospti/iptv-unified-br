@@ -1184,5 +1184,38 @@
     "intertitles": true,
     "translation": "commons-tt0015202",
     "descriptive_ptbr": true
+  },
+  {
+    "title": "The Cameraman (1928)",
+    "file": "The Cameraman (1928).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/The_Cameraman_%281928%29.webm",
+    "author": "Buster Keaton e Edward Sedgwick",
+    "license": "Public domain",
+    "duration": 4170,
+    "intertitles": true,
+    "translation": "commons-tt0018742",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "The Docks of New York (1928)",
+    "file": "The Docks of New York (1928).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/The_Docks_of_New_York_%281928%29.webm",
+    "author": "Josef von Sternberg",
+    "license": "Public domain",
+    "duration": 4514,
+    "intertitles": true,
+    "translation": "commons-tt0018839",
+    "descriptive_ptbr": true
+  },
+  {
+    "title": "The Cat and the Canary (1927)",
+    "file": "The Cat and the Canary (1927).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/The_Cat_and_the_Canary_%281927%29.webm",
+    "author": "Paul Leni",
+    "license": "Public domain",
+    "duration": 5039,
+    "intertitles": true,
+    "translation": "commons-tt0017739",
+    "descriptive_ptbr": true
   }
 ]

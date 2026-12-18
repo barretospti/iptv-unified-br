@@ -4,7 +4,7 @@ Priorizar ficção com tensão crescente, conflitos familiares, escolhas difíce
 
 ## Pesquisa em lote de 13 a 17/12/2026
 
-Das 76 séries pesquisadas no Brasil, 70 têm oferta por assinatura e seis ficaram sem oferta de streaming identificada. Em [Bosch, o primeiro episódio está anunciado como gratuito no Prime Video](https://www.primevideo.com/-/pt/detail/0P0DV8Z9VVEL112BN1FL17DW9T), sujeito às condições da plataforma. Não localizei temporada completa gratuita dessas séries com mídia autorizada para o IPTV.
+Das 80 séries pesquisadas no Brasil, 73 têm oferta por assinatura e sete ficaram sem oferta de streaming identificada. Em [Bosch, o primeiro episódio está anunciado como gratuito no Prime Video](https://www.primevideo.com/-/pt/detail/0P0DV8Z9VVEL112BN1FL17DW9T), sujeito às condições da plataforma. Não localizei temporada completa gratuita dessas séries com mídia autorizada para o IPTV.
 
 Para começar, escolha **Ozark** pelo risco crescente para a família, **Better Call Saul** pela transformação gradual do protagonista ou **Snowfall** pela ascensão de um traficante e pelo preço que ele paga. A ordem abaixo indica afinidade editorial. Breaking Bad aparece ao fim como referência.
 
@@ -87,6 +87,10 @@ Os links nos títulos levam às ofertas do JustWatch Brasil. Cada serviço pode 
 | [The Crowded Room](https://www.justwatch.com/br/serie/the-crowded-room) | 2023 | Apple TV |
 | [StartUp](https://www.justwatch.com/br/serie/startup) | 2016 | Netflix |
 | [Dopesick](https://www.justwatch.com/br/serie/dopesick) | 2021 | Disney+ |
+| [Queen of the South](https://www.justwatch.com/br/serie/queen-of-the-south) | 2016 | Sem oferta identificada no Brasil |
+| [The Good Wife](https://www.justwatch.com/br/serie/the-good-wife-pelo-direito-de-recomecar) | 2009 | Paramount+ |
+| [Griselda](https://www.justwatch.com/br/serie/griselda) | 2024 | Netflix |
+| [The Offer](https://www.justwatch.com/br/serie/the-offer) | 2022 | Paramount+ e Globoplay |
 | [Breaking Bad](https://www.justwatch.com/br/serie/breaking-bad) | 2008 | Netflix |
 
 A busca local percorreu 36 arquivos, incluindo catálogos de origem, playlists e índices de legendas. A única coincidência de nome foi um canal alemão de atividades ao ar livre chamado Animal Kingdom. Ele foi descartado. O catálogo de pesquisa fica em [series-alvo.json](series-alvo.json). Execute `python buscar_series.py` após renovar as fontes locais. O script compara nomes originais e alternativos e deixa a confirmação de cada correspondência para revisão.
@@ -112,7 +116,7 @@ Em [Sneaky Pete](https://www.primevideo.com/-/pt/detail/0H7IG219C1SMXMM10KCWWB5S
 
 ## Curadoria por formato
 
-A busca reserva 20% do esforço às séries e 10% às mininovelas e minisséries. Doze das 76 produções americanas acima estão marcadas como minisséries em [series-alvo.json](series-alvo.json). Elas entram somente no segundo grupo. Os 70% restantes são para filmes.
+A busca reserva 20% do esforço às séries e 10% às mininovelas e minisséries. Quatorze das 80 produções americanas acima estão marcadas como minisséries em [series-alvo.json](series-alvo.json). Elas entram somente no segundo grupo. Os 70% restantes são para filmes.
 
 A [lista complementar](minisséries-alvo.json) inclui oito [novelinhas do Globoplay](https://gshow.globo.com/globoplay/noticia/alem-de-cinderela-e-o-segredo-do-pobre-milionario-as-novelinhas-que-chegaram-em-dezembro-no-globoplay.ghtml), [O Acerto de Contas das Gêmeas Trocadas](https://gshow.globo.com/globoplay/noticia/o-acerto-de-contas-das-gemeas-trocadas-conheca-o-elenco-e-personagens-da-novela-vertical.ghtml) e um título do [catálogo para licenciamento da Unisun](https://unisunhk.com/). Verificar também novas ofertas do [PineDrama](https://shortdrama.tiktok.com/br/). Uma página de aplicativo ou uma oferta de licença não é um episódio disponível no IPTV. Para publicar, conferir a autorização de reprodução externa, a sequência dos episódios, o idioma e os links diretos.
 
@@ -133,6 +137,8 @@ Em 17/12, o canal [Novelah Drama](https://www.youtube.com/channel/UCg_sxXh07OeCQ
 Em 17/12, a [ReelShort](https://www.reelshort.com/pt/movie/sniper-americano-a-%C3%BAltima-rodada-693a61fbc7e864b3d60dbfeb) listava 63 episódios de Sniper Americano: A Última Rodada. O [catálogo de vingança](https://www.reelshort.com/pt/tags/vingan%C3%A7a-movies-6a3bd3f6e5cc68f9bb0d62fb) anuncia episódios iniciais gratuitos e versão dublada. Não foi confirmada a disponibilidade dos 63 capítulos com legenda PT-BR e autorização para reprodução externa.
 
 Em 17/12, a página de [Segunda Chance para Vingança](https://www.reelshort.com/pt/movie/segunda-chance-para-vingan%C3%A7a-6836ae33a41ac438950d18d1) indicava dublagem e episódios que exigem desbloqueio na ReelShort. Não encontrei a sequência completa com legendas PT-BR e permissão de reprodução externa.
+
+Em 17/12, a página de [Meu Marido Duplicado](https://www.reelshort.com/pt/movie/meu-marido-duplicado-69b0fe35f4eee44af6059d91) listava 69 episódios, com acesso premium a partir do 15º. Não encontrei permissão para reproduzir a sequência completa com legendas PT-BR em um player externo.
 
 ## Próxima revisão
 
