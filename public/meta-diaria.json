@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 9,
+    "movie": 11,
     "series": 0
   },
   "faltam": {
-    "movie": 41,
+    "movie": 39,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 38,
+    "movie": 40,
     "series": 0
   },
   "novos_titulos": [
@@ -59,6 +59,16 @@
     },
     {
       "titulo": "The Idle Class (1921)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    {
+      "titulo": "The Last Command (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    {
+      "titulo": "The Little Minister (1921)",
       "tipo": "movie",
       "primeira_data": "2026-12-18"
     }
@@ -271,6 +281,16 @@
     },
     "movie:the idle class:1921": {
       "titulo": "The Idle Class (1921)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    "movie:the last command:1928": {
+      "titulo": "The Last Command (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    "movie:the little minister:1921": {
+      "titulo": "The Little Minister (1921)",
       "tipo": "movie",
       "primeira_data": "2026-12-18"
     }

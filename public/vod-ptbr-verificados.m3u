@@ -131,3 +131,9 @@ https://upload.wikimedia.org/wikipedia/commons/d/db/The_High_Sign_%28Edward_F._C
 #EXTINF:-1 tvg-name="The Idle Class (1921)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/d999cf222a57ec737109.png" author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Idle_Class_%281921%29.webm" group-title="Filmes" tvg-type="movie",The Idle Class (1921) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012304.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/b/b0/The_Idle_Class_%281921%29.webm
+#EXTINF:-1 tvg-name="The Last Command (1928)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/7b7fb373c7b2efaedb2e.png" author="Josef von Sternberg" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Last_Command_%281928%29.webm" group-title="Filmes" tvg-type="movie",The Last Command (1928) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019071.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/3/33/The_Last_Command_%281928%29.webm
+#EXTINF:-1 tvg-name="The Little Minister (1921)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/008babd5adc0ce845ea1.png" author="Penrhyn Stanlaws, Paramount Pictures" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Little_Minister_%281921%29.webm" group-title="Filmes" tvg-type="movie",The Little Minister (1921) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012398.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/6/69/The_Little_Minister_%281921%29.webm

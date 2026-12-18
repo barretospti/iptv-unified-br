@@ -118,6 +118,12 @@ https://upload.wikimedia.org/wikipedia/commons/d/db/The_High_Sign_%28Edward_F._C
 #EXTINF:-1 tvg-name="The Idle Class (1921)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/d999cf222a57ec737109.png" author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Idle_Class_%281921%29.webm" group-title="Filmes" tvg-type="movie",The Idle Class (1921) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012304.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/b/b0/The_Idle_Class_%281921%29.webm
+#EXTINF:-1 tvg-name="The Last Command (1928)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/7b7fb373c7b2efaedb2e.png" author="Josef von Sternberg" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Last_Command_%281928%29.webm" group-title="Filmes" tvg-type="movie",The Last Command (1928) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019071.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/3/33/The_Last_Command_%281928%29.webm
+#EXTINF:-1 tvg-name="The Little Minister (1921)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/008babd5adc0ce845ea1.png" author="Penrhyn Stanlaws, Paramount Pictures" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Little_Minister_%281921%29.webm" group-title="Filmes" tvg-type="movie",The Little Minister (1921) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012398.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/6/69/The_Little_Minister_%281921%29.webm
 #EXTINF:-1 tvg-name="096 - SCP Short Film" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/f3c3f9541dee89249775.png" author="MrKlay" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:096_-_SCP_Short_Film.webm" group-title="Filmes" tvg-type="movie",096 - SCP Short Film [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3A096+-+SCP+Short+Film.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/2/2f/096_-_SCP_Short_Film.webm
@@ -226,12 +232,6 @@ https://upload.wikimedia.org/wikipedia/commons/d/df/The_Goat_%281921%29_by_Buste
 #EXTINF:-1 tvg-name="The Immigrant (1917)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/27460cd4797387afd3a0.png" author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Immigrant_%281917%29.webm" group-title="Filmes" tvg-type="movie",The Immigrant (1917) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0008133.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/8/8d/The_Immigrant_%281917%29.webm
-#EXTINF:-1 tvg-name="The Last Command (1928)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/7b7fb373c7b2efaedb2e.png" author="Josef von Sternberg" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Last_Command_%281928%29.webm" group-title="Filmes" tvg-type="movie",The Last Command (1928) [Legenda descritiva PT-BR]
-#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019071.pt-BR.srt
-https://upload.wikimedia.org/wikipedia/commons/3/33/The_Last_Command_%281928%29.webm
-#EXTINF:-1 tvg-name="The Little Minister (1921)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/008babd5adc0ce845ea1.png" author="Penrhyn Stanlaws, Paramount Pictures" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Little_Minister_%281921%29.webm" group-title="Filmes" tvg-type="movie",The Little Minister (1921) [Legenda automática PT-BR]
-#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012398.pt-BR.srt
-https://upload.wikimedia.org/wikipedia/commons/6/69/The_Little_Minister_%281921%29.webm
 #EXTINF:-1 tvg-name="The Lost World (1925)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/8c5f3214ad5a8d269f3e.png" author="Harry O. Hoyt" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Lost_World_%281925%29.webm" group-title="Filmes" tvg-type="movie",The Lost World (1925) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0016039.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/2/2e/The_Lost_World_%281925%29.webm
