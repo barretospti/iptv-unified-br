@@ -1,25 +1,25 @@
 {
-  "updated_utc": "2026-12-18T12:53:37.278664+00:00",
+  "updated_utc": "2026-12-18T14:30:32.618128+00:00",
   "counts": {
-    "playlist": 515,
-    "brasil": 386,
-    "portugues": 515,
+    "playlist": 512,
+    "brasil": 383,
+    "portugues": 512,
     "esportes": 13,
     "lutas": 3,
     "futebol": 4,
-    "cinema": 31,
+    "cinema": 32,
     "monitorados-respondendo": 17,
-    "verificados": 409,
-    "brasil-verificados": 359,
+    "verificados": 408,
+    "brasil-verificados": 356,
     "filmes-pt": 96,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
     "filmes": 96,
-    "canais-filmes": 36,
+    "canais-filmes": 37,
     "filmes-vod": 96,
     "vod-legendado-externo": 125,
-    "vod-ptbr-verificados": 46,
+    "vod-ptbr-verificados": 48,
     "series": 32,
     "canais-series": 64,
     "series-vod": 32,
@@ -29,19 +29,19 @@
     "legendas_externas": 125,
     "grupos_principais": 7,
     "vod_total": 128,
-    "canais_lineares": 387,
+    "canais_lineares": 384,
     "grupos": {
-      "TV ao vivo": 239,
+      "TV ao vivo": 235,
       "Esportes": 13,
-      "Canais de filmes": 36,
+      "Canais de filmes": 37,
       "Canais de séries": 64,
       "Infantil": 35,
       "Filmes": 96,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 409,
+    "resposta_confirmada_playlist": 408,
     "pluto_br": 181,
-    "runtime_br": 11,
+    "runtime_br": 10,
     "kenan_kel": 1
   },
   "sources": [
@@ -124,12 +124,12 @@
     {
       "source": "doubo-br",
       "state": "fresh",
-      "entries": 30
+      "entries": 27
     },
     {
       "source": "nexus-br",
       "state": "fresh",
-      "entries": 240
+      "entries": 236
     },
     {
       "source": "iptv-org-br",
@@ -179,7 +179,7 @@
     {
       "source": "nexus-online",
       "state": "fresh",
-      "entries": 7661
+      "entries": 7722
     },
     {
       "source": "free-tv",
@@ -235,26 +235,26 @@
     }
   ],
   "dedup": {
-    "importadas": 37739,
+    "importadas": 37793,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1265,
-    "fora_escopo_previo": 29038,
+    "duplicadas_removidas": 1258,
+    "fora_escopo_previo": 29102,
     "falhas_persistentes": 342,
     "excluidas_por_escopo_idioma": 6552,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 5,
-    "testados_cache": 3384,
+    "testados_nesta_execucao": 53,
+    "testados_cache": 3387,
     "commons_pausa_segundos": 1,
-    "responderam": 2919,
+    "responderam": 2924,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
     "links_confirmados": 141,
-    "itens_consultados": 4556
+    "itens_consultados": 4636
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -301,15 +301,15 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 11,
+      "movie": 13,
       "series": 0
     },
     "faltam": {
-      "movie": 39,
+      "movie": 37,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 40,
+      "movie": 42,
       "series": 0
     },
     "novos_titulos": [
@@ -367,11 +367,21 @@
         "titulo": "The Little Minister (1921)",
         "tipo": "movie",
         "primeira_data": "2026-12-18"
+      },
+      {
+        "titulo": "The Most Dangerous Game (1932)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-18"
+      },
+      {
+        "titulo": "The Navigator (1924)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-18"
       }
     ],
     "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
   },
-  "upstream_checked_entries": 174,
+  "upstream_checked_entries": 170,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
   "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz",
   "epg_brasil_alternativo": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"

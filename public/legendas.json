@@ -460,6 +460,26 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Little_Minister_%281921%29.webm"
   },
   {
+    "titulo": "The Most Dangerous Game (1932)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/c/c8/The_Most_Dangerous_Game_%281932%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0023238.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Most_Dangerous_Game_%281932%29.webm"
+  },
+  {
+    "titulo": "The Navigator (1924)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Navigator_%281924%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015163.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Navigator_%281924%29.webm"
+  },
+  {
     "titulo": "096 - SCP Short Film",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/2/2f/096_-_SCP_Short_Film.webm",
@@ -1078,26 +1098,6 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Lost_World_%281925%29.webm"
-  },
-  {
-    "titulo": "The Most Dangerous Game (1932)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/c/c8/The_Most_Dangerous_Game_%281932%29.webm",
-    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0023238.pt-BR.srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Most_Dangerous_Game_%281932%29.webm"
-  },
-  {
-    "titulo": "The Navigator (1924)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Navigator_%281924%29.webm",
-    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015163.pt-BR.srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Navigator_%281924%29.webm"
   },
   {
     "titulo": "The Penalty (1920)",

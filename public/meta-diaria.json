@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 11,
+    "movie": 13,
     "series": 0
   },
   "faltam": {
-    "movie": 39,
+    "movie": 37,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 40,
+    "movie": 42,
     "series": 0
   },
   "novos_titulos": [
@@ -69,6 +69,16 @@
     },
     {
       "titulo": "The Little Minister (1921)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    {
+      "titulo": "The Most Dangerous Game (1932)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    {
+      "titulo": "The Navigator (1924)",
       "tipo": "movie",
       "primeira_data": "2026-12-18"
     }
@@ -291,6 +301,16 @@
     },
     "movie:the little minister:1921": {
       "titulo": "The Little Minister (1921)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    "movie:the most dangerous game:1932": {
+      "titulo": "The Most Dangerous Game (1932)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    "movie:the navigator:1924": {
+      "titulo": "The Navigator (1924)",
       "tipo": "movie",
       "primeira_data": "2026-12-18"
     }
