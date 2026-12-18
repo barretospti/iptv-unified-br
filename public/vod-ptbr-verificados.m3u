@@ -1,4 +1,7 @@
 #EXTM3U x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz"
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:A_Dog%27s_Life_%281918%29.webm" group-title="Filmes" tvg-type="movie",A Dog's Life (1918) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0009018.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/c/ce/A_Dog%27s_Life_%281918%29.webm
 #EXTINF:-1 author="Clyde Bruckman / Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_General_%281926%29.webm" group-title="Filmes" tvg-type="movie",A General (1926) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017925.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/e/ee/The_General_%281926%29.webm
@@ -26,6 +29,9 @@ https://upload.wikimedia.org/wikipedia/commons/9/98/CUTE_DUDES_-_1_-_Valentine%2
 #EXTINF:-1 author="Edgar G. Ulmer" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Detour_%281945%29_by_Edgar_G._Ulmer.webm" group-title="Filmes" tvg-type="movie",Detour (1945) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0037638.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/b/b7/Detour_%281945%29_by_Edgar_G._Ulmer.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Easy_Street_%281917%29.webm" group-title="Filmes" tvg-type="movie",Easy Street (1917) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007880.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/0/01/Easy_Street_%281917%29.webm
 #EXTINF:-1 author="John Cromwell" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Of_Human_Bondage_%281934%29.webm" group-title="Filmes" tvg-type="movie",Escravos do Desejo (1934) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0025586.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/d/df/Of_Human_Bondage_%281934%29.webm

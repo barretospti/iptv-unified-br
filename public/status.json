@@ -1,34 +1,34 @@
 {
-  "updated_utc": "2026-12-18T05:30:55.954893+00:00",
+  "updated_utc": "2026-12-18T08:19:58.708094+00:00",
   "counts": {
-    "playlist": 500,
+    "playlist": 509,
     "brasil": 386,
-    "portugues": 500,
+    "portugues": 509,
     "esportes": 13,
     "lutas": 3,
     "futebol": 4,
     "cinema": 31,
     "monitorados-respondendo": 17,
     "verificados": 408,
-    "brasil-verificados": 367,
-    "filmes-pt": 81,
+    "brasil-verificados": 365,
+    "filmes-pt": 90,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 81,
+    "filmes": 90,
     "canais-filmes": 36,
-    "filmes-vod": 81,
-    "vod-legendado-externo": 110,
-    "vod-ptbr-verificados": 37,
+    "filmes-vod": 90,
+    "vod-legendado-externo": 119,
+    "vod-ptbr-verificados": 39,
     "series": 32,
     "canais-series": 64,
     "series-vod": 32,
     "infantil": 35,
     "internacional": 0,
     "radios": 0,
-    "legendas_externas": 110,
+    "legendas_externas": 119,
     "grupos_principais": 7,
-    "vod_total": 113,
+    "vod_total": 122,
     "canais_lineares": 387,
     "grupos": {
       "TV ao vivo": 239,
@@ -36,7 +36,7 @@
       "Canais de filmes": 36,
       "Canais de séries": 64,
       "Infantil": 35,
-      "Filmes": 81,
+      "Filmes": 90,
       "Séries": 32
     },
     "resposta_confirmada_playlist": 408,
@@ -169,7 +169,7 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4397
+      "entries": 4400
     },
     {
       "source": "doubo-world",
@@ -230,31 +230,31 @@
     {
       "source": "commons-ptbr",
       "state": "curated",
-      "entries": 128,
-      "tracks": 125
+      "entries": 137,
+      "tracks": 134
     }
   ],
   "dedup": {
-    "importadas": 37719,
+    "importadas": 37731,
     "excluidas_por_filtro": 0,
     "duplicadas_removidas": 1268,
-    "fora_escopo_previo": 29030,
+    "fora_escopo_previo": 29033,
     "falhas_persistentes": 342,
     "excluidas_por_escopo_idioma": 6552,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 12,
-    "testados_cache": 3365,
+    "testados_nesta_execucao": 47,
+    "testados_cache": 3369,
     "commons_pausa_segundos": 1,
-    "responderam": 2913,
+    "responderam": 2914,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
-    "links_confirmados": 126,
-    "itens_consultados": 4156
+    "links_confirmados": 135,
+    "itens_consultados": 4236
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -301,15 +301,15 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 2,
+      "movie": 4,
       "series": 0
     },
     "faltam": {
-      "movie": 48,
+      "movie": 46,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 31,
+      "movie": 33,
       "series": 0
     },
     "novos_titulos": [
@@ -320,6 +320,16 @@
       },
       {
         "titulo": "The Crowd (1928)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-18"
+      },
+      {
+        "titulo": "A Dog's Life (1918)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-18"
+      },
+      {
+        "titulo": "Easy Street (1917)",
         "tipo": "movie",
         "primeira_data": "2026-12-18"
       }

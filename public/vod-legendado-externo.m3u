@@ -1,4 +1,7 @@
 #EXTM3U x-tvg-url="https://dearbulut.github.io/iptv/epg/guide.xml.gz"
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:A_Dog%27s_Life_%281918%29.webm" group-title="Filmes" tvg-type="movie",A Dog's Life (1918) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0009018.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/c/ce/A_Dog%27s_Life_%281918%29.webm
 #EXTINF:-1 author="Clyde Bruckman / Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_General_%281926%29.webm" group-title="Filmes" tvg-type="movie",A General (1926) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017925.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/e/ee/The_General_%281926%29.webm
@@ -26,6 +29,9 @@ https://upload.wikimedia.org/wikipedia/commons/9/98/CUTE_DUDES_-_1_-_Valentine%2
 #EXTINF:-1 author="Edgar G. Ulmer" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Detour_%281945%29_by_Edgar_G._Ulmer.webm" group-title="Filmes" tvg-type="movie",Detour (1945) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0037638.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/b/b7/Detour_%281945%29_by_Edgar_G._Ulmer.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Easy_Street_%281917%29.webm" group-title="Filmes" tvg-type="movie",Easy Street (1917) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007880.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/0/01/Easy_Street_%281917%29.webm
 #EXTINF:-1 author="John Cromwell" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Of_Human_Bondage_%281934%29.webm" group-title="Filmes" tvg-type="movie",Escravos do Desejo (1934) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0025586.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/d/df/Of_Human_Bondage_%281934%29.webm
@@ -242,6 +248,9 @@ https://upload.wikimedia.org/wikipedia/commons/d/d3/Orphans_of_the_Storm_%281921
 #EXTINF:-1 author="Robert Wiene" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Orlacs_H%C3%A4nde_%281924%29.webm" group-title="Filmes" tvg-type="movie",Orlacs Hände (1924) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015202.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/f/f7/Orlacs_H%C3%A4nde_%281924%29.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Pay_Day_%281922%29.webm" group-title="Filmes" tvg-type="movie",Pay Day (1922) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0013486.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/9/96/Pay_Day_%281922%29.webm
 #EXTINF:-1 author="Sohrab Modi" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Prithvi_Vallabh_%281943%29.webm" group-title="Filmes" tvg-type="movie",Prithvi Vallabh (1943) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0243505.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/2/28/Prithvi_Vallabh_%281943%29.webm
@@ -269,6 +278,12 @@ https://upload.wikimedia.org/wikipedia/commons/b/bc/Spooky_Month_5_-_Tender_Trea
 #EXTINF:-1 author="Andy Goralczyk / Blender Foundation" license="https://creativecommons.org/licenses/by/4.0" source-url="https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm" group-title="Filmes" tvg-type="movie",Spring [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASpring+-+Blender+Open+Movie.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Adventurer_%281917%29.webm" group-title="Filmes" tvg-type="movie",The Adventurer (1917) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007613.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Adventurer_%281917%29.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Cure_%281917%29.webm" group-title="Filmes" tvg-type="movie",The Cure (1917) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007832.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Cure_%281917%29.webm
 #EXTINF:-1 author="Josef von Sternberg" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Docks_of_New_York_%281928%29.webm" group-title="Filmes" tvg-type="movie",The Docks of New York (1928) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018839.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/7/75/The_Docks_of_New_York_%281928%29.webm
@@ -284,6 +299,12 @@ https://upload.wikimedia.org/wikipedia/commons/d/df/The_Goat_%281921%29_by_Buste
 #EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_High_Sign_%28Edward_F._Cline_and_Buster_Keaton%2C_1921%29.webm" group-title="Filmes" tvg-type="movie",The High Sign (1921) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012278.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/d/db/The_High_Sign_%28Edward_F._Cline_and_Buster_Keaton%2C_1921%29.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Idle_Class_%281921%29.webm" group-title="Filmes" tvg-type="movie",The Idle Class (1921) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012304.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/b/b0/The_Idle_Class_%281921%29.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Immigrant_%281917%29.webm" group-title="Filmes" tvg-type="movie",The Immigrant (1917) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0008133.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/8/8d/The_Immigrant_%281917%29.webm
 #EXTINF:-1 author="Josef von Sternberg" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Last_Command_%281928%29.webm" group-title="Filmes" tvg-type="movie",The Last Command (1928) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019071.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/3/33/The_Last_Command_%281928%29.webm
@@ -299,9 +320,15 @@ https://upload.wikimedia.org/wikipedia/commons/4/42/The_Navigator_%281924%29.web
 #EXTINF:-1 author="Wallace Worsley" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Penalty_%28Wallace_Worsley%2C_1920%29.webm" group-title="Filmes" tvg-type="movie",The Penalty (1920) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011565.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/d/df/The_Penalty_%28Wallace_Worsley%2C_1920%29.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Pilgrim_%281923%29.webm" group-title="Filmes" tvg-type="movie",The Pilgrim (1923) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0014358.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/7/70/The_Pilgrim_%281923%29.webm
 #EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Play_House_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm" group-title="Filmes" tvg-type="movie",The Play House (1921) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012570.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/9/94/The_Play_House_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Rink_%281916%29.webm" group-title="Filmes" tvg-type="movie",The Rink (1916) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007264.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/3/31/The_Rink_%281916%29.webm
 #EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Scarecrow_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm" group-title="Filmes" tvg-type="movie",The Scarecrow (1920) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011656.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Scarecrow_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm

@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 2,
+    "movie": 4,
     "series": 0
   },
   "faltam": {
-    "movie": 48,
+    "movie": 46,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 31,
+    "movie": 33,
     "series": 0
   },
   "novos_titulos": [
@@ -24,6 +24,16 @@
     },
     {
       "titulo": "The Crowd (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    {
+      "titulo": "A Dog's Life (1918)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    {
+      "titulo": "Easy Street (1917)",
       "tipo": "movie",
       "primeira_data": "2026-12-18"
     }
@@ -201,6 +211,16 @@
     },
     "movie:the crowd:1928": {
       "titulo": "The Crowd (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    "movie:a dog s life:1918": {
+      "titulo": "A Dog's Life (1918)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    "movie:easy street:1917": {
+      "titulo": "Easy Street (1917)",
       "tipo": "movie",
       "primeira_data": "2026-12-18"
     }

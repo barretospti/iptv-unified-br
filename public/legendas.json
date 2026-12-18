@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "A Dog's Life (1918)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/c/ce/A_Dog%27s_Life_%281918%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0009018.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:A_Dog%27s_Life_%281918%29.webm"
+  },
+  {
     "titulo": "A General (1926)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/e/ee/The_General_%281926%29.webm",
@@ -88,6 +98,16 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Detour_%281945%29_by_Edgar_G._Ulmer.webm"
+  },
+  {
+    "titulo": "Easy Street (1917)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/0/01/Easy_Street_%281917%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007880.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Easy_Street_%281917%29.webm"
   },
   {
     "titulo": "Escravos do Desejo (1934)",
@@ -810,6 +830,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Orlacs_H%C3%A4nde_%281924%29.webm"
   },
   {
+    "titulo": "Pay Day (1922)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pay_Day_%281922%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0013486.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Pay_Day_%281922%29.webm"
+  },
+  {
     "titulo": "Prithvi Vallabh (1943)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/2/28/Prithvi_Vallabh_%281943%29.webm",
@@ -900,6 +930,26 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm"
   },
   {
+    "titulo": "The Adventurer (1917)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Adventurer_%281917%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007613.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Adventurer_%281917%29.webm"
+  },
+  {
+    "titulo": "The Cure (1917)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Cure_%281917%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007832.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Cure_%281917%29.webm"
+  },
+  {
     "titulo": "The Docks of New York (1928)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/7/75/The_Docks_of_New_York_%281928%29.webm",
@@ -948,6 +998,26 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_High_Sign_%28Edward_F._Cline_and_Buster_Keaton%2C_1921%29.webm"
+  },
+  {
+    "titulo": "The Idle Class (1921)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_Idle_Class_%281921%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012304.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Idle_Class_%281921%29.webm"
+  },
+  {
+    "titulo": "The Immigrant (1917)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/8/8d/The_Immigrant_%281917%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0008133.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Immigrant_%281917%29.webm"
   },
   {
     "titulo": "The Last Command (1928)",
@@ -1000,6 +1070,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Penalty_%28Wallace_Worsley%2C_1920%29.webm"
   },
   {
+    "titulo": "The Pilgrim (1923)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/7/70/The_Pilgrim_%281923%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0014358.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Pilgrim_%281923%29.webm"
+  },
+  {
     "titulo": "The Play House (1921)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/9/94/The_Play_House_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm",
@@ -1008,6 +1088,16 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Play_House_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm"
+  },
+  {
+    "titulo": "The Rink (1916)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/3/31/The_Rink_%281916%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007264.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Rink_%281916%29.webm"
   },
   {
     "titulo": "The Scarecrow (1920)",

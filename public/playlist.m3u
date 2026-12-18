@@ -155,8 +155,6 @@ https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8
 https://jmp2.uk/plu-63eba66da8b2270008436b10.m3u8
 #EXTINF:-1 channel-id="6932decb96b4427d18426909" tvg-id="6932decb96b4427d18426909" tvg-chno="1145" tvg-name="Caras TV" tvg-logo="https://images.pluto.tv/channels/6932decb96b4427d18426909/colorLogoPNG_1785419506850.png" group-title="TV ao vivo",Caras TV
 https://jmp2.uk/plu-6932decb96b4427d18426909.m3u8
-#EXTINF:-1 tvg-id="FashionTV.br" tvg-logo="https://i.imgur.com/cZWKyuM.png" tvg-quality="720p" group-title="TV ao vivo",FashionTV
-https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8
 #EXTINF:-1 channel-id="67603668f433320008760af1" tvg-id="67603668f433320008760af1" tvg-chno="1181" tvg-name="Homeful" tvg-logo="https://images.pluto.tv/channels/67603668f433320008760af1/colorLogoPNG.png" group-title="TV ao vivo",Homeful
 https://jmp2.uk/plu-67603668f433320008760af1.m3u8
 #EXTINF:-1 channel-id="61099df8cee03b00074b2ecf" tvg-id="61099df8cee03b00074b2ecf" tvg-chno="1225" tvg-name="O Encantador de Cães" tvg-logo="https://images.pluto.tv/channels/61099df8cee03b00074b2ecf/colorLogoPNG.png" group-title="TV ao vivo",O Encantador de Cães
@@ -269,8 +267,6 @@ https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 #EXTINF:-1 tvg-id="Band.br" tvg-logo="https://i.imgur.com/1r5T6Pw.png" tvg-quality="720p" group-title="TV ao vivo",Band
 https://streaming.sattvgo.com.br/BAND_HD/playlist.m3u8
-#EXTINF:-1 tvg-id="BandRS.br" tvg-logo="https://i.imgur.com/qgYBM8k.png" tvg-quality="720p" group-title="TV ao vivo",Band RS
-https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="BoasNovas.br" tvg-logo="https://i.imgur.com/ZqhizdP.png" tvg-quality="1080p" group-title="TV ao vivo",Boas Novas
 https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal25Jundiai.br" tvg-logo="https://i.imgur.com/7igGMwH.png" tvg-quality="404p" group-title="TV ao vivo",Canal 25 Jundiai
@@ -742,6 +738,8 @@ https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
 http://flash1.crossdigital.com.br/2063/2063/playlist.m3u8
 #EXTINF:-1 tvg-id="Blitstv.br" tvg-chno="656" tvg-name="Blitstv" tvg-logo="https://i.imgur.com/FO4QTRf.jpeg" tvg-country="BR" tvg-language="por" nexus-score="6" group-title="TV ao vivo",Blitstv
 https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8
+#EXTINF:-1 tvg-id="FashionTV.br" tvg-logo="https://i.imgur.com/cZWKyuM.png" tvg-quality="720p" group-title="TV ao vivo",FashionTV
+https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="CulturaPara.br" tvg-chno="694" tvg-name="Cultura Para" tvg-logo="https://i.imgur.com/5jPEI5c.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="TV ao vivo",Cultura Para (720p)
 http://170.84.165.204/CANAL_21_HD/index.m3u8
 #EXTINF:-1 tvg-id="MKKWebTV.br" tvg-chno="730" tvg-name="MKK Web TV" tvg-logo="https://i.imgur.com/A8Yhtid.png" tvg-country="BR" tvg-language="por" nexus-score="0" group-title="TV ao vivo",MKK Web TV (720p)
@@ -760,6 +758,8 @@ https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/pla
 https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8
 #EXTINF:-1 tvg-id="TVShowFortaleza.br" tvg-chno="879" tvg-name="TV Show Fortaleza" tvg-logo="https://static.wixstatic.com/media/9af6b8_e963e864c8fb40d3954f5c1c8cab1b40~mv2.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="TV ao vivo",TV Show Fortaleza (720p)
 https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8
+#EXTINF:-1 tvg-id="BandRS.br" tvg-logo="https://i.imgur.com/qgYBM8k.png" tvg-quality="720p" group-title="TV ao vivo",Band RS
+https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="SBTNovaMutum.br" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/d/d0/Logotipo_do_SBT_Nova_Mutum.png" tvg-quality="818p" group-title="TV ao vivo",SBT Nova Mutum
 https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAssembleiaPiaui.br" tvg-chno="817" tvg-name="TV Assembleia Piaui" tvg-logo="https://i.imgur.com/eMguSjM.png" tvg-country="BR" tvg-language="por" nexus-score="100" group-title="TV ao vivo",TV Assembleia Piaui
@@ -783,6 +783,9 @@ https://commons.wikimedia.org/wiki/Special:FilePath/Fantasma_Por_Acaso_%28Filme_
 #EXTINF:-1 tvg-id="LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-name="Limite (1931)" tvg-logo="https://archive.org/services/img/LimiteMrioPeixoto1931RioDeJaneiroDrama" tvg-language="pt/silent" group-title="Filmes" tvg-type="movie",Limite (1931)
 #EXTGRP:Filmes | Patrimônio do Cinema Brasileiro
 https://archive.org/download/LimiteMrioPeixoto1931RioDeJaneiroDrama/Limite%20%28M%C3%A1rio%20Peixoto%2C%201931%2C%20Rio%20de%20Janeiro%2C%20Drama%29.mp4
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:A_Dog%27s_Life_%281918%29.webm" group-title="Filmes" tvg-type="movie",A Dog's Life (1918) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0009018.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/c/ce/A_Dog%27s_Life_%281918%29.webm
 #EXTINF:-1 author="Clyde Bruckman / Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_General_%281926%29.webm" group-title="Filmes" tvg-type="movie",A General (1926) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017925.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/e/ee/The_General_%281926%29.webm
@@ -810,6 +813,9 @@ https://upload.wikimedia.org/wikipedia/commons/9/98/CUTE_DUDES_-_1_-_Valentine%2
 #EXTINF:-1 author="Edgar G. Ulmer" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Detour_%281945%29_by_Edgar_G._Ulmer.webm" group-title="Filmes" tvg-type="movie",Detour (1945) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0037638.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/b/b7/Detour_%281945%29_by_Edgar_G._Ulmer.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Easy_Street_%281917%29.webm" group-title="Filmes" tvg-type="movie",Easy Street (1917) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007880.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/0/01/Easy_Street_%281917%29.webm
 #EXTINF:-1 author="John Cromwell" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Of_Human_Bondage_%281934%29.webm" group-title="Filmes" tvg-type="movie",Escravos do Desejo (1934) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0025586.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/d/df/Of_Human_Bondage_%281934%29.webm
@@ -1026,6 +1032,9 @@ https://upload.wikimedia.org/wikipedia/commons/d/d3/Orphans_of_the_Storm_%281921
 #EXTINF:-1 author="Robert Wiene" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Orlacs_H%C3%A4nde_%281924%29.webm" group-title="Filmes" tvg-type="movie",Orlacs Hände (1924) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015202.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/f/f7/Orlacs_H%C3%A4nde_%281924%29.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Pay_Day_%281922%29.webm" group-title="Filmes" tvg-type="movie",Pay Day (1922) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0013486.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/9/96/Pay_Day_%281922%29.webm
 #EXTINF:-1 author="Sohrab Modi" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Prithvi_Vallabh_%281943%29.webm" group-title="Filmes" tvg-type="movie",Prithvi Vallabh (1943) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0243505.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/2/28/Prithvi_Vallabh_%281943%29.webm
@@ -1053,6 +1062,12 @@ https://upload.wikimedia.org/wikipedia/commons/b/bc/Spooky_Month_5_-_Tender_Trea
 #EXTINF:-1 author="Andy Goralczyk / Blender Foundation" license="https://creativecommons.org/licenses/by/4.0" source-url="https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm" group-title="Filmes" tvg-type="movie",Spring [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASpring+-+Blender+Open+Movie.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Adventurer_%281917%29.webm" group-title="Filmes" tvg-type="movie",The Adventurer (1917) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007613.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Adventurer_%281917%29.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Cure_%281917%29.webm" group-title="Filmes" tvg-type="movie",The Cure (1917) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007832.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Cure_%281917%29.webm
 #EXTINF:-1 author="Josef von Sternberg" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Docks_of_New_York_%281928%29.webm" group-title="Filmes" tvg-type="movie",The Docks of New York (1928) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018839.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/7/75/The_Docks_of_New_York_%281928%29.webm
@@ -1068,6 +1083,12 @@ https://upload.wikimedia.org/wikipedia/commons/d/df/The_Goat_%281921%29_by_Buste
 #EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_High_Sign_%28Edward_F._Cline_and_Buster_Keaton%2C_1921%29.webm" group-title="Filmes" tvg-type="movie",The High Sign (1921) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012278.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/d/db/The_High_Sign_%28Edward_F._Cline_and_Buster_Keaton%2C_1921%29.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Idle_Class_%281921%29.webm" group-title="Filmes" tvg-type="movie",The Idle Class (1921) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012304.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/b/b0/The_Idle_Class_%281921%29.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Immigrant_%281917%29.webm" group-title="Filmes" tvg-type="movie",The Immigrant (1917) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0008133.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/8/8d/The_Immigrant_%281917%29.webm
 #EXTINF:-1 author="Josef von Sternberg" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Last_Command_%281928%29.webm" group-title="Filmes" tvg-type="movie",The Last Command (1928) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019071.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/3/33/The_Last_Command_%281928%29.webm
@@ -1083,9 +1104,15 @@ https://upload.wikimedia.org/wikipedia/commons/4/42/The_Navigator_%281924%29.web
 #EXTINF:-1 author="Wallace Worsley" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Penalty_%28Wallace_Worsley%2C_1920%29.webm" group-title="Filmes" tvg-type="movie",The Penalty (1920) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011565.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/d/df/The_Penalty_%28Wallace_Worsley%2C_1920%29.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Pilgrim_%281923%29.webm" group-title="Filmes" tvg-type="movie",The Pilgrim (1923) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0014358.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/7/70/The_Pilgrim_%281923%29.webm
 #EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Play_House_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm" group-title="Filmes" tvg-type="movie",The Play House (1921) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0012570.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/9/94/The_Play_House_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm
+#EXTINF:-1 author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Rink_%281916%29.webm" group-title="Filmes" tvg-type="movie",The Rink (1916) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007264.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/3/31/The_Rink_%281916%29.webm
 #EXTINF:-1 author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Scarecrow_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm" group-title="Filmes" tvg-type="movie",The Scarecrow (1920) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011656.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Scarecrow_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm
