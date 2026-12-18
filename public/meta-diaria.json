@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 5,
+    "movie": 7,
     "series": 0
   },
   "faltam": {
-    "movie": 45,
+    "movie": 43,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 34,
+    "movie": 36,
     "series": 0
   },
   "novos_titulos": [
@@ -39,6 +39,16 @@
     },
     {
       "titulo": "The Adventurer (1917)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    {
+      "titulo": "Speedy (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    {
+      "titulo": "The Black Pirate (1926)",
       "tipo": "movie",
       "primeira_data": "2026-12-18"
     }
@@ -231,6 +241,16 @@
     },
     "movie:the adventurer:1917": {
       "titulo": "The Adventurer (1917)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    "movie:speedy:1928": {
+      "titulo": "Speedy (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-18"
+    },
+    "movie:the black pirate:1926": {
+      "titulo": "The Black Pirate (1926)",
       "tipo": "movie",
       "primeira_data": "2026-12-18"
     }

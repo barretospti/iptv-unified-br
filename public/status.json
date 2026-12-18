@@ -1,34 +1,34 @@
 {
-  "updated_utc": "2026-12-18T08:24:10.072404+00:00",
+  "updated_utc": "2026-12-18T11:27:15.562226+00:00",
   "counts": {
-    "playlist": 510,
+    "playlist": 515,
     "brasil": 386,
-    "portugues": 510,
+    "portugues": 515,
     "esportes": 13,
     "lutas": 3,
     "futebol": 4,
     "cinema": 31,
-    "monitorados-respondendo": 17,
-    "verificados": 409,
-    "brasil-verificados": 365,
-    "filmes-pt": 91,
+    "monitorados-respondendo": 14,
+    "verificados": 405,
+    "brasil-verificados": 359,
+    "filmes-pt": 96,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
-    "filmes": 91,
+    "filmes": 96,
     "canais-filmes": 36,
-    "filmes-vod": 91,
-    "vod-legendado-externo": 120,
-    "vod-ptbr-verificados": 40,
+    "filmes-vod": 96,
+    "vod-legendado-externo": 125,
+    "vod-ptbr-verificados": 42,
     "series": 32,
     "canais-series": 64,
     "series-vod": 32,
     "infantil": 35,
     "internacional": 0,
     "radios": 0,
-    "legendas_externas": 120,
+    "legendas_externas": 125,
     "grupos_principais": 7,
-    "vod_total": 123,
+    "vod_total": 128,
     "canais_lineares": 387,
     "grupos": {
       "TV ao vivo": 239,
@@ -36,10 +36,10 @@
       "Canais de filmes": 36,
       "Canais de séries": 64,
       "Infantil": 35,
-      "Filmes": 91,
+      "Filmes": 96,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 409,
+    "resposta_confirmada_playlist": 405,
     "pluto_br": 181,
     "runtime_br": 11,
     "kenan_kel": 1
@@ -83,7 +83,7 @@
     {
       "source": "doubo-cinema",
       "state": "fresh",
-      "entries": 136
+      "entries": 140
     },
     {
       "source": "doubo-esportes",
@@ -124,7 +124,7 @@
     {
       "source": "doubo-br",
       "state": "fresh",
-      "entries": 30
+      "entries": 27
     },
     {
       "source": "nexus-br",
@@ -169,12 +169,12 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4400
+      "entries": 4405
     },
     {
       "source": "doubo-world",
       "state": "fresh",
-      "entries": 3976
+      "entries": 3969
     },
     {
       "source": "nexus-online",
@@ -219,7 +219,7 @@
     },
     {
       "source": "nexus-licensed-vod",
-      "state": "cached_daily",
+      "state": "fresh",
       "entries": 4669
     },
     {
@@ -230,31 +230,31 @@
     {
       "source": "commons-ptbr",
       "state": "curated",
-      "entries": 138,
-      "tracks": 135
+      "entries": 143,
+      "tracks": 140
     }
   ],
   "dedup": {
-    "importadas": 37732,
+    "importadas": 37736,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1268,
-    "fora_escopo_previo": 29033,
+    "duplicadas_removidas": 1262,
+    "fora_escopo_previo": 29038,
     "falhas_persistentes": 342,
     "excluidas_por_escopo_idioma": 6552,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 4,
-    "testados_cache": 3373,
+    "testados_nesta_execucao": 420,
+    "testados_cache": 3376,
     "commons_pausa_segundos": 1,
-    "responderam": 2917,
+    "responderam": 2913,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
-    "links_confirmados": 136,
-    "itens_consultados": 4316
+    "links_confirmados": 141,
+    "itens_consultados": 4396
   },
   "opensubtitles": {
     "prioridades_pessoais": {
@@ -301,15 +301,15 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 5,
+      "movie": 7,
       "series": 0
     },
     "faltam": {
-      "movie": 45,
+      "movie": 43,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 34,
+      "movie": 36,
       "series": 0
     },
     "novos_titulos": [
@@ -335,6 +335,16 @@
       },
       {
         "titulo": "The Adventurer (1917)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-18"
+      },
+      {
+        "titulo": "Speedy (1928)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-18"
+      },
+      {
+        "titulo": "The Black Pirate (1926)",
         "tipo": "movie",
         "primeira_data": "2026-12-18"
       }

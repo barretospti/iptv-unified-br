@@ -234,7 +234,7 @@
       {
         "titulo": "Runtime Ação",
         "fonte": "runtime-br",
-        "checagem": "manifesto_hls"
+        "checagem": "indisponivel_no_servidor: HTTP Error 400: Bad Request"
       }
     ]
   },
@@ -246,7 +246,7 @@
       {
         "titulo": "Runtime Comédia",
         "fonte": "runtime-br",
-        "checagem": "manifesto_hls"
+        "checagem": "indisponivel_no_servidor: HTTP Error 400: Bad Request"
       }
     ]
   },
@@ -269,7 +269,7 @@
       {
         "titulo": "Moviesphere Brazil",
         "fonte": "runtime-br",
-        "checagem": "manifesto_hls"
+        "checagem": "indisponivel_no_servidor: HTTP Error 400: Bad Request"
       }
     ]
   },
