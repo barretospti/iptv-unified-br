@@ -265,3 +265,7 @@ Em A Princesa das Ostras, a tradução acompanha os 185 letreiros. A última mar
 ## Gertie the Dinosaur (1914)
 
 [Filme de Winsor McCay no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Winsor_McCay_%281914%29Gertie_the_Dinosaur.webm), edição de 17min42s. Cópia muda com letreiros em inglês adaptados para PT-BR. Versão com prólogo e epílogo ao vivo. Restauração de 2002 da Cinemateca do Québec e dos Arquivos Nacionais do Canadá, identificada como domínio público no Commons. A [legenda descritiva PT-BR](commons-tt0004008.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada três segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.
+
+## Chess Fever (1925)
+
+[Filme de Vsevolod Pudovkin e Nikolai Shpikovsky no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chess_Fever_%281925%29.webm), edição de 20min00s. Cópia muda com letreiros em russo adaptados para PT-BR. A [legenda descritiva PT-BR](commons-tt0015673.pt-BR.srt) foi criada com IA a partir de amostras do vídeo a cada seis segundos. Os tempos são aproximados. As ações descritas entre colchetes não representam falas. Legenda sob CC BY-SA 4.0.

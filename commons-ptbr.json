@@ -1459,5 +1459,16 @@
     "intertitles": true,
     "translation": "commons-tt0004008",
     "descriptive_ptbr": true
+  },
+  {
+    "title": "Chess Fever (1925)",
+    "file": "Chess Fever (1925).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Chess_Fever_%281925%29.webm",
+    "author": "Vsevolod Pudovkin e Nikolai Shpikovsky",
+    "license": "Public domain",
+    "duration": 1200,
+    "intertitles": true,
+    "translation": "commons-tt0015673",
+    "descriptive_ptbr": true
   }
 ]
