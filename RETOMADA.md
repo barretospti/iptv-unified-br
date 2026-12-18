@@ -10,6 +10,18 @@ Em cada revisão, conferir [as pendências](public/revisao-filmes.json). Para fi
 
 Na busca de legendas, cada lote de 80 consultas comporta 56 filmes, 16 episódios de séries e 8 de mininovelas ou minisséries quando há candidatos suficientes. Redistribuir as vagas ociosas. A classificação usa as minisséries marcadas em series-alvo.json e os títulos de minisséries-alvo.json. Consultar os três grupos em cada rodada. Contabilizar a obra episódica uma única vez na meta de séries. Manter a busca em lote de todas as séries de `series-alvo.json` e a meta diária de 50 filmes.
 
+## 18/12/2026
+
+### Revisão de 02h12 de Brasília
+
+- De `1d62cb3` a `1607eb7`, entraram três filmes (78 para 81), zero séries e zero mininovelas ou minisséries. Mantidos 32 episódios. One Week e The Crowd passaram à lista verificada. The Navigator aguarda confirmação pelo servidor. Meta diária em 2/50 filmes e 0/50 séries distintas. A lista geral passou de 497 a 500 itens, dos quais 408 responderam, antes 406.
+- Filmes (70%). Em 18/12, conferi título, ano e nota nas bases [de títulos](https://datasets.imdbws.com/title.basics.tsv.gz) e [de notas do IMDb](https://datasets.imdbws.com/title.ratings.tsv.gz) para One Week (1920, tt0011541, 8,1), The Crowd (1928, tt0018806, 8,0) e The Navigator (1924, tt0015163, 7,5). Nenhum filme abaixo de 7,0 ou sem nota nas listas publicadas e nas duas filas. Sem novo vínculo seguro nas 18 pendências sem nota. Continuam excluídos nove filmes e 141 candidatos abaixo do corte.
+- Três originais do Commons marcados como domínio público responderam HTTP 206 localmente. Decodificação integral das versões de 240p sem áudio. The Navigator exibe crédito musical final, mas a cópia consultada só tem vídeo. Sem TimedText localizado, adaptei letreiros e descrevi ações em PT-BR com IA a partir de amostras a cada dois segundos. São 740 marcações com tempos aproximados, sem revisão humana integral ou teste em aparelho. Fontes e licenças no [registro das legendas](public/legendas-livres/README.md).
+- Nove pendentes anteriores responderam 206 localmente. The Docks of New York retornou 429 e as consultas de mídia ficaram suspensas pelos 600 segundos solicitados. O gerador agora guarda o prazo de Retry-After entre execuções e libera nova tentativa após o prazo. A publicação registrou um segundo restante de pausa no Commons.
+- Séries (20%). Atualizei 30 fontes. Incluí Hightown, Damages, American Crime Story, The Recruit e The Alienist na pesquisa. As quatro primeiras têm assinatura no Brasil e a última ficou sem oferta identificada. Minisséries e novelas (10%). Acrescentei The Dropout, The Act e Dexter New Blood por assinatura e três dramas curtos do ReelShort com capítulos pagos. Ofertas e links em [SERIES.md](SERIES.md). Nenhuma temporada completa nova com PT-BR e permissão para reprodução externa. Após a ampliação, buscar_series.py pesquisou 71 séries e 42 obras curtas ou limitadas em 36 arquivos. O único nome coincidente continua sendo um canal linear sem relação com a série Animal Kingdom.
+- Passaram 45 testes locais e a [execução do GitHub Actions](https://github.com/barretospti/iptv-unified-br/actions/runs/50232574203). Conferidas por versão e na main as quatro playlists públicas e 67 legendas com 30.930 marcações. OpenSubtitles registrou zero consultas.
+- Próxima etapa. Acompanhar The Navigator, The Docks of New York e os nove anteriores. Conferir edição, áudio, autorização e faixas de [The Thief of Bagdad](https://commons.wikimedia.org/wiki/File:The_Thief_of_Bagdad_(1924).webm) (1924, tt0015400, 7,7) e ampliar o lote de suspense e ficção científica. Repetir a atualização das fontes e a busca das 113 obras episódicas, com prioridade para temporadas completas externas.
+
 ## 17/12/2026
 
 ### Revisão de 23h13 de Brasília
