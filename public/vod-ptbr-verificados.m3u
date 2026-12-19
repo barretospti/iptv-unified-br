@@ -161,3 +161,9 @@ https://upload.wikimedia.org/wikipedia/commons/3/31/The_Rink_%281916%29.webm
 #EXTINF:-1 tvg-name="The Scarecrow (1920)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/5f4adf66ee29eb2d34cb.png" author="Buster Keaton e Edward F. Cline" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Scarecrow_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm" group-title="Filmes" tvg-type="movie",The Scarecrow (1920) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011656.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/c/ce/The_Scarecrow_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm
+#EXTINF:-1 tvg-name="The Unknown (1927)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/2b53d2ea68ae62979dad.png" author="Tod Browning" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Unknown_%281927%29.webm" group-title="Filmes" tvg-type="movie",The Unknown (1927) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018528.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/3/30/The_Unknown_%281927%29.webm
+#EXTINF:-1 tvg-name="There It Is (1928)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/84c568a98dfb2d075d5e.png" author="Charley Bowers e Harold L. Muller" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:There_It_Is_%281928%29.webm" group-title="Filmes" tvg-type="movie",There It Is (1928) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019466.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/3/3e/There_It_Is_%281928%29.webm

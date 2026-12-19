@@ -1,116 +1,31 @@
 {
-  "data_brasilia": "2026-12-18",
+  "data_brasilia": "2026-12-19",
   "meta": {
     "movie": 50,
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 19,
+    "movie": 2,
     "series": 0
   },
   "faltam": {
-    "movie": 31,
+    "movie": 48,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 48,
+    "movie": 50,
     "series": 0
   },
   "novos_titulos": [
     {
-      "titulo": "One Week (1920)",
+      "titulo": "The Unknown (1927)",
       "tipo": "movie",
-      "primeira_data": "2026-12-18"
+      "primeira_data": "2026-12-19"
     },
     {
-      "titulo": "The Crowd (1928)",
+      "titulo": "There It Is (1928)",
       "tipo": "movie",
-      "primeira_data": "2026-12-18"
-    },
-    {
-      "titulo": "A Dog's Life (1918)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-18"
-    },
-    {
-      "titulo": "Easy Street (1917)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-18"
-    },
-    {
-      "titulo": "The Adventurer (1917)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-18"
-    },
-    {
-      "titulo": "Speedy (1928)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-18"
-    },
-    {
-      "titulo": "The Black Pirate (1926)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-18"
-    },
-    {
-      "titulo": "The High Sign (1921)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-18"
-    },
-    {
-      "titulo": "The Idle Class (1921)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-18"
-    },
-    {
-      "titulo": "The Last Command (1928)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-18"
-    },
-    {
-      "titulo": "The Little Minister (1921)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-18"
-    },
-    {
-      "titulo": "The Most Dangerous Game (1932)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-18"
-    },
-    {
-      "titulo": "The Navigator (1924)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-18"
-    },
-    {
-      "titulo": "Gertie the Dinosaur (1914)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-18"
-    },
-    {
-      "titulo": "O Sonho do Astrônomo (1898)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-18"
-    },
-    {
-      "titulo": "Chess Fever (1925)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-18"
-    },
-    {
-      "titulo": "The Pilgrim (1923)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-18"
-    },
-    {
-      "titulo": "The Rink (1916)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-18"
-    },
-    {
-      "titulo": "The Scarecrow (1920)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-18"
+      "primeira_data": "2026-12-19"
     }
   ],
   "titulos_registrados": {
@@ -373,6 +288,16 @@
       "titulo": "The Scarecrow (1920)",
       "tipo": "movie",
       "primeira_data": "2026-12-18"
+    },
+    "movie:the unknown:1927": {
+      "titulo": "The Unknown (1927)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-19"
+    },
+    "movie:there it is:1928": {
+      "titulo": "There It Is (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-19"
     }
   },
   "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."

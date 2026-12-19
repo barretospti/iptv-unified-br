@@ -1,16 +1,16 @@
 {
-  "updated_utc": "2026-12-18T22:04:47.769655+00:00",
+  "updated_utc": "2026-12-19T05:20:24.732806+00:00",
   "counts": {
-    "playlist": 517,
-    "brasil": 383,
-    "portugues": 517,
+    "playlist": 516,
+    "brasil": 382,
+    "portugues": 516,
     "esportes": 13,
     "lutas": 3,
     "futebol": 4,
     "cinema": 32,
     "monitorados-respondendo": 17,
-    "verificados": 406,
-    "brasil-verificados": 348,
+    "verificados": 409,
+    "brasil-verificados": 349,
     "filmes-pt": 101,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
@@ -19,7 +19,7 @@
     "canais-filmes": 37,
     "filmes-vod": 101,
     "vod-legendado-externo": 130,
-    "vod-ptbr-verificados": 54,
+    "vod-ptbr-verificados": 56,
     "series": 32,
     "canais-series": 64,
     "series-vod": 32,
@@ -29,9 +29,9 @@
     "legendas_externas": 130,
     "grupos_principais": 7,
     "vod_total": 133,
-    "canais_lineares": 384,
+    "canais_lineares": 383,
     "grupos": {
-      "TV ao vivo": 235,
+      "TV ao vivo": 234,
       "Esportes": 13,
       "Canais de filmes": 37,
       "Canais de séries": 64,
@@ -39,7 +39,7 @@
       "Filmes": 101,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 406,
+    "resposta_confirmada_playlist": 409,
     "pluto_br": 181,
     "runtime_br": 10,
     "kenan_kel": 1
@@ -58,7 +58,7 @@
     {
       "source": "m3upt",
       "state": "fresh",
-      "entries": 443
+      "entries": 444
     },
     {
       "source": "freecasthub",
@@ -129,12 +129,12 @@
     {
       "source": "nexus-br",
       "state": "fresh",
-      "entries": 236
+      "entries": 234
     },
     {
       "source": "iptv-org-br",
       "state": "fresh",
-      "entries": 257
+      "entries": 252
     },
     {
       "source": "iptv-com-br",
@@ -144,7 +144,7 @@
     {
       "source": "iptv-org-por",
       "state": "fresh",
-      "entries": 340
+      "entries": 335
     },
     {
       "source": "nexonic-por",
@@ -169,7 +169,7 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4457
+      "entries": 4427
     },
     {
       "source": "doubo-world",
@@ -179,7 +179,7 @@
     {
       "source": "nexus-online",
       "state": "fresh",
-      "entries": 7722
+      "entries": 7704
     },
     {
       "source": "free-tv",
@@ -189,7 +189,7 @@
     {
       "source": "iptv-org-world",
       "state": "fresh",
-      "entries": 10186
+      "entries": 10179
     },
     {
       "source": "legal-free-movies",
@@ -235,19 +235,19 @@
     }
   ],
   "dedup": {
-    "importadas": 38057,
+    "importadas": 37991,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1249,
-    "fora_escopo_previo": 29150,
-    "falhas_persistentes": 342,
+    "duplicadas_removidas": 1257,
+    "fora_escopo_previo": 29103,
+    "falhas_persistentes": 316,
     "excluidas_por_escopo_idioma": 6772,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 79,
-    "testados_cache": 3404,
+    "testados_nesta_execucao": 151,
+    "testados_cache": 3411,
     "commons_pausa_segundos": 1,
-    "responderam": 2930,
+    "responderam": 2942,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
@@ -295,118 +295,33 @@
     "downloads": 0
   },
   "meta_diaria": {
-    "data_brasilia": "2026-12-18",
+    "data_brasilia": "2026-12-19",
     "meta": {
       "movie": 50,
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 19,
+      "movie": 2,
       "series": 0
     },
     "faltam": {
-      "movie": 31,
+      "movie": 48,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 48,
+      "movie": 50,
       "series": 0
     },
     "novos_titulos": [
       {
-        "titulo": "One Week (1920)",
+        "titulo": "The Unknown (1927)",
         "tipo": "movie",
-        "primeira_data": "2026-12-18"
+        "primeira_data": "2026-12-19"
       },
       {
-        "titulo": "The Crowd (1928)",
+        "titulo": "There It Is (1928)",
         "tipo": "movie",
-        "primeira_data": "2026-12-18"
-      },
-      {
-        "titulo": "A Dog's Life (1918)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-18"
-      },
-      {
-        "titulo": "Easy Street (1917)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-18"
-      },
-      {
-        "titulo": "The Adventurer (1917)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-18"
-      },
-      {
-        "titulo": "Speedy (1928)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-18"
-      },
-      {
-        "titulo": "The Black Pirate (1926)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-18"
-      },
-      {
-        "titulo": "The High Sign (1921)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-18"
-      },
-      {
-        "titulo": "The Idle Class (1921)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-18"
-      },
-      {
-        "titulo": "The Last Command (1928)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-18"
-      },
-      {
-        "titulo": "The Little Minister (1921)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-18"
-      },
-      {
-        "titulo": "The Most Dangerous Game (1932)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-18"
-      },
-      {
-        "titulo": "The Navigator (1924)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-18"
-      },
-      {
-        "titulo": "Gertie the Dinosaur (1914)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-18"
-      },
-      {
-        "titulo": "O Sonho do Astrônomo (1898)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-18"
-      },
-      {
-        "titulo": "Chess Fever (1925)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-18"
-      },
-      {
-        "titulo": "The Pilgrim (1923)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-18"
-      },
-      {
-        "titulo": "The Rink (1916)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-18"
-      },
-      {
-        "titulo": "The Scarecrow (1920)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-18"
+        "primeira_data": "2026-12-19"
       }
     ],
     "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
