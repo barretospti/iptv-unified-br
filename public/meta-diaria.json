@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 2,
+    "movie": 3,
     "series": 0
   },
   "faltam": {
-    "movie": 48,
+    "movie": 47,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 50,
+    "movie": 51,
     "series": 0
   },
   "novos_titulos": [
@@ -24,6 +24,11 @@
     },
     {
       "titulo": "There It Is (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-19"
+    },
+    {
+      "titulo": "Underworld (1927)",
       "tipo": "movie",
       "primeira_data": "2026-12-19"
     }
@@ -296,6 +301,11 @@
     },
     "movie:there it is:1928": {
       "titulo": "There It Is (1928)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-19"
+    },
+    "movie:underworld:1927": {
+      "titulo": "Underworld (1927)",
       "tipo": "movie",
       "primeira_data": "2026-12-19"
     }

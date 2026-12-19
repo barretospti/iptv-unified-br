@@ -1,16 +1,16 @@
 {
-  "updated_utc": "2026-12-19T05:20:24.732806+00:00",
+  "updated_utc": "2026-12-19T12:21:17.756801+00:00",
   "counts": {
-    "playlist": 516,
-    "brasil": 382,
-    "portugues": 516,
+    "playlist": 515,
+    "brasil": 381,
+    "portugues": 515,
     "esportes": 13,
     "lutas": 3,
     "futebol": 4,
     "cinema": 32,
     "monitorados-respondendo": 17,
     "verificados": 409,
-    "brasil-verificados": 349,
+    "brasil-verificados": 348,
     "filmes-pt": 101,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
@@ -19,7 +19,7 @@
     "canais-filmes": 37,
     "filmes-vod": 101,
     "vod-legendado-externo": 130,
-    "vod-ptbr-verificados": 56,
+    "vod-ptbr-verificados": 57,
     "series": 32,
     "canais-series": 64,
     "series-vod": 32,
@@ -29,9 +29,9 @@
     "legendas_externas": 130,
     "grupos_principais": 7,
     "vod_total": 133,
-    "canais_lineares": 383,
+    "canais_lineares": 382,
     "grupos": {
-      "TV ao vivo": 234,
+      "TV ao vivo": 233,
       "Esportes": 13,
       "Canais de filmes": 37,
       "Canais de séries": 64,
@@ -73,7 +73,7 @@
     {
       "source": "doubo-lutas",
       "state": "fresh",
-      "entries": 10
+      "entries": 9
     },
     {
       "source": "doubo-futebol",
@@ -83,7 +83,7 @@
     {
       "source": "doubo-cinema",
       "state": "fresh",
-      "entries": 140
+      "entries": 138
     },
     {
       "source": "doubo-esportes",
@@ -98,7 +98,7 @@
     {
       "source": "doubo-documentarios",
       "state": "fresh",
-      "entries": 93
+      "entries": 97
     },
     {
       "source": "legal-free-live",
@@ -124,7 +124,7 @@
     {
       "source": "doubo-br",
       "state": "fresh",
-      "entries": 27
+      "entries": 30
     },
     {
       "source": "nexus-br",
@@ -149,7 +149,7 @@
     {
       "source": "nexonic-por",
       "state": "fresh",
-      "entries": 127
+      "entries": 128
     },
     {
       "source": "iptv-org-pt",
@@ -169,12 +169,12 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4427
+      "entries": 4481
     },
     {
       "source": "doubo-world",
       "state": "fresh",
-      "entries": 3969
+      "entries": 3977
     },
     {
       "source": "nexus-online",
@@ -219,7 +219,7 @@
     },
     {
       "source": "nexus-licensed-vod",
-      "state": "cached_daily",
+      "state": "fresh",
       "entries": 4669
     },
     {
@@ -235,19 +235,19 @@
     }
   ],
   "dedup": {
-    "importadas": 37991,
+    "importadas": 38058,
     "excluidas_por_filtro": 0,
     "duplicadas_removidas": 1257,
-    "fora_escopo_previo": 29103,
-    "falhas_persistentes": 316,
+    "fora_escopo_previo": 29164,
+    "falhas_persistentes": 323,
     "excluidas_por_escopo_idioma": 6772,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 151,
-    "testados_cache": 3411,
+    "testados_nesta_execucao": 431,
+    "testados_cache": 3422,
     "commons_pausa_segundos": 1,
-    "responderam": 2942,
+    "responderam": 2949,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
@@ -301,15 +301,15 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 2,
+      "movie": 3,
       "series": 0
     },
     "faltam": {
-      "movie": 48,
+      "movie": 47,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 50,
+      "movie": 51,
       "series": 0
     },
     "novos_titulos": [
@@ -322,11 +322,16 @@
         "titulo": "There It Is (1928)",
         "tipo": "movie",
         "primeira_data": "2026-12-19"
+      },
+      {
+        "titulo": "Underworld (1927)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-19"
       }
     ],
     "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
   },
-  "upstream_checked_entries": 171,
+  "upstream_checked_entries": 170,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
   "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz",
   "epg_brasil_alternativo": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"
