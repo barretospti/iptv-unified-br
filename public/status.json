@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20T05:10:22.477029+00:00",
+  "updated_utc": "2026-12-20T12:27:50.610811+00:00",
   "counts": {
     "playlist": 516,
     "brasil": 382,
@@ -9,8 +9,8 @@
     "futebol": 4,
     "cinema": 31,
     "monitorados-respondendo": 17,
-    "verificados": 411,
-    "brasil-verificados": 348,
+    "verificados": 407,
+    "brasil-verificados": 343,
     "filmes-pt": 101,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
@@ -19,7 +19,7 @@
     "canais-filmes": 36,
     "filmes-vod": 101,
     "vod-legendado-externo": 130,
-    "vod-ptbr-verificados": 59,
+    "vod-ptbr-verificados": 60,
     "series": 32,
     "canais-series": 64,
     "series-vod": 32,
@@ -39,7 +39,7 @@
       "Filmes": 101,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 411,
+    "resposta_confirmada_playlist": 407,
     "pluto_br": 181,
     "runtime_br": 10,
     "kenan_kel": 1
@@ -83,7 +83,7 @@
     {
       "source": "doubo-cinema",
       "state": "fresh",
-      "entries": 138
+      "entries": 141
     },
     {
       "source": "doubo-esportes",
@@ -98,7 +98,7 @@
     {
       "source": "doubo-documentarios",
       "state": "fresh",
-      "entries": 97
+      "entries": 99
     },
     {
       "source": "legal-free-live",
@@ -149,7 +149,7 @@
     {
       "source": "nexonic-por",
       "state": "fresh",
-      "entries": 127
+      "entries": 126
     },
     {
       "source": "iptv-org-pt",
@@ -169,7 +169,7 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4517
+      "entries": 4494
     },
     {
       "source": "doubo-world",
@@ -219,7 +219,7 @@
     },
     {
       "source": "nexus-licensed-vod",
-      "state": "cached_daily",
+      "state": "fresh",
       "entries": 4669
     },
     {
@@ -235,19 +235,19 @@
     }
   ],
   "dedup": {
-    "importadas": 38002,
+    "importadas": 37983,
     "excluidas_por_filtro": 0,
     "duplicadas_removidas": 1263,
-    "fora_escopo_previo": 29162,
+    "fora_escopo_previo": 29143,
     "falhas_persistentes": 315,
     "excluidas_por_escopo_idioma": 6719,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 157,
-    "testados_cache": 3440,
+    "testados_nesta_execucao": 433,
+    "testados_cache": 3453,
     "commons_pausa_segundos": 1,
-    "responderam": 2966,
+    "responderam": 2971,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
@@ -301,15 +301,15 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 2,
+      "movie": 3,
       "series": 0
     },
     "faltam": {
-      "movie": 48,
+      "movie": 47,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 53,
+      "movie": 54,
       "series": 0
     },
     "novos_titulos": [
@@ -320,6 +320,11 @@
       },
       {
         "titulo": "Wings (1927)",
+        "tipo": "movie",
+        "primeira_data": "2026-12-20"
+      },
+      {
+        "titulo": "Órfãs da Tempestade (1921)",
         "tipo": "movie",
         "primeira_data": "2026-12-20"
       }

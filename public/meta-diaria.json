@@ -5,15 +5,15 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 2,
+    "movie": 3,
     "series": 0
   },
   "faltam": {
-    "movie": 48,
+    "movie": 47,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 53,
+    "movie": 54,
     "series": 0
   },
   "novos_titulos": [
@@ -24,6 +24,11 @@
     },
     {
       "titulo": "Wings (1927)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-20"
+    },
+    {
+      "titulo": "Órfãs da Tempestade (1921)",
       "tipo": "movie",
       "primeira_data": "2026-12-20"
     }
@@ -311,6 +316,11 @@
     },
     "movie:wings:1927": {
       "titulo": "Wings (1927)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-20"
+    },
+    "movie:orfas da tempestade:1921": {
+      "titulo": "Órfãs da Tempestade (1921)",
       "tipo": "movie",
       "primeira_data": "2026-12-20"
     }
