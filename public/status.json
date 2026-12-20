@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20T12:27:50.610811+00:00",
+  "updated_utc": "2026-12-20T21:41:54.799114+00:00",
   "counts": {
     "playlist": 516,
     "brasil": 382,
@@ -9,8 +9,8 @@
     "futebol": 4,
     "cinema": 31,
     "monitorados-respondendo": 17,
-    "verificados": 407,
-    "brasil-verificados": 343,
+    "verificados": 409,
+    "brasil-verificados": 345,
     "filmes-pt": 101,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
@@ -39,9 +39,9 @@
       "Filmes": 101,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 407,
+    "resposta_confirmada_playlist": 409,
     "pluto_br": 181,
-    "runtime_br": 10,
+    "runtime_br": 11,
     "kenan_kel": 1
   },
   "sources": [
@@ -58,7 +58,7 @@
     {
       "source": "m3upt",
       "state": "fresh",
-      "entries": 447
+      "entries": 448
     },
     {
       "source": "freecasthub",
@@ -114,12 +114,12 @@
     {
       "source": "cattv-br",
       "state": "fresh",
-      "entries": 139
+      "entries": 137
     },
     {
       "source": "nexonic-br",
       "state": "fresh",
-      "entries": 82
+      "entries": 81
     },
     {
       "source": "doubo-br",
@@ -129,7 +129,7 @@
     {
       "source": "nexus-br",
       "state": "fresh",
-      "entries": 232
+      "entries": 231
     },
     {
       "source": "iptv-org-br",
@@ -149,7 +149,7 @@
     {
       "source": "nexonic-por",
       "state": "fresh",
-      "entries": 126
+      "entries": 117
     },
     {
       "source": "iptv-org-pt",
@@ -169,17 +169,17 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4494
+      "entries": 4549
     },
     {
       "source": "doubo-world",
       "state": "fresh",
-      "entries": 3977
+      "entries": 3978
     },
     {
       "source": "nexus-online",
       "state": "fresh",
-      "entries": 7678
+      "entries": 7724
     },
     {
       "source": "free-tv",
@@ -189,7 +189,7 @@
     {
       "source": "iptv-org-world",
       "state": "fresh",
-      "entries": 10153
+      "entries": 10161
     },
     {
       "source": "legal-free-movies",
@@ -210,7 +210,7 @@
     {
       "source": "nexonic-radio-br",
       "state": "fresh",
-      "entries": 1073
+      "entries": 1183
     },
     {
       "source": "commons-br",
@@ -219,7 +219,7 @@
     },
     {
       "source": "nexus-licensed-vod",
-      "state": "fresh",
+      "state": "cached_daily",
       "entries": 4669
     },
     {
@@ -235,24 +235,24 @@
     }
   ],
   "dedup": {
-    "importadas": 37983,
+    "importadas": 38191,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1263,
-    "fora_escopo_previo": 29143,
-    "falhas_persistentes": 315,
-    "excluidas_por_escopo_idioma": 6719,
+    "duplicadas_removidas": 1253,
+    "fora_escopo_previo": 29248,
+    "falhas_persistentes": 316,
+    "excluidas_por_escopo_idioma": 6831,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 433,
-    "testados_cache": 3453,
+    "testados_nesta_execucao": 167,
+    "testados_cache": 3467,
     "commons_pausa_segundos": 1,
-    "responderam": 2971,
+    "responderam": 2983,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
-    "consultados_nesta_execucao": 0,
+    "consultados_nesta_execucao": 80,
     "links_confirmados": 146,
     "itens_consultados": 4672
   },
@@ -331,7 +331,7 @@
     ],
     "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
   },
-  "upstream_checked_entries": 171,
+  "upstream_checked_entries": 170,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
   "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz",
   "epg_brasil_alternativo": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"
