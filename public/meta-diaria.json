@@ -1,36 +1,31 @@
 {
-  "data_brasilia": "2026-12-19",
+  "data_brasilia": "2026-12-20",
   "meta": {
     "movie": 50,
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 3,
+    "movie": 2,
     "series": 0
   },
   "faltam": {
-    "movie": 47,
+    "movie": 48,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 51,
+    "movie": 53,
     "series": 0
   },
   "novos_titulos": [
     {
-      "titulo": "The Unknown (1927)",
+      "titulo": "Wife! Be Like a Rose! (1935)",
       "tipo": "movie",
-      "primeira_data": "2026-12-19"
+      "primeira_data": "2026-12-20"
     },
     {
-      "titulo": "There It Is (1928)",
+      "titulo": "Wings (1927)",
       "tipo": "movie",
-      "primeira_data": "2026-12-19"
-    },
-    {
-      "titulo": "Underworld (1927)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-19"
+      "primeira_data": "2026-12-20"
     }
   ],
   "titulos_registrados": {
@@ -308,6 +303,16 @@
       "titulo": "Underworld (1927)",
       "tipo": "movie",
       "primeira_data": "2026-12-19"
+    },
+    "movie:wife be like a rose:1935": {
+      "titulo": "Wife! Be Like a Rose! (1935)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-20"
+    },
+    "movie:wings:1927": {
+      "titulo": "Wings (1927)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-20"
     }
   },
   "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."

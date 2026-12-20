@@ -170,3 +170,9 @@ https://upload.wikimedia.org/wikipedia/commons/3/3e/There_It_Is_%281928%29.webm
 #EXTINF:-1 tvg-name="Underworld (1927)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/1e9fcf1d65582232062a.png" author="Josef von Sternberg" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Underworld_%281927%29.webm" group-title="Filmes" tvg-type="movie",Underworld (1927) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018526.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/a/a1/Underworld_%281927%29.webm
+#EXTINF:-1 tvg-name="Wife! Be Like a Rose! (1935)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/387ed5fc7a5dd6b8ebde.png" author="Mikio Naruse" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Tsuma_Yo_Bara_No_Yo_Ni_-_Wife%21_Be_Like_a_Rose%21_%281935%29_by_Mikio_Naruse.webm" group-title="Filmes" tvg-type="movie",Wife! Be Like a Rose! (1935) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0027138.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/7/70/Tsuma_Yo_Bara_No_Yo_Ni_-_Wife%21_Be_Like_a_Rose%21_%281935%29_by_Mikio_Naruse.webm
+#EXTINF:-1 tvg-name="Wings (1927)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/fe3e647aa10ca081f8dc.png" author="William A. Wellman" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Wings_%281927%29.webm" group-title="Filmes" tvg-type="movie",Wings (1927) [Legenda descritiva PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0018578.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/c/c3/Wings_%281927%29.webm
