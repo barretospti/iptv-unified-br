@@ -1487,47 +1487,6 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
-    "titulo": "The Woman in the Window (1944) (1944)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/the-woman-in-the-window-1944_202511/The%20Woman%20In%20The%20Window/mp4/The%20Woman%20In%20The%20Window%20-%201944.mp4",
-    "candidatas": [
-      {
-        "file_id": 3947040,
-        "idioma": "pt-br",
-        "arquivo": "The.Woman.In.The.Window.1944.720p.BluRay.x264-.YTS.AM",
-        "release": "The.Woman.In.The.Window.1944.720p.BluRay.x264-[YTS.AM]",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-woman-in-the-window-1944-720p-bluray-x264-yts-am",
-        "downloads": 1679,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 3946401,
-        "idioma": "pt-br",
-        "arquivo": "Fritz_Lang_The_woman_in_the_window_1944_DVDrip_XviD_MP3_by_vrib_PTBR",
-        "release": "FRAGMENT",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3454768-fragment",
-        "downloads": 1287,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 3946440,
-        "idioma": "pt-br",
-        "arquivo": "The Woman in the Window",
-        "release": "The Woman in the Window",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3870381",
-        "downloads": 978,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
     "titulo": "Shadow of a Doubt (1943) (1943)",
     "tipo": "movie",
     "video": "https://archive.org/download/shadow-of-a-doubt-1943/Shadow%20Of%20A%20Doubt%20(1943)/Shadow%20Of%20A%20Doubt%20-%201943.mp4",
@@ -1990,6 +1949,47 @@
         "release": "The Fallen Idol [The Criterion Collection] [1948] - Carol Reed",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-fallen-idol-the-criterion-collection-1948-carol-reed",
         "downloads": 440,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "The Scarlet Claw (1944) (1944)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/the.-scarlet.-claw.-1944/The%20Scarlet%20Claw%20(1944)/The.Scarlet.Claw.1944.mp4",
+    "candidatas": [
+      {
+        "file_id": 4556908,
+        "idioma": "pt-br",
+        "arquivo": "The.Scarlet.Claw.1944.1080p.BluRay.x264-[YTS.AG]",
+        "release": "The.Scarlet.Claw.1944.1080p.BluRay.x264-[YTS.AG]",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-scarlet-claw-1944-1080p-bluray-x264-yts-ag",
+        "downloads": 696,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4556777,
+        "idioma": "pt-br",
+        "arquivo": "Sherlock Holmes - The Scarlet Claw (1944) DVDRip (SiRiUs sHaRe)",
+        "release": "Sherlock Holmes - The Scarlet Claw (1944) DVDRip (SiRiUs sHaRe)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/sherlock-holmes-the-scarlet-claw-1944-dvdrip-sirius-share",
+        "downloads": 552,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 4556862,
+        "idioma": "pt-br",
+        "arquivo": "The Scarlet Claw (1944)",
+        "release": "The.Scarlet.Claw.1944",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-scarlet-claw-1944",
+        "downloads": 285,
         "hash_match": false,
         "temporada": null,
         "episodio": null
