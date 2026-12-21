@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-20T21:41:54.799114+00:00",
+  "updated_utc": "2026-12-21T05:48:16.956595+00:00",
   "counts": {
-    "playlist": 516,
-    "brasil": 382,
-    "portugues": 516,
+    "playlist": 517,
+    "brasil": 383,
+    "portugues": 517,
     "esportes": 13,
     "lutas": 3,
     "futebol": 4,
@@ -29,9 +29,9 @@
     "legendas_externas": 130,
     "grupos_principais": 7,
     "vod_total": 133,
-    "canais_lineares": 383,
+    "canais_lineares": 384,
     "grupos": {
-      "TV ao vivo": 235,
+      "TV ao vivo": 236,
       "Esportes": 13,
       "Canais de filmes": 36,
       "Canais de séries": 64,
@@ -58,7 +58,7 @@
     {
       "source": "m3upt",
       "state": "fresh",
-      "entries": 448
+      "entries": 449
     },
     {
       "source": "freecasthub",
@@ -144,7 +144,7 @@
     {
       "source": "iptv-org-por",
       "state": "fresh",
-      "entries": 334
+      "entries": 333
     },
     {
       "source": "nexonic-por",
@@ -169,7 +169,7 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4549
+      "entries": 4528
     },
     {
       "source": "doubo-world",
@@ -179,7 +179,7 @@
     {
       "source": "nexus-online",
       "state": "fresh",
-      "entries": 7724
+      "entries": 7711
     },
     {
       "source": "free-tv",
@@ -189,7 +189,7 @@
     {
       "source": "iptv-org-world",
       "state": "fresh",
-      "entries": 10161
+      "entries": 10230
     },
     {
       "source": "legal-free-movies",
@@ -235,19 +235,19 @@
     }
   ],
   "dedup": {
-    "importadas": 38191,
+    "importadas": 38226,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1253,
-    "fora_escopo_previo": 29248,
-    "falhas_persistentes": 316,
+    "duplicadas_removidas": 1251,
+    "fora_escopo_previo": 29285,
+    "falhas_persistentes": 315,
     "excluidas_por_escopo_idioma": 6831,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 167,
-    "testados_cache": 3467,
+    "testados_nesta_execucao": 165,
+    "testados_cache": 3485,
     "commons_pausa_segundos": 1,
-    "responderam": 2983,
+    "responderam": 2997,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
@@ -295,43 +295,27 @@
     "downloads": 0
   },
   "meta_diaria": {
-    "data_brasilia": "2026-12-20",
+    "data_brasilia": "2026-12-21",
     "meta": {
       "movie": 50,
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 3,
+      "movie": 0,
       "series": 0
     },
     "faltam": {
-      "movie": 47,
+      "movie": 50,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
       "movie": 54,
       "series": 0
     },
-    "novos_titulos": [
-      {
-        "titulo": "Wife! Be Like a Rose! (1935)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-20"
-      },
-      {
-        "titulo": "Wings (1927)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-20"
-      },
-      {
-        "titulo": "Órfãs da Tempestade (1921)",
-        "tipo": "movie",
-        "primeira_data": "2026-12-20"
-      }
-    ],
+    "novos_titulos": [],
     "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
   },
-  "upstream_checked_entries": 170,
+  "upstream_checked_entries": 169,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
   "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz",
   "epg_brasil_alternativo": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"

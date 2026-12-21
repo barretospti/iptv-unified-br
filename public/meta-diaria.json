@@ -1,38 +1,22 @@
 {
-  "data_brasilia": "2026-12-20",
+  "data_brasilia": "2026-12-21",
   "meta": {
     "movie": 50,
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 3,
+    "movie": 0,
     "series": 0
   },
   "faltam": {
-    "movie": 47,
+    "movie": 50,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
     "movie": 54,
     "series": 0
   },
-  "novos_titulos": [
-    {
-      "titulo": "Wife! Be Like a Rose! (1935)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-20"
-    },
-    {
-      "titulo": "Wings (1927)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-20"
-    },
-    {
-      "titulo": "Órfãs da Tempestade (1921)",
-      "tipo": "movie",
-      "primeira_data": "2026-12-20"
-    }
-  ],
+  "novos_titulos": [],
   "titulos_registrados": {
     "movie:a noite dos mortos vivos:1968": {
       "titulo": "A Noite dos Mortos-Vivos (1968)",
