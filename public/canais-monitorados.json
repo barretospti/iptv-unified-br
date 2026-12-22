@@ -43,7 +43,7 @@
       {
         "titulo": "FIFA+",
         "fonte": "pluto-br",
-        "checagem": "indisponivel_no_servidor: The read operation timed out"
+        "checagem": "manifesto_hls"
       }
     ]
   },
@@ -114,7 +114,7 @@
       {
         "titulo": "UFC",
         "fonte": "pluto-br",
-        "checagem": "indisponivel_no_servidor: The read operation timed out"
+        "checagem": "manifesto_hls"
       }
     ]
   },
@@ -293,7 +293,7 @@
       {
         "titulo": "Tokusato",
         "fonte": "pluto-br",
-        "checagem": "indisponivel_no_servidor: The read operation timed out"
+        "checagem": "manifesto_hls"
       }
     ]
   },
