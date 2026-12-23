@@ -1,16 +1,16 @@
 {
-  "updated_utc": "2026-12-22T23:13:47.103757+00:00",
+  "updated_utc": "2026-12-23T06:08:30.622905+00:00",
   "counts": {
-    "playlist": 516,
-    "brasil": 382,
-    "portugues": 516,
+    "playlist": 510,
+    "brasil": 376,
+    "portugues": 510,
     "esportes": 13,
     "lutas": 3,
     "futebol": 4,
     "cinema": 31,
     "monitorados-respondendo": 17,
-    "verificados": 414,
-    "brasil-verificados": 350,
+    "verificados": 417,
+    "brasil-verificados": 352,
     "filmes-pt": 101,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
@@ -19,27 +19,27 @@
     "canais-filmes": 36,
     "filmes-vod": 101,
     "vod-legendado-externo": 130,
-    "vod-ptbr-verificados": 60,
+    "vod-ptbr-verificados": 61,
     "series": 32,
-    "canais-series": 64,
+    "canais-series": 62,
     "series-vod": 32,
-    "infantil": 35,
+    "infantil": 34,
     "internacional": 0,
     "radios": 0,
     "legendas_externas": 130,
     "grupos_principais": 7,
     "vod_total": 133,
-    "canais_lineares": 383,
+    "canais_lineares": 377,
     "grupos": {
-      "TV ao vivo": 235,
+      "TV ao vivo": 232,
       "Esportes": 13,
       "Canais de filmes": 36,
-      "Canais de séries": 64,
-      "Infantil": 35,
+      "Canais de séries": 62,
+      "Infantil": 34,
       "Filmes": 101,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 414,
+    "resposta_confirmada_playlist": 417,
     "pluto_br": 181,
     "runtime_br": 10,
     "kenan_kel": 1
@@ -134,7 +134,7 @@
     {
       "source": "iptv-org-br",
       "state": "fresh",
-      "entries": 252
+      "entries": 237
     },
     {
       "source": "iptv-com-br",
@@ -144,7 +144,7 @@
     {
       "source": "iptv-org-por",
       "state": "fresh",
-      "entries": 333
+      "entries": 319
     },
     {
       "source": "nexonic-por",
@@ -169,7 +169,7 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4491
+      "entries": 4583
     },
     {
       "source": "doubo-world",
@@ -179,7 +179,7 @@
     {
       "source": "nexus-online",
       "state": "fresh",
-      "entries": 7772
+      "entries": 7786
     },
     {
       "source": "free-tv",
@@ -189,7 +189,7 @@
     {
       "source": "iptv-org-world",
       "state": "fresh",
-      "entries": 10235
+      "entries": 10196
     },
     {
       "source": "legal-free-movies",
@@ -219,7 +219,7 @@
     },
     {
       "source": "nexus-licensed-vod",
-      "state": "fresh",
+      "state": "cached_daily",
       "entries": 4566
     },
     {
@@ -235,19 +235,19 @@
     }
   ],
   "dedup": {
-    "importadas": 37984,
+    "importadas": 38022,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1266,
-    "fora_escopo_previo": 29308,
-    "falhas_persistentes": 316,
+    "duplicadas_removidas": 1231,
+    "fora_escopo_previo": 29390,
+    "falhas_persistentes": 313,
     "excluidas_por_escopo_idioma": 6551,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 441,
-    "testados_cache": 3431,
+    "testados_nesta_execucao": 165,
+    "testados_cache": 3445,
     "commons_pausa_segundos": 1,
-    "responderam": 2947,
+    "responderam": 2964,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
@@ -295,7 +295,7 @@
     "downloads": 0
   },
   "meta_diaria": {
-    "data_brasilia": "2026-12-22",
+    "data_brasilia": "2026-12-23",
     "meta": {
       "movie": 50,
       "series": 50

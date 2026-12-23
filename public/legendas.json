@@ -70,6 +70,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm"
   },
   {
+    "titulo": "Bike trip from Italy to Slovenia - Episode 12, Ljubljana PART I",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/2/29/Bike_trip_from_Italy_to_Slovenia_-_Episode_12%2C_Ljubljana_PART_I.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ABike+trip+from+Italy+to+Slovenia+-+Episode+12%2C+Ljubljana+PART+I.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Bike_trip_from_Italy_to_Slovenia_-_Episode_12%2C_Ljubljana_PART_I.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Bike_trip_from_Italy_to_Slovenia_-_Episode_12%2C_Ljubljana_PART_I.webm"
+  },
+  {
     "titulo": "Brasil Hoje - Pirassununga (1973)",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Brasil_Hoje_n._45_%281973%29_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Pirassununga%2C_S%C3%A3o_Paulo.webm",
@@ -648,16 +658,6 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Bike_trip_from_Italy_to_Slovenia_-_Episode_11%2C_Maribor_and_Ptuj.webm.pt-br.srt",
     "licenca_video": "https://creativecommons.org/licenses/by/3.0",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Bike_trip_from_Italy_to_Slovenia_-_Episode_11%2C_Maribor_and_Ptuj.webm"
-  },
-  {
-    "titulo": "Bike trip from Italy to Slovenia - Episode 12, Ljubljana PART I",
-    "tipo": "series",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/2/29/Bike_trip_from_Italy_to_Slovenia_-_Episode_12%2C_Ljubljana_PART_I.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ABike+trip+from+Italy+to+Slovenia+-+Episode+12%2C+Ljubljana+PART+I.webm&lang=pt-br&trackformat=srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Bike_trip_from_Italy_to_Slovenia_-_Episode_12%2C_Ljubljana_PART_I.webm.pt-br.srt",
-    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Bike_trip_from_Italy_to_Slovenia_-_Episode_12%2C_Ljubljana_PART_I.webm"
   },
   {
     "titulo": "Bike trip from Italy to Slovenia - Episode 13, Ljubljana PART II",
