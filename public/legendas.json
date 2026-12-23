@@ -80,6 +80,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Bike_trip_from_Italy_to_Slovenia_-_Episode_12%2C_Ljubljana_PART_I.webm"
   },
   {
+    "titulo": "Bike trip from Italy to Slovenia - Episode 14, The Lake Bled",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/1/19/Bike_trip_from_Italy_to_Slovenia_-_Episode_14%2C_The_Lake_Bled.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ABike+trip+from+Italy+to+Slovenia+-+Episode+14%2C+The+Lake+Bled.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Bike_trip_from_Italy_to_Slovenia_-_Episode_14%2C_The_Lake_Bled.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Bike_trip_from_Italy_to_Slovenia_-_Episode_14%2C_The_Lake_Bled.webm"
+  },
+  {
     "titulo": "Brasil Hoje - Pirassununga (1973)",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Brasil_Hoje_n._45_%281973%29_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Pirassununga%2C_S%C3%A3o_Paulo.webm",
@@ -668,16 +678,6 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Bike_trip_from_Italy_to_Slovenia_-_Episode_13%2C_Ljubljana_PART_II.webm.pt-br.srt",
     "licenca_video": "https://creativecommons.org/licenses/by/3.0",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Bike_trip_from_Italy_to_Slovenia_-_Episode_13%2C_Ljubljana_PART_II.webm"
-  },
-  {
-    "titulo": "Bike trip from Italy to Slovenia - Episode 14, The Lake Bled",
-    "tipo": "series",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/1/19/Bike_trip_from_Italy_to_Slovenia_-_Episode_14%2C_The_Lake_Bled.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ABike+trip+from+Italy+to+Slovenia+-+Episode+14%2C+The+Lake+Bled.webm&lang=pt-br&trackformat=srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Bike_trip_from_Italy_to_Slovenia_-_Episode_14%2C_The_Lake_Bled.webm.pt-br.srt",
-    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Bike_trip_from_Italy_to_Slovenia_-_Episode_14%2C_The_Lake_Bled.webm"
   },
   {
     "titulo": "Brasil Hoje - Teresina (1975)",
