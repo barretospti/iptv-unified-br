@@ -35,6 +35,9 @@ https://upload.wikimedia.org/wikipedia/commons/c/cf/Chess_Fever_%281925%29.webm
 #EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:CUTE_DUDES_-_1_-_Valentine%27s_Day.webm" series-title="Cute Dudes" episode-title="CUTE DUDES - 1 - Valentine's Day" group-title="Séries" tvg-type="series",CUTE DUDES - 1 - Valentine's Day [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACUTE+DUDES+-+1+-+Valentine%27s+Day.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/9/98/CUTE_DUDES_-_1_-_Valentine%27s_Day.webm
+#EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm" series-title="Cute Dudes" episode-title="Cute Dudes - 2 - Don't Eat ME" group-title="Séries" tvg-type="series",Cute Dudes - 2 - Don't Eat ME [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACute+Dudes+-+2+-+Don%27t+Eat+ME.webm&lang=pt-br&trackformat=srt
+https://upload.wikimedia.org/wikipedia/commons/0/0e/Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm
 #EXTINF:-1 tvg-name="Detour (1945)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/6d96056e0e8cdc332324.png" author="Edgar G. Ulmer" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Detour_%281945%29_by_Edgar_G._Ulmer.webm" group-title="Filmes" tvg-type="movie",Detour (1945) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0037638.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/b/b7/Detour_%281945%29_by_Edgar_G._Ulmer.webm

@@ -21,6 +21,8 @@ https://jmp2.uk/plu-68ee7a1c177d2e7dd453b5fa.m3u8
 https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8
 #EXTINF:-1 channel-id="63eba66da8b2270008436b10" tvg-id="63eba66da8b2270008436b10" tvg-chno="910" tvg-name="World Poker Tour" tvg-logo="https://images.pluto.tv/channels/63eba66da8b2270008436b10/colorLogoPNG.png" group-title="Esportes",World Poker Tour
 https://jmp2.uk/plu-63eba66da8b2270008436b10.m3u8
+#EXTINF:-1 tvg-id="Xsports.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/Xsports_logo.png" tvg-quality="576i" group-title="Esportes",Xsports
+http://186.219.52.187/zoomoo/index.m3u8
 #EXTINF:-1 tvg-id="BandSports.br@SD" tvg-logo="https://i.imgur.com/EuPvzJe.png" group-title="Esportes",Band Sports (1080p)
 https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at@BR" tvg-name="Red Bull TV (BR)" tvg-country="AT" tvg-language="Portuguese" tvg-logo="https://i.postimg.cc/8c78JM28/image.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Esportes",Red Bull TV (BR)

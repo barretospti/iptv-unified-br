@@ -120,6 +120,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:CUTE_DUDES_-_1_-_Valentine%27s_Day.webm"
   },
   {
+    "titulo": "Cute Dudes - 2 - Don't Eat ME",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACute+Dudes+-+2+-+Don%27t+Eat+ME.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm"
+  },
+  {
     "titulo": "Detour (1945)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Detour_%281945%29_by_Edgar_G._Ulmer.webm",
@@ -728,16 +738,6 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Cops_%28Edward_F._Cline_and_Buster_Keaton%2C_1922%29.webm"
-  },
-  {
-    "titulo": "Cute Dudes - 2 - Don't Eat ME",
-    "tipo": "series",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACute+Dudes+-+2+-+Don%27t+Eat+ME.webm&lang=pt-br&trackformat=srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm.pt-br.srt",
-    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm"
   },
   {
     "titulo": "Cyrano de Bergerac (1950)",
