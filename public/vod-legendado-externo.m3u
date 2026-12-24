@@ -62,6 +62,9 @@ https://upload.wikimedia.org/wikipedia/commons/e/ea/Humanity_%26_Paper_Balloons_
 #EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:JohnKnee_%26_Ill_-_Looking.webm" series-title="JohnKnee & Ill" episode-title="JohnKnee & Ill - Looking" group-title="Séries" tvg-type="series",JohnKnee & Ill - Looking [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AJohnKnee+%26+Ill+-+Looking.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/3/32/JohnKnee_%26_Ill_-_Looking.webm
+#EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:JohnKnee_%26_Ill_-_Stuck.webm" series-title="JohnKnee & Ill" episode-title="JohnKnee & Ill - Stuck" group-title="Séries" tvg-type="series",JohnKnee & Ill - Stuck [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AJohnKnee+%26+Ill+-+Stuck.webm&lang=pt-br&trackformat=srt
+https://upload.wikimedia.org/wikipedia/commons/c/cc/JohnKnee_%26_Ill_-_Stuck.webm
 #EXTINF:-1 tvg-name="Love Affair (1939)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/a2f04c6a602080bf6b71.png" author="Leo McCarey" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Love_Affair_%281939%29_by_Leo_McCarey.webm" group-title="Filmes" tvg-type="movie",Love Affair (1939) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0031593.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/2/2c/Love_Affair_%281939%29_by_Leo_McCarey.webm
@@ -251,9 +254,6 @@ https://upload.wikimedia.org/wikipedia/commons/8/8c/Johnknee_%26_Ill_-_Gift.webm
 #EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Johnknee_%26_Ill_-_Peace.webm" series-title="JohnKnee & Ill" episode-title="Johnknee & Ill - Peace" group-title="Séries" tvg-type="series",Johnknee & Ill - Peace [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AJohnknee+%26+Ill+-+Peace.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/0/0c/Johnknee_%26_Ill_-_Peace.webm
-#EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:JohnKnee_%26_Ill_-_Stuck.webm" series-title="JohnKnee & Ill" episode-title="JohnKnee & Ill - Stuck" group-title="Séries" tvg-type="series",JohnKnee & Ill - Stuck [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AJohnKnee+%26+Ill+-+Stuck.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/c/cc/JohnKnee_%26_Ill_-_Stuck.webm
 #EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:JohnKnee_%26_Ill_-_The_Drawing.webm" series-title="JohnKnee & Ill" episode-title="JohnKnee & Ill - The Drawing" group-title="Séries" tvg-type="series",JohnKnee & Ill - The Drawing [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AJohnKnee+%26+Ill+-+The+Drawing.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/b/b6/JohnKnee_%26_Ill_-_The_Drawing.webm

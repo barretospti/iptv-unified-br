@@ -1,16 +1,16 @@
 {
-  "updated_utc": "2026-12-23T23:04:00.722143+00:00",
+  "updated_utc": "2026-12-24T06:14:32.964868+00:00",
   "counts": {
-    "playlist": 503,
-    "brasil": 369,
-    "portugues": 503,
+    "playlist": 504,
+    "brasil": 370,
+    "portugues": 504,
     "esportes": 14,
     "lutas": 3,
     "futebol": 5,
     "cinema": 30,
     "monitorados-respondendo": 18,
-    "verificados": 418,
-    "brasil-verificados": 351,
+    "verificados": 417,
+    "brasil-verificados": 349,
     "filmes-pt": 101,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
@@ -19,7 +19,7 @@
     "canais-filmes": 35,
     "filmes-vod": 101,
     "vod-legendado-externo": 130,
-    "vod-ptbr-verificados": 63,
+    "vod-ptbr-verificados": 64,
     "series": 32,
     "canais-series": 62,
     "series-vod": 32,
@@ -29,9 +29,9 @@
     "legendas_externas": 130,
     "grupos_principais": 7,
     "vod_total": 133,
-    "canais_lineares": 370,
+    "canais_lineares": 371,
     "grupos": {
-      "TV ao vivo": 227,
+      "TV ao vivo": 228,
       "Esportes": 14,
       "Canais de filmes": 35,
       "Canais de séries": 62,
@@ -39,7 +39,7 @@
       "Filmes": 101,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 418,
+    "resposta_confirmada_playlist": 417,
     "pluto_br": 181,
     "runtime_br": 11,
     "kenan_kel": 1
@@ -129,7 +129,7 @@
     {
       "source": "nexus-br",
       "state": "fresh",
-      "entries": 223
+      "entries": 224
     },
     {
       "source": "iptv-org-br",
@@ -169,7 +169,7 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4633
+      "entries": 4630
     },
     {
       "source": "doubo-world",
@@ -179,7 +179,7 @@
     {
       "source": "nexus-online",
       "state": "fresh",
-      "entries": 7757
+      "entries": 7759
     },
     {
       "source": "free-tv",
@@ -219,7 +219,7 @@
     },
     {
       "source": "nexus-licensed-vod",
-      "state": "cached_daily",
+      "state": "fresh",
       "entries": 4566
     },
     {
@@ -237,17 +237,17 @@
   "dedup": {
     "importadas": 37832,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1227,
-    "fora_escopo_previo": 29345,
-    "falhas_persistentes": 315,
+    "duplicadas_removidas": 1230,
+    "fora_escopo_previo": 29344,
+    "falhas_persistentes": 312,
     "excluidas_por_escopo_idioma": 6415,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 153,
-    "testados_cache": 3488,
+    "testados_nesta_execucao": 446,
+    "testados_cache": 3514,
     "commons_pausa_segundos": 1,
-    "responderam": 3003,
+    "responderam": 3020,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
@@ -295,7 +295,7 @@
     "downloads": 0
   },
   "meta_diaria": {
-    "data_brasilia": "2026-12-23",
+    "data_brasilia": "2026-12-24",
     "meta": {
       "movie": 50,
       "series": 50
@@ -315,7 +315,7 @@
     "novos_titulos": [],
     "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
   },
-  "upstream_checked_entries": 163,
+  "upstream_checked_entries": 164,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
   "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz",
   "epg_brasil_alternativo": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"
