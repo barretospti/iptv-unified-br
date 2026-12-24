@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24T06:14:32.964868+00:00",
+  "updated_utc": "2026-12-24T14:01:13.810276+00:00",
   "counts": {
     "playlist": 504,
     "brasil": 370,
@@ -9,8 +9,8 @@
     "futebol": 5,
     "cinema": 30,
     "monitorados-respondendo": 18,
-    "verificados": 417,
-    "brasil-verificados": 349,
+    "verificados": 418,
+    "brasil-verificados": 350,
     "filmes-pt": 101,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
@@ -39,7 +39,7 @@
       "Filmes": 101,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 417,
+    "resposta_confirmada_playlist": 418,
     "pluto_br": 181,
     "runtime_br": 11,
     "kenan_kel": 1
@@ -83,7 +83,7 @@
     {
       "source": "doubo-cinema",
       "state": "fresh",
-      "entries": 140
+      "entries": 137
     },
     {
       "source": "doubo-esportes",
@@ -169,12 +169,12 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 4630
+      "entries": 4660
     },
     {
       "source": "doubo-world",
       "state": "fresh",
-      "entries": 3951
+      "entries": 3960
     },
     {
       "source": "nexus-online",
@@ -219,7 +219,7 @@
     },
     {
       "source": "nexus-licensed-vod",
-      "state": "fresh",
+      "state": "cached_daily",
       "entries": 4566
     },
     {
@@ -235,19 +235,19 @@
     }
   ],
   "dedup": {
-    "importadas": 37832,
+    "importadas": 37868,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1230,
-    "fora_escopo_previo": 29344,
+    "duplicadas_removidas": 1229,
+    "fora_escopo_previo": 29381,
     "falhas_persistentes": 312,
     "excluidas_por_escopo_idioma": 6415,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 446,
-    "testados_cache": 3514,
-    "commons_pausa_segundos": 1,
-    "responderam": 3020,
+    "testados_nesta_execucao": 148,
+    "testados_cache": 3540,
+    "commons_pausa_segundos": 10,
+    "responderam": 3035,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
