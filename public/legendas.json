@@ -210,6 +210,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:JohnKnee_%26_Ill_-_Looking.webm"
   },
   {
+    "titulo": "Johnknee & Ill - Peace",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Johnknee_%26_Ill_-_Peace.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AJohnknee+%26+Ill+-+Peace.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Johnknee_%26_Ill_-_Peace.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Johnknee_%26_Ill_-_Peace.webm"
+  },
+  {
     "titulo": "JohnKnee & Ill - Stuck",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/c/cc/JohnKnee_%26_Ill_-_Stuck.webm",
@@ -838,16 +848,6 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Johnknee_%26_Ill_-_Gift.webm.pt-br.srt",
     "licenca_video": "https://creativecommons.org/licenses/by/3.0",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Johnknee_%26_Ill_-_Gift.webm"
-  },
-  {
-    "titulo": "Johnknee & Ill - Peace",
-    "tipo": "series",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Johnknee_%26_Ill_-_Peace.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AJohnknee+%26+Ill+-+Peace.webm&lang=pt-br&trackformat=srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Johnknee_%26_Ill_-_Peace.webm.pt-br.srt",
-    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Johnknee_%26_Ill_-_Peace.webm"
   },
   {
     "titulo": "JohnKnee & Ill - The Drawing",
