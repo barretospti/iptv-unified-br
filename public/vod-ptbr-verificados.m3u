@@ -77,6 +77,9 @@ https://upload.wikimedia.org/wikipedia/commons/6/6c/MarinaWeek_2021_-_Epis%C3%B3
 #EXTINF:-1 tvg-name="Marrocos (1930)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/bcd825507fd3c9e9bb67.png" author="Josef von Sternberg" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Morocco_%281930%29.webm" group-title="Filmes" tvg-type="movie",Marrocos (1930) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0021156.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/a/af/Morocco_%281930%29.webm
+#EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Mokey%27s_Show_-_Is_Not_Christmas.webm" series-title="Mokey's Show" episode-title="Mokey's Show - Is Not Christmas" group-title="Séries" tvg-type="series",Mokey's Show - Is Not Christmas [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AMokey%27s+Show+-+Is+Not+Christmas.webm&lang=pt-br&trackformat=srt
+https://upload.wikimedia.org/wikipedia/commons/5/56/Mokey%27s_Show_-_Is_Not_Christmas.webm
 #EXTINF:-1 tvg-name="Nada de Novo no Front (1930)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/0ded4c18096d21d38c82.png" author="Lewis Milestone" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm" group-title="Filmes" tvg-type="movie",Nada de Novo no Front (1930) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AAll+Quiet+on+the+Western+Front+%281930%2C+sound+version%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/5/55/All_Quiet_on_the_Western_Front_%281930%2C_sound_version%29.webm
@@ -101,6 +104,9 @@ https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Man_Who_Laughs_%281928%2
 #EXTINF:-1 tvg-name="O Sonho do Astrônomo (1898)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/122fb1225e2a01463246.png" author="Georges Méliès" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:La_Lune_%C3%A0_un_m%C3%A8tre_%281898%29.webm" group-title="Filmes" tvg-type="movie",O Sonho do Astrônomo (1898) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0000211.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/4/4d/La_Lune_%C3%A0_un_m%C3%A8tre_%281898%29.webm
+#EXTINF:-1 author="Rafa Baronesi" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Oi%2C_Tudo_bem-_EP_02.webm" series-title="Oi, Tudo Bem?" episode-title="Oi, Tudo bem- EP 02" group-title="Séries" tvg-type="series",Oi, Tudo bem- EP 02 [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AOi%2C+Tudo+bem-+EP+02.webm&lang=pt-br&trackformat=srt
+https://upload.wikimedia.org/wikipedia/commons/f/fb/Oi%2C_Tudo_bem-_EP_02.webm
 #EXTINF:-1 tvg-name="One Week (1920)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/89111797ca8c741e401c.png" author="Edward F. Cline e Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:One_Week_%281920%29.webm" group-title="Filmes" tvg-type="movie",One Week (1920) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011541.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/f/f0/One_Week_%281920%29.webm

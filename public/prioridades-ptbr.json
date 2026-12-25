@@ -1610,6 +1610,36 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
+    "titulo": "Kuroneko (1968) (1968)",
+    "tipo": "movie",
+    "video": "https://archive.org/download/kuroneko-1968_202510/Kuroneko%201968.ia.mp4",
+    "candidatas": [
+      {
+        "file_id": 740622,
+        "idioma": "pt-br",
+        "arquivo": "kuroneko.1968.720p.bluray.criterion.x264-publichd-por",
+        "release": "kuroneko.1968.720p.bluray.criterion.x264-publichd",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/kuroneko-1968-720p-bluray-criterion-x264-publichd",
+        "downloads": 1530,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      },
+      {
+        "file_id": 740009,
+        "idioma": "pt-br",
+        "arquivo": "Kuroneko [Black Cat from the Grove]",
+        "release": "Yabu no naka no kuroneko",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/3504986-yabu-no-naka-no-kuroneko",
+        "downloads": 1439,
+        "hash_match": false,
+        "temporada": null,
+        "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
     "titulo": "Scarlet Street (1945) (1945)",
     "tipo": "movie",
     "video": "https://archive.org/download/scarlet-street-1945_202511/Scarlet%20Street%20(1945)/mp4/Scarlet%20Street%20-%201945.ia.mp4",
@@ -1960,47 +1990,6 @@
         "release": "The.Scarlet.Claw.1944",
         "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/the-scarlet-claw-1944",
         "downloads": 285,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "Impact (1949)",
-    "tipo": "movie",
-    "video": "https://archive.org/download/Impact_1949/Impact.mp4",
-    "candidatas": [
-      {
-        "file_id": 7262449,
-        "idioma": "pt-br",
-        "arquivo": "Impact (1949) - 0041503",
-        "release": "Impact.1949.XVID",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/impact",
-        "downloads": 644,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 9536,
-        "idioma": "pt-br",
-        "arquivo": "Impact",
-        "release": "Impact - Filmes Clássicos - Noir/Drama/Policial",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/6395365-impact",
-        "downloads": 444,
-        "hash_match": false,
-        "temporada": null,
-        "episodio": null
-      },
-      {
-        "file_id": 12556668,
-        "idioma": "pt-br",
-        "arquivo": "Impact (1949)",
-        "release": "Impact (1949)",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/13715332-impact-1949",
-        "downloads": 15,
         "hash_match": false,
         "temporada": null,
         "episodio": null
