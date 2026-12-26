@@ -7,5 +7,7 @@ https://jmp2.uk/plu-67813f3162bf016db944c9ab.m3u8
 https://jmp2.uk/plu-68ee7a1c177d2e7dd453b5fa.m3u8
 #EXTINF:-1 tvg-id="Xsports.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/Xsports_logo.png" tvg-quality="576i" group-title="Esportes",Xsports
 http://186.219.52.187/zoomoo/index.m3u8
+#EXTINF:-1 tvg-id="nx-ge-fast.br" tvg-name="ge Fast" tvg-country="BR" x-tier="community" x-status="verified" x-quality="1080p" group-title="Esportes",ge Fast
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at@BR" tvg-name="Red Bull TV (BR)" tvg-country="AT" tvg-language="Portuguese" tvg-logo="https://i.postimg.cc/8c78JM28/image.png" x-tier="community" x-status="verified" x-quality="1080p" group-title="Esportes",Red Bull TV (BR)
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8

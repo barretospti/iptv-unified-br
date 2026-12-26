@@ -8,8 +8,14 @@
   {
     "categoria": "Futebol",
     "canal": "GE TV",
-    "encontrados": 0,
-    "resultados": []
+    "encontrados": 1,
+    "resultados": [
+      {
+        "titulo": "ge Fast",
+        "fonte": "nexonic-br",
+        "checagem": "manifesto_hls"
+      }
+    ]
   },
   {
     "categoria": "Futebol",
