@@ -30,16 +30,6 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Big_Trail_%281930%29.webm"
   },
   {
-    "titulo": "A Noite dos Mortos-Vivos (1968)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/2/24/Night_of_the_Living_Dead_%281968%29.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ANight+of+the+Living+Dead+%281968%29.webm&lang=pt-br&trackformat=srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Night_of_the_Living_Dead_%281968%29.webm.pt-br.srt",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Night_of_the_Living_Dead_%281968%29.webm"
-  },
-  {
     "titulo": "A Vingança do Cameraman (1912)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/d/db/Mest%27_Kinomatograficheskogo_Operatora_%281912%29.webm",
@@ -68,6 +58,16 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm.pt-br.srt",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm"
+  },
+  {
+    "titulo": "Bike trip from Italy to Slovenia - Episode 11, Maribor and Ptuj",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/4/45/Bike_trip_from_Italy_to_Slovenia_-_Episode_11%2C_Maribor_and_Ptuj.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ABike+trip+from+Italy+to+Slovenia+-+Episode+11%2C+Maribor+and+Ptuj.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Bike_trip_from_Italy_to_Slovenia_-_Episode_11%2C_Maribor_and_Ptuj.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Bike_trip_from_Italy_to_Slovenia_-_Episode_11%2C_Maribor_and_Ptuj.webm"
   },
   {
     "titulo": "Bike trip from Italy to Slovenia - Episode 12, Ljubljana PART I",
@@ -690,6 +690,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Strike_%281925%29.webm"
   },
   {
+    "titulo": "A Noite dos Mortos-Vivos (1968)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/2/24/Night_of_the_Living_Dead_%281968%29.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ANight+of+the+Living+Dead+%281968%29.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Night_of_the_Living_Dead_%281968%29.webm.pt-br.srt",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Night_of_the_Living_Dead_%281968%29.webm"
+  },
+  {
     "titulo": "A Princesa das Ostras (1919)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Die_Austernprinzessin_%281919%29.webm",
@@ -708,16 +718,6 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Barbed_Wire_%281927%29.webm"
-  },
-  {
-    "titulo": "Bike trip from Italy to Slovenia - Episode 11, Maribor and Ptuj",
-    "tipo": "series",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/4/45/Bike_trip_from_Italy_to_Slovenia_-_Episode_11%2C_Maribor_and_Ptuj.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ABike+trip+from+Italy+to+Slovenia+-+Episode+11%2C+Maribor+and+Ptuj.webm&lang=pt-br&trackformat=srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Bike_trip_from_Italy_to_Slovenia_-_Episode_11%2C_Maribor_and_Ptuj.webm.pt-br.srt",
-    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Bike_trip_from_Italy_to_Slovenia_-_Episode_11%2C_Maribor_and_Ptuj.webm"
   },
   {
     "titulo": "Bike trip from Italy to Slovenia - Episode 13, Ljubljana PART II",

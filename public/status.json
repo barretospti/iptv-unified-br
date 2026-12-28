@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-28T06:47:26.469319+00:00",
+  "updated_utc": "2026-12-28T22:36:10.497156+00:00",
   "counts": {
     "playlist": 502,
     "brasil": 368,
@@ -7,10 +7,10 @@
     "esportes": 15,
     "lutas": 3,
     "futebol": 6,
-    "cinema": 30,
-    "monitorados-respondendo": 19,
-    "verificados": 420,
-    "brasil-verificados": 349,
+    "cinema": 31,
+    "monitorados-respondendo": 16,
+    "verificados": 371,
+    "brasil-verificados": 300,
     "filmes-pt": 101,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
@@ -39,9 +39,9 @@
       "Filmes": 101,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 420,
-    "pluto_br": 181,
-    "runtime_br": 10,
+    "resposta_confirmada_playlist": 367,
+    "pluto_br": 182,
+    "runtime_br": 9,
     "kenan_kel": 1
   },
   "sources": [
@@ -119,7 +119,7 @@
     {
       "source": "nexonic-br",
       "state": "fresh",
-      "entries": 115
+      "entries": 114
     },
     {
       "source": "doubo-br",
@@ -129,7 +129,7 @@
     {
       "source": "nexus-br",
       "state": "fresh",
-      "entries": 201
+      "entries": 200
     },
     {
       "source": "iptv-org-br",
@@ -149,7 +149,7 @@
     {
       "source": "nexonic-por",
       "state": "fresh",
-      "entries": 150
+      "entries": 149
     },
     {
       "source": "iptv-org-pt",
@@ -169,17 +169,17 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 6235
+      "entries": 6222
     },
     {
       "source": "doubo-world",
       "state": "fresh",
-      "entries": 3984
+      "entries": 3974
     },
     {
       "source": "nexus-online",
       "state": "fresh",
-      "entries": 7755
+      "entries": 7457
     },
     {
       "source": "free-tv",
@@ -219,8 +219,8 @@
     },
     {
       "source": "nexus-licensed-vod",
-      "state": "cached_daily",
-      "entries": 4566
+      "state": "fresh",
+      "entries": 4668
     },
     {
       "source": "commons-international",
@@ -235,35 +235,35 @@
     }
   ],
   "dedup": {
-    "importadas": 39167,
+    "importadas": 38945,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1313,
-    "fora_escopo_previo": 30658,
-    "falhas_persistentes": 223,
-    "excluidas_por_escopo_idioma": 6444,
+    "duplicadas_removidas": 1311,
+    "fora_escopo_previo": 30340,
+    "falhas_persistentes": 219,
+    "excluidas_por_escopo_idioma": 6546,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 114,
-    "testados_cache": 3785,
+    "testados_nesta_execucao": 430,
+    "testados_cache": 3790,
     "commons_pausa_segundos": 1,
-    "responderam": 3230,
+    "responderam": 3181,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
   "subtitle_audit": {
     "consultados_nesta_execucao": 80,
     "links_confirmados": 146,
-    "itens_consultados": 4569
+    "itens_consultados": 4626
   },
   "opensubtitles": {
     "prioridades_pessoais": {
       "movie": 50,
-      "series": 3
+      "series": 2
     },
     "diagnostico_series": {
-      "episodios_na_fonte": 3444,
-      "episodios_identificaveis": 1208,
+      "episodios_na_fonte": 3544,
+      "episodios_identificaveis": 1327,
       "exemplos_sem_identificacao": [
         "Sita Sings the Blues - Episódio 1 - Part 1",
         "Sita Sings the Blues - Episódio 2 - Part 2",
@@ -280,16 +280,16 @@
       ]
     },
     "elegiveis_distintos_por_tipo": {
-      "movie": 796,
-      "series": 34
+      "movie": 797,
+      "series": 35
     },
     "estado": "ok",
-    "consultas_nesta_execucao": 0,
-    "requisicoes_http": 0,
-    "titulos_elegiveis": 2034,
-    "titulos_com_candidatas": 135,
+    "consultas_nesta_execucao": 1,
+    "requisicoes_http": 1,
+    "titulos_elegiveis": 2153,
+    "titulos_com_candidatas": 136,
     "candidatos_distintos_por_tipo": {
-      "movie": 211,
+      "movie": 213,
       "series": 3
     },
     "downloads": 0
@@ -309,7 +309,7 @@
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 54,
+      "movie": 53,
       "series": 0
     },
     "novos_titulos": [],
