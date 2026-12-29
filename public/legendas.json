@@ -110,16 +110,6 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Chess_Fever_%281925%29.webm"
   },
   {
-    "titulo": "CUTE DUDES - 1 - Valentine's Day",
-    "tipo": "series",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/9/98/CUTE_DUDES_-_1_-_Valentine%27s_Day.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACUTE+DUDES+-+1+-+Valentine%27s+Day.webm&lang=pt-br&trackformat=srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:CUTE_DUDES_-_1_-_Valentine%27s_Day.webm.pt-br.srt",
-    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:CUTE_DUDES_-_1_-_Valentine%27s_Day.webm"
-  },
-  {
     "titulo": "Cute Dudes - 2 - Don't Eat ME",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm",
@@ -778,6 +768,16 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Cops_%28Edward_F._Cline_and_Buster_Keaton%2C_1922%29.webm"
+  },
+  {
+    "titulo": "CUTE DUDES - 1 - Valentine's Day",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/9/98/CUTE_DUDES_-_1_-_Valentine%27s_Day.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACUTE+DUDES+-+1+-+Valentine%27s+Day.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:CUTE_DUDES_-_1_-_Valentine%27s_Day.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:CUTE_DUDES_-_1_-_Valentine%27s_Day.webm"
   },
   {
     "titulo": "Cyrano de Bergerac (1950)",

@@ -31,7 +31,7 @@
       {
         "titulo": "SportyNet",
         "fonte": "pluto-br",
-        "checagem": "manifesto_hls"
+        "checagem": "indisponivel_no_servidor: The read operation timed out"
       }
     ]
   },
@@ -55,7 +55,7 @@
       {
         "titulo": "FIFA+",
         "fonte": "pluto-br",
-        "checagem": "manifesto_hls"
+        "checagem": "indisponivel_no_servidor: The read operation timed out"
       }
     ]
   },
@@ -85,7 +85,7 @@
       {
         "titulo": "Red Bull TV",
         "fonte": "pluto-br",
-        "checagem": "manifesto_hls"
+        "checagem": "indisponivel_no_servidor: The read operation timed out"
       },
       {
         "titulo": "Red Bull TV (BR)",
@@ -114,7 +114,7 @@
       {
         "titulo": "SFT Combat",
         "fonte": "pluto-br",
-        "checagem": "manifesto_hls"
+        "checagem": "indisponivel_no_servidor: The read operation timed out"
       }
     ]
   },
@@ -126,7 +126,7 @@
       {
         "titulo": "UFC",
         "fonte": "pluto-br",
-        "checagem": "manifesto_hls"
+        "checagem": "indisponivel_no_servidor: The read operation timed out"
       }
     ]
   },
@@ -216,7 +216,7 @@
       {
         "titulo": "Filmelier TV",
         "fonte": "pluto-br",
-        "checagem": "manifesto_hls"
+        "checagem": "indisponivel_no_servidor: The read operation timed out"
       }
     ]
   },
@@ -234,7 +234,7 @@
       {
         "titulo": "Pluto TV Netmovies",
         "fonte": "pluto-br",
-        "checagem": "manifesto_hls"
+        "checagem": "indisponivel_no_servidor: The read operation timed out"
       }
     ]
   },
@@ -276,7 +276,7 @@
       {
         "titulo": "MovieSphere by Lionsgate",
         "fonte": "pluto-br",
-        "checagem": "manifesto_hls"
+        "checagem": "indisponivel_no_servidor: The read operation timed out"
       },
       {
         "titulo": "Moviesphere Brazil",
@@ -305,7 +305,7 @@
       {
         "titulo": "Tokusato",
         "fonte": "pluto-br",
-        "checagem": "manifesto_hls"
+        "checagem": "indisponivel_no_servidor: The read operation timed out"
       }
     ]
   },
