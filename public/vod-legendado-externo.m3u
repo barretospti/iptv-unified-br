@@ -32,6 +32,9 @@ https://upload.wikimedia.org/wikipedia/commons/4/4e/Brasil_Hoje_n._45_%281973%29
 #EXTINF:-1 tvg-name="Chess Fever (1925)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/ea948ce8a8d2df657bfd.png" author="Vsevolod Pudovkin e Nikolai Shpikovsky" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Chess_Fever_%281925%29.webm" group-title="Filmes" tvg-type="movie",Chess Fever (1925) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015673.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/c/cf/Chess_Fever_%281925%29.webm
+#EXTINF:-1 author="Complexity Academy" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Complexity_Science-_8_Self-Organization.webm" series-title="Complexity Science" episode-title="Complexity Science- 8 Self-Organization" group-title="Séries" tvg-type="series",Complexity Science- 8 Self-Organization [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AComplexity+Science-+8+Self-Organization.webm&lang=pt-br&trackformat=srt
+https://upload.wikimedia.org/wikipedia/commons/1/10/Complexity_Science-_8_Self-Organization.webm
 #EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm" series-title="Cute Dudes" episode-title="Cute Dudes - 2 - Don't Eat ME" group-title="Séries" tvg-type="series",Cute Dudes - 2 - Don't Eat ME [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACute+Dudes+-+2+-+Don%27t+Eat+ME.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/0/0e/Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm
@@ -221,9 +224,6 @@ https://upload.wikimedia.org/wikipedia/commons/8/89/Brasil_Hoje_n._95_%281975%29
 #EXTINF:-1 tvg-name="Charada (1963)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/357eea391de31b497ceb.png" author="Stanley Donen" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Charade_%281963%29.webm" group-title="Filmes" tvg-type="movie",Charada (1963) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACharade+%281963%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/d/dc/Charade_%281963%29.webm
-#EXTINF:-1 author="Complexity Academy" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Complexity_Science-_8_Self-Organization.webm" series-title="Complexity Science" episode-title="Complexity Science- 8 Self-Organization" group-title="Séries" tvg-type="series",Complexity Science- 8 Self-Organization [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AComplexity+Science-+8+Self-Organization.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/1/10/Complexity_Science-_8_Self-Organization.webm
 #EXTINF:-1 tvg-name="Convict 13 (1920)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/6043a34734e187338e19.png" author="Edward F. Cline and Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Convict_13_%281920%29.webm" group-title="Filmes" tvg-type="movie",Convict 13 (1920) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011071.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/f/f9/Convict_13_%281920%29.webm
