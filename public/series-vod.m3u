@@ -46,6 +46,9 @@ https://upload.wikimedia.org/wikipedia/commons/a/a7/Morevna_Episode_3.0.2_%28Eng
 #EXTINF:-1 author="Rafa Baronesi" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Oi%2C_Tudo_bem-_EP_02.webm" series-title="Oi, Tudo Bem?" episode-title="Oi, Tudo bem- EP 02" group-title="Séries" tvg-type="series",Oi, Tudo bem- EP 02 [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AOi%2C+Tudo+bem-+EP+02.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/f/fb/Oi%2C_Tudo_bem-_EP_02.webm
+#EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:It%27s_spooky_month.webm" series-title="Spooky Month" episode-title="Spooky Month - It's Spooky Month" group-title="Séries" tvg-type="series",Spooky Month - It's Spooky Month [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AIt%27s+spooky+month.webm&lang=pt-br&trackformat=srt
+https://upload.wikimedia.org/wikipedia/commons/3/35/It%27s_spooky_month.webm
 #EXTINF:-1 author="Complexity Academy" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Systems_Theory-_1_Analysis_and_Synthesis.webm" series-title="Systems Theory" episode-title="Systems Theory- 1 Analysis and Synthesis" group-title="Séries" tvg-type="series",Systems Theory- 1 Analysis and Synthesis [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASystems+Theory-+1+Analysis+and+Synthesis.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/1/1f/Systems_Theory-_1_Analysis_and_Synthesis.webm
@@ -79,9 +82,6 @@ https://upload.wikimedia.org/wikipedia/commons/6/6c/MarinaWeek_2021_-_Epis%C3%B3
 #EXTINF:-1 author="Rafa Baronesi" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Oi%2C_Tudo_Bem-_EP_01.webm" series-title="Oi, Tudo Bem?" episode-title="Oi, Tudo Bem- EP 01" group-title="Séries" tvg-type="series",Oi, Tudo Bem- EP 01 [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AOi%2C+Tudo+Bem-+EP+01.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/f/f9/Oi%2C_Tudo_Bem-_EP_01.webm
-#EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:It%27s_spooky_month.webm" series-title="Spooky Month" episode-title="Spooky Month - It's Spooky Month" group-title="Séries" tvg-type="series",Spooky Month - It's Spooky Month [Legenda externa PT-BR]
-#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AIt%27s+spooky+month.webm&lang=pt-br&trackformat=srt
-https://upload.wikimedia.org/wikipedia/commons/3/35/It%27s_spooky_month.webm
 #EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Spooky_Month_2_-_The_Stars.webm" series-title="Spooky Month" episode-title="Spooky Month 2 - The Stars" group-title="Séries" tvg-type="series",Spooky Month 2 - The Stars [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASpooky+Month+2+-+The+Stars.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/0/0b/Spooky_Month_2_-_The_Stars.webm

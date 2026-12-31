@@ -134,6 +134,9 @@ https://upload.wikimedia.org/wikipedia/commons/f/fb/Sherlock_Jr.%281924%29.webm
 #EXTINF:-1 tvg-name="Speedy (1928)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/8bcc2e70bb5ce8e331e5.png" author="Ted Wilde" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Speedy_%281928%29.webm" group-title="Filmes" tvg-type="movie",Speedy (1928) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019412.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/7/7c/Speedy_%281928%29.webm
+#EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:It%27s_spooky_month.webm" series-title="Spooky Month" episode-title="Spooky Month - It's Spooky Month" group-title="Séries" tvg-type="series",Spooky Month - It's Spooky Month [Legenda externa PT-BR]
+#EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AIt%27s+spooky+month.webm&lang=pt-br&trackformat=srt
+https://upload.wikimedia.org/wikipedia/commons/3/35/It%27s_spooky_month.webm
 #EXTINF:-1 tvg-name="Steamboat Bill Jr. (1928)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/3a332f097967535dba44.png" author="Charles Reisner and Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Steamboat_Bill_Jr._%281928%29.webm" group-title="Filmes" tvg-type="movie",Steamboat Bill Jr. (1928) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0019421.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/a/a7/Steamboat_Bill_Jr._%281928%29.webm
@@ -146,9 +149,6 @@ https://upload.wikimedia.org/wikipedia/commons/1/1f/Systems_Theory-_1_Analysis_a
 #EXTINF:-1 tvg-name="The Adventurer (1917)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/2e3d7ab18c64c4868d31.png" author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Adventurer_%281917%29.webm" group-title="Filmes" tvg-type="movie",The Adventurer (1917) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007613.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Adventurer_%281917%29.webm
-#EXTINF:-1 tvg-name="The Big Combo (1955)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/9afbf34f092139cbf4a5.png" author="Joseph H. Lewis / Philip Yordan" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Big_Combo_1955.webm" group-title="Filmes" tvg-type="movie",The Big Combo (1955) [Legenda automática PT-BR]
-#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0047878.pt-BR.srt
-https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Big_Combo_1955.webm
 #EXTINF:-1 tvg-name="The Black Pirate (1926)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/77f2f3b6950192ec5951.png" author="Albert Parker" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Black_Pirate_%281926%29.webm" group-title="Filmes" tvg-type="movie",The Black Pirate (1926) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0016654.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/8/83/The_Black_Pirate_%281926%29.webm

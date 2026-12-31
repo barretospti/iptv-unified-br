@@ -450,6 +450,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Speedy_%281928%29.webm"
   },
   {
+    "titulo": "Spooky Month - It's Spooky Month",
+    "tipo": "series",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/3/35/It%27s_spooky_month.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AIt%27s+spooky+month.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:It%27s_spooky_month.webm.pt-br.srt",
+    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:It%27s_spooky_month.webm"
+  },
+  {
     "titulo": "Steamboat Bill Jr. (1928)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Steamboat_Bill_Jr._%281928%29.webm",
@@ -488,16 +498,6 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Adventurer_%281917%29.webm"
-  },
-  {
-    "titulo": "The Big Combo (1955)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Big_Combo_1955.webm",
-    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0047878.pt-BR.srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Big_Combo_1955.webm"
   },
   {
     "titulo": "The Black Pirate (1926)",
@@ -1070,16 +1070,6 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Sintel_movie_4K.webm"
   },
   {
-    "titulo": "Spooky Month - It's Spooky Month",
-    "tipo": "series",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/3/35/It%27s_spooky_month.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3AIt%27s+spooky+month.webm&lang=pt-br&trackformat=srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:It%27s_spooky_month.webm.pt-br.srt",
-    "licenca_video": "https://creativecommons.org/licenses/by/3.0",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:It%27s_spooky_month.webm"
-  },
-  {
     "titulo": "Spooky Month 2 - The Stars",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Spooky_Month_2_-_The_Stars.webm",
@@ -1138,6 +1128,16 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Suspense_%28Lois_Weber_and_Phillips_Smalley%2C_1913%29.webm"
+  },
+  {
+    "titulo": "The Big Combo (1955)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Big_Combo_1955.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0047878.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Big_Combo_1955.webm"
   },
   {
     "titulo": "The Circus (1928)",

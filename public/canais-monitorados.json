@@ -246,7 +246,7 @@
       {
         "titulo": "Runtime Ação",
         "fonte": "runtime-br",
-        "checagem": "indisponivel_no_servidor: HTTP Error 400: Bad Request"
+        "checagem": "manifesto_hls"
       }
     ]
   },
@@ -258,7 +258,7 @@
       {
         "titulo": "Runtime Comédia",
         "fonte": "runtime-br",
-        "checagem": "indisponivel_no_servidor: HTTP Error 400: Bad Request"
+        "checagem": "manifesto_hls"
       }
     ]
   },
@@ -274,14 +274,14 @@
     "encontrados": 2,
     "resultados": [
       {
-        "titulo": "MovieSphere by Lionsgate",
-        "fonte": "pluto-br",
+        "titulo": "Moviesphere Brazil",
+        "fonte": "runtime-br",
         "checagem": "manifesto_hls"
       },
       {
-        "titulo": "Moviesphere Brazil",
-        "fonte": "runtime-br",
-        "checagem": "indisponivel_no_servidor: HTTP Error 400: Bad Request"
+        "titulo": "MovieSphere by Lionsgate",
+        "fonte": "pluto-br",
+        "checagem": "manifesto_hls"
       }
     ]
   },
@@ -300,14 +300,8 @@
   {
     "categoria": "Cinema",
     "canal": "Sato Company",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "Tokusato",
-        "fonte": "pluto-br",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Cinema",

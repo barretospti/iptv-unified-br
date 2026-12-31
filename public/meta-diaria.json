@@ -1,5 +1,5 @@
 {
-  "data_brasilia": "2026-12-30",
+  "data_brasilia": "2026-12-31",
   "meta": {
     "movie": 50,
     "series": 50
@@ -13,7 +13,7 @@
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 53,
+    "movie": 52,
     "series": 0
   },
   "novos_titulos": [],
