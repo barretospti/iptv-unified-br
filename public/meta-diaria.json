@@ -5,18 +5,24 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 0,
+    "movie": 1,
     "series": 0
   },
   "faltam": {
-    "movie": 50,
+    "movie": 49,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
     "movie": 52,
     "series": 0
   },
-  "novos_titulos": [],
+  "novos_titulos": [
+    {
+      "titulo": "A Greve (1925)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-31"
+    }
+  ],
   "titulos_registrados": {
     "movie:a noite dos mortos vivos:1968": {
       "titulo": "A Noite dos Mortos-Vivos (1968)",
@@ -307,6 +313,11 @@
       "titulo": "Órfãs da Tempestade (1921)",
       "tipo": "movie",
       "primeira_data": "2026-12-20"
+    },
+    "movie:a greve:1925": {
+      "titulo": "A Greve (1925)",
+      "tipo": "movie",
+      "primeira_data": "2026-12-31"
     }
   },
   "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."

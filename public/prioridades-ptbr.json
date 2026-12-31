@@ -482,36 +482,6 @@
     "estado": "sincronizacao_e_download_pendentes"
   },
   {
-    "titulo": "Bonanza public domain episodes - Episódio 30 - Bonanza s02e17",
-    "tipo": "series",
-    "video": "https://archive.org/download/Bonanza_pd/BonanzaS02e17.mp4",
-    "candidatas": [
-      {
-        "file_id": 1845832,
-        "idioma": "pt-br",
-        "arquivo": "Bonanza - S02E17",
-        "release": "avi",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/5042768-avi",
-        "downloads": 1153,
-        "hash_match": false,
-        "temporada": 2,
-        "episodio": 17
-      },
-      {
-        "file_id": 8224406,
-        "idioma": "pt-br",
-        "arquivo": "S02E17 - The Spitfire",
-        "release": "Bonanza.S02E17.The Spitfire",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/bonanza-s02e17-the-spitfire",
-        "downloads": 240,
-        "hash_match": false,
-        "temporada": 2,
-        "episodio": 17
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
     "titulo": "The Peanuts Movie (2015) (2015)",
     "tipo": "movie",
     "video": "https://archive.org/download/the-peanuts-movie-2015_202202/The%20Peanuts%20Movie%20(2015).ia.mp4",
@@ -649,47 +619,6 @@
         "hash_match": false,
         "temporada": null,
         "episodio": null
-      }
-    ],
-    "estado": "sincronizacao_e_download_pendentes"
-  },
-  {
-    "titulo": "Cosmos: A Personal Voyage [1980] - Episódio 1 - S01E01 - The Shores of the Cosmic Ocean",
-    "tipo": "series",
-    "video": "https://archive.org/download/cosmos_202209/S01E01%20-%20The%20Shores%20of%20the%20Cosmic%20Ocean.mp4",
-    "candidatas": [
-      {
-        "file_id": 2090703,
-        "idioma": "pt-br",
-        "arquivo": "Carl Sagans Cosmos 1x01 - The Shores of the Cosmic Ocean",
-        "release": "Carl Sagan's Cosmos 1x01 - The Shores of the Cosmic Ocean",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/carl-sagan-s-cosmos-1x01-the-shores-of-the-cosmic-ocean",
-        "downloads": 6594,
-        "hash_match": false,
-        "temporada": 1,
-        "episodio": 1
-      },
-      {
-        "file_id": 2090184,
-        "idioma": "pt-br",
-        "arquivo": "Cosmos - 1x01",
-        "release": "Cosmos - 1x01",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1x01",
-        "downloads": 2550,
-        "hash_match": false,
-        "temporada": 1,
-        "episodio": 1
-      },
-      {
-        "file_id": 2090506,
-        "idioma": "pt-br",
-        "arquivo": "Cosmos E01 - The Shores of the Cosmic Ocean - by Miauwrits",
-        "release": "Cosmos E01 - The Shores of the Cosmic Ocean - by Miauwrits",
-        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-e01-the-shores-of-the-cosmic-ocean-by-miauwrits",
-        "downloads": 2259,
-        "hash_match": false,
-        "temporada": 1,
-        "episodio": 1
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"
@@ -854,6 +783,47 @@
         "hash_match": false,
         "temporada": null,
         "episodio": null
+      }
+    ],
+    "estado": "sincronizacao_e_download_pendentes"
+  },
+  {
+    "titulo": "Cosmos: A Personal Voyage [1980] - Episódio 4 - S01E04 - Heaven and Hell",
+    "tipo": "series",
+    "video": "https://archive.org/download/cosmos_202209/S01E04%20-%20Heaven%20and%20Hell.mp4",
+    "candidatas": [
+      {
+        "file_id": 2081686,
+        "idioma": "pt-br",
+        "arquivo": "Carl Sagans Cosmos 1x04 - Heaven and Hell",
+        "release": "Carl Sagan's Cosmos 1x04 - Heaven and Hell",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/carl-sagan-s-cosmos-1x04-heaven-and-hell",
+        "downloads": 4126,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 4
+      },
+      {
+        "file_id": 2081558,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos - 1x04",
+        "release": "Cosmos - 1x04",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1x04",
+        "downloads": 1145,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 4
+      },
+      {
+        "file_id": 7699149,
+        "idioma": "pt-br",
+        "arquivo": "Cosmos (1980) - S01E04 - Heaven and Hell (1080p x265 Silence)",
+        "release": "Cosmos (1980) - S01E04 - Heaven and Hell (1080p x265 Silence)",
+        "pagina": "https://www.opensubtitles.com/pt-BR/subtitles/cosmos-1980-s01e04-heaven-and-hell-1080p-x265-silence",
+        "downloads": 455,
+        "hash_match": false,
+        "temporada": 1,
+        "episodio": 4
       }
     ],
     "estado": "sincronizacao_e_download_pendentes"

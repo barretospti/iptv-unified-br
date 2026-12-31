@@ -1,13 +1,13 @@
 # Progresso do IPTV BR
 
-Última geração em 2026-12-31T06:35:34.956311+00:00 (UTC). Metas de 2026-12-31 em Brasília.
+Última geração em 2026-12-31T19:56:27.807245+00:00 (UTC). Metas de 2026-12-31 em Brasília.
 
 | Categoria | Meta | Novos confirmados | Faltam | Fila pessoal |
 |---|---:|---:|---:|---:|
-| Filmes | 50 | 0 | 50 | 50 |
-| Séries distintas | 50 | 0 | 50 | 3 |
+| Filmes | 50 | 1 | 49 | 50 |
+| Séries distintas | 50 | 0 | 50 | 2 |
 
-Mídia ou manifesto com resposta em 297 de 488 itens.
+Mídia ou manifesto com resposta em 268 de 486 itens.
 Busca no OpenSubtitles em estado `ok` com 0 consultas nesta rodada.
 A fila pessoal contém candidatos com licença indicada e resposta de mídia. A sincronia ainda precisa ser conferida.
 
