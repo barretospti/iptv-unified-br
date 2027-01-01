@@ -26,14 +26,8 @@
   {
     "categoria": "Futebol",
     "canal": "SportyNet",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "SportyNet",
-        "fonte": "pluto-br",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Futebol",
@@ -80,13 +74,8 @@
   {
     "categoria": "Futebol",
     "canal": "Red Bull TV",
-    "encontrados": 2,
+    "encontrados": 1,
     "resultados": [
-      {
-        "titulo": "Red Bull TV",
-        "fonte": "pluto-br",
-        "checagem": "manifesto_hls"
-      },
       {
         "titulo": "Red Bull TV (BR)",
         "fonte": "nexonic-por",
@@ -109,38 +98,20 @@
   {
     "categoria": "Lutas",
     "canal": "SFT Combat",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "SFT Combat",
-        "fonte": "pluto-br",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Lutas",
     "canal": "UFC (gratuito)",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "UFC",
-        "fonte": "pluto-br",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Lutas",
     "canal": "PFL MMA",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "PFL MMA",
-        "fonte": "pluto-br",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Lutas",
@@ -246,7 +217,7 @@
       {
         "titulo": "Runtime Ação",
         "fonte": "runtime-br",
-        "checagem": "indisponivel_no_servidor: HTTP Error 400: Bad Request"
+        "checagem": "manifesto_hls"
       }
     ]
   },
@@ -258,7 +229,7 @@
       {
         "titulo": "Runtime Comédia",
         "fonte": "runtime-br",
-        "checagem": "indisponivel_no_servidor: HTTP Error 400: Bad Request"
+        "checagem": "manifesto_hls"
       }
     ]
   },
@@ -271,17 +242,12 @@
   {
     "categoria": "Cinema",
     "canal": "MovieSphere",
-    "encontrados": 2,
+    "encontrados": 1,
     "resultados": [
-      {
-        "titulo": "MovieSphere by Lionsgate",
-        "fonte": "pluto-br",
-        "checagem": "manifesto_hls"
-      },
       {
         "titulo": "Moviesphere Brazil",
         "fonte": "runtime-br",
-        "checagem": "indisponivel_no_servidor: HTTP Error 400: Bad Request"
+        "checagem": "manifesto_hls"
       }
     ]
   },

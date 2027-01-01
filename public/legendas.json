@@ -10,16 +10,6 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:A_Dog%27s_Life_%281918%29.webm"
   },
   {
-    "titulo": "A General (1926)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/e/ee/The_General_%281926%29.webm",
-    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017925.pt-BR.srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_General_%281926%29.webm"
-  },
-  {
     "titulo": "A Grande Jornada (1930)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/0/09/The_Big_Trail_%281930%29.webm",
@@ -98,6 +88,16 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Brasil_Hoje_n._45_%281973%29_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Pirassununga%2C_S%C3%A3o_Paulo.webm.pt-br.srt",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Brasil_Hoje_n._45_%281973%29_-_Document%C3%A1rio_da_Ag%C3%AAncia_Nacional_sobre_a_cidade_de_Pirassununga%2C_S%C3%A3o_Paulo.webm"
+  },
+  {
+    "titulo": "Charada (1963)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Charade_%281963%29.webm",
+    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACharade+%281963%29.webm&lang=pt-br&trackformat=srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Charade_%281963%29.webm.pt-br.srt",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Charade_%281963%29.webm"
   },
   {
     "titulo": "Chess Fever (1925)",
@@ -700,6 +700,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:096_-_SCP_Short_Film.webm"
   },
   {
+    "titulo": "A General (1926)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/e/ee/The_General_%281926%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017925.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:The_General_%281926%29.webm"
+  },
+  {
     "titulo": "A Noite dos Mortos-Vivos (1968)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/2/24/Night_of_the_Living_Dead_%281968%29.webm",
@@ -758,16 +768,6 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Brasil_Hoje_n._95_%281975%29_-_Reportagem_da_Ag%C3%AAncia_Nacional_sobre_o_turismo_em_Teresina%2C_Piau%C3%AD.webm.pt-br.srt",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Brasil_Hoje_n._95_%281975%29_-_Reportagem_da_Ag%C3%AAncia_Nacional_sobre_o_turismo_em_Teresina%2C_Piau%C3%AD.webm"
-  },
-  {
-    "titulo": "Charada (1963)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Charade_%281963%29.webm",
-    "legenda": "https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACharade+%281963%29.webm&lang=pt-br&trackformat=srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Charade_%281963%29.webm.pt-br.srt",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Charade_%281963%29.webm"
   },
   {
     "titulo": "Convict 13 (1920)",

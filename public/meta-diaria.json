@@ -1,5 +1,5 @@
 {
-  "data_brasilia": "2026-12-31",
+  "data_brasilia": "2027-01-01",
   "meta": {
     "movie": 50,
     "series": 50
@@ -18,9 +18,9 @@
   },
   "novos_titulos": [
     {
-      "titulo": "A Greve (1925)",
+      "titulo": "Charada (1963)",
       "tipo": "movie",
-      "primeira_data": "2026-12-31"
+      "primeira_data": "2027-01-01"
     }
   ],
   "titulos_registrados": {
@@ -318,6 +318,11 @@
       "titulo": "A Greve (1925)",
       "tipo": "movie",
       "primeira_data": "2026-12-31"
+    },
+    "movie:charada:1963": {
+      "titulo": "Charada (1963)",
+      "tipo": "movie",
+      "primeira_data": "2027-01-01"
     }
   },
   "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
