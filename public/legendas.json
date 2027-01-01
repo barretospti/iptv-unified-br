@@ -50,6 +50,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:The_Merry_Widow_%281925%29.webm"
   },
   {
+    "titulo": "Barbed Wire (1927)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Barbed_Wire_%281927%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017662.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Barbed_Wire_%281927%29.webm"
+  },
+  {
     "titulo": "Bike trip from Italy to Slovenia - Episode 11, Maribor and Ptuj",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/4/45/Bike_trip_from_Italy_to_Slovenia_-_Episode_11%2C_Maribor_and_Ptuj.webm",
@@ -128,16 +138,6 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm.pt-br.srt",
     "licenca_video": "https://creativecommons.org/licenses/by/3.0",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm"
-  },
-  {
-    "titulo": "Detour (1945)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Detour_%281945%29_by_Edgar_G._Ulmer.webm",
-    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0037638.pt-BR.srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Detour_%281945%29_by_Edgar_G._Ulmer.webm"
   },
   {
     "titulo": "Easy Street (1917)",
@@ -740,16 +740,6 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm"
   },
   {
-    "titulo": "Barbed Wire (1927)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Barbed_Wire_%281927%29.webm",
-    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017662.pt-BR.srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Barbed_Wire_%281927%29.webm"
-  },
-  {
     "titulo": "Bike trip from Italy to Slovenia - Episode 13, Ljubljana PART II",
     "tipo": "series",
     "video": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Bike_trip_from_Italy_to_Slovenia_-_Episode_13%2C_Ljubljana_PART_II.webm",
@@ -808,6 +798,16 @@
     "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
     "licenca_video": "Public domain",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Cyrano_de_Bergerac_%281950%29.webm"
+  },
+  {
+    "titulo": "Detour (1945)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Detour_%281945%29_by_Edgar_G._Ulmer.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0037638.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Detour_%281945%29_by_Edgar_G._Ulmer.webm"
   },
   {
     "titulo": "Estado da Arte - Lange de Morretes- artista e malacólogo",

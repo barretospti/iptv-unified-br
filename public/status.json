@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T07:02:49.384597+00:00",
+  "updated_utc": "2027-01-01T19:57:40.143158+00:00",
   "counts": {
     "playlist": 370,
     "brasil": 236,
@@ -8,9 +8,9 @@
     "lutas": 0,
     "futebol": 4,
     "cinema": 11,
-    "monitorados-respondendo": 12,
-    "verificados": 273,
-    "brasil-verificados": 200,
+    "monitorados-respondendo": 9,
+    "verificados": 267,
+    "brasil-verificados": 194,
     "filmes-pt": 101,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
@@ -39,7 +39,7 @@
       "Filmes": 101,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 270,
+    "resposta_confirmada_playlist": 265,
     "pluto_br": 48,
     "runtime_br": 10,
     "kenan_kel": 1
@@ -78,17 +78,17 @@
     {
       "source": "doubo-futebol",
       "state": "fresh",
-      "entries": 23
+      "entries": 24
     },
     {
       "source": "doubo-cinema",
       "state": "fresh",
-      "entries": 139
+      "entries": 130
     },
     {
       "source": "doubo-esportes",
       "state": "fresh",
-      "entries": 171
+      "entries": 168
     },
     {
       "source": "doubo-motor",
@@ -98,7 +98,7 @@
     {
       "source": "doubo-documentarios",
       "state": "fresh",
-      "entries": 97
+      "entries": 96
     },
     {
       "source": "legal-free-live",
@@ -114,12 +114,12 @@
     {
       "source": "cattv-br",
       "state": "fresh",
-      "entries": 141
+      "entries": 139
     },
     {
       "source": "nexonic-br",
       "state": "fresh",
-      "entries": 112
+      "entries": 111
     },
     {
       "source": "doubo-br",
@@ -129,7 +129,7 @@
     {
       "source": "nexus-br",
       "state": "fresh",
-      "entries": 201
+      "entries": 202
     },
     {
       "source": "iptv-org-br",
@@ -149,7 +149,7 @@
     {
       "source": "nexonic-por",
       "state": "fresh",
-      "entries": 145
+      "entries": 144
     },
     {
       "source": "iptv-org-pt",
@@ -174,12 +174,12 @@
     {
       "source": "doubo-world",
       "state": "fresh",
-      "entries": 3974
+      "entries": 3937
     },
     {
       "source": "nexus-online",
       "state": "fresh",
-      "entries": 7571
+      "entries": 7569
     },
     {
       "source": "free-tv",
@@ -189,7 +189,7 @@
     {
       "source": "iptv-org-world",
       "state": "fresh",
-      "entries": 9914
+      "entries": 9919
     },
     {
       "source": "legal-free-movies",
@@ -210,7 +210,7 @@
     {
       "source": "nexonic-radio-br",
       "state": "fresh",
-      "entries": 839
+      "entries": 826
     },
     {
       "source": "commons-br",
@@ -219,7 +219,7 @@
     },
     {
       "source": "nexus-licensed-vod",
-      "state": "cached_daily",
+      "state": "fresh",
       "entries": 4668
     },
     {
@@ -235,19 +235,19 @@
     }
   ],
   "dedup": {
-    "importadas": 38834,
+    "importadas": 38772,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1296,
-    "fora_escopo_previo": 30302,
+    "duplicadas_removidas": 1289,
+    "fora_escopo_previo": 30257,
     "falhas_persistentes": 354,
-    "excluidas_por_escopo_idioma": 6485,
+    "excluidas_por_escopo_idioma": 6475,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 274,
-    "testados_cache": 3851,
+    "testados_nesta_execucao": 423,
+    "testados_cache": 3854,
     "commons_pausa_segundos": 1,
-    "responderam": 3143,
+    "responderam": 3140,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
@@ -301,11 +301,11 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 1,
+      "movie": 2,
       "series": 0
     },
     "faltam": {
-      "movie": 49,
+      "movie": 48,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
@@ -315,6 +315,11 @@
     "novos_titulos": [
       {
         "titulo": "Charada (1963)",
+        "tipo": "movie",
+        "primeira_data": "2027-01-01"
+      },
+      {
+        "titulo": "Barbed Wire (1927)",
         "tipo": "movie",
         "primeira_data": "2027-01-01"
       }

@@ -5,11 +5,11 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 1,
+    "movie": 2,
     "series": 0
   },
   "faltam": {
-    "movie": 49,
+    "movie": 48,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
@@ -19,6 +19,11 @@
   "novos_titulos": [
     {
       "titulo": "Charada (1963)",
+      "tipo": "movie",
+      "primeira_data": "2027-01-01"
+    },
+    {
+      "titulo": "Barbed Wire (1927)",
       "tipo": "movie",
       "primeira_data": "2027-01-01"
     }
@@ -321,6 +326,11 @@
     },
     "movie:charada:1963": {
       "titulo": "Charada (1963)",
+      "tipo": "movie",
+      "primeira_data": "2027-01-01"
+    },
+    "movie:barbed wire:1927": {
+      "titulo": "Barbed Wire (1927)",
       "tipo": "movie",
       "primeira_data": "2027-01-01"
     }

@@ -14,6 +14,9 @@ https://upload.wikimedia.org/wikipedia/commons/d/db/Mest%27_Kinomatograficheskog
 #EXTINF:-1 tvg-name="A Viúva Alegre (1925)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/dffccbdb30a90687022a.png" author="Erich von Stroheim" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Merry_Widow_%281925%29.webm" group-title="Filmes" tvg-type="movie",A Viúva Alegre (1925) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0016104.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Merry_Widow_%281925%29.webm
+#EXTINF:-1 tvg-name="Barbed Wire (1927)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/2043a480844a79de0cbd.png" author="Rowland V. Lee / Paramount Pictures" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Barbed_Wire_%281927%29.webm" group-title="Filmes" tvg-type="movie",Barbed Wire (1927) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017662.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/d/d6/Barbed_Wire_%281927%29.webm
 #EXTINF:-1 author="Monday Feelings" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Bike_trip_from_Italy_to_Slovenia_-_Episode_11%2C_Maribor_and_Ptuj.webm" series-title="Bike trip from Italy to Slovenia" episode-title="Bike trip from Italy to Slovenia - Episode 11, Maribor and Ptuj" group-title="Séries" tvg-type="series",Bike trip from Italy to Slovenia - Episode 11, Maribor and Ptuj [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ABike+trip+from+Italy+to+Slovenia+-+Episode+11%2C+Maribor+and+Ptuj.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/4/45/Bike_trip_from_Italy_to_Slovenia_-_Episode_11%2C_Maribor_and_Ptuj.webm
@@ -38,9 +41,6 @@ https://upload.wikimedia.org/wikipedia/commons/1/10/Complexity_Science-_8_Self-O
 #EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm" series-title="Cute Dudes" episode-title="Cute Dudes - 2 - Don't Eat ME" group-title="Séries" tvg-type="series",Cute Dudes - 2 - Don't Eat ME [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACute+Dudes+-+2+-+Don%27t+Eat+ME.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/0/0e/Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm
-#EXTINF:-1 tvg-name="Detour (1945)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/6d96056e0e8cdc332324.png" author="Edgar G. Ulmer" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Detour_%281945%29_by_Edgar_G._Ulmer.webm" group-title="Filmes" tvg-type="movie",Detour (1945) [Legenda automática PT-BR]
-#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0037638.pt-BR.srt
-https://upload.wikimedia.org/wikipedia/commons/b/b7/Detour_%281945%29_by_Edgar_G._Ulmer.webm
 #EXTINF:-1 tvg-name="Easy Street (1917)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/73e6c2d68e76d01686bb.png" author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Easy_Street_%281917%29.webm" group-title="Filmes" tvg-type="movie",Easy Street (1917) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007880.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/0/01/Easy_Street_%281917%29.webm

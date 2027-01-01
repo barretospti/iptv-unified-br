@@ -19,15 +19,15 @@ https://upload.wikimedia.org/wikipedia/commons/d/db/Mest%27_Kinomatograficheskog
 #EXTINF:-1 tvg-name="A Viúva Alegre (1925)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/dffccbdb30a90687022a.png" author="Erich von Stroheim" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:The_Merry_Widow_%281925%29.webm" group-title="Filmes" tvg-type="movie",A Viúva Alegre (1925) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0016104.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Merry_Widow_%281925%29.webm
+#EXTINF:-1 tvg-name="Barbed Wire (1927)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/2043a480844a79de0cbd.png" author="Rowland V. Lee / Paramount Pictures" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Barbed_Wire_%281927%29.webm" group-title="Filmes" tvg-type="movie",Barbed Wire (1927) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017662.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/d/d6/Barbed_Wire_%281927%29.webm
 #EXTINF:-1 tvg-name="Charada (1963)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/357eea391de31b497ceb.png" author="Stanley Donen" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Charade_%281963%29.webm" group-title="Filmes" tvg-type="movie",Charada (1963) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACharade+%281963%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/d/dc/Charade_%281963%29.webm
 #EXTINF:-1 tvg-name="Chess Fever (1925)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/ea948ce8a8d2df657bfd.png" author="Vsevolod Pudovkin e Nikolai Shpikovsky" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Chess_Fever_%281925%29.webm" group-title="Filmes" tvg-type="movie",Chess Fever (1925) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0015673.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/c/cf/Chess_Fever_%281925%29.webm
-#EXTINF:-1 tvg-name="Detour (1945)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/6d96056e0e8cdc332324.png" author="Edgar G. Ulmer" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Detour_%281945%29_by_Edgar_G._Ulmer.webm" group-title="Filmes" tvg-type="movie",Detour (1945) [Legenda automática PT-BR]
-#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0037638.pt-BR.srt
-https://upload.wikimedia.org/wikipedia/commons/b/b7/Detour_%281945%29_by_Edgar_G._Ulmer.webm
 #EXTINF:-1 tvg-name="Easy Street (1917)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/73e6c2d68e76d01686bb.png" author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Easy_Street_%281917%29.webm" group-title="Filmes" tvg-type="movie",Easy Street (1917) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007880.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/0/01/Easy_Street_%281917%29.webm
@@ -175,9 +175,6 @@ https://upload.wikimedia.org/wikipedia/commons/a/ad/Die_Austernprinzessin_%28191
 #EXTINF:-1 tvg-name="Aurora (1927)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/b4e8b39b57ce148ff628.png" author="F. W. Murnau / Carl Mayer" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm" group-title="Filmes" tvg-type="movie",Aurora (1927) [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ASunrise+-+A+Song+of+Two+Humans+%281927%29.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/1/11/Sunrise_-_A_Song_of_Two_Humans_%281927%29.webm
-#EXTINF:-1 tvg-name="Barbed Wire (1927)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/2043a480844a79de0cbd.png" author="Rowland V. Lee / Paramount Pictures" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Barbed_Wire_%281927%29.webm" group-title="Filmes" tvg-type="movie",Barbed Wire (1927) [Legenda automática PT-BR]
-#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0017662.pt-BR.srt
-https://upload.wikimedia.org/wikipedia/commons/d/d6/Barbed_Wire_%281927%29.webm
 #EXTINF:-1 tvg-name="Convict 13 (1920)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/6043a34734e187338e19.png" author="Edward F. Cline and Buster Keaton" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Convict_13_%281920%29.webm" group-title="Filmes" tvg-type="movie",Convict 13 (1920) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0011071.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/f/f9/Convict_13_%281920%29.webm
@@ -187,6 +184,9 @@ https://upload.wikimedia.org/wikipedia/commons/2/23/Cops_%28Edward_F._Cline_and_
 #EXTINF:-1 tvg-name="Cyrano de Bergerac (1950)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/e4e67d10d6619bb20735.png" author="Michael Gordon" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Cyrano_de_Bergerac_%281950%29.webm" group-title="Filmes" tvg-type="movie",Cyrano de Bergerac (1950) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0042367.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/a/a1/Cyrano_de_Bergerac_%281950%29.webm
+#EXTINF:-1 tvg-name="Detour (1945)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/6d96056e0e8cdc332324.png" author="Edgar G. Ulmer" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Detour_%281945%29_by_Edgar_G._Ulmer.webm" group-title="Filmes" tvg-type="movie",Detour (1945) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0037638.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/b/b7/Detour_%281945%29_by_Edgar_G._Ulmer.webm
 #EXTINF:-1 tvg-name="Fragmento de um Império (1929)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/ea21ab6e229a04d600ab.png" author="Fridrikh Ermler" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Fragment_of_an_Empire_%281929%29_by_Fridrikh_Ermler.webm" group-title="Filmes" tvg-type="movie",Fragmento de um Império (1929) [Legenda automática PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0020232.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/1/13/Fragment_of_an_Empire_%281929%29_by_Fridrikh_Ermler.webm
