@@ -5,20 +5,25 @@
     "series": 50
   },
   "novos_confirmados": {
-    "movie": 1,
+    "movie": 2,
     "series": 0
   },
   "faltam": {
-    "movie": 49,
+    "movie": 48,
     "series": 50
   },
   "total_disponivel_com_legenda_ptbr": {
-    "movie": 53,
+    "movie": 54,
     "series": 0
   },
   "novos_titulos": [
     {
       "titulo": "Cyrano de Bergerac (1950)",
+      "tipo": "movie",
+      "primeira_data": "2027-01-02"
+    },
+    {
+      "titulo": "Cops (1922)",
       "tipo": "movie",
       "primeira_data": "2027-01-02"
     }
@@ -331,6 +336,11 @@
     },
     "movie:cyrano de bergerac:1950": {
       "titulo": "Cyrano de Bergerac (1950)",
+      "tipo": "movie",
+      "primeira_data": "2027-01-02"
+    },
+    "movie:cops:1922": {
+      "titulo": "Cops (1922)",
       "tipo": "movie",
       "primeira_data": "2027-01-02"
     }

@@ -200,14 +200,8 @@
   {
     "categoria": "Cinema",
     "canal": "NetMovies",
-    "encontrados": 1,
-    "resultados": [
-      {
-        "titulo": "Pluto TV Netmovies",
-        "fonte": "pluto-br",
-        "checagem": "manifesto_hls"
-      }
-    ]
+    "encontrados": 0,
+    "resultados": []
   },
   {
     "categoria": "Cinema",
@@ -217,7 +211,7 @@
       {
         "titulo": "Runtime Ação",
         "fonte": "runtime-br",
-        "checagem": "manifesto_hls"
+        "checagem": "indisponivel_no_servidor: HTTP Error 400: Bad Request"
       }
     ]
   },
@@ -229,7 +223,7 @@
       {
         "titulo": "Runtime Comédia",
         "fonte": "runtime-br",
-        "checagem": "manifesto_hls"
+        "checagem": "indisponivel_no_servidor: HTTP Error 400: Bad Request"
       }
     ]
   },

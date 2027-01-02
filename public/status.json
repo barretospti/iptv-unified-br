@@ -1,25 +1,25 @@
 {
-  "updated_utc": "2027-01-02T06:32:40.371416+00:00",
+  "updated_utc": "2027-01-02T18:29:37.924613+00:00",
   "counts": {
-    "playlist": 372,
-    "brasil": 238,
-    "portugues": 372,
+    "playlist": 377,
+    "brasil": 243,
+    "portugues": 377,
     "esportes": 5,
     "lutas": 0,
     "futebol": 4,
-    "cinema": 11,
-    "monitorados-respondendo": 12,
-    "verificados": 294,
-    "brasil-verificados": 220,
+    "cinema": 10,
+    "monitorados-respondendo": 9,
+    "verificados": 293,
+    "brasil-verificados": 218,
     "filmes-pt": 101,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
     "vod-idioma-desconhecido": 0,
     "filmes": 101,
-    "canais-filmes": 16,
+    "canais-filmes": 15,
     "filmes-vod": 101,
     "vod-legendado-externo": 130,
-    "vod-ptbr-verificados": 70,
+    "vod-ptbr-verificados": 71,
     "series": 32,
     "canais-series": 26,
     "series-vod": 32,
@@ -29,18 +29,18 @@
     "legendas_externas": 130,
     "grupos_principais": 7,
     "vod_total": 133,
-    "canais_lineares": 239,
+    "canais_lineares": 244,
     "grupos": {
-      "TV ao vivo": 180,
+      "TV ao vivo": 186,
       "Esportes": 5,
-      "Canais de filmes": 16,
+      "Canais de filmes": 15,
       "Canais de séries": 26,
       "Infantil": 12,
       "Filmes": 101,
       "Séries": 32
     },
     "resposta_confirmada_playlist": 293,
-    "pluto_br": 50,
+    "pluto_br": 49,
     "runtime_br": 10,
     "kenan_kel": 1
   },
@@ -83,12 +83,12 @@
     {
       "source": "doubo-cinema",
       "state": "fresh",
-      "entries": 130
+      "entries": 140
     },
     {
       "source": "doubo-esportes",
       "state": "fresh",
-      "entries": 168
+      "entries": 171
     },
     {
       "source": "doubo-motor",
@@ -98,7 +98,7 @@
     {
       "source": "doubo-documentarios",
       "state": "fresh",
-      "entries": 96
+      "entries": 98
     },
     {
       "source": "legal-free-live",
@@ -114,12 +114,12 @@
     {
       "source": "cattv-br",
       "state": "fresh",
-      "entries": 139
+      "entries": 151
     },
     {
       "source": "nexonic-br",
       "state": "fresh",
-      "entries": 111
+      "entries": 109
     },
     {
       "source": "doubo-br",
@@ -129,7 +129,7 @@
     {
       "source": "nexus-br",
       "state": "fresh",
-      "entries": 202
+      "entries": 200
     },
     {
       "source": "iptv-org-br",
@@ -149,7 +149,7 @@
     {
       "source": "nexonic-por",
       "state": "fresh",
-      "entries": 144
+      "entries": 142
     },
     {
       "source": "iptv-org-pt",
@@ -169,27 +169,27 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 6019
+      "entries": 6035
     },
     {
       "source": "doubo-world",
       "state": "fresh",
-      "entries": 3937
+      "entries": 3960
     },
     {
       "source": "nexus-online",
       "state": "fresh",
-      "entries": 7553
+      "entries": 7508
     },
     {
       "source": "free-tv",
       "state": "fresh",
-      "entries": 2032
+      "entries": 2033
     },
     {
       "source": "iptv-org-world",
       "state": "fresh",
-      "entries": 9809
+      "entries": 9840
     },
     {
       "source": "legal-free-movies",
@@ -210,7 +210,7 @@
     {
       "source": "nexonic-radio-br",
       "state": "fresh",
-      "entries": 826
+      "entries": 862
     },
     {
       "source": "commons-br",
@@ -235,19 +235,19 @@
     }
   ],
   "dedup": {
-    "importadas": 38514,
+    "importadas": 38597,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1266,
-    "fora_escopo_previo": 30173,
+    "duplicadas_removidas": 1263,
+    "fora_escopo_previo": 30218,
     "falhas_persistentes": 201,
-    "excluidas_por_escopo_idioma": 6475,
+    "excluidas_por_escopo_idioma": 6511,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 232,
-    "testados_cache": 3835,
+    "testados_nesta_execucao": 240,
+    "testados_cache": 3842,
     "commons_pausa_segundos": 1,
-    "responderam": 3169,
+    "responderam": 3171,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
@@ -301,15 +301,15 @@
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 1,
+      "movie": 2,
       "series": 0
     },
     "faltam": {
-      "movie": 49,
+      "movie": 48,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 53,
+      "movie": 54,
       "series": 0
     },
     "novos_titulos": [
@@ -317,11 +317,16 @@
         "titulo": "Cyrano de Bergerac (1950)",
         "tipo": "movie",
         "primeira_data": "2027-01-02"
+      },
+      {
+        "titulo": "Cops (1922)",
+        "tipo": "movie",
+        "primeira_data": "2027-01-02"
       }
     ],
     "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
   },
-  "upstream_checked_entries": 163,
+  "upstream_checked_entries": 168,
   "note": "Targeted manifest/media response checks are published in canais-monitorados.json; they do not guarantee full playback or availability in Brazil.",
   "epg": "https://dearbulut.github.io/iptv/epg/guide.xml.gz",
   "epg_brasil_alternativo": "https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml"
