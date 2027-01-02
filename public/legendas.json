@@ -140,6 +140,16 @@
     "fonte_video": "https://commons.wikimedia.org/wiki/File:Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm"
   },
   {
+    "titulo": "Cyrano de Bergerac (1950)",
+    "tipo": "movie",
+    "video": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Cyrano_de_Bergerac_%281950%29.webm",
+    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0042367.pt-BR.srt",
+    "idioma": "pt-br",
+    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
+    "licenca_video": "Public domain",
+    "fonte_video": "https://commons.wikimedia.org/wiki/File:Cyrano_de_Bergerac_%281950%29.webm"
+  },
+  {
     "titulo": "Easy Street (1917)",
     "tipo": "movie",
     "video": "https://upload.wikimedia.org/wikipedia/commons/0/01/Easy_Street_%281917%29.webm",
@@ -788,16 +798,6 @@
     "fonte_legenda": "https://commons.wikimedia.org/wiki/TimedText:CUTE_DUDES_-_1_-_Valentine%27s_Day.webm.pt-br.srt",
     "licenca_video": "https://creativecommons.org/licenses/by/3.0",
     "fonte_video": "https://commons.wikimedia.org/wiki/File:CUTE_DUDES_-_1_-_Valentine%27s_Day.webm"
-  },
-  {
-    "titulo": "Cyrano de Bergerac (1950)",
-    "tipo": "movie",
-    "video": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Cyrano_de_Bergerac_%281950%29.webm",
-    "legenda": "https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0042367.pt-BR.srt",
-    "idioma": "pt-br",
-    "fonte_legenda": "https://github.com/barretospti/iptv-unified-br/tree/main/public/legendas-livres",
-    "licenca_video": "Public domain",
-    "fonte_video": "https://commons.wikimedia.org/wiki/File:Cyrano_de_Bergerac_%281950%29.webm"
   },
   {
     "titulo": "Detour (1945)",

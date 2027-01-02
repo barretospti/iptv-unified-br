@@ -41,6 +41,9 @@ https://upload.wikimedia.org/wikipedia/commons/1/10/Complexity_Science-_8_Self-O
 #EXTINF:-1 author="Sr Pelo" license="https://creativecommons.org/licenses/by/3.0" source-url="https://commons.wikimedia.org/wiki/File:Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm" series-title="Cute Dudes" episode-title="Cute Dudes - 2 - Don't Eat ME" group-title="Séries" tvg-type="series",Cute Dudes - 2 - Don't Eat ME [Legenda externa PT-BR]
 #EXTVLCOPT:sub-file=https://commons.wikimedia.org/w/api.php?action=timedtext&title=File%3ACute+Dudes+-+2+-+Don%27t+Eat+ME.webm&lang=pt-br&trackformat=srt
 https://upload.wikimedia.org/wikipedia/commons/0/0e/Cute_Dudes_-_2_-_Don%27t_Eat_ME.webm
+#EXTINF:-1 tvg-name="Cyrano de Bergerac (1950)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/e4e67d10d6619bb20735.png" author="Michael Gordon" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Cyrano_de_Bergerac_%281950%29.webm" group-title="Filmes" tvg-type="movie",Cyrano de Bergerac (1950) [Legenda automática PT-BR]
+#EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0042367.pt-BR.srt
+https://upload.wikimedia.org/wikipedia/commons/a/a1/Cyrano_de_Bergerac_%281950%29.webm
 #EXTINF:-1 tvg-name="Easy Street (1917)" tvg-logo="https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/capas/73e6c2d68e76d01686bb.png" author="Charles Chaplin" license="Public domain" source-url="https://commons.wikimedia.org/wiki/File:Easy_Street_%281917%29.webm" group-title="Filmes" tvg-type="movie",Easy Street (1917) [Legenda descritiva PT-BR]
 #EXTVLCOPT:sub-file=https://raw.githubusercontent.com/barretospti/iptv-unified-br/main/public/legendas-livres/commons-tt0007880.pt-BR.srt
 https://upload.wikimedia.org/wikipedia/commons/0/01/Easy_Street_%281917%29.webm

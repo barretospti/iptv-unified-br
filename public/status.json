@@ -1,16 +1,16 @@
 {
-  "updated_utc": "2027-01-01T19:57:40.143158+00:00",
+  "updated_utc": "2027-01-02T06:32:40.371416+00:00",
   "counts": {
-    "playlist": 370,
-    "brasil": 236,
-    "portugues": 370,
+    "playlist": 372,
+    "brasil": 238,
+    "portugues": 372,
     "esportes": 5,
     "lutas": 0,
     "futebol": 4,
     "cinema": 11,
-    "monitorados-respondendo": 9,
-    "verificados": 267,
-    "brasil-verificados": 194,
+    "monitorados-respondendo": 12,
+    "verificados": 294,
+    "brasil-verificados": 220,
     "filmes-pt": 101,
     "series-pt": 32,
     "vod-pt-confirmado": 0,
@@ -19,7 +19,7 @@
     "canais-filmes": 16,
     "filmes-vod": 101,
     "vod-legendado-externo": 130,
-    "vod-ptbr-verificados": 69,
+    "vod-ptbr-verificados": 70,
     "series": 32,
     "canais-series": 26,
     "series-vod": 32,
@@ -29,9 +29,9 @@
     "legendas_externas": 130,
     "grupos_principais": 7,
     "vod_total": 133,
-    "canais_lineares": 237,
+    "canais_lineares": 239,
     "grupos": {
-      "TV ao vivo": 178,
+      "TV ao vivo": 180,
       "Esportes": 5,
       "Canais de filmes": 16,
       "Canais de séries": 26,
@@ -39,8 +39,8 @@
       "Filmes": 101,
       "Séries": 32
     },
-    "resposta_confirmada_playlist": 265,
-    "pluto_br": 48,
+    "resposta_confirmada_playlist": 293,
+    "pluto_br": 50,
     "runtime_br": 10,
     "kenan_kel": 1
   },
@@ -134,17 +134,17 @@
     {
       "source": "iptv-org-br",
       "state": "fresh",
-      "entries": 214
+      "entries": 157
     },
     {
       "source": "iptv-com-br",
       "state": "fresh",
-      "entries": 15
+      "entries": 13
     },
     {
       "source": "iptv-org-por",
       "state": "fresh",
-      "entries": 282
+      "entries": 225
     },
     {
       "source": "nexonic-por",
@@ -169,7 +169,7 @@
     {
       "source": "nexonic-world",
       "state": "fresh",
-      "entries": 6035
+      "entries": 6019
     },
     {
       "source": "doubo-world",
@@ -179,7 +179,7 @@
     {
       "source": "nexus-online",
       "state": "fresh",
-      "entries": 7569
+      "entries": 7553
     },
     {
       "source": "free-tv",
@@ -189,7 +189,7 @@
     {
       "source": "iptv-org-world",
       "state": "fresh",
-      "entries": 9919
+      "entries": 9809
     },
     {
       "source": "legal-free-movies",
@@ -219,7 +219,7 @@
     },
     {
       "source": "nexus-licensed-vod",
-      "state": "fresh",
+      "state": "cached_daily",
       "entries": 4668
     },
     {
@@ -235,19 +235,19 @@
     }
   ],
   "dedup": {
-    "importadas": 38772,
+    "importadas": 38514,
     "excluidas_por_filtro": 0,
-    "duplicadas_removidas": 1289,
-    "fora_escopo_previo": 30257,
-    "falhas_persistentes": 354,
+    "duplicadas_removidas": 1266,
+    "fora_escopo_previo": 30173,
+    "falhas_persistentes": 201,
     "excluidas_por_escopo_idioma": 6475,
     "filmes_fora_do_corte": 27
   },
   "quality_audit": {
-    "testados_nesta_execucao": 423,
-    "testados_cache": 3854,
+    "testados_nesta_execucao": 232,
+    "testados_cache": 3835,
     "commons_pausa_segundos": 1,
-    "responderam": 3140,
+    "responderam": 3169,
     "vod_audio_pt_confirmado": 0,
     "vod_legenda_pt_confirmada": 0
   },
@@ -295,33 +295,28 @@
     "downloads": 0
   },
   "meta_diaria": {
-    "data_brasilia": "2027-01-01",
+    "data_brasilia": "2027-01-02",
     "meta": {
       "movie": 50,
       "series": 50
     },
     "novos_confirmados": {
-      "movie": 2,
+      "movie": 1,
       "series": 0
     },
     "faltam": {
-      "movie": 48,
+      "movie": 49,
       "series": 50
     },
     "total_disponivel_com_legenda_ptbr": {
-      "movie": 52,
+      "movie": 53,
       "series": 0
     },
     "novos_titulos": [
       {
-        "titulo": "Charada (1963)",
+        "titulo": "Cyrano de Bergerac (1950)",
         "tipo": "movie",
-        "primeira_data": "2027-01-01"
-      },
-      {
-        "titulo": "Barbed Wire (1927)",
-        "tipo": "movie",
-        "primeira_data": "2027-01-01"
+        "primeira_data": "2027-01-02"
       }
     ],
     "criterio": "VOD na playlist com resposta de mídia e legenda PT-BR. Séries da seleção com episódio numerado, contadas uma vez por obra. Sincronização integral não garantida."
